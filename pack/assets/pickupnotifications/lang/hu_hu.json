@@ -1,5 +1,5 @@
 {
-  "pickupnotifications.backgroundOpacity.label": "Értesítés hátterének átlátszatlansága",
+  "pickupnotifications.backgroundOpacity.label": "Értesítés hátterének láthatósága",
   "pickupnotifications.config.title": "Pickup Notifications beállításai",
   "pickupnotifications.guiAlignment.label": "Értesítések igazítása",
   "pickupnotifications.guiOffset.label": "Értesítések eltolása",
@@ -29,7 +29,7 @@
   "pickupnotifications.trove.axis.vertical": "Függőleges",
   "pickupnotifications.trove.back.tooltip": "Vissza",
   "pickupnotifications.trove.close.tooltip": "Bezárás",
-  "pickupnotifications.trove.color.alpha": "Átlátszatlanság",
+  "pickupnotifications.trove.color.alpha": "Láthatóság",
   "pickupnotifications.trove.color.hue": "Árnyalat",
   "pickupnotifications.trove.color.pick": "Színválasztó megnyitása",
   "pickupnotifications.trove.color.preset": "Szín-előbeállítás",

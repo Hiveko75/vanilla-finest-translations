@@ -11,6 +11,8 @@
   and the netherite names stay as in Java. The Pale Garden is Fakó kert (Bedrock's name), to match
   Fakótölgy, also in the biome title, the camp maps and mod texts (Dungeons and Taverns, Immersive
   Storms). Traveler's Titles calls the Nether "Alvilág".
+- Opacity is "láthatóság" everywhere (74 texts, also vanilla's Háttér láthatósága and Szöveg láthatósága),
+  instead of Java's long "átlátszatlanság".
 - Axiom outside its editor (414 texts): the Alt menu and its tooltips (capabilities such as Buldózer,
   Végtelen elérés, Csere mód; flight, liquid opacity, brightness), block attributes, the colour picker
   (Színválasztó) and gradient helper (Színátmenet-segéd) in the creative inventory, builder tool hints, the

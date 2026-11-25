@@ -61,7 +61,7 @@
   "horseman.configuration.lead_slot": "Lasszórekesz",
   "horseman.configuration.leather_horse_armor_powder_snow": "Bőr lópáncéllal lehet járni a porhavon",
   "horseman.configuration.leaves_collision_mode_when_mounted": "Levelek ütközési módja lóháton",
-  "horseman.configuration.max_opacity": "Max. átlátszatlanság",
+  "horseman.configuration.max_opacity": "Max. láthatóság",
   "horseman.configuration.max_summoning_distance": "Max. hívási távolság",
   "horseman.configuration.max_walking_distance": "Max. gyaloglási távolság",
   "horseman.configuration.misc": "Egyéb",

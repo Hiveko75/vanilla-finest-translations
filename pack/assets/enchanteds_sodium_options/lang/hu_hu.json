@@ -14,7 +14,7 @@
   "gui.enchanted_sodium_options.option.coloured_tab_underlines": "Színes fülaláhúzás",
   "gui.enchanted_sodium_options.option.coloured_tab_underlines.tooltip": "Ha be van kapcsolva, a fülek gombjainak aláhúzása a mod kiemelőszínével jelenik meg.",
   "gui.enchanted_sodium_options.option.filtered_option_visibility": "Kiszűrt beállítások láthatósága",
-  "gui.enchanted_sodium_options.option.filtered_option_visibility.tooltip": "Mennyire legyenek átlátszatlanok azok a beállítások, amelyek nem szerepelnek a keresési találatok között.",
+  "gui.enchanted_sodium_options.option.filtered_option_visibility.tooltip": "Mennyire legyenek láthatók azok a beállítások, amelyek nem szerepelnek a keresési találatok között.",
   "gui.enchanted_sodium_options.group.behaviour": "Elrendezés",
   "gui.enchanted_sodium_options.option.use_tabs": "Füles elrendezés",
   "gui.enchanted_sodium_options.option.use_tabs.tooltip": "Ha be van kapcsolva, minden mod beállításai külön fülre kerülnek, a Sodium régi videobeállítás-elrendezéséhez hasonlóan.\nHa ki van kapcsolva, a szokásos oszlopos elrendezés jelenik meg, a vanilla Videobeállítások képernyőhöz hasonlóan.",

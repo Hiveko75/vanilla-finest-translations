@@ -48,7 +48,7 @@
   "cbh.config.enabled": "Bekapcsolva",
   "cbh.config.primary": "Elsődleges",
   "cbh.config.secondary": "Másodlagos",
-  "cbh.config.opacity": "Átlátszatlanság",
+  "cbh.config.opacity": "Láthatóság",
   "cbh.config.rainbow": "Szivárvány",
   "cbh.config.mode": "Lapok módja",
   "cbh.config.mode.description.1": "A blokk mely lapjai látszanak.",
