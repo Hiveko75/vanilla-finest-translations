@@ -12,14 +12,15 @@ or Title Case (Xaero's Minimap, Iris, Mod Menu).
 - Names of blocks, items, mobs, effects and enchantments follow **Minecraft Bedrock's Hungarian** where it
   differs from Java's (about 240 names: Boldog Ghast, Sorvasztó, Zombi falusi, Csikorgó, Fakótölgy, Kopott
   réz…), because players coming from Bedrock know those. Vanilla texts that mention them (advancements,
-  subtitles, death messages) are changed to match. Kept from Java on purpose: the "páncél" names (lópáncél,
-  farkaspáncél, páncélállvány; Bedrock says vértezet), Lángpallos (Fire Aspect), Sorvadás (the Wither effect),
-  Netheritrúd, and "nether" wherever Bedrock wrongly wrote "netherit" (Nethertégla, Netherrügyek). "Nether"
-  stays Nether; only Traveler's Titles shows "Alvilág" when you enter it.
+  subtitles, death messages) are changed to match, and so is the Pale Garden: Fakó kert (Bedrock's name on
+  its camp map; Java says Sápadt liget), also in mod texts. Kept from Java on purpose: the "páncél" names
+  (lópáncél, farkaspáncél, páncélállvány; Bedrock says vértezet), Lángpallos (Fire Aspect), Sorvadás (the
+  Wither effect), Netheritrúd, and "nether" wherever Bedrock wrongly wrote "netherit" (Nethertégla,
+  Netherrügyek). "Nether" stays Nether; only Traveler's Titles shows "Alvilág" when you enter it.
 
 ## What is translated
 
-Version 1.0.0 covers the texts players see and every mod's settings screen it can (about 15,400 texts in all
+Version 1.0.0 covers the texts players see and every mod's settings screen it can (about 15,500 texts in all
 the 26.3 pack's mods and 2 resource packs):
 
 | Area | Mods |
@@ -27,7 +28,7 @@ the 26.3 pack's mods and 2 resource packs):
 | Video settings | Sodium, Enchanted's Sodium Options, Voxy, Iris (and Iris Search), Better Block Entities, More Culling, Continuity, Entity Culling, LambDynamicLights, Lumina, Skyboxify, Sodium Shadowy Path Blocks, RSLS, Picture Mode, GUI Scaler, Cubes Without Borders, Better Clouds (with its settings screen); Dynamic FPS messages |
 | Maps | Xaero's Minimap, Xaero's World Map (with their settings screens) |
 | Axiom (outside the editor) | the Alt menu and its tooltips (capabilities, flight, block attributes), the colour picker and gradient helper in the creative inventory, builder tool hints, the display entity windows, Axiom's settings, key bindings and game rules |
-| In game | Jade (without its settings screen), Inline Tooltips, Enhanced Tooltips, Shulker Box Tooltip, Horseman, AppleSkin, Bookshelf Inspector, Traveler's Titles (dimension titles), Simple Music Control, Inventory Item Groups, Armor Stands (the armor stand and mannequin screens, poses, settings), Chat Heads (with its settings), Head Tracker, sound subtitles (Presence Footsteps, Cool Rain, Immersive Storms) |
+| In game | Jade (without its settings screen), Inline Tooltips, Enhanced Tooltips, Shulker Box Tooltip, Horseman, AppleSkin, Bookshelf Inspector, Traveler's Titles (dimension titles and its settings; vanilla biome titles use the game's own names), Simple Music Control, Inventory Item Groups, Armor Stands (the armor stand and mannequin screens, poses, settings), Chat Heads (with its settings), Head Tracker, sound subtitles (Presence Footsteps, Cool Rain, Immersive Storms) |
 | Menus and screens | Mod Menu, Packed Packs, ViaFabricPlus, Head Browser, Open to LAN (mcwifipnp), Scribble, Big Sign Writer, Twemoji picker, Language Reload, Cherished Worlds, FastQuit, Name Tag Upgrade, Server Country Flags, the config screen libraries (YACL, Cloth Config, MidnightLib, SpruceUI, EclipseUI, Resourceful Config, Config Manager), Fabric API messages |
 | Settings screens | MiniHUD, Tweakeroo, Litematica and MaLiLib (names, comments, hotkeys, messages), Atmospherics, Flashback (with its replay editor), Elytra Trails, Jade, XaeroPlus, Entity Texture Features, Entity Model Features, Fzzy Config, Voxy server side, ClientSort, EaseGUI, AsyncParticles, ModernFix, Custom Block Highlight, SkinShuffle, Detail Armor Bar, Not Enough Animations, Pick Up Notifications, Extreme Sound Muffler, Leawind's Third Person, Debugify, Freecam, Client Tweaks, Sound Physics Remastered, Dynamic FPS, Smooth Scroll, Blur, CreativeCore, Reach Around, Perspective API, Remove Reloading Screen, WorldEditCUI, Particle Core, Effect Timer Plus, InvMove, Gnetum, Wavey Capes and the other small mods |
 | Everywhere | key bindings and their categories of all mods, the mod descriptions in Mod Menu |

@@ -8,7 +8,9 @@
 - Improved Hungarian for Xaero's Minimap, Iris and Mod Menu, whose own Hungarian had typos and Title Case.
 - Bedrock's Hungarian names for about 240 blocks, items, mobs, effects and enchantments (Boldog Ghast,
   Sorvasztó, Zombi falusi…), with the vanilla texts that mention them; "páncél" names, Lángpallos, Sorvadás
-  and the netherite names stay as in Java. Traveler's Titles calls the Nether "Alvilág".
+  and the netherite names stay as in Java. The Pale Garden is Fakó kert (Bedrock's name), to match
+  Fakótölgy, also in the biome title, the camp maps and mod texts (Dungeons and Taverns, Immersive
+  Storms). Traveler's Titles calls the Nether "Alvilág".
 - Axiom outside its editor (414 texts): the Alt menu and its tooltips (capabilities such as Buldózer,
   Végtelen elérés, Csere mód; flight, liquid opacity, brightness), block attributes, the colour picker
   (Színválasztó) and gradient helper (Színátmenet-segéd) in the creative inventory, builder tool hints, the
@@ -22,7 +24,8 @@
   MaLiLib, Atmospherics, Flashback, Elytra Trails, Jade's settings, XaeroPlus, Entity Texture/Model Features,
   Fzzy Config, Voxy server side, ClientSort, EaseGUI and about fifty smaller mods. Shared terms: gyorsbillentyű
   (hotkey), fedőréteg (overlay), séma / elhelyezés / origó (Litematica), tárolóelőnézet (inventory preview),
-  előbeállítás (preset), felvétel (replay).
+  előbeállítás (preset), felvétel (replay). Traveler's Titles' settings screen (104 texts), with "felirat"
+  for the biome and dimension titles.
 - Add-on pack "Hungarian Translations - Colourful Containers": Darkmode Colourful Containers' texts (143) in
   Hungarian with its colours (white creative tab titles, coloured ON/OFF, difficulty and graphics values,
   hidden container titles as in its default, its settings screen). Goes directly above Colourful Containers
