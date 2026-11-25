@@ -7,8 +7,15 @@ or Title Case (Xaero's Minimap, Iris, Mod Menu).
 - Works on Minecraft 1.21 – 26.4 (pack formats 34–110). The texts were made from the mods of the 26.3 pack;
   a key a mod doesn't have in another version is simply unused.
 - Only does anything when the game language is Magyar. Mods without a Hungarian text stay in English.
-- Wording follows vanilla Minecraft's own Hungarian (informal "te", the same names for blocks, items and
-  options); [tools/STYLE.md](tools/STYLE.md) has the rules.
+- Wording follows vanilla Minecraft's own Hungarian (informal "te", the same words for options and menus);
+  [tools/STYLE.md](tools/STYLE.md) has the rules.
+- Names of blocks, items, mobs, effects and enchantments follow **Minecraft Bedrock's Hungarian** where it
+  differs from Java's (about 240 names: Boldog Ghast, Sorvasztó, Zombi falusi, Csikorgó, Fakótölgy, Kopott
+  réz…), because players coming from Bedrock know those. Vanilla texts that mention them (advancements,
+  subtitles, death messages) are changed to match. Kept from Java on purpose: the "páncél" names (lópáncél,
+  farkaspáncél, páncélállvány; Bedrock says vértezet), Lángpallos (Fire Aspect), Sorvadás (the Wither effect),
+  Netheritrúd, and "nether" wherever Bedrock wrongly wrote "netherit" (Nethertégla, Netherrügyek). "Nether"
+  stays Nether; only Traveler's Titles shows "Alvilág" when you enter it.
 
 ## What is translated
 
