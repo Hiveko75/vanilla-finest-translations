@@ -389,5 +389,5 @@
   "item.minecraft.wild_armor_trim_smithing_template.new": "Vad páncéldísz",
   "key.attack": "Támadás/Rombolás",
   "options.sprintWindow": "Futásindítási idő",
-  "options.sprintWindow.tooltip": "Ha ennyi tickön belül kétszer nyomod meg az Előre billentyűt, futni kezdesz."
+  "options.sprintWindow.tooltip": "Ha ennyi ticken belül kétszer nyomod meg az Előre billentyűt, futni kezdesz."
 }
