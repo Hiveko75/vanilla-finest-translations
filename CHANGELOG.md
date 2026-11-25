@@ -15,6 +15,9 @@
   display entity windows, world properties (time, weather), the key press overlay, undo/redo history
   messages of the builder tools, Axiom's settings, key bindings and game rules. The Editor UI stays English
   for now.
+- Armor Stands (305 texts: the armor stand and mannequin screens, pose names, alignment, settings), the
+  Better Clouds settings screen (204), and the rest of Big Sign Writer (47), Chat Heads (30) and Cubes Without
+  Borders (33). Better Clouds' old-renderer warning names the Hungarian menu path.
 - Add-on pack "Hungarian Translations - Colourful Containers": Darkmode Colourful Containers' texts (143) in
   Hungarian with its colours (white creative tab titles, coloured ON/OFF, difficulty and graphics values,
   hidden container titles as in its default, its settings screen). Goes directly above Colourful Containers
