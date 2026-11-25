@@ -28,24 +28,12 @@ jobs:
           mkdir -p dist
           (cd pack && zip -q -r -X "../dist/Hungarian Translations.zip" . -x '.*' -x '*/.*' -x '__MACOSX/*')
           unzip -l "dist/Hungarian Translations.zip" | tail -1
-          # add-on for Darkmode Colourful Containers (its own small pack, see addons/colourful-containers/README.md)
-          python3 -c "import json; json.load(open('addons/colourful-containers/pack.mcmeta', encoding='utf-8')); json.load(open('addons/colourful-containers/assets/minecraft/lang/hu_hu.json', encoding='utf-8'))"
-          (cd addons/colourful-containers && zip -q -r -X "../../dist/Hungarian Translations - Colourful Containers.zip" . -x '.*' -x '*/.*' -x 'README.md')
-          unzip -l "dist/Hungarian Translations - Colourful Containers.zip" | tail -1
 
       # The run's Artifacts download is "Hungarian Translations.zip" and is the resource pack itself (pack.mcmeta at its root).
       - uses: actions/upload-artifact@v4
         with:
           name: Hungarian Translations
           path: pack/
-          retention-days: 14
-
-      - uses: actions/upload-artifact@v4
-        with:
-          name: Hungarian Translations - Colourful Containers
-          path: |
-            addons/colourful-containers/
-            !addons/colourful-containers/README.md
           retention-days: 14
 
       - name: Release
@@ -57,6 +45,5 @@ jobs:
             if [ "${{ inputs.replace }}" != "true" ]; then echo "release $TAG exists"; exit 0; fi
             gh release delete "$TAG" --yes --cleanup-tag
           fi
-          gh release create "$TAG" "dist/Hungarian Translations.zip#Hungarian Translations.zip" \
-            "dist/Hungarian Translations - Colourful Containers.zip#Hungarian Translations - Colourful Containers.zip" --target "$GITHUB_SHA" --title "Hungarian Translations $TAG" \
+          gh release create "$TAG" "dist/Hungarian Translations.zip#Hungarian Translations.zip" --target "$GITHUB_SHA" --title "Hungarian Translations $TAG" \
             --notes "See [CHANGELOG.md](CHANGELOG.md)."

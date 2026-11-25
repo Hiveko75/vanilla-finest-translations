@@ -9,7 +9,6 @@
 - Bedrock's Hungarian names for about 240 blocks, items, mobs, effects and enchantments (Boldog Ghast,
   Sorvasztó, Zombi falusi…), with the vanilla texts that mention them; "páncél" names, Lángpallos, Sorvadás
   and the netherite names stay as in Java. Traveler's Titles calls the Nether "Alvilág".
-- Add-on pack "Hungarian Translations - Colourful Containers": Darkmode Colourful Containers' 144 texts in
-  Hungarian with its colours (white creative tab titles, coloured ON/OFF, difficulty and graphics values,
-  hidden container titles as in its default, its settings screen). Goes directly above Colourful Containers
-  and above Hungarian Translations.
+- Darkmode Colourful Containers in Hungarian (143 texts): white creative tab titles, coloured BE/KI,
+  difficulty and graphics values, the same hidden container titles as its default, and its settings screen.
+  The pack goes at the top of the resource pack list.
