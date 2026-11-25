@@ -13,7 +13,8 @@ or Title Case (Xaero's Minimap, Iris, Mod Menu).
   differs from Java's (about 240 names: Boldog Ghast, Sorvasztó, Zombi falusi, Csikorgó, Fakótölgy, Kopott
   réz…), because players coming from Bedrock know those. Vanilla texts that mention them (advancements,
   subtitles, death messages) are changed to match, and so is the Pale Garden: Fakó kert (Bedrock's name on
-  its camp map; Java says Sápadt liget), also in mod texts. Kept from Java on purpose: the "páncél" names
+  its camp map; Java says Sápadt liget), also in mod texts. Armor trims take Bedrock's short names as
+  "… páncéldísz" (Villám-páncéldísz, Torony-páncéldísz…). Kept from Java on purpose: the "páncél" names
   (lópáncél, farkaspáncél, páncélállvány; Bedrock says vértezet), Lángpallos (Fire Aspect), Sorvadás (the
   Wither effect), Netheritrúd, and "nether" wherever Bedrock wrongly wrote "netherit" (Nethertégla,
   Netherrügyek). "Nether" stays Nether; only Traveler's Titles shows "Alvilág" when you enter it.
