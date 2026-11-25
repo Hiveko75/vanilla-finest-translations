@@ -19,7 +19,8 @@
   of "Day 1").
 - Ticks explained: settings measured in ticks say "(20 tick = 1 másodperc)" in their description (Sprint
   Window, ClientSort, Tweakeroo, XaeroPlus, MaLiLib, MiniHUD, Flashback, Perspective, Sound Physics, Elytra
-  Trails). Sprint Window ("Futásindítási idő") and Attack/Destroy ("Támadás/Rombolás") have new names,
+  Trails). Sprint Window ("Futásindítási idő"), Attack/Destroy ("Támadás/Rombolás") and Use Item/Place Block
+  ("Használat/Lerakás") have new names,
   since vanilla's Hungarian for both read badly.
 - Armor trims use Bedrock's shorter names, each as "… páncéldísz" (Villám-, Folyam-, Torony-, Őrző-,
   Navigátor-páncéldísz…), on the smithing templates and on trimmed armor.
