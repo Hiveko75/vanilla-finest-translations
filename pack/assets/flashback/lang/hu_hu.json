@@ -440,7 +440,7 @@
   "flashback.add": "Hozzáadás",
   "flashback.frozen": "Kimerevítve",
   "flashback.delay": "Késleltetés",
-  "flashback.freeze_delay_tooltip": "Fokozatos kimerevítés késleltetése (tickben)\nHa megadod, a játék a megadott idő alatt fokozatosan lelassul, amíg teljesen meg nem áll",
+  "flashback.freeze_delay_tooltip": "Fokozatos kimerevítés késleltetése (tickben; 20 tick = 1 másodperc)\nHa megadod, a játék a megadott idő alatt fokozatosan lelassul, amíg teljesen meg nem áll",
   "flashback.entity_uuid": "Entitás UUID-ja",
   "flashback.body_part": "Testrész",
   "flashback.yaw_offset": "Vízsz. szög eltolása",

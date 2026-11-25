@@ -78,7 +78,7 @@
   "text.elytratrails.option.particle": "Megjelenő részecske",
   "text.elytratrails.option.particle.@Tooltip": "Melyik részecske jelenjen meg repülés közben; a formátum ugyanaz, mint a /particle parancsnál",
   "text.elytratrails.option.particleSpawnsPerTick": "Részecske tickenként",
-  "text.elytratrails.option.particleSpawnsPerTick.@Tooltip": "Hány részecske jelenjen meg tickenként?",
+  "text.elytratrails.option.particleSpawnsPerTick.@Tooltip": "Hány részecske jelenjen meg tickenként (1 tick = 1/20 másodperc)?",
   "text.elytratrails.option.startRampDistance": "Vastagodás távolsága az elején",
   "text.elytratrails.option.startRampDistance.@Tooltip": "Mekkora távon érje el a csík a legnagyobb szélességét?",
   "text.elytratrails.option.endRampDistance": "Vékonyodás távolsága a végén",

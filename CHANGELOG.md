@@ -17,6 +17,10 @@
   Gallery (gallery, menus, messages, settings), Better Advancements' settings screen, Head Tracker's
   compass (É, K, D, Ny), Cloth Config's "Érték:" and "Keresés...", and MiniHUD's day ("1. nap" instead
   of "Day 1").
+- Ticks explained: settings measured in ticks say "(20 tick = 1 másodperc)" in their description (Sprint
+  Window, ClientSort, Tweakeroo, XaeroPlus, MaLiLib, MiniHUD, Flashback, Perspective, Sound Physics, Elytra
+  Trails). Sprint Window ("Futásindítási idő") and Attack/Destroy ("Támadás/Rombolás") have new names,
+  since vanilla's Hungarian for both read badly.
 - Armor trims use Bedrock's shorter names, each as "… páncéldísz" (Villám-, Folyam-, Torony-, Őrző-,
   Navigátor-páncéldísz…), on the smithing templates and on trimmed armor.
 - Axiom outside its editor (414 texts): the Alt menu and its tooltips (capabilities such as Buldózer,

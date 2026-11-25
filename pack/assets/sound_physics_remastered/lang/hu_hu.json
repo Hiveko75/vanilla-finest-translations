@@ -60,7 +60,7 @@
   "cloth_config.sound_physics_remastered.update_moving_sounds": "Mozgó hangok frissítése",
   "cloth_config.sound_physics_remastered.update_moving_sounds.description": "Újraszámolja-e a mod gyakran a hanglemezeket és más hosszabb hangokat",
   "cloth_config.sound_physics_remastered.sound_update_interval": "Hangfrissítés időköze",
-  "cloth_config.sound_physics_remastered.sound_update_interval.description": "Ennyi tickenként számolja újra a mod a mozgó hangokat. Kisebb értéknél gyakoribb az újraszámolás, de a játék is jobban akadhat. Csak akkor van hatása, ha a 'Mozgó hangok frissítése' be van kapcsolva.",
+  "cloth_config.sound_physics_remastered.sound_update_interval.description": "Ennyi tickenként számolja újra a mod a mozgó hangokat (20 tick = 1 másodperc). Kisebb értéknél gyakoribb az újraszámolás, de a játék is jobban akadhat. Csak akkor van hatása, ha a 'Mozgó hangok frissítése' be van kapcsolva.",
   "cloth_config.sound_physics_remastered.debug_logging": "Debugnaplózás",
   "cloth_config.sound_physics_remastered.debug_logging.description": "Bekapcsolja a debugnaplózást.",
   "cloth_config.sound_physics_remastered.occlusion_logging": "Takarás naplózása",

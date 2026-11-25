@@ -211,7 +211,7 @@
   "minihud.config.generic.comment.useCustomizedCoordinateFormat": "Az egyéni koordinátaformátum használata",
   "minihud.config.generic.comment.useFontShadow": "Betűárnyék használata",
   "minihud.config.generic.comment.useTextBackground": "Egyszínű háttér a szöveg mögött",
-  "minihud.config.generic.comment.villagerConversionTicks": "Megjeleníti a zombi falusiak átváltozásáig hátralévő tickeket",
+  "minihud.config.generic.comment.villagerConversionTicks": "Megjeleníti a zombi falusiak átváltozásáig hátralévő tickeket (20 tick = 1 másodperc)",
   "minihud.config.generic.comment.villagerOfferEnchantmentBooks": "Megjeleníti a falusiak varázskönyv-ajánlatait",
   "minihud.config.generic.comment.villagerOfferHighestLevelOnly": "Csak a legmagasabb szintű varázskönyvek ajánlatait mutatja",
   "minihud.config.generic.comment.villagerOfferLowestPriceNearby": "Ugyanarra a varázslatra csak a legolcsóbb falusi ajánlatot mutatja",

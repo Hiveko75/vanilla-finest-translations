@@ -28,7 +28,7 @@
   "perspective_api.config_screen.option.switcher": "Nézetváltó",
   "perspective_api.config_screen.option.switcher.desc": "Válaszd ki, melyik váltóval lépkedsz a nézetek között",
   "perspective_api.config_screen.option.orbit_switcher_hold_ticks": "Körmenü nyomva tartása (tick)",
-  "perspective_api.config_screen.option.orbit_switcher_hold_ticks.desc": "Hány tickig kell nyomva tartani a nézetváltó billentyűt, hogy megnyíljon az Orbit váltó körmenüje. 0 értéknél azonnal megnyílik.",
+  "perspective_api.config_screen.option.orbit_switcher_hold_ticks.desc": "Hány tickig kell nyomva tartani a nézetváltó billentyűt, hogy megnyíljon az Orbit váltó körmenüje (20 tick = 1 másodperc). 0 értéknél azonnal megnyílik.",
   "perspective_api.config_screen.option.orbit_switcher_hold_ticks.value": "%s tick",
   "perspective_api.config_screen.fallback.title": "Nincs beállítási képernyő",
   "perspective_api.config_screen.fallback.message": "A beállítási képernyőhöz telepítsd a YACL modot",
