@@ -9,6 +9,10 @@
 - Bedrock's Hungarian names for about 240 blocks, items, mobs, effects and enchantments (Boldog Ghast,
   Sorvasztó, Zombi falusi…), with the vanilla texts that mention them; "páncél" names, Lángpallos, Sorvadás
   and the netherite names stay as in Java. Traveler's Titles calls the Nether "Alvilág".
+- Axiom outside its editor (352 texts): the Alt menu and its tooltips (capabilities such as Buldózer,
+  Végtelen elérés, Csere mód; flight, liquid opacity, brightness), block attributes, the colour picker
+  (Színválasztó) and gradient helper (Színátmenet-segéd) in the creative inventory, builder tool hints, the
+  display entity windows, Axiom's settings, key bindings and game rules. The Editor UI stays English for now.
 - Add-on pack "Hungarian Translations - Colourful Containers": Darkmode Colourful Containers' texts (143) in
   Hungarian with its colours (white creative tab titles, coloured ON/OFF, difficulty and graphics values,
   hidden container titles as in its default, its settings screen). Goes directly above Colourful Containers
