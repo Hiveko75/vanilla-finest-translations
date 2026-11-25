@@ -1,0 +1,21 @@
+{
+  "fo.resourcePack.chatreportinghelper": "§7Egyszerű szavakkal és ikonokkal magyarázza el a chatüzenetek bejelentését§r",
+  "chat.disabled.profile.moreInfo": "§cA chatet a fiókbeállítások korlátozzák.§r A Minecraft 26-os és újabb verzióiban olvashatod a chatet, és parancsokat is használhatsz.",
+  "restrictions_screen.permission.receive_player_messages.denied": "§6A legtöbb szerveren tudsz üzenetet fogadni játékosoktól (ha a chat látható)§r",
+  "chat.tag.modified": "Játékos üzenete, amely bejelenthető a Mojangnak.\n\nAz üzenetet a szerver módosította. Eredeti:",
+  "chat.tag.not_secure": "Játékos üzenete, amely nem jelenthető be a Mojangnak.",
+  "chat.tag.system": "Szerverüzenet vagy olyan játékosüzenet, amely nem jelenthető be a Mojangnak.",
+  "chat.tag.system_single_player": "Szerverüzenet vagy olyan játékosüzenet, amely nem jelenthető be a Mojangnak.",
+  "multiplayer.unsecureserver.toast.title": "A chatüzenetek bejelentése nem kötelező",
+  "multiplayer.unsecureserver.toast": "A játékosok modokkal elérhetik, hogy az üzeneteiket ne lehessen bejelenteni a Mojangnak",
+  "gui.socialInteractions.tooltip.report": "Játékos jelentése a Mojangnak",
+  "gui.socialInteractions.narration.report": "%s játékos jelentése a Mojangnak",
+  "gui.socialInteractions.tooltip.report.disabled": "A Mojang játékosjelentési szolgáltatása jelenleg nem elérhető.",
+  "gui.socialInteractions.tooltip.report.not_reportable": "Ez a játékos vagy a szerver úgy állította be, hogy az üzenetei ne legyenek bejelenthetők a Mojangnak.",
+  "gui.abuseReport.message": "Hol tapasztaltad a nem kívánt viselkedést?\nEnnek megadása segít a Mojangnak az eset feltárásában.\n\nEzeket a bejelentéseket a szerver adminisztrátorai nem látják.",
+  "gui.chatReport.describe": "Ha a Mojang tud az eset részleteiről, könnyebben hoz jól megalapozott döntést. Ezt a bejelentést a szerver adminisztrátorai nem látják.",
+  "gui.abuseReport.describe": "Ha a Mojang tud az eset részleteiről, könnyebben hoz jól megalapozott döntést. Ezt a bejelentést a szerver adminisztrátorai nem látják.",
+  "options.onlyShowSecureChat": "Modolt chat elrejtése",
+  "options.onlyShowSecureChat.tooltip": "Elrejti azoknak a játékosoknak az üzeneteit, akik elérték, hogy az üzeneteiket ne lehessen bejelenteni a Mojangnak.",
+  "mco.pdp.private.secure": "• Privát és biztonságos\n\n\n§lChatfunkciók§r\n• Automatikus, megelőző szűrés moderálással\n• A játékosok üzenetei bejelenthetők\n• A trágárságszűrő alapból be van kapcsolva"
+}

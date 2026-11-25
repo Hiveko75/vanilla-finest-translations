@@ -1,0 +1,16 @@
+{
+  "item.minecraft.lingering_potion.effect.dnt_blindness": "Vakság időző bájitala",
+  "item.minecraft.lingering_potion.effect.dnt_mining_fatigue": "Vén átkának időző bájitala",
+  "item.minecraft.lingering_potion.effect.dnt_levitation": "Lebegés időző bájitala",
+  "item.minecraft.lingering_potion.effect.dnt_nausea": "Szédülés időző bájitala",
+  "item.minecraft.lingering_potion.effect.dnt_wither": "Enyészet időző bájitala",
+  "item.minecraft.potion.effect.dnt_levitation": "Lebegés bájitala",
+  "item.minecraft.potion.effect.dnt_wither": "Enyészet bájitala",
+  "item.minecraft.splash_potion.effect.dnt_dolphins_grace": "Delfin robbanó bájitala",
+  "item.minecraft.splash_potion.effect.dnt_levitation": "Lebegés robbanó bájitala",
+  "item.minecraft.splash_potion.effect.dnt_water_breathing": "Víz alatti légzés robbanó bájitala",
+  "item.minecraft.splash_potion.effect.dnt_wither": "Enyészet robbanó bájitala",
+  "item.minecraft.tipped_arrow.effect.dnt_levitation": "Lebegés nyila",
+  "item.minecraft.tipped_arrow.effect.dnt_nausea": "Szédülés nyila",
+  "item.minecraft.tipped_arrow.effect.dnt_wither": "Enyészet nyila"
+}

@@ -12,7 +12,7 @@ or Title Case (Xaero's Minimap, Iris, Mod Menu).
 
 ## What is translated
 
-Version 1.0.0 covers what players see first (about 3,000 texts in 119 mods):
+Version 1.0.0 covers what players see first (about 3,900 texts in 119 mods and 2 resource packs):
 
 | Area | Mods |
 |---|---|
@@ -21,11 +21,16 @@ Version 1.0.0 covers what players see first (about 3,000 texts in 119 mods):
 | In game | Jade (without its settings screen), Inline Tooltips, Enhanced Tooltips, Shulker Box Tooltip, Horseman, AppleSkin, Bookshelf Inspector, Traveler's Titles (dimension titles), Simple Music Control, Inventory Item Groups, sound subtitles (Presence Footsteps, Cool Rain, Immersive Storms) |
 | Menus and screens | Mod Menu, Packed Packs, ViaFabricPlus, Head Browser, Open to LAN (mcwifipnp), Scribble, Big Sign Writer, Twemoji picker, Language Reload, Cherished Worlds, FastQuit, Name Tag Upgrade, Server Country Flags, the config screen libraries (YACL, Cloth Config, MidnightLib, SpruceUI, EclipseUI, Resourceful Config, Config Manager), Fabric API messages |
 | Everywhere | key bindings and their categories of all mods, the mod descriptions in Mod Menu, many small mods |
+| Resource packs | Dungeons and Taverns (structures, maps, items, enchantments, advancements, potions), Chat Reporting Helper |
 
 Still English (later versions): the big settings screens of MiniHUD, Tweakeroo, Litematica (and MaLiLib),
 Axiom, Flashback, Atmospherics, Elytra Trails, XaeroPlus, Jade, Entity Texture/Model Features, Armor
 Stands, Fzzy Config, Voxy server side, Better Clouds, ClientSort, EaseGUI and other mods' own settings. Not
 planned: emoji names (Twemoji), Fabric tag names, and biome names of mods that aren't in the packs.
+
+Resource packs with their own Hungarian (Sodium Translations, Brewing Guide, Darkmode Colourful Containers)
+are left to them; the packs that only add icons to vanilla names (Blob's Ench Icons, Enhanced Banner
+Tooltip) are not copied, because their icons need the pack's own font.
 
 ## Layout
 
