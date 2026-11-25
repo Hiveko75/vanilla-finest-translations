@@ -30,7 +30,7 @@ planned: emoji names (Twemoji), Fabric tag names, and biome names of mods that a
 ## Layout
 
 - `pack/` is the resource pack exactly as it is zipped (`pack.mcmeta` at its root), with
-  `assets/<mod>/lang/hu_hu.json` and `CREDITS.txt`.
+  `assets/<mod>/lang/hu_hu.json`, `CREDITS.txt` and `LICENSE.txt`.
 - `source/26.3/en_us.json`: the English text each translation was made from, so a mod update shows which
   English texts changed.
 - `tools/`: `extract_texts.py` (all mod texts of a folder of jars), `check.py` (checks a batch: every key,
@@ -39,7 +39,10 @@ planned: emoji names (Twemoji), Fabric tag names, and biome names of mods that a
   under the run's Artifacts). When `VERSION` names a version that has no release yet, it is also published
   as that release.
 
-## Credits
+## Credits and licence
 
 Some Jade, Xaero's World Map and Balm texts started from Bayi's Hungarian Translations (bayi) and Magyar
 modfordítások (SzabAndris1001), both MIT; see [pack/CREDITS.txt](pack/CREDITS.txt).
+
+The translations are made for the Vanilla Finest modpacks: all rights reserved, see [LICENSE](LICENSE)
+(also in the pack as `LICENSE.txt`). The texts from the two MIT packs keep their MIT licence.
