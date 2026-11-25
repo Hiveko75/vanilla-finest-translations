@@ -1,0 +1,12 @@
+{
+  "eclipseui.toggle.on": "BE",
+  "eclipseui.toggle.off": "KI",
+  "eclipseui.confirm.unsaved_changes.title": "Nem mentett módosítások",
+  "eclipseui.confirm.unsaved_changes.message": "Nem mentett módosításaid vannak. Elveted őket?",
+  "eclipseui.confirm.yes": "Elvetés",
+  "eclipseui.confirm.no": "Mégse",
+  "eclipseui.button.save": "Mentés",
+  "eclipseui.button.reset": "Visszaállítás",
+  "eclipseui.button.done": "Kész",
+  "eclipseui.colorpicker.title": "Színválasztó"
+}

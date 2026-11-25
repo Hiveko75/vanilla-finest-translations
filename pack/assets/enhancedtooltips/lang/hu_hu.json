@@ -1,0 +1,10 @@
+{
+  "enhancedtooltips.title": "EnhancedTooltips beállításai",
+  "enhancedtooltips.rarity.common": "Gyakori",
+  "enhancedtooltips.rarity.uncommon": "Nem gyakori",
+  "enhancedtooltips.rarity.rare": "Ritka",
+  "enhancedtooltips.rarity.epic": "Epikus",
+  "enhancedtooltips.tooltip.hunger": "Visszatölt",
+  "enhancedtooltips.tooltip.saturation": "+ %d%% telítettség",
+  "enhancedtooltips.tooltip.durability": "Élettartam:"
+}

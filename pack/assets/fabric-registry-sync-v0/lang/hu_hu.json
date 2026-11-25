@@ -1,0 +1,23 @@
+{
+  "fabric-registry-sync-v0.missing-entries.description": "A világban használt tartalmak egy része már nem érhető el. Ez azt jelenti, hogy amint a játék megpróbálja betölteni őket, elvesznek, és csak a világ egy korábbi változatának betöltésével tudod visszaállítani őket. Ez általában akkor fordul elő, ha eltávolítottad a világhoz használt modokat, vagy más verzióra cserélted őket. Lent a részleteknél megnézheted, mi hiányzik!",
+  "fabric-registry-sync-v0.missing-entries.details.missing_for_namespace": "%s bejegyzés a(z) '%s' névtérből:",
+  "fabric-registry-sync-v0.missing-entries.details.missing_for_namespace.entry": " - %s",
+  "fabric-registry-sync-v0.missing-entries.details.missing_for_namespace.too_many": "És még %d...",
+  "fabric-registry-sync-v0.missing-entries.details.missing_registry": "Hiányzó tartalomjegyzékek.",
+  "fabric-registry-sync-v0.missing-entries.details.missing_registry.entry": " - %s",
+  "fabric-registry-sync-v0.missing-entries.details.missing_registry_entry": "Hiányzó bejegyzések a(z) '%s' jegyzékekben (összesen %s).",
+  "fabric-registry-sync-v0.missing-entries.details.title": "A hiányzó tartalom részletei",
+  "fabric-registry-sync-v0.missing-entries.invalid_file": "Nem sikerült beolvasni a jegyzékek tartalmát leíró fájlt! Lehet, hogy megsérült, vagy egy másik folyamat zárolja. Emiatt nem állapítható meg, hogy a világ kompatibilis-e a Minecraft jelenlegi példányával!",
+  "fabric-registry-sync-v0.missing-entries.title": "Hiányzó tartalmat találtunk!",
+  "fabric-registry-sync-v0.missing-entries.unsupported_version": "A jegyzékek tartalmát leíró fájl egy nem kompatibilis verzióval készült. Emiatt egyes információk elveszhetnek vagy figyelmen kívül maradhatnak!",
+  "fabric-registry-sync-v0.unknown-registry.footer": "És még %d...",
+  "fabric-registry-sync-v0.unknown-registry.subtitle.1": "Ezt általában az okozza, hogy a kliensen és a szerveren nem ugyanazok a modok vannak.",
+  "fabric-registry-sync-v0.unknown-registry.subtitle.2": " Részletekért lásd a kliens naplóját.\nA következő jegyzékek hiányoznak a kliensről:\n\n",
+  "fabric-registry-sync-v0.unknown-registry.title.plural": "%d olyan jegyzék érkezett, amelyet ez a kliens nem ismer.\n",
+  "fabric-registry-sync-v0.unknown-registry.title.singular": "Olyan jegyzék érkezett, amelyet ez a kliens nem ismer.\n",
+  "fabric-registry-sync-v0.unknown-remote.footer": "És még %d...",
+  "fabric-registry-sync-v0.unknown-remote.subtitle.1": "Ezt általában az okozza, hogy a kliensen és a szerveren nem ugyanazok a modok vannak.",
+  "fabric-registry-sync-v0.unknown-remote.subtitle.2": " Részletekért lásd a kliens naplóját.\nA következő névterek bejegyzései lehetnek érintettek:\n\n",
+  "fabric-registry-sync-v0.unknown-remote.title.plural": "%d olyan jegyzékbejegyzés érkezett, amelyet ez a kliens nem ismer.\n",
+  "fabric-registry-sync-v0.unknown-remote.title.singular": "Olyan jegyzékbejegyzés érkezett, amelyet ez a kliens nem ismer.\n"
+}

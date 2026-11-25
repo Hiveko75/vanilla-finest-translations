@@ -1,0 +1,10 @@
+{
+  "key.category.ghastcontrols.general": "Better Happy Ghast Controls",
+  "key.ghastcontrols.descend": "Ereszkedés",
+  "key.ghastcontrols.toggleprofile": "Profilváltás",
+  "key.ghastcontrols.openconfig": "Beállítások megnyitása",
+  "key.ghastcontrols.speedboost": "Gyorsítás",
+  "key.ghastcontrols.dismount": "Leszállás",
+  "ghastcontrols.switch.profile": "Ghast-irányítás: %1$s",
+  "ghastcontrols.mount.onboard": "Nyomd meg kétszer a %1$s gombot a leszálláshoz"
+}

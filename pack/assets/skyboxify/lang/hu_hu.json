@@ -1,0 +1,8 @@
+{
+  "options.skyboxify.renderSky": "Égbolt mutatása",
+  "options.skyboxify.renderSky.tooltip": "Az égbolt megjelenítésének ki-/bekapcsolása.",
+  "options.skyboxify.filteringMode": "Szűrési mód",
+  "options.skyboxify.filteringMode.tooltip": "Azt állítja be, hogy milyen szűrési móddal jelenjen meg az égbolt.",
+  "options.skyboxify.debug": "Hibakereső mód",
+  "options.skyboxify.debug.tooltip": "A hibakeresési naplózás és más hibakereső funkciók bekapcsolása."
+}

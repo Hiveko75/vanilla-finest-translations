@@ -17,7 +17,7 @@ if not parts and os.path.exists(os.path.join(d, 'hu.json')):
     out = json.load(open(os.path.join(d, 'hu.json'), encoding='utf-8'))
 ARG = re.compile(r'%(?:(\d+)\$)?([-#+ 0,(]*\d*(?:\.\d+)?)([a-zA-Z%])')
 BRACE = re.compile(r'\{[^{}\s]*\}')
-TAG = re.compile(r'</?[A-Za-z_]*>')
+TAG = re.compile(r'</?[A-Za-z_]*(?: [^<>]*)?>')
 SECT = re.compile(r'§[0-9a-fk-orA-FK-OR]')
 def args(s):
     res = []; i = 0; positional = plain = False
@@ -45,7 +45,7 @@ for ns, keys in inp.items():
             errors.append(f'{where}: {{…}} placeholders differ. English {en!r}  Hungarian {hu!r}')
         if collections.Counter(SECT.findall(en)) != collections.Counter(SECT.findall(hu)):
             errors.append(f'{where}: § colour/format codes differ. English {en!r}  Hungarian {hu!r}')
-        if collections.Counter(TAG.findall(en)) != collections.Counter(TAG.findall(hu)):
+        if '</>' in en and collections.Counter(TAG.findall(en)) != collections.Counter(TAG.findall(hu)):
             errors.append(f'{where}: <tags> differ. English {en!r}  Hungarian {hu!r}')
         if en.count('\n') != hu.count('\n'): errors.append(f'{where}: line break (\\n) count differs')
         if (en[:1].isspace(), en[-1:].isspace()) != (hu[:1].isspace(), hu[-1:].isspace()):

@@ -1,0 +1,6 @@
+{
+  "debugify.error.conflict": "A(z) %s javítás nem kompatibilis a következő moddal: '%s'",
+  "debugify.error.os": "A(z) %s csak a következő rendszeren érvényes: %s",
+  "debugify.error.mixin_error": "A(z) %s betöltése nem sikerült, részletekért lásd a naplót.",
+  "debugify.error.mixin_error.text": "Hibás"
+}

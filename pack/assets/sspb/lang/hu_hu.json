@@ -1,0 +1,9 @@
+{
+  "sspb.pages.sspb_page.name": "SSPB",
+  "sspb.options.shadowyness.name": "Árnyékosság",
+  "sspb.options.shadowyness.tooltip": "A nem teljes blokkokon látható, vanillához hasonló árnyékok erősségét állítja.\n\n0% - Nincs (a Sodium alapértéke)\n85% - SSPB alapértéke\n100% - Maximum (vanilla erősség, de néha sötétebb lehet a vanillánál)\n\nNem hat az ösvényblokkokra, ha a \"Vanilla megvilágítás az ösvényeken\" be van kapcsolva.",
+  "sspb.options.onlyaffectpathblocks.name": "Csak az ösvényekre hasson",
+  "sspb.options.onlyaffectpathblocks.tooltip": "Az a vanilla Minecraft-hiba, amelytől az ösvényblokkok árnyékosak, valójában minden nem folyadék és nem teljes blokkot érint.\n\nAz SSPB alapból ezekre a blokkokra is alkalmazza a vanillához hasonló simított megvilágítást. Ha ezt bekapcsolod, a hatás csak az ösvényblokkokra korlátozódik.",
+  "sspb.options.vanillapathblocklighting.name": "Vanilla megvilágítás az ösvényeken",
+  "sspb.options.vanillapathblocklighting.tooltip": "Ha be van kapcsolva, az ösvényblokkok megvilágítását a vanillával pontosan egyező algoritmus számolja a Sodium megvilágítási algoritmusának módosított változata helyett.\n\nEz a beállítás hatástalanná teszi az árnyékosság csúszkáját az ösvényblokkokon."
+}

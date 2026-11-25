@@ -1,0 +1,18 @@
+{
+  "key.clienttweaks.disable_step_assist": "Lépéssegítés ki-/bekapcsolása",
+  "key.clienttweaks.disable_log_stripping": "Rönkkérgezés ki-/bekapcsolása",
+  "key.clienttweaks.always_prioritize_experience_bar": "Tapasztalati sáv ki-/bekapcsolása",
+  "key.clienttweaks.hide_hands": "Kezek elrejtése",
+  "key.clienttweaks.hide_offhand_item": "Másik kéz tárgyának elrejtése",
+  "key.clienttweaks.mine_single_block": "Egyetlen blokk kitörése",
+  "key.category.clienttweaks.default": "Client Tweaks",
+  "chat.clienttweaks.on": "BE",
+  "chat.clienttweaks.off": "KI",
+  "chat.clienttweaks.lastTorch": "Elfogyott a fáklya",
+  "chat.clienttweaks.lastMending": "Elfogyott az élettartam",
+  "chat.clienttweaks.hide_hands.toggled": "Kezek elrejtése: %s",
+  "chat.clienttweaks.hide_offhand_item.toggled": "Másik kéz tárgyának elrejtése: %s",
+  "chat.clienttweaks.disable_step_assist.toggled": "Lépéssegítés tiltása: %s",
+  "chat.clienttweaks.disable_log_stripping.toggled": "Rönkkérgezés tiltása: %s",
+  "chat.clienttweaks.always_prioritize_experience_bar.toggled": "Tapasztalati sáv: %s"
+}

@@ -1,0 +1,9 @@
+{
+  "text.autoconfig.guiscaler.title": "GUI Scaler beállításai",
+  "text.autoconfig.guiscaler.option.enableAutoScale": "Automatikus méretezés",
+  "text.autoconfig.guiscaler.option.enableAutoScale.@Tooltip": "A GUI méretét automatikusan az ablak méretéhez igazítja",
+  "text.autoconfig.guiscaler.option.mode": "Méretezési mód",
+  "text.autoconfig.guiscaler.option.mode.@Tooltip": "AUTO: intelligens méretezés a felbontás és a képpontsűrűség alapján\nCUSTOM: a lent megadott egyéni szabályok szerint",
+  "text.autoconfig.guiscaler.option.customRules": "Egyéni szabályok",
+  "text.autoconfig.guiscaler.option.customRules.@Tooltip": "Egyéni méretezési szabályok megadása: ablakszélesség -> GUI mérete\nPélda: a 2560 -> 3 azt jelenti, hogy 2560 px szélességnél a méret 3"
+}

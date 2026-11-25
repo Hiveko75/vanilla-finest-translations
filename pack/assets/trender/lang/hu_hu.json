@@ -1,0 +1,12 @@
+{
+  "text.trender.name": "Trender",
+  "text.trender.tab.general_options": "Beállítások",
+  "text.trender.style": "Felület stílusa",
+  "text.trender.style.tooltip": "Megváltoztatja tr7zw összes modjának felületstílusát.",
+  "text.trender.style.MODERN": "Modern",
+  "text.trender.style.MODERN_DARK": "Modern sötét",
+  "text.trender.style.VANILLA_OLD": "Régi vanilla",
+  "text.trender.style.VANILLA_MODERN": "Modern vanilla",
+  "text.trender.sendstacktraces": "Hibanyomok küldése",
+  "text.trender.sendstacktraces.tooltip": "Ha be van kapcsolva, a naplóban vagy a játék összeomlásaiban szereplő, tr7zw modjaira hivatkozó hibanyomokat (stacktrace) a mod elküldi a szerzőnek a Sentryn (Sentry.io) keresztül, hogy gyorsabban javíthassa a hibákat. Személyes adatot nem gyűjt és nem küld. (Bekapcsolás után indítsd újra a játékot)"
+}

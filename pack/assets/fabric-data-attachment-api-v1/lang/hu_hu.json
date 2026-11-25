@@ -1,0 +1,14 @@
+{
+  "fabric-data-attachment-api-v1.unknown-target.attachment-identifier": "Csatolmány azonosítója: %s",
+  "fabric-data-attachment-api-v1.unknown-target.block-entity-position": "Blokkentitás pozíciója: %s",
+  "fabric-data-attachment-api-v1.unknown-target.chunk-position": "Chunk pozíciója: %s",
+  "fabric-data-attachment-api-v1.unknown-target.entity-network-id": "Entitás hálózati azonosítója: %s",
+  "fabric-data-attachment-api-v1.unknown-target.level": "Világ: %s",
+  "fabric-data-attachment-api-v1.unknown-target.target-type": "Cél típusa: %s",
+  "fabric-data-attachment-api-v1.unknown-target.target-type.block-entity": "Blokkentitás",
+  "fabric-data-attachment-api-v1.unknown-target.target-type.chunk": "Chunk",
+  "fabric-data-attachment-api-v1.unknown-target.target-type.entity": "Entitás",
+  "fabric-data-attachment-api-v1.unknown-target.target-type.global": "Globális",
+  "fabric-data-attachment-api-v1.unknown-target.target-type.level": "Világ",
+  "fabric-data-attachment-api-v1.unknown-target.title": "Ismeretlen célhoz érkezett csatolmányváltozás!"
+}

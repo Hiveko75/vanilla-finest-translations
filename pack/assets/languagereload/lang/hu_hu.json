@@ -1,0 +1,18 @@
+{
+  "language.default.tooltip": "A Minecraft alapértelmezett nyelve",
+  "options.languagereload.title": "Language Reload beállításai",
+  "options.languagereload.multilingualItemSearch": "Többnyelvű keresés",
+  "options.languagereload.multilingualItemSearch.tooltip": "Lehetővé teszi, hogy a kreatív felszerelésben és a receptkönyvben bármelyik kiválasztott nyelven kereshess.",
+  "options.languagereload.removableDefaultLanguage": "Alapértelmezett nyelv",
+  "options.languagereload.removableDefaultLanguage.removable": "Eltávolítható",
+  "options.languagereload.removableDefaultLanguage.removable.tooltip": "Engedi, hogy megszüntesd az English (US) kiválasztását. Hibakereséskor hasznos lehet.",
+  "options.languagereload.removableDefaultLanguage.fixed": "Rögzített",
+  "options.languagereload.removableDefaultLanguage.fixed.tooltip": "Nem engedi megszüntetni az English (US) kiválasztását.",
+  "key.debug.reloadLanguages": "Nyelvek újratöltése",
+  "debug.reload_languages.help": "F3 + J = Nyelvek újratöltése (Shifttel váltás a nyelvek között)",
+  "debug.reload_languages.message": "Nyelvek újratöltve",
+  "debug.reload_languages.switch.success": "Nyelv beállítva: %s",
+  "debug.reload_languages.switch.failure": "Nem sikerült nyelvet váltani. Válts másik nyelvre a beállításokban, majd próbáld újra",
+  "modmenu.summaryTranslation.languagereload": "Rövidebb betöltési idő és tartaléknyelvek.",
+  "modmenu.descriptionTranslation.languagereload": "Felgyorsítja a nyelvváltást, keresőmezőt és többszörös kijelölést ad a nyelvmenühöz, többnyelvűvé teszi a tárgykeresést, valamint hibakereső funkciókat ad: váltás a nyelvek között Shift + F3 + J-vel, újratöltésük F3 + J-vel."
+}

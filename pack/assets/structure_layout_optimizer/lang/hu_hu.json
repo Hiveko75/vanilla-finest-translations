@@ -1,0 +1,8 @@
+{
+  "config.structure_layout_optimizer.title": "Structure Layout Optimizer",
+  "config.structure_layout_optimizer.desc": "Kísérlet a kirakós struktúrák generálásának optimalizálására",
+  "config.structure_layout_optimizer.link.bug_report": "Hibajelentés",
+  "config.structure_layout_optimizer.link.license": "Licenc",
+  "config.structure_layout_optimizer.deduplicate_shuffled_template_pool_element_list": "Megkevert sablonhalmaz-elemlista ismétlődéseinek kiszűrése",
+  "config.structure_layout_optimizer.deduplicate_shuffled_template_pool_element_list.desc": "Használjon-e a mod egy alternatív módszert, amellyel a struktúrák elrendezése még egy kicsit gyorsabban generálódik, mint a mod alapértelmezett, a sablonhalmazok súlyaira vonatkozó optimalizálásával. Ez a módszer úgy működik, hogy a struktúrák által a sablonhalmazból összegyűjtött darabok listájában nem lesznek ismétlődő bejegyzések.\nEz nem rontja el a struktúrák generálását, de az elrendezésük más lesz, mint kikapcsolt beállítással (vagyis ugyanaz a kezdőérték nem ugyanazt adja, mint a vanilla játékban). A sebességért cserébe ez megérheti nagy modcsomagokban, ahol sok struktúramod nagyon magas súlyértékeket használ a sablonhalmazaiban.\n\nElőny: valamivel jobb teljesítmény a nagy súlyú sablonhalmazokat használó struktúráknál.\nHátrány: a struktúrák elrendezése eltér a vanilla kezdőértékekétől. (Az elrendezés nem hibás, csak más)"
+}

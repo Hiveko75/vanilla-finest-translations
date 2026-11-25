@@ -1,0 +1,9 @@
+{
+  "key.category.minecraft.text.entityculling.title": "EntityCulling",
+  "text.entityculling.blockEntityFrustumCulling": "Blokkentitások látómező-selejtezése",
+  "text.entityculling.blockEntityFrustumCulling.tooltip": "Ha be van kapcsolva, a kamera látómezején kívül eső blokkentitások állapotát a mod nem dolgozza fel. Ez javíthatja a teljesítményt, ha a modbetöltőd vagy egy másik mod ezt még nem teszi meg.",
+  "text.entityculling.forceDisplayCulling": "Megjelenítőentitások selejtezése",
+  "text.entityculling.forceDisplayCulling.tooltip": "Ha be van kapcsolva, a határolódoboz nélküli megjelenítőentitások (display) alapértelmezett határolódobozt kapnak, hogy selejtezni lehessen őket. Ez javíthatja a teljesítményt olyan pályákon és szervereken, ahol ezeket nem állították be helyesen, de képhibákat is okozhat.",
+  "text.entityculling.solidLeaves": "Tömör levelek",
+  "text.entityculling.solidLeaves.tooltip": "Ha be van kapcsolva, a selejtezés tömör blokknak tekinti a leveleket. Ez erdőkben javíthatja a teljesítményt, de képhibákat is okozhat. Akkor hasznos, ha az 'Átlátszó levelek' beállítás ki van kapcsolva, vagy ha sűrű lombú forráscsomagot használsz."
+}

@@ -1,0 +1,14 @@
+{
+  "bookshelfinspector.config.title": "Bookshelf Inspector beállításai",
+  "bookshelfinspector.config.category": "Beállítások",
+  "bookshelfinspector.config.lectern.toggle": "Olvasóállványok vizsgálata",
+  "bookshelfinspector.config.lectern.toggle.tooltip": "Be- vagy kikapcsolja az olvasóállványok tartalmának megjelenítését",
+  "bookshelfinspector.config.shelf.toggle": "Polcok vizsgálata",
+  "bookshelfinspector.config.shelf.toggle.tooltip": "Be- vagy kikapcsolja a polcok tartalmának megjelenítését",
+  "bookshelfinspector.config.shelf.display.normal": "Sima tárgyak mutatása a polcokon",
+  "bookshelfinspector.config.shelf.display.normal.tooltip": "Be- vagy kikapcsolja a sima (nem elvarázsolt, át nem nevezett) tárgyak megjelenítését a polcokon",
+  "bookshelfinspector.config.scale": "Szöveg mérete",
+  "bookshelfinspector.config.scale.tooltip": "A csúszka húzásával állíthatod a szöveg méretét",
+  "bookshelfinspector.config.roman_scale": "Római számok használata!",
+  "bookshelfinspector.config.roman_scale.tooltip": "Római vagy arab számok használata"
+}

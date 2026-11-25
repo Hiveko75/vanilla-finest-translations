@@ -1,0 +1,12 @@
+{
+  "spruceui.reset": "Visszaállítás",
+  "spruceui.gui.unbind": "Törlés",
+  "spruceui.narrator.separator": "%s elválasztó",
+  "spruceui.narration.toggle_switch": "Kapcsoló: %s, állapota: %s",
+  "spruceui.options.generic": "%s: %s",
+  "spruceui.options.generic.fancy": "Szép",
+  "spruceui.options.generic.fast": "Gyors",
+  "spruceui.options.generic.fastest": "Leggyorsabb",
+  "spruceui.options.generic.simple": "Egyszerű",
+  "spruceui.widget.separator": "Elválasztó"
+}

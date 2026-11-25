@@ -1,0 +1,13 @@
+{
+  "smoothswapping.config.menu": "Smooth Swapping beállításai",
+  "smoothswapping.config.toggle": "Mod ki-/bekapcsolása",
+  "smoothswapping.config.toggle.on": "Bekapcsolva",
+  "smoothswapping.config.toggle.off": "Kikapcsolva",
+  "smoothswapping.config.testinventory": "Teszt-eszköztár",
+  "smoothswapping.config.option.animationspeed.tooltip": "-Jobb kattintás üres helyre: új görbepont létrehozása\n-Bal kattintás és húzás: pont mozgatása\n-Jobb kattintás egy pontra: a pont törlése",
+  "smoothswapping.config.option.animationspeed": "Animáció sebessége",
+  "smoothswapping.config.option.animationspeed.speed": "Sebesség",
+  "smoothswapping.config.option.animationspeed.reset": "Visszaállítás",
+  "smoothswapping.config.save": "Mentés és kilépés",
+  "smoothswapping.config.exit": "Kilépés"
+}

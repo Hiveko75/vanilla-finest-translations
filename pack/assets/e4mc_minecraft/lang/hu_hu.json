@@ -1,0 +1,10 @@
+{
+  "text.e4mc_minecraft.domainAssigned": "Helyi játék megosztva a következő domainen: [%s]",
+  "text.e4mc_minecraft.closeServer": "A helyi játék már nincs nyilvánosan megosztva",
+  "text.e4mc_minecraft.serverAlreadyClosed": "A helyi játék nincs nyilvánosan megosztva",
+  "text.e4mc_minecraft.clickToStop": " (Kattints ide a leállításhoz)",
+  "text.e4mc_minecraft.error": "Hiba történt az e4mc-ben",
+  "text.e4mc_minecraft.doctor.start": "Hibaelhárítási információk összeállítása. Kis türelmet.",
+  "text.e4mc_minecraft.poisonpill.badurl": "Az e4mc ismeretlen forrásból lett letöltve. Lehet, hogy ez a példány elavult vagy módosított.",
+  "text.e4mc_minecraft.hiddenDomain": "rejtve, kattints a másoláshoz"
+}

@@ -1,0 +1,12 @@
+{
+  "planeadvancements.tree.spring": "X",
+  "planeadvancements.line.default": "L",
+  "planeadvancements.line.smart": "L",
+  "planeadvancements.repulsion": "Szórás %s",
+  "planeadvancements.grid_width": "Szélesség %s",
+  "planeadvancements.merged": "P",
+  "planeadvancements.merged_tab": "Plane Advancements",
+  "planeadvancements.merged_tab_better": "Plane",
+  "planeadvancements.merged_title": "Plane Advancements",
+  "planeadvancements.merged_description": "Minden előrelépés egyetlen képernyőn!"
+}

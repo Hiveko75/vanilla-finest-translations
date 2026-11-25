@@ -1,0 +1,12 @@
+{
+  "config_manager.title": "Modcsomag-beállítások kezelése",
+  "config_manager.close": "Bezárás",
+  "config_manager.confirmation": "Biztos vagy benne?",
+  "config_manager.success": "Indítsd újra a játékot",
+  "config_manager.error": "Hiba történt",
+  "config_manager.update_config": "Modcsomag-beállítások frissítése",
+  "config_manager.reset_config": "Modcsomag-beállítások visszaállítása",
+  "config_manager.warning.game_restart": "Újra kell majd indítanod a játékot",
+  "config_manager.warning.lose_some_config": "§eNéhány beállításodat a modcsomag alapértelmezései váltják fel.§l A jelenlegi beállításaid részben felülíródhatnak§r\n",
+  "config_manager.warning.lose_all_config": "§c§lAz összes jelenlegi beállításod törlődik, és teljes egészében a modcsomag alapértelmezései kerülnek a helyükre§r\n"
+}

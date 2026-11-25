@@ -1,0 +1,10 @@
+{
+  "servercountryflags.locationInfo.unknown": "(ismeretlen)",
+  "servercountryflags.locationInfo.cooldown": "(az API várakoztat)",
+  "servercountryflags.locationInfo.distance": "≈ %d %s távolságra",
+  "servercountryflags.locationInfo.km": "km",
+  "servercountryflags.locationInfo.mi": "mérföld",
+  "servercountryflags.locationInfo.isp": "Szolgáltató: %s",
+  "servercountryflags.servermap.title": "Szervertérkép",
+  "servercountryflags.servermap.home": "Otthon"
+}

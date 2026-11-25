@@ -1,0 +1,6 @@
+{
+  "key.category.reachbehind.main": "Reach Behind",
+  "key.reachbehind.toggle_reaching_behind_blocks": "Blokkok mögé nyúlás ki-/bekapcsolása",
+  "key.reachbehind.toggle_reaching_behind_blocks.message": "Blokkok mögé nyúlás: %s",
+  "key.reachbehind.toggle_reaching_behind_blocks.unavailable": "A blokkok mögé nyúlást a szerver szabályozza."
+}

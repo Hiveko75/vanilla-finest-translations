@@ -1,0 +1,15 @@
+{
+  "key.dynamic_fps.toggle_forced": "Háttérmód kényszerítése (váltás)",
+  "key.dynamic_fps.toggle_disabled": "Dynamic FPS kikapcsolása (váltás)",
+  "gui.dynamic_fps.hud.reducing": "Dynamic FPS: csökkentett FPS kényszerítve",
+  "gui.dynamic_fps.hud.disabled": "Dynamic FPS kikapcsolva",
+  "toast.dynamic_fps.error": "Dynamic FPS: akkumulátorhiba",
+  "toast.dynamic_fps.http_error": "A könyvtár letöltése nem sikerült",
+  "toast.dynamic_fps.no_support": "A számítógéped nem támogatott",
+  "toast.dynamic_fps.no_library": "A könyvtár letöltése le van tiltva",
+  "toast.dynamic_fps.battery_charging": "Töltődik!",
+  "toast.dynamic_fps.battery_draining": "Merül!",
+  "toast.dynamic_fps.battery_critical": "Alacsony töltöttség!",
+  "toast.dynamic_fps.battery_charge": "Jelenleg %d%%",
+  "modmenu.descriptionTranslation.dynamic_fps": "Csökkenti az erőforrás-használatot, amíg a Minecraft a háttérben fut vagy tétlen."
+}

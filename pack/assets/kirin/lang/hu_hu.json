@@ -1,0 +1,5 @@
+{
+  "gui.narrate.selector": "Választó: %s",
+  "narration.selector.usage.focused": "Nyomj Entert az érték módosításához",
+  "narration.selector.usage.hovered": "Kattints bal gombbal az érték módosításához"
+}

@@ -1,0 +1,15 @@
+{
+  "iris_search.button.search": "Keresés",
+  "iris_search.button.clear": "Törlés",
+  "iris_search.tooltip.search": "Keresés a shaderbeállításokban (Ctrl + F)",
+  "iris_search.tooltip.clear": "Kilépés a shaderkeresésből (Esc)",
+  "iris_search.option_search.hint": "Beállítások keresése...",
+  "iris_search.pack_search.hint": "Shadercsomagok keresése...",
+  "iris_search.pack_search.no_results": "Egy shadercsomag sem felel meg a keresésnek",
+  "iris_search.option_search.tip.menu": "§7Tipp: §r§enév:§r keresés egy menün belül - §ewater:§r foam",
+  "iris_search.option_search.tip.changed": "§7Tipp: §r§e*§r csak a módosított beállítások - §e*§remissive",
+  "iris_search.option_search.tip.jump": "§7Tipp: §r§eCtrl+kattintás§r egy találatra a menüjébe ugrik",
+  "iris_search.option_search.jump_hint": "Ctrl+kattintás: menü megnyitása",
+  "fml.menu.mods.info.description.iris_search": "Keresősávot ad az Iris modhoz.",
+  "modmenu.descriptionTranslation.iris_search": "Keresősávot ad az Iris modhoz."
+}

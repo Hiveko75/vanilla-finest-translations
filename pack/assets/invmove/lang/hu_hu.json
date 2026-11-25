@@ -1,0 +1,14 @@
+{
+  "key.invmove.category.general": "Általános",
+  "key.invmove.category.movement": "Mozgás a felületeken",
+  "key.invmove.category.background": "Felületek háttere",
+  "key.invmove.category.movement.keys": "Engedélyezett billentyűk",
+  "key.invmove.category.movement.keys.desc": "A mod csak az \"Engedélyezés\" jelölésű billentyűket kezeli.",
+  "key.invmove.module.nooptions": "Ennek a modulnak nincsenek beállításai.",
+  "key.invmove.unrecognized": "Ismeretlen felülettípusok",
+  "key.invmove.unrecognized.desc": "Az ismeretlen felületek azután jelennek meg itt, hogy használtad őket.",
+  "key.invmove.unrecognized.nomod": "Ismeretlen",
+  "key.category.invmove.main": "InvMove",
+  "key.invmove.modules": "Modulok",
+  "key.invmove.module.vanilla": "Vanilla"
+}

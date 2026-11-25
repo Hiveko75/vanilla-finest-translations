@@ -1,0 +1,6 @@
+{
+  "key.category.fly-speed-modifier.general": "Fly Speed Modifier",
+  "key.fly-speed-modifier.adjust_speed": "Repülési sebesség állítása",
+  "title.fly-speed-modifier.config": "Fly Speed Modifier beállításai",
+  "message.fly-speed-modifier.speed_multiplier": "Sebességszorzó: %sx"
+}

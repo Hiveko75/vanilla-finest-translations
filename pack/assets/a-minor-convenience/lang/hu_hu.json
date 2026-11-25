@@ -1,0 +1,11 @@
+{
+  "a-minor-convenience.text.optionsTitle": "A Minor Convenience - beállítások",
+  "a-minor-convenience.option.swapFlowers": "Virágcsere",
+  "a-minor-convenience.tooltip.swapFlowers": "Ha virággal a kezedben használsz (jobb kattintás) egy virágcserepet, a benne lévő virág kicserélődik a kezedben tartottra.\n\nAlapértelmezett: BE",
+  "a-minor-convenience.option.cyclePaintings": "Festmények váltása",
+  "a-minor-convenience.tooltip.cyclePaintings": "Ha festménnyel a kezedben használsz (jobb kattintás) egy festményt, az a következő, azonos méretű változatra vált. Lopakodás közben az előzőre vált vissza.\n\nAlapértelmezett: BE",
+  "a-minor-convenience.option.seamlessCreativeFlight": "Folyamatos kreatív repülés",
+  "a-minor-convenience.tooltip.seamlessCreativeFlight": "Kreatív módban a talaj érintése nem szakítja meg a repülést, ugyanúgy, mint a Bedrock Editionben.\n\nAlapértelmezett: KI",
+  "a-minor-convenience.option.enchantmentNames": "Varázslatnevek",
+  "a-minor-convenience.tooltip.enchantmentNames": "Az egyetlen varázslatot tartalmazó varázskönyvek a tárgy neve helyett a varázslatuk nevét mutatják.\n\nAlapértelmezett: KI"
+}

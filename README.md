@@ -1,0 +1,45 @@
+# Hungarian Translations
+
+Magyar fordítás a Vanilla Finest modpackok modjaihoz: a resource pack that adds Hungarian (`hu_hu`) texts to
+the mods of the Vanilla Finest packs that have none, and improves the mods' own Hungarian where it had typos
+or Title Case (Xaero's Minimap, Iris, Mod Menu).
+
+- Works on Minecraft 1.21 – 26.4 (pack formats 34–110). The texts were made from the mods of the 26.3 pack;
+  a key a mod doesn't have in another version is simply unused.
+- Only does anything when the game language is Magyar. Mods without a Hungarian text stay in English.
+- Wording follows vanilla Minecraft's own Hungarian (informal "te", the same names for blocks, items and
+  options); [tools/STYLE.md](tools/STYLE.md) has the rules.
+
+## What is translated
+
+Version 1.0.0 covers what players see first (about 3,000 texts in 119 mods):
+
+| Area | Mods |
+|---|---|
+| Video settings | Sodium, Enchanted's Sodium Options, Voxy, Iris (and Iris Search), Better Block Entities, More Culling, Continuity, Entity Culling, LambDynamicLights, Lumina, Skyboxify, Sodium Shadowy Path Blocks, RSLS, Picture Mode, GUI Scaler, CWB; Better Clouds and Dynamic FPS messages |
+| Maps | Xaero's Minimap, Xaero's World Map (with their settings screens) |
+| In game | Jade (without its settings screen), Inline Tooltips, Enhanced Tooltips, Shulker Box Tooltip, Horseman, AppleSkin, Bookshelf Inspector, Traveler's Titles (dimension titles), Simple Music Control, Inventory Item Groups, sound subtitles (Presence Footsteps, Cool Rain, Immersive Storms) |
+| Menus and screens | Mod Menu, Packed Packs, ViaFabricPlus, Head Browser, Open to LAN (mcwifipnp), Scribble, Big Sign Writer, Twemoji picker, Language Reload, Cherished Worlds, FastQuit, Name Tag Upgrade, Server Country Flags, the config screen libraries (YACL, Cloth Config, MidnightLib, SpruceUI, EclipseUI, Resourceful Config, Config Manager), Fabric API messages |
+| Everywhere | key bindings and their categories of all mods, the mod descriptions in Mod Menu, many small mods |
+
+Still English (later versions): the big settings screens of MiniHUD, Tweakeroo, Litematica (and MaLiLib),
+Axiom, Flashback, Atmospherics, Elytra Trails, XaeroPlus, Jade, Entity Texture/Model Features, Armor
+Stands, Fzzy Config, Voxy server side, Better Clouds, ClientSort, EaseGUI and other mods' own settings. Not
+planned: emoji names (Twemoji), Fabric tag names, and biome names of mods that aren't in the packs.
+
+## Layout
+
+- `pack/` is the resource pack exactly as it is zipped (`pack.mcmeta` at its root), with
+  `assets/<mod>/lang/hu_hu.json` and `CREDITS.txt`.
+- `source/26.3/en_us.json`: the English text each translation was made from, so a mod update shows which
+  English texts changed.
+- `tools/`: `extract_texts.py` (all mod texts of a folder of jars), `check.py` (checks a batch: every key,
+  placeholders, § codes, line breaks), `build_pack.py` (puts checked batches into `pack/`), `STYLE.md`.
+- `Hungarian Translations.zip` is built only by hand: Actions → Build and release → Run workflow (the zip is
+  under the run's Artifacts). When `VERSION` names a version that has no release yet, it is also published
+  as that release.
+
+## Credits
+
+Some Jade, Xaero's World Map and Balm texts started from Bayi's Hungarian Translations (bayi) and Magyar
+modfordítások (SzabAndris1001), both MIT; see [pack/CREDITS.txt](pack/CREDITS.txt).

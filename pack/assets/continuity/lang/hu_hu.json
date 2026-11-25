@@ -1,0 +1,13 @@
+{
+  "options.continuity.title": "Continuity beállításai",
+  "options.continuity.connected_textures": "Összekapcsolt textúrák",
+  "options.continuity.connected_textures.tooltip": "A blokkok összekapcsolt textúráinak be- vagy kikapcsolása.",
+  "options.continuity.emissive_textures": "Világító textúrák",
+  "options.continuity.emissive_textures.tooltip": "A blokk- és tárgymodellek világító textúráinak be- vagy kikapcsolása.",
+  "options.continuity.custom_block_layers": "Egyéni blokkrétegek",
+  "options.continuity.custom_block_layers.tooltip": "Az egyéni blokkrétegek be- vagy kikapcsolása.",
+  "resourcePack.continuity.default.name": "Alap összekapcsolt textúrák",
+  "resourcePack.continuity.default.description": "Üveg, homokkő, könyvespolcok",
+  "resourcePack.continuity.glass_pane_culling_fix.name": "Üveglap-selejtezés javítása",
+  "resourcePack.continuity.glass_pane_culling_fix.description": "Eltünteti az üveglapok közötti oldalakat"
+}

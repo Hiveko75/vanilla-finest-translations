@@ -1,0 +1,16 @@
+{
+  "freecam.msg.disabled": "A Freecam kikapcsolva.",
+  "freecam.msg.enabled": "A Freecam bekapcsolva.",
+  "freecam.msg.invalidRegex": "Érvénytelen reguláris kifejezés: %s",
+  "freecam.msg.restricted.server": "A Freecam korlátozva van ezen a szerveren (%s).",
+  "freecam.msg.tripod.close": "Kamera bezárása: %s",
+  "freecam.msg.tripod.open": "Kamera megnyitása: %s",
+  "freecam.msg.tripod.reset": "Kamera visszaállítva: %s",
+  "key.category.freecam.controls": "Freecam",
+  "key.freecam.config.open": "Beállítások képernyője",
+  "key.freecam.controlPlayer.toggle": "Játékos irányítása",
+  "key.freecam.outlinePlayer.toggle": "Játékoskörvonal ki-/bekapcsolása",
+  "key.freecam.toggle": "Freecam ki-/bekapcsolása",
+  "key.freecam.tripod.reset": "Állvány visszaállítása",
+  "modmenu.descriptionTranslation.freecam": "Sokoldalúan testreszabható szabadkamera-mod."
+}

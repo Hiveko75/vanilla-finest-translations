@@ -1,0 +1,15 @@
+{
+  "midnightlib.overview.title": "MidnightConfig áttekintés",
+  "midnightlib.midnightconfig.title": "MidnightLib beállításai",
+  "midnightlib.midnightconfig.config_screen_list": "Beállítóképernyők listája",
+  "midnightlib.midnightconfig.enum.ConfigButton.TRUE": "§aIgen",
+  "midnightlib.midnightconfig.enum.ConfigButton.FALSE": "§cNem",
+  "midnightlib.midnightconfig.enum.ConfigButton.MODMENU": "§bModMenu",
+  "midnightlib.modrinth": "Modrinth",
+  "midnightlib.curseforge": "CurseForge",
+  "midnightlib.wiki": "Wiki",
+  "midnightconfig.colorChooser.title": "Válassz színt",
+  "midnightconfig.action.list_index": "Lista szerkesztése, index: %s",
+  "midnightconfig.action.color_chooser": "Színválasztó megnyitása",
+  "midnightconfig.action.file_chooser": "Fájlválasztó megnyitása"
+}
