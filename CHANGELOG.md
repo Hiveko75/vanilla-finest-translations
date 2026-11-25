@@ -15,7 +15,8 @@
   instead of Java's long "átlátszatlanság".
 - Texts that mods write into their code, made translatable by Vanilla Finest Fixes (110 texts): Screenshot
   Gallery (gallery, menus, messages, settings), Better Advancements' settings screen, Head Tracker's
-  compass (É, K, D, Ny), Cloth Config's "Érték:" and "Keresés...", and MiniHUD's day ("1. nap" instead
+  compass (É, K, D, Ny), Cloth Config's "Érték:" and "Keresés...", macOS Input Fixes' options on the
+  Mouse Settings screen, and MiniHUD's day ("1. nap" instead
   of "Day 1").
 - Ticks explained: settings measured in ticks say "(20 tick = 1 másodperc)" in their description (Sprint
   Window, ClientSort, Tweakeroo, XaeroPlus, MaLiLib, MiniHUD, Flashback, Perspective, Sound Physics, Elytra
