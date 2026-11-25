@@ -1,0 +1,9 @@
+{
+  "pack": {
+    "pack_format": 34,
+    "supported_formats": [34, 110],
+    "min_format": 34,
+    "max_format": 110,
+    "description": "§eMagyar fordítás a modokhoz\n§7v1.0.0 for 1.21-26.4 by Hiveko"
+  }
+}

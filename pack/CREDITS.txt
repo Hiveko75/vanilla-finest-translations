@@ -1,0 +1,28 @@
+Hungarian Translations (Vanilla Finest) by Hiveko
+
+Some texts start from these MIT-licensed Hungarian packs (mostly Jade, Xaero's World Map and Balm), reviewed
+and changed where needed:
+
+- Bayi's Hungarian Translations by bayi, https://modrinth.com/resourcepack/bayis-translations
+- Magyar modfordítások by SzabAndris1001, https://github.com/SzabAndris10/magyar-modforditasok
+
+Their licence:
+
+MIT License
+
+Copyright (c) bayi
+Copyright (c) SzabAndris1001
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the Software without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and
+to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of
+the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO
+THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+IN THE SOFTWARE.

@@ -1,0 +1,49 @@
+# Zips the pack when started by hand (Actions -> Build and release -> Run workflow).
+# When the version in VERSION has no release yet, it is also published as a release
+# (with "replace" ticked, an existing release of that version is rebuilt).
+# GitHub turns spaces in release file names into dots; the label after # shows the name with spaces.
+name: Build and release
+
+on:
+  workflow_dispatch:
+    inputs:
+      replace:
+        description: Replace the release if this version already has one
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Zip the pack
+        run: |
+          python3 -c "import json; json.load(open('pack/pack.mcmeta', encoding='utf-8'))"
+          for f in pack/assets/*/lang/hu_hu.json; do python3 -c "import json,sys; json.load(open(sys.argv[1], encoding='utf-8'))" "$f"; done
+          mkdir -p dist
+          (cd pack && zip -q -r -X "../dist/Hungarian Translations.zip" . -x '.*' -x '*/.*' -x '__MACOSX/*')
+          unzip -l "dist/Hungarian Translations.zip" | tail -1
+
+      # The run's Artifacts download is "Hungarian Translations.zip" and is the resource pack itself (pack.mcmeta at its root).
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Hungarian Translations
+          path: pack/
+          retention-days: 14
+
+      - name: Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG=$(tr -d ' \n' < VERSION)
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            if [ "${{ inputs.replace }}" != "true" ]; then echo "release $TAG exists"; exit 0; fi
+            gh release delete "$TAG" --yes --cleanup-tag
+          fi
+          gh release create "$TAG" "dist/Hungarian Translations.zip#Hungarian Translations.zip" --target "$GITHUB_SHA" --title "Hungarian Translations $TAG" \
+            --notes "See [CHANGELOG.md](CHANGELOG.md)."
