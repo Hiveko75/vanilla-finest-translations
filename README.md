@@ -38,8 +38,11 @@ the 26.3 pack's mods and 2 resource packs):
 Still English: Axiom's Editor UI and its tools (about 820 texts). Not planned: emoji names (Twemoji), Fabric tag
 names, and biome names of mods that aren't in the packs. Config option ids that MaLiLib mods show as option names
 (e.g. `tweakFlexibleBlockPlacement`) stay as they are; their readable names and descriptions are Hungarian.
-Can't be translated by a resource pack: Screenshot Gallery's screens (its texts are written into the mod's code;
-only its key binding is translated) and texts other mods write into their code.
+Texts that mods write into their code can't be translated by a resource pack alone. With **Vanilla Finest
+Fixes** (26.3 packs) these become translatable and are in Hungarian here (`assets/vanilla-finest-fixes`):
+Screenshot Gallery (the gallery, its menus, messages and settings), Better Advancements' settings screen,
+Head Tracker's compass letters (É, K, D, Ny) and Cloth Config's "Érték:" and "Keresés...". Without that mod
+they stay English.
 
 Resource packs with their own Hungarian (Sodium Translations, Brewing Guide) are left to them; the packs that only add icons to vanilla names (Blob's Ench Icons, Enhanced Banner
 Tooltip) are not copied, because their icons need the pack's own font.

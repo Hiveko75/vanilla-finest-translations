@@ -13,6 +13,9 @@
   Storms). Traveler's Titles calls the Nether "Alvilág".
 - Opacity is "láthatóság" everywhere (74 texts, also vanilla's Háttér láthatósága and Szöveg láthatósága),
   instead of Java's long "átlátszatlanság".
+- Texts that mods write into their code, made translatable by Vanilla Finest Fixes (110 texts): Screenshot
+  Gallery (gallery, menus, messages, settings), Better Advancements' settings screen, Head Tracker's
+  compass (É, K, D, Ny) and Cloth Config's "Érték:" and "Keresés...".
 - Armor trims use Bedrock's shorter names, each as "… páncéldísz" (Villám-, Folyam-, Torony-, Őrző-,
   Navigátor-páncéldísz…), on the smithing templates and on trimmed armor.
 - Axiom outside its editor (414 texts): the Alt menu and its tooltips (capabilities such as Buldózer,
