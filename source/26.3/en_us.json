@@ -9811,7 +9811,9 @@
   "item.minecraft.wayfinder_armor_trim_smithing_template.new": "Wayfinder Armor Trim",
   "trim_pattern.minecraft.wild": "Wild Armor Trim",
   "item.minecraft.wild_armor_trim_smithing_template.new": "Wild Armor Trim",
-  "key.attack": "Attack/Destroy"
+  "key.attack": "Attack/Destroy",
+  "options.sprintWindow": "Sprint Window",
+  "options.sprintWindow.tooltip": "Time window in ticks where double-tapping the forward key activates sprint."
  },
  "minihud": {
   "modmenu.descriptionTranslation.minihud": "Configurable \"mini-F3\" info lines, and various overlay renderers",
