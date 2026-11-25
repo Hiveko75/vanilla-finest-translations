@@ -19,7 +19,7 @@ or Title Case (Xaero's Minimap, Iris, Mod Menu).
 
 ## What is translated
 
-Version 1.0.0 covers what players see first (about 4,250 texts in 119 mods and 2 resource packs):
+Version 1.0.0 covers what players see first (about 4,300 texts in 119 mods and 2 resource packs):
 
 | Area | Mods |
 |---|---|
