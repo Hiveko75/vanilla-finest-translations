@@ -19,7 +19,7 @@ or Title Case (Xaero's Minimap, Iris, Mod Menu).
 
 ## What is translated
 
-Version 1.0.0 covers what players see first (about 4,000 texts in 119 mods and 3 resource packs):
+Version 1.0.0 covers what players see first (about 3,900 texts in 119 mods and 2 resource packs):
 
 | Area | Mods |
 |---|---|
@@ -28,7 +28,7 @@ Version 1.0.0 covers what players see first (about 4,000 texts in 119 mods and 3
 | In game | Jade (without its settings screen), Inline Tooltips, Enhanced Tooltips, Shulker Box Tooltip, Horseman, AppleSkin, Bookshelf Inspector, Traveler's Titles (dimension titles), Simple Music Control, Inventory Item Groups, sound subtitles (Presence Footsteps, Cool Rain, Immersive Storms) |
 | Menus and screens | Mod Menu, Packed Packs, ViaFabricPlus, Head Browser, Open to LAN (mcwifipnp), Scribble, Big Sign Writer, Twemoji picker, Language Reload, Cherished Worlds, FastQuit, Name Tag Upgrade, Server Country Flags, the config screen libraries (YACL, Cloth Config, MidnightLib, SpruceUI, EclipseUI, Resourceful Config, Config Manager), Fabric API messages |
 | Everywhere | key bindings and their categories of all mods, the mod descriptions in Mod Menu, many small mods |
-| Resource packs | Dungeons and Taverns (structures, maps, items, enchantments, advancements, potions), Chat Reporting Helper, Darkmode Colourful Containers (creative tabs, coloured option values, its settings screen) |
+| Resource packs | Dungeons and Taverns (structures, maps, items, enchantments, advancements, potions), Chat Reporting Helper |
 
 Still English (later versions): the big settings screens of MiniHUD, Tweakeroo, Litematica (and MaLiLib),
 Axiom, Flashback, Atmospherics, Elytra Trails, XaeroPlus, Jade, Entity Texture/Model Features, Armor
@@ -38,17 +38,14 @@ planned: emoji names (Twemoji), Fabric tag names, and biome names of mods that a
 Resource packs with their own Hungarian (Sodium Translations, Brewing Guide) are left to them; the packs that only add icons to vanilla names (Blob's Ench Icons, Enhanced Banner
 Tooltip) are not copied, because their icons need the pack's own font.
 
-## Where it goes in the resource pack list
-
-At the **top** of the list (above every other pack), so its texts win: above Sodium Translations (ours is
-the better Sodium Hungarian) and above Darkmode Colourful Containers (see below).
+## Add-on: Darkmode Colourful Containers
 
 Darkmode Colourful Containers gives every language a copy of its English file, so with Magyar its creative
-tab titles, coloured option values and settings screen were English. This pack has its 143 texts in
-Hungarian with the same colours (§fHarc, §aBE, §cNehéz…) and the same hidden container titles as its
-default. The brewing stand title is left to Brewing Guide (its picture is drawn there). These texts expect
-Colourful Containers to be on, as it is in every Vanilla Finest profile: without it, chest and other
-container titles stay hidden and the creative tab titles are white.
+tab titles, coloured option values and settings screen are English. `addons/colourful-containers/` is a
+separate small pack with its texts in Hungarian (143; the brewing stand title is left to Brewing Guide) and the same colours (§fHarc, §aBE, §cNehéz…),
+container titles hidden like the pack's default. It is separate because these texts are only right while
+Colourful Containers is on (hidden chest titles, white titles). Put it directly above Darkmode Colourful
+Containers and above Hungarian Translations, in the profiles that have Colourful Containers.
 
 ## Layout
 
@@ -58,8 +55,10 @@ container titles stay hidden and the creative tab titles are white.
   English texts changed.
 - `tools/`: `extract_texts.py` (all mod texts of a folder of jars), `check.py` (checks a batch: every key,
   placeholders, § codes, line breaks), `build_pack.py` (puts checked batches into `pack/`), `STYLE.md`.
-- `Hungarian Translations.zip` is built only by hand: Actions → Build and release → Run workflow (the zip is
-  under the run's Artifacts). When `VERSION` names a version that has no release yet, it is also published
+- `addons/colourful-containers/`: the add-on pack above, zipped as
+  `Hungarian Translations - Colourful Containers.zip` (its README.md is left out of the zip).
+- `Hungarian Translations.zip` (and the add-on zip) are built only by hand: Actions → Build and release →
+  Run workflow (the zips are under the run's Artifacts). When `VERSION` names a version that has no release yet, it is also published
   as that release.
 
 ## Credits and licence
