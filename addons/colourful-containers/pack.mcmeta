@@ -1,0 +1,9 @@
+{
+  "pack": {
+    "pack_format": 34,
+    "supported_formats": [34, 110],
+    "min_format": 34,
+    "max_format": 110,
+    "description": "§eMagyar fordítás: §fColourful Containers\n§7Közvetlenül a Colourful Containers fölé"
+  }
+}

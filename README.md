@@ -35,9 +35,17 @@ Axiom, Flashback, Atmospherics, Elytra Trails, XaeroPlus, Jade, Entity Texture/M
 Stands, Fzzy Config, Voxy server side, Better Clouds, ClientSort, EaseGUI and other mods' own settings. Not
 planned: emoji names (Twemoji), Fabric tag names, and biome names of mods that aren't in the packs.
 
-Resource packs with their own Hungarian (Sodium Translations, Brewing Guide, Darkmode Colourful Containers)
-are left to them; the packs that only add icons to vanilla names (Blob's Ench Icons, Enhanced Banner
+Resource packs with their own Hungarian (Sodium Translations, Brewing Guide) are left to them; the packs that only add icons to vanilla names (Blob's Ench Icons, Enhanced Banner
 Tooltip) are not copied, because their icons need the pack's own font.
+
+## Add-on: Darkmode Colourful Containers
+
+Darkmode Colourful Containers gives every language a copy of its English file, so with Magyar its creative
+tab titles, coloured option values and settings screen are English. `addons/colourful-containers/` is a
+separate small pack with the same 144 texts in Hungarian and the same colours (§fHarc, §aBE, §cNehéz…),
+container titles hidden like the pack's default. It is separate because these texts are only right while
+Colourful Containers is on (hidden chest titles, white titles). Put it directly above Darkmode Colourful
+Containers and above Hungarian Translations, in the profiles that have Colourful Containers.
 
 ## Layout
 
@@ -47,8 +55,10 @@ Tooltip) are not copied, because their icons need the pack's own font.
   English texts changed.
 - `tools/`: `extract_texts.py` (all mod texts of a folder of jars), `check.py` (checks a batch: every key,
   placeholders, § codes, line breaks), `build_pack.py` (puts checked batches into `pack/`), `STYLE.md`.
-- `Hungarian Translations.zip` is built only by hand: Actions → Build and release → Run workflow (the zip is
-  under the run's Artifacts). When `VERSION` names a version that has no release yet, it is also published
+- `addons/colourful-containers/`: the add-on pack above, zipped as
+  `Hungarian Translations - Colourful Containers.zip` (its README.md is left out of the zip).
+- `Hungarian Translations.zip` (and the add-on zip) are built only by hand: Actions → Build and release →
+  Run workflow (the zips are under the run's Artifacts). When `VERSION` names a version that has no release yet, it is also published
   as that release.
 
 ## Credits and licence
