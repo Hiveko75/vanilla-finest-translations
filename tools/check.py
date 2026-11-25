@@ -25,6 +25,9 @@ def args(s):
         idx, flags, conv = m.groups()
         if conv == '%': continue
         if conv in 'nN': continue
+        # a percent sign in running text ("50% Warning", "75%, then", Hungarian "50%-os") is not a placeholder:
+        # only space/comma/hyphen "flags" and the "conversion" letter starts a whole word
+        if flags and set(flags) <= set(' ,-') and m.end() < len(s) and s[m.end()].isalpha(): continue
         if idx: positional = True; res.append((int(idx), conv.lower()))
         else: plain = True; i += 1; res.append((i, conv.lower()))
     return sorted(set(res)) if positional else sorted(res), positional and plain

@@ -8,5 +8,9 @@
   "planeadvancements.merged_tab": "Plane Advancements",
   "planeadvancements.merged_tab_better": "Plane",
   "planeadvancements.merged_title": "Plane Advancements",
-  "planeadvancements.merged_description": "Minden előrelépés egyetlen képernyőn!"
+  "planeadvancements.merged_description": "Minden előrelépés egyetlen képernyőn!",
+  "planeadvancements.tree.default": "[",
+  "planeadvancements.tree.grid": "#",
+  "planeadvancements.line.rotated": "\\",
+  "planeadvancements.unmerged": "1"
 }

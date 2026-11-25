@@ -1,0 +1,23 @@
+{
+  "text.wc.title": "WaveyCapes beállításai",
+  "text.wc.setting.capestyle": "Köpeny stílusa",
+  "text.wc.setting.capestyle.tooltip": "Váltás a simán hajló és a kockás köpeny között.",
+  "text.wc.setting.capestyle.BLOCKY": "Kockás",
+  "text.wc.setting.capestyle.SMOOTH": "Sima",
+  "text.wc.setting.windmode": "Szél módja",
+  "text.wc.setting.windmode.tooltip": "További mozgást ad a köpenynek.",
+  "text.wc.setting.windmode.NONE": "Nincs szél",
+  "text.wc.setting.windmode.WAVES": "Hullámok",
+  "text.wc.setting.capemovement": "Köpeny mozgása",
+  "text.wc.setting.capemovement.tooltip": "Megváltoztatja a köpeny viselkedését.",
+  "text.wc.setting.capemovement.VANILLA": "Klasszikus",
+  "text.wc.setting.capemovement.BASIC_SIMULATION": "Szimuláció",
+  "text.wc.setting.capemovement.BASIC_SIMULATION_3D": "Szimuláció V2",
+  "text.wc.setting.capemovement.DUNGEONS": "Dungeons",
+  "text.wc.setting.gravity": "Gravitáció",
+  "text.wc.setting.gravity.tooltip": "A köpenyre ható gravitáció mértéke.",
+  "text.wc.setting.heightMultiplier": "Magasság szorzója",
+  "text.wc.setting.heightMultiplier.tooltip": "Mennyire erősen reagáljon a köpeny a függőleges (Y) mozgásra.",
+  "text.wc.setting.computeGravityVector": "Gravitációvektor kiszámítása",
+  "text.wc.setting.computeGravityVector.tooltip": "Megpróbálja kiszámítani a helyes gravitációirányt a köpeny szimulációjához. Egyes modokkal, például az Iris shaderekkel vagy a PaperDoll moddal gondot okozhat."
+}

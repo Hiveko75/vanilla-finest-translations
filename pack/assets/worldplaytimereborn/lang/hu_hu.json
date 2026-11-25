@@ -1,0 +1,22 @@
+{
+  "worldplaytimereborn.format": "%s ó",
+  "worldplaytimereborn.config.header": "World Play Time Reborn beállításai",
+  "worldplaytimereborn.config.category.general": "Általános",
+  "worldplaytimereborn.config.category.world_entry": "Világ listaeleme",
+  "worldplaytimereborn.config.category.server_entry": "Szerver listaeleme",
+  "worldplaytimereborn.config.showServerPlayTime": "Szerver játékidejének mutatása",
+  "worldplaytimereborn.config.serverPlayTimePosition": "Szerver játékidejének helye",
+  "worldplaytimereborn.config.serverPlayTimePosition.after_name": "Név után",
+  "worldplaytimereborn.config.serverPlayTimePosition.behind_count": "Létszám mögött",
+  "worldplaytimereborn.config.serverPlayTimePosition.left": "Bal",
+  "worldplaytimereborn.config.serverPlayTimePosition.right": "Jobb",
+  "worldplaytimereborn.config.serverPlayTimeColor": "Szerver játékidejének színe",
+  "worldplaytimereborn.config.showWorldPlayTime": "Világ játékidejének mutatása",
+  "worldplaytimereborn.config.worldPlayTimeCountAllPlayers": "Minden játékos idejének számolása",
+  "worldplaytimereborn.config.showWorldSize": "Világ méretének mutatása",
+  "worldplaytimereborn.config.worldPlayTimePosition": "Világ játékidejének helye",
+  "worldplaytimereborn.config.worldPlayTimePosition.top_right": "Jobb felül",
+  "worldplaytimereborn.config.worldPlayTimePosition.left": "Bal",
+  "worldplaytimereborn.config.worldPlayTimePosition.right": "Jobb",
+  "worldplaytimereborn.config.worldPlayTimeColor": "Világ játékidejének színe"
+}

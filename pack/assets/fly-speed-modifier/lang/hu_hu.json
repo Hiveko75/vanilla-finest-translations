@@ -2,5 +2,20 @@
   "key.category.fly-speed-modifier.general": "Fly Speed Modifier",
   "key.fly-speed-modifier.adjust_speed": "Repülési sebesség állítása",
   "title.fly-speed-modifier.config": "Fly Speed Modifier beállításai",
-  "message.fly-speed-modifier.speed_multiplier": "Sebességszorzó: %sx"
+  "message.fly-speed-modifier.speed_multiplier": "Sebességszorzó: %sx",
+  "category.fly-speed-modifier.general": "Általános",
+  "option.fly-speed-modifier.full_range": "Teljes tartomány",
+  "option.fly-speed-modifier.full_range.tooltip": "Kikapcsolva a szorzó legfeljebb 20.00x lehet. Bekapcsolva a felső határ 100.00x.",
+  "option.fly-speed-modifier.max_speed": "Maximális sebesség",
+  "option.fly-speed-modifier.max_speed.tooltip": "Az ideiglenes repülésisebesség-szorzó elmentett felső határa.",
+  "option.fly-speed-modifier.min_speed": "Minimális sebesség",
+  "option.fly-speed-modifier.min_speed.tooltip": "Az ideiglenes repülésisebesség-szorzó alsó határa.",
+  "option.fly-speed-modifier.initial_speed": "Alapsebesség",
+  "option.fly-speed-modifier.initial_speed.tooltip": "Az elmentett szorzó, amelyet az első állításkor és az állítás előtti visszaállításkor használ.",
+  "option.fly-speed-modifier.reset_on_adjust": "Visszaállítás állítás előtt",
+  "option.fly-speed-modifier.reset_on_adjust.tooltip": "Bekapcsolva az állítóbillentyű lenyomása visszaállítja a szorzót a beállított alapértelmezett értékre. Kikapcsolva megmarad az előző szorzó.",
+  "option.fly-speed-modifier.scroll_step": "Szorzó lépésköze",
+  "option.fly-speed-modifier.scroll_step.tooltip": "Azt adja meg, hány nem lineáris szorzóállítási lépés történjen az egérgörgő egy egységére.",
+  "option.fly-speed-modifier.apply_to_other_movement": "Más mozgásra is érvényes",
+  "option.fly-speed-modifier.apply_to_other_movement.tooltip": "Az aktuális szorzót a kliens által irányított más mozgásokra is alkalmazza: gyaloglás, futás, úszás, mászás, vízszintes mozgás a levegőben és irányítható hátasok. Az ugrás sebességét és a természetes zuhanási sebességet nem módosítja."
 }

@@ -1,4 +1,25 @@
 {
   "modmenu.summaryTranslation.appleskin": "Étellel kapcsolatos HUD-fejlesztéseket ad a játékhoz",
-  "modmenu.descriptionTranslation.appleskin": "Étellel kapcsolatos HUD-fejlesztéseket ad a játékhoz"
+  "modmenu.descriptionTranslation.appleskin": "Étellel kapcsolatos HUD-fejlesztéseket ad a játékhoz",
+  "text.autoconfig.appleskin.title": "AppleSkin",
+  "text.autoconfig.appleskin.option.showFoodValuesInTooltip": "Ételértékek a tárgyleírásban",
+  "text.autoconfig.appleskin.option.showFoodValuesInTooltip.@Tooltip": "Ha igaz, a SHIFT nyomva tartásakor az étel tárgyleírásában megjelenik az éhség- és telítettségértéke",
+  "text.autoconfig.appleskin.option.showFoodValuesInTooltipAlways": "Ételértékek mindig a tárgyleírásban",
+  "text.autoconfig.appleskin.option.showFoodValuesInTooltipAlways.@Tooltip": "Ha igaz, az étel éhség- és telítettségértéke magától megjelenik a tárgyleírásban (a SHIFT nyomva tartása nélkül)",
+  "text.autoconfig.appleskin.option.showFoodValuesHudOverlay": "Kézben lévő étel éhségpótlása",
+  "text.autoconfig.appleskin.option.showFoodValuesHudOverlay.@Tooltip": "Ha igaz, megmutatja, mennyi éhséget (és ha a showSaturationHudOverlay igaz, telítettséget) pótolna a kezedben tartott étel",
+  "text.autoconfig.appleskin.option.showFoodValuesHudOverlayWhenOffhand": "Fedőrétegek a másodlagos kéz ételéhez",
+  "text.autoconfig.appleskin.option.showFoodValuesHudOverlayWhenOffhand.@Tooltip": "Ha igaz, bekapcsolja az éhség, a telítettség és az életerő fedőrétegét a másodlagos kezedben lévő ételhez",
+  "text.autoconfig.appleskin.option.showFoodHealthHudOverlay": "Becsült életerő fedőrétege",
+  "text.autoconfig.appleskin.option.showFoodHealthHudOverlay.@Tooltip": "Ha igaz, az életerősávon megmutatja, becslés szerint mennyi életerőt pótol az étel",
+  "text.autoconfig.appleskin.option.showFoodExhaustionHudUnderlay": "Kimerültség alsó rétege",
+  "text.autoconfig.appleskin.option.showFoodExhaustionHudUnderlay.@Tooltip": "Ha igaz, a kimerültségedet folyamatjelzőként mutatja az éhségsáv mögött",
+  "text.autoconfig.appleskin.option.showSaturationHudOverlay": "Telítettség fedőrétege",
+  "text.autoconfig.appleskin.option.showSaturationHudOverlay.@Tooltip": "Ha igaz, a jelenlegi telítettségi szintedet az éhségsávra rajzolva mutatja",
+  "text.autoconfig.appleskin.option.showFoodDebugInfo": "Ételértékek a debugfelületen",
+  "text.autoconfig.appleskin.option.showFoodDebugInfo.@Tooltip": "Ha igaz, a debugfelületen megjelenik az éhség, a telítettség és a kimerültség szintje",
+  "text.autoconfig.appleskin.option.showVanillaAnimationsOverlay": "HUD-ikonok animálása, mint a játékban",
+  "text.autoconfig.appleskin.option.showVanillaAnimationsOverlay.@Tooltip": "Ha igaz, az életerő és az éhség fedőrétege együtt remeg a Minecraft ikonanimációival",
+  "text.autoconfig.appleskin.option.maxHudOverlayFlashAlpha": "Villogó HUD-ikonok max. alfája",
+  "text.autoconfig.appleskin.option.maxHudOverlayFlashAlpha.@Tooltip": "A villogó ikonok alfaértéke a legjobban látható pontjukon (1.0 = teljesen átlátszatlan, 0.0 = teljesen átlátszó)"
 }

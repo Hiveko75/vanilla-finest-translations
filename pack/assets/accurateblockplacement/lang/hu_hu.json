@@ -1,3 +1,27 @@
 {
-  "key.category.accurateblockplacement.category": "Accurate Block Placement"
+  "key.category.accurateblockplacement.category": "Accurate Block Placement",
+  "net.clayborn.accurateblockplacement.togglevanillaplacement": "Lerakási mód átkapcsolása",
+  "net.clayborn.accurateblockplacement.modplacementmodemessage": "§7Pontos blokklerakás: §aBekapcsolva",
+  "net.clayborn.accurateblockplacement.vanillaplacementmodemessage": "§7Pontos blokklerakás: §cKikapcsolva",
+  "net.clayborn.accurateblockplacement.togglefastbreaking": "Kitermelési mód átkapcsolása",
+  "net.clayborn.accurateblockplacement.fastbreakingenabled": "§7Gyors blokktörés: §aBekapcsolva",
+  "net.clayborn.accurateblockplacement.fastbreakingdisabled": "§7Gyors blokktörés: §cKikapcsolva",
+  "text.autoconfig.accurateblockplacement.title": "Accurate Block Placement",
+  "text.autoconfig.accurateblockplacement.option.accuratePlacementEnabled": "Pontos blokklerakás bekapcsolva",
+  "text.autoconfig.accurateblockplacement.option.fastBreakingEnabled": "Gyors blokktörés bekapcsolva",
+  "text.autoconfig.accurateblockplacement.option.confirmation": "Visszajelzés átkapcsoláskor",
+  "text.autoconfig.accurateblockplacement.option.confirmationType": "Visszajelzés típusa",
+  "text.autoconfig.accurateblockplacement.option.confirmationType.CHAT": "Chat",
+  "text.autoconfig.accurateblockplacement.option.confirmationType.HUD": "HUD",
+  "text.autoconfig.accurateblockplacement.section.itemGroups": "Más tárgyak pontos lerakásának vagy használatának ki-/bekapcsolása:",
+  "text.autoconfig.accurateblockplacement.option.toolsEnabled": "Eszközök",
+  "text.autoconfig.accurateblockplacement.option.toolsEnabled.tooltip": "Pontosan használja az eszközöket?",
+  "text.autoconfig.accurateblockplacement.option.bucketEnabled": "Vödrök",
+  "text.autoconfig.accurateblockplacement.option.bucketEnabled.tooltip": "Pontosan rakja le a vödrök tartalmát?",
+  "text.autoconfig.accurateblockplacement.option.armorStandEnabled": "Páncélállványok",
+  "text.autoconfig.accurateblockplacement.option.armorStandEnabled.tooltip": "Pontosan rakja le a páncélállványokat?",
+  "text.autoconfig.accurateblockplacement.option.itemFrameEnabled": "Eszközkeretek",
+  "text.autoconfig.accurateblockplacement.option.itemFrameEnabled.tooltip": "Pontosan rakja le az eszközkereteket?",
+  "text.autoconfig.accurateblockplacement.option.spawnEggsEnabled": "Idézőtojások",
+  "text.autoconfig.accurateblockplacement.option.spawnEggsEnabled.tooltip": "Pontosan használja az idézőtojásokat?"
 }

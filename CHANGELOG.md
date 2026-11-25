@@ -18,6 +18,11 @@
 - Armor Stands (305 texts: the armor stand and mannequin screens, pose names, alignment, settings), the
   Better Clouds settings screen (204), and the rest of Big Sign Writer (47), Chat Heads (30) and Cubes Without
   Borders (33). Better Clouds' old-renderer warning names the Hungarian menu path.
+- Every remaining settings screen (about 10,150 texts in 68 mods): MiniHUD, Tweakeroo, Litematica and
+  MaLiLib, Atmospherics, Flashback, Elytra Trails, Jade's settings, XaeroPlus, Entity Texture/Model Features,
+  Fzzy Config, Voxy server side, ClientSort, EaseGUI and about fifty smaller mods. Shared terms: gyorsbillentyű
+  (hotkey), fedőréteg (overlay), séma / elhelyezés / origó (Litematica), tárolóelőnézet (inventory preview),
+  előbeállítás (preset), felvétel (replay).
 - Add-on pack "Hungarian Translations - Colourful Containers": Darkmode Colourful Containers' texts (143) in
   Hungarian with its colours (white creative tab titles, coloured ON/OFF, difficulty and graphics values,
   hidden container titles as in its default, its settings screen). Goes directly above Colourful Containers

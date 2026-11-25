@@ -34,5 +34,19 @@
   "twemoji.command.upload.no_file": "A fájl nem található: %s",
   "twemoji.command.upload.failed": "Nem sikerült feltölteni az emojit: %s",
   "twemoji.key.picker": "Emojiválasztó megnyitása",
-  "key.category.twemoji.main": "Twemoji"
+  "key.category.twemoji.main": "Twemoji",
+  "twemoji.config.title": "Twemoji",
+  "twemoji.config.category.general": "Általános",
+  "twemoji.config.emoticons": "Hangulatjelek",
+  "twemoji.config.emoticons.desc": "A begépelt hangulatjeleket, például :), emojivá alakítja.",
+  "twemoji.config.suggestions": "Automatikus kiegészítés",
+  "twemoji.config.suggestions.desc": "Gépelés közben megjeleníti a rövidkódjavaslatok listáját.",
+  "twemoji.config.tooltips": "Leírás rámutatáskor",
+  "twemoji.config.tooltips.desc": "Megjeleníti az emoji nevét, ha a chatben fölé viszed az egeret.",
+  "twemoji.config.picker_button": "Választó gombja",
+  "twemoji.config.picker_button.desc": "Megjeleníti az emojigombot a chatmező mellett.",
+  "twemoji.config.flags": "Zászlók",
+  "twemoji.config.flags.desc": "A regionális jelzőbetűpárokat országzászlóként jeleníti meg.",
+  "twemoji.config.skin_tone": "Bőrszín",
+  "twemoji.config.skin_tone.desc": "A támogatott emojik alapértelmezett bőrszíne. A 0 az alapértelmezett sárga."
 }

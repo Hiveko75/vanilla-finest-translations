@@ -19,7 +19,8 @@ or Title Case (Xaero's Minimap, Iris, Mod Menu).
 
 ## What is translated
 
-Version 1.0.0 covers what players see first (about 4,900 texts in 119 mods and 2 resource packs):
+Version 1.0.0 covers the texts players see and every mod's settings screen it can (about 15,400 texts in all
+the 26.3 pack's mods and 2 resource packs):
 
 | Area | Mods |
 |---|---|
@@ -28,15 +29,15 @@ Version 1.0.0 covers what players see first (about 4,900 texts in 119 mods and 2
 | Axiom (outside the editor) | the Alt menu and its tooltips (capabilities, flight, block attributes), the colour picker and gradient helper in the creative inventory, builder tool hints, the display entity windows, Axiom's settings, key bindings and game rules |
 | In game | Jade (without its settings screen), Inline Tooltips, Enhanced Tooltips, Shulker Box Tooltip, Horseman, AppleSkin, Bookshelf Inspector, Traveler's Titles (dimension titles), Simple Music Control, Inventory Item Groups, Armor Stands (the armor stand and mannequin screens, poses, settings), Chat Heads (with its settings), Head Tracker, sound subtitles (Presence Footsteps, Cool Rain, Immersive Storms) |
 | Menus and screens | Mod Menu, Packed Packs, ViaFabricPlus, Head Browser, Open to LAN (mcwifipnp), Scribble, Big Sign Writer, Twemoji picker, Language Reload, Cherished Worlds, FastQuit, Name Tag Upgrade, Server Country Flags, the config screen libraries (YACL, Cloth Config, MidnightLib, SpruceUI, EclipseUI, Resourceful Config, Config Manager), Fabric API messages |
-| Everywhere | key bindings and their categories of all mods, the mod descriptions in Mod Menu, many small mods |
+| Settings screens | MiniHUD, Tweakeroo, Litematica and MaLiLib (names, comments, hotkeys, messages), Atmospherics, Flashback (with its replay editor), Elytra Trails, Jade, XaeroPlus, Entity Texture Features, Entity Model Features, Fzzy Config, Voxy server side, ClientSort, EaseGUI, AsyncParticles, ModernFix, Custom Block Highlight, SkinShuffle, Detail Armor Bar, Not Enough Animations, Pick Up Notifications, Extreme Sound Muffler, Leawind's Third Person, Debugify, Freecam, Client Tweaks, Sound Physics Remastered, Dynamic FPS, Smooth Scroll, Blur, CreativeCore, Reach Around, Perspective API, Remove Reloading Screen, WorldEditCUI, Particle Core, Effect Timer Plus, InvMove, Gnetum, Wavey Capes and the other small mods |
+| Everywhere | key bindings and their categories of all mods, the mod descriptions in Mod Menu |
 | Resource packs | Dungeons and Taverns (structures, maps, items, enchantments, advancements, potions), Chat Reporting Helper |
 
-Still English (later versions): the big settings screens of MiniHUD, Tweakeroo, Litematica (and MaLiLib),
-Axiom's Editor UI and its tools, Flashback, Atmospherics, Elytra Trails, XaeroPlus, Jade, Entity Texture/Model
-Features, Fzzy Config, Voxy server side, ClientSort, EaseGUI and other mods' own settings. Not planned: emoji
-names (Twemoji), Fabric tag names, and biome names of mods that aren't in the packs. Can't be translated by a
-resource pack: Screenshot Gallery's screens (its texts are written into the mod's code; only its key binding is
-translated).
+Still English: Axiom's Editor UI and its tools (about 820 texts). Not planned: emoji names (Twemoji), Fabric tag
+names, and biome names of mods that aren't in the packs. Config option ids that MaLiLib mods show as option names
+(e.g. `tweakFlexibleBlockPlacement`) stay as they are; their readable names and descriptions are Hungarian.
+Can't be translated by a resource pack: Screenshot Gallery's screens (its texts are written into the mod's code;
+only its key binding is translated) and texts other mods write into their code.
 
 Resource packs with their own Hungarian (Sodium Translations, Brewing Guide) are left to them; the packs that only add icons to vanilla names (Blob's Ench Icons, Enhanced Banner
 Tooltip) are not copied, because their icons need the pack's own font.

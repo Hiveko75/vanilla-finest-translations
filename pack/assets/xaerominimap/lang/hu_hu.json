@@ -612,5 +612,6 @@
   "gui.xaero_dots_size": "Entitáspontok mérete",
   "gui.xaero_toggle_slime": "Nyálkachunkok ki-/bekapcsolása",
   "gui.xaero_toggle_grid": "Chunkrács ki-/bekapcsolása",
-  "gui.xaero_compass_over_wp": "Iránytű az útpontok fölött"
+  "gui.xaero_compass_over_wp": "Iránytű az útpontok fölött",
+  "gui.xaero_category_setting_inherit": "-"
 }

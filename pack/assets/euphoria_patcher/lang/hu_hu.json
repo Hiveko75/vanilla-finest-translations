@@ -1,3 +1,23 @@
 {
-  "modmenu.descriptionTranslation.euphoria_patcher": "Ez a mod az Euphoria Patches kiegészítőt alkalmazza a Complementary Shaders shadercsomagra.\nAz Euphoria Patches beállításait a shadercsomag beállításaiban kapcsolhatod be és módosíthatod.\nA hibákat a Discordon jelentsd!"
+  "modmenu.descriptionTranslation.euphoria_patcher": "Ez a mod az Euphoria Patches kiegészítőt alkalmazza a Complementary Shaders shadercsomagra.\nAz Euphoria Patches beállításait a shadercsomag beállításaiban kapcsolhatod be és módosíthatod.\nA hibákat a Discordon jelentsd!",
+  "euphoria_patcher.button.support": "EP támogatása",
+  "euphoria_patcher.button.update": "EP frissítése!",
+  "euphoria_patcher.tooltip.support": "Euphoria Patches támogatása!",
+  "euphoria_patcher.tooltip.update": "Euphoria Patches frissítése!",
+  "euphoria_patcher.tooltip.remove": "Eltávolítod a támogatás gombot?",
+  "euphoria_patcher.tooltip.remove.hint": "(SHIFT + kattintás: eltávolítás)",
+  "euphoria_patcher.donation.line1": "Szia!",
+  "euphoria_patcher.donation.line2": "Örülünk, hogy tetszik neked: %s!",
+  "euphoria_patcher.donation.line2.highlight": "Euphoria Patches",
+  "euphoria_patcher.donation.line3": "Az új beállítások, effektek és funkciók elkészítése %s jár.",
+  "euphoria_patcher.donation.line3.highlight": "rengeteg munkaórával",
+  "euphoria_patcher.donation.line4": "Ha szereted a világod különleges hangulatát, kérünk, fontold meg %s.",
+  "euphoria_patcher.donation.line4.highlight": "a projekt támogatását",
+  "euphoria_patcher.donation.line5": "Köszönjük, hogy az Euphoria Patches kiegészítőt használod <3",
+  "euphoria_patcher.donation.button": "Projekt támogatása",
+  "euphoria_patcher.shader_error.failed": "A shadercsomag fordítása nem sikerült! Kérünk, jelentsd a hibát a shader fejlesztőjének. %s",
+  "euphoria_patcher.shader_error.copy": "Infó másolása",
+  "euphoria_patcher.shader_error.report": "Itt jelentheted a shader fejlesztőjének: %s",
+  "euphoria_patcher.shader_error.report.link": "Jelentés Discordon",
+  "fml.menu.mods.info.description.euphoria_patcher": "Ez a mod az Euphoria Patches kiegészítőt alkalmazza a Complementary Shaders shadercsomagra.\nAz Euphoria Patches beállításait a shadercsomag beállításaiban kapcsolhatod be és módosíthatod\nA hibákat Discordon jelentsd!"
 }
