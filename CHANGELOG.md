@@ -18,6 +18,9 @@
   compass (É, K, D, Ny), Cloth Config's "Érték:" and "Keresés...", macOS Input Fixes' options on the
   Mouse Settings screen, and MiniHUD's day ("1. nap" instead
   of "Day 1").
+- Mod Menu descriptions for every mod in the 26.3 packs (220 more, 242 in all), including the libraries
+  bundled inside other mods and the Fabric API modules. Mod Menu shows them for any mod with that id, so
+  the other packs benefit too.
 - Ticks explained: settings measured in ticks say "(20 tick = 1 másodperc)" in their description (Sprint
   Window, ClientSort, Tweakeroo, XaeroPlus, MaLiLib, MiniHUD, Flashback, Perspective, Sound Physics, Elytra
   Trails). Sprint Window ("Futásindítási idő"), Attack/Destroy ("Támadás/Rombolás") and Use Item/Place Block
