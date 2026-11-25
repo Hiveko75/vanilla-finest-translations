@@ -14383,7 +14383,9 @@
   "vanilla-finest-fixes.headtracker.south": "S",
   "vanilla-finest-fixes.headtracker.west": "W",
   "vanilla-finest-fixes.cloth-config.value": "Value: %d",
-  "vanilla-finest-fixes.cloth-config.search": "Search..."
+  "vanilla-finest-fixes.cloth-config.search": "Search...",
+  "vanilla-finest-fixes.minihud.date_format": "Day {DAY_1}",
+  "vanilla-finest-fixes.minihud.date_format_default": "MC time: (day {DAY}) {HOUR}:{MIN}:xx"
  },
  "viafabricplus": {
   "modmenu.descriptionTranslation.viafabricplus": "Minecraft Fabric mod which allows you to join EVERY Minecraft server version (Classic, Alpha, Beta, Release, April Fools)",

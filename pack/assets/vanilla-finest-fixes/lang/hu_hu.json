@@ -114,5 +114,7 @@
   "vanilla-finest-fixes.headtracker.south": "D",
   "vanilla-finest-fixes.headtracker.west": "Ny",
   "vanilla-finest-fixes.cloth-config.value": "Érték: %d",
-  "vanilla-finest-fixes.cloth-config.search": "Keresés..."
+  "vanilla-finest-fixes.cloth-config.search": "Keresés...",
+  "vanilla-finest-fixes.minihud.date_format": "{DAY_1}. nap",
+  "vanilla-finest-fixes.minihud.date_format_default": "MC-idő: ({DAY}. nap) {HOUR}:{MIN}:xx"
 }

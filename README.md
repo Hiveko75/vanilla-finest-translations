@@ -41,7 +41,8 @@ names, and biome names of mods that aren't in the packs. Config option ids that 
 Texts that mods write into their code can't be translated by a resource pack alone. With **Vanilla Finest
 Fixes** (26.3 packs) these become translatable and are in Hungarian here (`assets/vanilla-finest-fixes`):
 Screenshot Gallery (the gallery, its menus, messages and settings), Better Advancements' settings screen,
-Head Tracker's compass letters (É, K, D, Ny) and Cloth Config's "Érték:" and "Keresés...". Without that mod
+Head Tracker's compass letters (É, K, D, Ny), Cloth Config's "Érték:" and "Keresés...", and MiniHUD's day
+("1. nap"). Without that mod
 they stay English.
 
 Resource packs with their own Hungarian (Sodium Translations, Brewing Guide) are left to them; the packs that only add icons to vanilla names (Blob's Ench Icons, Enhanced Banner
