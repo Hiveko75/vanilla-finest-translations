@@ -9810,7 +9810,8 @@
   "trim_pattern.minecraft.wayfinder": "Wayfinder Armor Trim",
   "item.minecraft.wayfinder_armor_trim_smithing_template.new": "Wayfinder Armor Trim",
   "trim_pattern.minecraft.wild": "Wild Armor Trim",
-  "item.minecraft.wild_armor_trim_smithing_template.new": "Wild Armor Trim"
+  "item.minecraft.wild_armor_trim_smithing_template.new": "Wild Armor Trim",
+  "key.attack": "Attack/Destroy"
  },
  "minihud": {
   "modmenu.descriptionTranslation.minihud": "Configurable \"mini-F3\" info lines, and various overlay renderers",

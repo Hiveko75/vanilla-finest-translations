@@ -386,5 +386,6 @@
   "trim_pattern.minecraft.wayfinder": "Navigátor-páncéldísz",
   "item.minecraft.wayfinder_armor_trim_smithing_template.new": "Navigátor-páncéldísz",
   "trim_pattern.minecraft.wild": "Vad páncéldísz",
-  "item.minecraft.wild_armor_trim_smithing_template.new": "Vad páncéldísz"
+  "item.minecraft.wild_armor_trim_smithing_template.new": "Vad páncéldísz",
+  "key.attack": "Támadás/Rombolás"
 }
