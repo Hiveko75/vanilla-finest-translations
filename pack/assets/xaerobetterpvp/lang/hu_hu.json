@@ -22,6 +22,6 @@
   "gui.xaero_no_durability": "Nincs",
   "gui.xaero_held_centered_position": "Kézben lévő tárgyak középen",
   "gui.xaero_held_centered_position_screen_edges": "Széleken",
-  "gui.xaero_held_centered_position_hotbar": "Gyorstár",
+  "gui.xaero_held_centered_position_hotbar": "Eszköztár",
   "gui.xaero_better_pvp_server_profiles": "Better PVP szerverbeállításai"
 }

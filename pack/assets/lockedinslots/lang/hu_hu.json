@@ -1,5 +1,5 @@
 {
   "key.category.lockedinslots.main": "Locked In Slots",
-  "key.lockedinslots.lock_slot": "Rekesz zárolása",
-  "screen.slot.unlock": "Tartsd nyomva a(z) %s gombot a rekesz feloldásához"
+  "key.lockedinslots.lock_slot": "Hely zárolása",
+  "screen.slot.unlock": "Tartsd nyomva a(z) %s gombot a hely feloldásához"
 }

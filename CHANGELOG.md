@@ -31,6 +31,12 @@
   páncél-ellenállás).
 - Armor trims use Bedrock's shorter names, each as "… páncéldísz" (Villám-, Folyam-, Torony-, Őrző-,
   Navigátor-páncéldísz…), on the smithing templates and on trimmed armor.
+- The hotbar is "eszköztár" (Bedrock's word; vanilla Java: gyorstár) and a slot is "hely" (vanilla:
+  rekesz), in vanilla and mod texts alike (178 texts): "Eszköztár 1. helye" for the hotbar keys,
+  Eszköztárcsere, Eszköztár-felirat (action bar). The Inventory key and key category, the inventory
+  tutorial and /clear's messages now say "felszerelés", as the inventory screen does; ClientSort's
+  container screens are "tároló". Also fixes vanilla's /item message that showed the slot count instead of
+  the item, and its "visszállítás" typo.
 - Axiom outside its editor (414 texts): the Alt menu and its tooltips (capabilities such as Buldózer,
   Végtelen elérés, Csere mód; flight, liquid opacity, brightness), block attributes, the colour picker
   (Színválasztó) and gradient helper (Színátmenet-segéd) in the creative inventory, builder tool hints, the

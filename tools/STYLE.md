@@ -24,14 +24,14 @@ mods that have none, so every text sits next to vanilla Minecraft's own Hungaria
    Never "Ön". Friendly, plain, not stiff; no slang.
 2. **Vanilla words first.** Blocks, items, mobs, effects, biomes, dimensions and UI words use vanilla's Hungarian:
    Kész, Mégse, Vissza, Igen/Nem, BE/KI (when the English is ON/OFF), Beállítások, Látótávolság, chunk (also
-   "%s chunk"), Forráscsomag (resource pack), Adatcsomag (data pack), Gyorstár (hotbar), Célkereszt (crosshair),
+   "%s chunk"), Forráscsomag (resource pack), Adatcsomag (data pack), Eszköztár (hotbar; vanilla says gyorstár, Bedrock eszköztár), Célkereszt (crosshair),
    Képernyőkép (screenshot), Előrelépések (advancements), Felhők, Részecskék, Grafika, Fényerő, Látószög (FOV),
    Teljes képernyő, Kitinszárny (elytra), Láda, Játékos, Világ, Szerver, Biom, Felvilág (Overworld), Nether
    (stays Nether), Az End (The End), Entitás, debugfelület (debug overlay). Grep vanilla when unsure.
 3. **Common words** (use these unless vanilla says otherwise): Enabled/Disabled → Bekapcsolva/Kikapcsolva (Be/Ki
    in tight space); True/False → Igaz/Hamis; Default → Alapértelmezett; Reset → Visszaállítás; General → Általános;
    Advanced → Speciális; Performance → Teljesítmény; Quality → Minőség; Color/Colour → Szín; Opacity →
-   Láthatóság (also for vanilla's own two options, which say Átlátszatlanság); Scale → Méret; Offset → Eltolás; Armor → páncél, also the Armor attribute (vanilla says vértezet there); Armor Toughness → páncélkeménység; Tick → tick (endings as vanilla: tickben, ticken, tickenként), and where a setting is measured in ticks its description adds "(20 tick = 1 másodperc)", since most players don't know the word; Position → Pozíció; Preset → Előbeállítás (vanilla world
+   Láthatóság (also for vanilla's own two options, which say Átlátszatlanság); Scale → Méret; Offset → Eltolás; Armor → páncél, also the Armor attribute (vanilla says vértezet there); Armor Toughness → páncélkeménység; Slot → hely (vanilla: rekesz; endings: helyen, helyre, helyről, "Eszköztár 1. helye"); Inventory → felszerelés, as container.inventory (never eszköztár, which is the hotbar; ClientSort's "inventory" meaning any container screen → tároló); Action bar → eszköztár-felirat; Tick → tick (endings as vanilla: tickben, ticken, tickenként), and where a setting is measured in ticks its description adds "(20 tick = 1 másodperc)", since most players don't know the word; Position → Pozíció; Preset → Előbeállítás (vanilla world
    presets: Minta); Profile → Profil; Toggle X (key binding) → "X ki-/bekapcsolása" (vanilla style); Key
    binding → billentyű / gyorsbillentyű; Tooltip → leírás (item tooltip: tárgyleírás); Shader → shader, plural
    shaderek, shader pack → shadercsomag; LOD, FPS, GUI, HUD, VSync, OpenGL stay as they are; Waypoint (Xaero) →

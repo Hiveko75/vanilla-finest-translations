@@ -90,6 +90,6 @@
   "enhancedtooltips.config.heldItemTooltip.offsetX.desc": "Vízszintesen eltolja a kézben tartott tárgy leírását a helyéhez képest.",
   "enhancedtooltips.config.heldItemTooltip.offsetY": "Y eltolás",
   "enhancedtooltips.config.heldItemTooltip.offsetY.desc": "Függőlegesen eltolja a kézben tartott tárgy leírását a helyéhez képest.",
-  "enhancedtooltips.config.heldItemTooltip.animation.desc": "Dinamikus animációt mutat a kézben tartott tárgy leírásánál, amikor a gyorstáron görgetsz. Középen megdől, a széleken értesítésként csúszik be.",
+  "enhancedtooltips.config.heldItemTooltip.animation.desc": "Dinamikus animációt mutat a kézben tartott tárgy leírásánál, amikor az eszköztáron görgetsz. Középen megdől, a széleken értesítésként csúszik be.",
   "enhancedtooltips.config.heldItemTooltip.easing": "Lassítás"
 }
