@@ -87,7 +87,7 @@
   "option.clientsort.optimizeCreativeSorting": "Kreatív rendezés gyorsítása",
   "option.clientsort.optimizeCreativeSorting.tooltip": "Gyorsítja a kreatív sorrend szerinti rendezést azzal, hogy a sorrendet a memóriában tárolja.",
   "option.clientsort.autoOpDelayPlayer": "Auto művelet késleltetése (játékos)",
-  "option.clientsort.autoOpDelayPlayer.tooltip": "Ennyi tick késleltetéssel indulnak el az automatikus műveletek a játékos felszerelésén, miután megnyitottad (20 tick = 1 másodperc).",
+  "option.clientsort.autoOpDelayPlayer.tooltip": "Ennyi tick késleltetéssel indulnak el az automatikus műveletek a játékos felszereléstárában, miután megnyitottad (20 tick = 1 másodperc).",
   "option.clientsort.autoOpDelayContainer": "Auto művelet késleltetése (tároló)",
   "option.clientsort.autoOpDelayContainer.tooltip": "Ennyi tick késleltetéssel indulnak el az automatikus műveletek egy tárolón, miután megnyitottad (20 tick = 1 másodperc).",
   "option.clientsort.hotbarScope": "Eszköztár kezelése",

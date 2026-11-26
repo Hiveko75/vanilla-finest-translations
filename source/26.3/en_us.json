@@ -9866,7 +9866,8 @@
   "options.attack.hotbar": "Hotbar",
   "slot.only_single_allowed": "Only single slots allowed: got '%s'",
   "slot.unknown": "Unknown slot '%s'",
-  "tutorial.open_inventory.title": "Open your inventory"
+  "tutorial.open_inventory.title": "Open your inventory",
+  "demo.help.inventory": "Use the %1$s key to open your inventory"
  },
  "minihud": {
   "modmenu.descriptionTranslation.minihud": "Configurable \"mini-F3\" info lines, and various overlay renderers",

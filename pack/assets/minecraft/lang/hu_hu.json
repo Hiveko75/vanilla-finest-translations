@@ -435,12 +435,13 @@
   "key.hotbar.7": "Eszköztár 7. helye",
   "key.hotbar.8": "Eszköztár 8. helye",
   "key.hotbar.9": "Eszköztár 9. helye",
-  "key.inventory": "Felszerelés megnyitása/bezárása",
+  "key.inventory": "Felszereléstár megnyitása/bezárása",
   "key.loadToolbarActivator": "Eszköztárbetöltés módosítóbillentyűje",
   "key.saveToolbarActivator": "Eszköztármentés módosítóbillentyűje",
   "key.spectatorHotbar": "Kiválasztás az eszköztárban",
   "options.attack.hotbar": "Eszköztár",
   "slot.only_single_allowed": "Csak egyetlen hely adható meg, de ez érkezett: '%s'",
   "slot.unknown": "Ismeretlen hely: '%s'",
-  "tutorial.open_inventory.title": "Nyisd meg a felszerelésed"
+  "tutorial.open_inventory.title": "Nyisd meg a felszereléstárad",
+  "demo.help.inventory": "Használd a(z) %1$s gombot a felszereléstárad megnyitásához!"
 }

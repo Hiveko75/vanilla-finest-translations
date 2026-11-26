@@ -173,7 +173,7 @@
   "config.entity_texture_features.player_skin_editor.reason_1": "-Az ETF kinézetfunkciói nincsenek bekapcsolva.\n Kapcsold be őket, majd zárd be és nyisd meg újra a beállításokat.\n",
   "config.entity_texture_features.player_skin_editor.reason_2": "-A Fabric API nem található.\n Fabricen ez kell a kinézeteszköz működéséhez.\n",
   "config.entity_texture_features.player_skin_editor.reason_3": "-A kliensjátékos adatai hiányoznak (null).\n Legyen megnyitva egy világ, és\n töltődjön be a kinézeted, mielőtt használod az eszközt.\n",
-  "config.entity_texture_features.player_skin_editor.reason_4": "-Az ETF még nem tudta feldolgozni a kliensjátékos kinézetét,\n nyiss meg egy világot, és válts harmadik személyű nézetre, vagy nyisd meg a felszerelésed,\n hogy előbb pár másodpercig lásd magad.",
+  "config.entity_texture_features.player_skin_editor.reason_4": "-Az ETF még nem tudta feldolgozni a kliensjátékos kinézetét,\n nyiss meg egy világot, és válts harmadik személyű nézetre, vagy nyisd meg a felszereléstárad,\n hogy előbb pár másodpercig lásd magad.",
   "config.entity_texture_features.player_skin_editor.remove_features": "ETF-funkciók eltávolítása a kinézetből.",
   "config.entity_texture_features.player_skin_editor.title": "Játékoskinézet-funkciók eszköze",
   "config.entity_texture_features.player_skin_editor.transparency.button": "Átlátszóság: ",
