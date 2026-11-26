@@ -55,7 +55,9 @@
   előbeállítás (preset), felvétel (replay). Traveler's Titles' settings screen (104 texts), with "felirat"
   for the biome and dimension titles. Gnetum's HUD element list (in Sodium's video settings) has Hungarian
   names instead of English ones made from the ids: Páncél védelme, Életerő, Éhség, Levegő, Infósáv,
-  Hatásikonok, Főellenség életereje…, with tooltips for the Air, Info and Boss bars.
+  Hatásikonok, Főellenség életereje…, with tooltips for the Air, Info and Boss bars, and its page names
+  "Általános" / "Elemek" and "%s menet" (made translatable by Vanilla Finest Fixes' Gnetum module, which
+  also keeps the list in the current language without a restart).
 - Add-on pack "Hungarian Translations - Colourful Containers": Darkmode Colourful Containers' texts (143) in
   Hungarian with its colours (white creative tab titles, coloured ON/OFF, difficulty and graphics values,
   hidden container titles as in its default, its settings screen). Goes directly above Colourful Containers

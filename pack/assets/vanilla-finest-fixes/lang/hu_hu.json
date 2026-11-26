@@ -134,5 +134,8 @@
   "vanilla-finest-fixes.macos_input_fixes.reverse_scrolling": "Fordított görgetés",
   "vanilla-finest-fixes.macos_input_fixes.reverse_scrolling.tip": "Bekapcsolva minden görgetés irányát megfordítja.\nAlapértelmezett: KI",
   "vanilla-finest-fixes.macos_input_fixes-values.on": "BE",
-  "vanilla-finest-fixes.macos_input_fixes-values.off": "KI"
+  "vanilla-finest-fixes.macos_input_fixes-values.off": "KI",
+  "vanilla-finest-fixes.gnetum.page.general": "Általános",
+  "vanilla-finest-fixes.gnetum.page.elements": "Elemek",
+  "vanilla-finest-fixes.gnetum.passes": "%s menet"
 }
