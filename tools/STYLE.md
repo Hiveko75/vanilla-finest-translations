@@ -31,7 +31,7 @@ mods that have none, so every text sits next to vanilla Minecraft's own Hungaria
 3. **Common words** (use these unless vanilla says otherwise): Enabled/Disabled → Bekapcsolva/Kikapcsolva (Be/Ki
    in tight space); True/False → Igaz/Hamis; Default → Alapértelmezett; Reset → Visszaállítás; General → Általános;
    Advanced → Speciális; Performance → Teljesítmény; Quality → Minőség; Color/Colour → Szín; Opacity →
-   Láthatóság (also for vanilla's own two options, which say Átlátszatlanság); Scale → Méret; Offset → Eltolás; Tick → tick (endings as vanilla: tickben, ticken, tickenként), and where a setting is measured in ticks its description adds "(20 tick = 1 másodperc)", since most players don't know the word; Position → Pozíció; Preset → Előbeállítás (vanilla world
+   Láthatóság (also for vanilla's own two options, which say Átlátszatlanság); Scale → Méret; Offset → Eltolás; Armor → páncél, also the Armor attribute (vanilla says vértezet there); Armor Toughness → páncélkeménység; Tick → tick (endings as vanilla: tickben, ticken, tickenként), and where a setting is measured in ticks its description adds "(20 tick = 1 másodperc)", since most players don't know the word; Position → Pozíció; Preset → Előbeállítás (vanilla world
    presets: Minta); Profile → Profil; Toggle X (key binding) → "X ki-/bekapcsolása" (vanilla style); Key
    binding → billentyű / gyorsbillentyű; Tooltip → leírás (item tooltip: tárgyleírás); Shader → shader, plural
    shaderek, shader pack → shadercsomag; LOD, FPS, GUI, HUD, VSync, OpenGL stay as they are; Waypoint (Xaero) →

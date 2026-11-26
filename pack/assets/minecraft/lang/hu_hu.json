@@ -392,5 +392,7 @@
   "options.sprintWindow.tooltip": "Ha ennyi ticken belül kétszer nyomod meg az Előre billentyűt, futni kezdesz (20 tick = 1 másodperc).",
   "key.use": "Használat/Lerakás",
   "attribute.name.armor_toughness": "páncélkeménység",
-  "attribute.name.generic.armor_toughness": "páncélkeménység"
+  "attribute.name.generic.armor_toughness": "páncélkeménység",
+  "attribute.name.armor": "Páncél",
+  "attribute.name.generic.armor": "páncél"
 }

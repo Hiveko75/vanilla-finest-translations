@@ -26,6 +26,9 @@
   Trails). Sprint Window ("Futásindítási idő"), Attack/Destroy ("Támadás/Rombolás") and Use Item/Place Block
   ("Használat/Lerakás") have new names,
   since vanilla's Hungarian for both read badly.
+- Armor is "páncél" everywhere, also the Armor attribute (vanilla: vértezet) and in Jade, Inline Tooltips,
+  Enhanced Tooltips, Xaero's Better PvP and EMF; Armor Toughness is "páncélkeménység" (vanilla:
+  páncél-ellenállás).
 - Armor trims use Bedrock's shorter names, each as "… páncéldísz" (Villám-, Folyam-, Torony-, Őrző-,
   Navigátor-páncéldísz…), on the smithing templates and on trimmed armor.
 - Axiom outside its editor (414 texts): the Alt menu and its tooltips (capabilities such as Buldózer,
