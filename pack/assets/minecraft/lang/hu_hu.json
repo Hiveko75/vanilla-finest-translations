@@ -443,5 +443,6 @@
   "slot.only_single_allowed": "Csak egyetlen hely adható meg, de ez érkezett: '%s'",
   "slot.unknown": "Ismeretlen hely: '%s'",
   "tutorial.open_inventory.title": "Nyisd meg a felszereléstárad",
-  "demo.help.inventory": "Használd a(z) %1$s gombot a felszereléstárad megnyitásához!"
+  "demo.help.inventory": "Használd a(z) %1$s gombot a felszereléstárad megnyitásához!",
+  "itemGroup.inventory": "Felszerelés"
 }

@@ -36,7 +36,8 @@
   Eszköztárcsere, Eszköztár-felirat (action bar). Inventory is "Felszerelés" on screens and tabs (also the
   key category and /clear's messages, which said eszköztár), and Bedrock's "felszereléstár" where you open
   it: "Felszereléstár megnyitása/bezárása", "Nyisd meg a felszereléstárad". ClientSort's container screens
-  are "tároló". Also fixes vanilla's /item message that showed the slot count instead of
+  are "tároló". The creative inventory's Survival Inventory tab is "Felszerelés" (vanilla: Túlélő
+  felszerelés). Also fixes vanilla's /item message that showed the slot count instead of
   the item, and its "visszállítás" typo.
 - Axiom outside its editor (414 texts): the Alt menu and its tooltips (capabilities such as Buldózer,
   Végtelen elérés, Csere mód; flight, liquid opacity, brightness), block attributes, the colour picker
@@ -52,7 +53,9 @@
   Fzzy Config, Voxy server side, ClientSort, EaseGUI and about fifty smaller mods. Shared terms: gyorsbillentyű
   (hotkey), fedőréteg (overlay), séma / elhelyezés / origó (Litematica), tárolóelőnézet (inventory preview),
   előbeállítás (preset), felvétel (replay). Traveler's Titles' settings screen (104 texts), with "felirat"
-  for the biome and dimension titles.
+  for the biome and dimension titles. Gnetum's HUD element list (in Sodium's video settings) has Hungarian
+  names instead of English ones made from the ids: Páncél védelme, Életerő, Éhség, Levegő, Infósáv,
+  Hatásikonok, Főellenség életereje…, with tooltips for the Air, Info and Boss bars.
 - Add-on pack "Hungarian Translations - Colourful Containers": Darkmode Colourful Containers' texts (143) in
   Hungarian with its colours (white creative tab titles, coloured ON/OFF, difficulty and graphics values,
   hidden container titles as in its default, its settings screen). Goes directly above Colourful Containers
