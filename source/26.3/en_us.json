@@ -9814,7 +9814,9 @@
   "key.attack": "Attack/Destroy",
   "options.sprintWindow": "Sprint Window",
   "options.sprintWindow.tooltip": "Time window in ticks where double-tapping the forward key activates sprint.",
-  "key.use": "Use Item/Place Block"
+  "key.use": "Use Item/Place Block",
+  "attribute.name.armor_toughness": "Armor Toughness",
+  "attribute.name.generic.armor_toughness": "Armor Toughness"
  },
  "minihud": {
   "modmenu.descriptionTranslation.minihud": "Configurable \"mini-F3\" info lines, and various overlay renderers",
