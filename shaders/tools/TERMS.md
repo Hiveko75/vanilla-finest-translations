@@ -1,0 +1,84 @@
+# Shader terms: Complementary + Euphoria Patches → Hungarian
+
+Fixed words for the whole file (several helpers translate parts of it at the same time, so everyone uses these).
+Graphics jargon often has no settled Hungarian; where a term is kept in English, that is on purpose. Hiveko will
+check this list, so if you think a choice below is wrong, still use it and say so in notes.md.
+
+## Kept as they are (names, abbreviations)
+Complementary, Complementary Shaders, Reimagined, Unbound, Euphoria Patches, EP, EuphoriaPatcher, BSL, Iris,
+Sodium, OptiFine, Voxy, Distant Horizons, Photonics, WindLink, Modrinth, Patreon, Discord, Github, EminGT,
+SpacEagle17, Capt Tatsu and every other person's name; IntegratedPBR+, IPBR+, labPBR, seuspbr, PBR, SSAO, FXAA,
+TAA, POM, SSS, ACT, WSR, GI, GN, CT, SO, DoF/DOF, RGB, HDR, FPS, ReSTIR, Catmull-Rom; tonemap names (ACES, ACES
+Red Modified, AgX, Burgess, Lottes, Uncharted 2 - Filmic, Reinhard2, Filmic, Gran Turismo, Uchimura, Complementary
+Default, BSL/Complementary); Bloom (kept: Hungarian gamers say "bloom"), bokeh, skybox, voxel, Dithering;
+"Bad Apple", "Deltarune", "Emin B O A T", "Renko's Cut of EP" (titles/jokes); X.Y.Z; URLs.
+
+## UI words
+ON / OFF → BE / KI (keep the § colour codes) · On / Off → Be / Ki · Default → Alapértelmezett ("(Default)" →
+"(alapértelmezett)") · Set by Style → Stílus szerint · Set By DQ → Részletminőség szerint (DQ = Detail Quality =
+Részletminőség) · Custom → Egyéni · Both → Mindkettő · Always → Mindig · Never → Soha · Normal → Normál · Subtle →
+Finom · Simple → Egyszerű · Auto → Automatikus · Potato / Very Low / Low / Medium / High / Very High / Ultra →
+Krumpli / Nagyon alacsony / Alacsony / Közepes / Magas / Nagyon magas / Ultra · Performance → Teljesítmény ·
+Performance Settings → Teljesítmény-beállítások · Profile → Profil · Visual Style → Vizuális stílus · Information →
+Információ · Credits → Közreműködők · Frequently Asked Questions → Gyakori kérdések · Page 2 → 2. oldal · Popular
+Settings → Népszerű beállítások · Miscellaneous / Other → Egyéb · Settings (in a menu name) → "…beállítások" as one
+word when short ("Felhőbeállítások"), else "X beállításai" · Condition → Feltétel · Preset → Előbeállítás · Mode →
+mód · Style → stílus · Quality → minőség · Resolution → felbontás · Distance → távolság · Size → méret · Speed →
+sebesség · Amount → mennyiség · Density → sűrűség · Intensity → intenzitás · Strength → erősség · Multiplier / Mult
+→ szorzó · Opacity → láthatóság · Transparency → átlátszóság · Influence → hatás · Offset → eltolás · Scale →
+méret (zoom: nagyítás) · Rotation → forgatás · Angle → szög · Altitude → magasság (tengerszint feletti) · Height →
+magasság · Width → szélesség · Thickness → vastagság · Radius → sugár · Seed → Mag (as vanilla) · Noise → zaj ·
+Swirl → örvény · Red / Green / Blue (colour channel) → vörös / zöld / kék ("Cloud Red Multiplier" → "Felhők vörös
+szorzója", "Cave Fog - Red" → "Barlangi köd – vörös") · Colour → szín · Brightness → fényerő · Contrast → kontraszt ·
+Saturation → telítettség · Desaturation → fakítás ("Darkness Desaturation" → "Fakítás sötétben").
+
+## Graphics terms
+- Shader → shader (shaderek), shader pack → shadercsomag · resource pack (RP) → forráscsomag; "RP Support" →
+  "Forráscsomag-támogatás"
+- Atmosphere → légkör · Atmospheric fog → légköri köd · Border fog → peremköd (the fog at the edge of the render
+  distance) · Cave fog → barlangi köd · Fog → köd · Volumetric → volumetrikus · Light shafts → fénynyalábok
+  (also god rays) · Beams → nyalábok (End Beams → End-nyalábok, Ender Beams → Ender-nyalábok, Overworld Beams →
+  Felvilág-nyalábok)
+- Real-Time Shadows → valós idejű árnyékok · Shadow distance → árnyéktávolság · Entity shadows → entitások
+  árnyéka (vanilla) · Edge Shadow (SSAO) → élárnyékolás (SSAO) · Ambient occlusion → környezeti takarás
+- Reflections → tükröződések · World-Space Reflections (WSR) → világtéri tükröződések (WSR) · screen-space →
+  képernyőtéri (Screenspace Colored Lighting → képernyőtéri színes megvilágítás)
+- Anti-Aliasing → élsimítás · Texture filtering → textúraszűrés · anisotropic → anizotróp · Image sharpening →
+  képélesítés · Temporal filtering → időbeli szűrés · Temporal smoothing → időbeli simítás · Temporal jitter →
+  időbeli remegtetés · Sampling → mintavételezés · Samples → minták · Denoiser → zajszűrő · Accumulation frames →
+  halmozott képkockák
+- Tonemap → tónusleképezés · Exposure → expozíció · Color grading → színkorrekció · Color balance →
+  színegyensúly · Curve → görbe (White Curve → fehérgörbe) · Lightmap → fénytérkép
+- Lens flare → lencsecsillanás · Anamorphic → anamorf · Motion blur → mozgási elmosódás · Depth of field →
+  mélységélesség · Focus → fókusz · Blur → elmosódás (Distance Blur, "Dis. Blur" → távoli elmosódás, short "Táv.
+  elmosódás") · Vignette → vinyetta · Chromatic aberration → kromatikus aberráció · Chromatic blur → kromatikus
+  elmosódás · Panini Projection → Panini-vetítés · Render scale → megjelenítési arány
+- Materials → anyagok · Normal map → normáltérkép · Generated normals → generált normálok · Coated textures →
+  bevont textúrák · Parallax Occlusion Mapping → parallaxis takarásleképezés (POM) · Roughness → érdesség ·
+  Porosity → porozitás · Mirrorness → tükrösség
+- Emissive → világító (Emissive Flowers → világító virágok) · Emission → fénykibocsátás · Glowing → világító
+  (Glowing Ores → világító ércek) · Glow → ragyogás
+- Subsurface scattering (SSS) → felszín alatti szóródás (SSS)
+- Lighting → megvilágítás · Light → fény · Blocklight → blokkfény · Skylight → égfény · Handheld (light) → kézben
+  tartott (fény) · Colored lighting → színes megvilágítás · Advanced Colored Tracing (ACT) → fejlett színes
+  fénykövetés (ACT) · Global Illumination → globális megvilágítás (GI) · Flickering → vibrálás
+- Waving → hullámzó (water, lava), lengő (leaves, grass, plants), mozgó (Waving Textures → mozgó textúrák)
+- Water caustics → vízkausztika (the light pattern under water) · Refraction → fénytörés · Foam → hab ·
+  Underwater → víz alatti · Puddles → tócsák (Rain Puddles → esőtócsák)
+- Pixelated → pixeles · Pixelation → pixelesítés · Posterization → poszterizálás · Halftone → féltónus ·
+  Scanline → képsor (képsorok) · Palette → paletta · Grayscale → szürkeárnyalatos · Monochrome / Monotone →
+  egyszínű · Letterbox → fekete sávok (letterbox) · Aspect ratio → képarány · Static noise → képzaj · Glitch →
+  képhiba · Speed lines → sebességvonalak · Shockwave → lökéshullám · Curvature → görbület (World Curvature →
+  világ görbülete) · Curved display → ívelt kijelző · Heat distortion → hőremegés · Silhouette → sziluett ·
+  Watermark → vízjel · Outline → körvonal (Selection Outline → kijelölés körvonala, World Outline → világ
+  körvonala)
+- Sky → égbolt · Sun / Moon → Nap / Hold · Moon phase → holdfázis · Full / Partial / Dark Moon → telihold /
+  részleges hold / újhold · Stars → csillagok · Shooting stars → hullócsillagok · Nebula → csillagköd · Aurora
+  Borealis → sarki fény · Black hole → fekete lyuk · Gravitational lensing → gravitációs lencsehatás · Blood Moon →
+  vérhold · Rainbow → szivárvány · Thunderstorm → zivatar · Weather → időjárás · Seasons → évszakok (Winter / Autumn
+  / Spring / Summer → tél / ősz / tavasz / nyár)
+- Dimensions as vanilla: Overworld → Felvilág, The Nether / Nether → Nether, The End → Az End, End → End (End
+  Rod → End-rúd, End Crystal → Endkristály). Blocks, items, mobs, effects, biomes: vanilla Java Hungarian (grep
+  vanilla_terms.json), e.g. Glow Lichen → Fénylő zuzmó, Froglight → Békafény, Spyglass → Távcső, Night Vision →
+  Éjjellátás, Pale Garden → Sápadt liget, Deep Dark → Mélyhomály, Soul Sand Valley → Lélekhomokvölgy.
+- Chunk → chunk · Render distance → látótávolság (vanilla) · FOV → látószög (FOV) · tick → tick

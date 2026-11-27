@@ -1,0 +1,1232 @@
+§c⚠ READ DESCRIPTION§r
+§c⚠ LOTS OF VISUAL NOISE§r
+§a⚠ PERFORMANCE COST:§r
+§cⓘ IRIS REQUIRED§r
+§bⓘ What is this?§r
+§c⚠⚠⚠§r
+§cOFF§r
+
+ ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
+screen.Sun_and_Moon_Colors = Nap/Hold színei
+
+    option.sun_illuminance = Nap fényereje
+    option.moon_illuminance = Hold fényereje
+    option.MOONPHASE_BASED_MOONLIGHT = Holdfázis szerinti fényerő
+
+    option.colortype = színezési mód
+        value.colortype.1 = RGB szín §b↑↑↑
+            option.sunColorR = Nap színe: vörös
+            option.sunColorG = Nap színe: zöld
+            option.sunColorB = Nap színe: kék
+            option.moonColorR = Hold színe: vörös
+            option.moonColorG = Hold színe: zöld
+            option.moonColorB = Hold színe: kék
+
+        value.colortype.2 = Kelvin-hőmérséklet §b↓↓↓
+            option.Sun_temp = Nap hőmérséklete
+            suffix.Sun_temp = K
+            option.Moon_temp = Hold hőmérséklete
+            suffix.Moon_temp = K
+   
+    option.sunPathRotation = Nap szöge
+    suffix.sunPathRotation = °
+
+ ###################################################### ↑↑↑ THIS SUBMENU'S DESCRIPTIONS
+
+    screen.Sun_and_Moon_Colors.comment = §bⓘ Mi ez?§r A Nap vagy a Hold színének beállítása.
+    option.sunPathRotation.comment = §bⓘ Mi ez?§r A Nap vagy a Hold szögének beállítása
+    option.sun_illuminance.comment = §bⓘ Mi ez?§r A Nap fényerejének beállítása
+    option.moon_illuminance.comment = §bⓘ Mi ez?§r A Hold fényerejének beállítása
+    option.MOONPHASE_BASED_MOONLIGHT.comment = §bⓘ Mi ez?§r A Hold minden éjjel másképp világít. Ez a beállítás ahhoz igazítja a holdfény erejét, hogy a Hold mekkora része világít. §a⚠ TELJESÍTMÉNYIGÉNY:§r szinte semmi
+
+ ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
+screen.Direct_Light = Közvetlen fény
+
+    screen.Shadows = Árnyékok
+        option.TRANSLUCENT_COLORED_SHADOWS = Áttetsző színes árnyékok
+        option.SCREENSPACE_CONTACT_SHADOWS = Képernyőtéri árnyékok
+        value.ENTITY_SHADOW_AMOUNT.false = §cKI
+        option.RENDER_PLAYER_SHADOWS = Játékos az árnyéktérképen
+        option.shadowMapResolution = Árnyéktérkép felbontása
+        value.shadowMapResolution.512 = 512 pixel
+        value.shadowMapResolution.768 = 768 pixel
+        value.shadowMapResolution.1024 = 1024 pixel
+        value.shadowMapResolution.1536 = 1536 pixel
+        value.shadowMapResolution.2048 = 2048 pixel
+        value.shadowMapResolution.3172 = 3172 pixel §c⚠⚠⚠§r
+        value.shadowMapResolution.4096 = 4096 pixel §c⚠⚠⚠§r
+        value.shadowMapResolution.8192 = 8192 pixel §c⚠⚠⚠§r
+
+    option.shadowDistance = Árnyéktávolság
+        value.shadowDistance.32.0 = 2 chunk
+        value.shadowDistance.48.0 = 3 chunk
+        value.shadowDistance.64.0 = 4 chunk
+        value.shadowDistance.80.0 = 5 chunk
+        value.shadowDistance.96.0 = 6 chunk
+        value.shadowDistance.112.0 = 7 chunk
+        value.shadowDistance.128.0 = 8 chunk
+        value.shadowDistance.144.0 = 9 chunk
+        value.shadowDistance.160.0 = 10 chunk
+        value.shadowDistance.176.0 = 11 chunk
+        value.shadowDistance.192.0 = 12 chunk
+        value.shadowDistance.208.0 = 13 chunk
+        value.shadowDistance.224.0 = 14 chunk
+        value.shadowDistance.240.0 = 15 chunk
+        value.shadowDistance.256.0 = 16 chunk
+        value.shadowDistance.272.0 = 17 chunk §c⚠⚠⚠§r
+        value.shadowDistance.288.0 = 18 chunk §c⚠⚠⚠§r
+        value.shadowDistance.304.0 = 19 chunk §c⚠⚠⚠§r
+        value.shadowDistance.320.0 = 20 chunk §c⚠⚠⚠§r
+        value.shadowDistance.336.0 = 21 chunk §c⚠⚠⚠§r
+        value.shadowDistance.352.0 = 22 chunk §c⚠⚠⚠§r
+        value.shadowDistance.368.0 = 23 chunk §c⚠⚠⚠§r
+        value.shadowDistance.384.0 = 24 chunk §c⚠⚠⚠§r
+        value.shadowDistance.512.0 = 32 chunk §c⚠⚠⚠§r
+        value.shadowDistance.768.0 = 48 chunk §c⚠⚠⚠§r
+        value.shadowDistance.1024.0 = 64 chunk §c⚠⚠⚠§r
+        value.shadowDistance.1536.0 = 96 chunk §c⚠⚠⚠§r
+        value.shadowDistance.2048.0 = 128 chunk §c⚠⚠⚠§r
+        value.shadowDistance.4096.0 = 256 chunk §c⚠⚠⚠§r
+        value.shadowDistance.8192.0 = 512 chunk §c⚠⚠⚠§r
+
+    option.ENTITY_SHADOW_AMOUNT = Entitások árnyéktávolsága
+        value.ENTITY_SHADOW_AMOUNT.0 = §cKI§r §bⓘ minden entitásra§r
+        value.ENTITY_SHADOW_AMOUNT.1 = Árnyéktávolság 1%-e §bⓘ csak mobokra§r
+        value.ENTITY_SHADOW_AMOUNT.2 = Árnyéktávolság 2%-e §bⓘ csak mobokra§r
+        value.ENTITY_SHADOW_AMOUNT.3 = Árnyéktávolság 3%-a §bⓘ csak mobokra§r
+        value.ENTITY_SHADOW_AMOUNT.4 = Árnyéktávolság 4%-e §bⓘ csak mobokra§r
+        value.ENTITY_SHADOW_AMOUNT.5 = Árnyéktávolság 5%-e §bⓘ csak mobokra§r
+        value.ENTITY_SHADOW_AMOUNT.6 = Árnyéktávolság 10%-a §bⓘ csak mobokra§r
+        value.ENTITY_SHADOW_AMOUNT.7 = Árnyéktávolság 20%-a §bⓘ csak mobokra§r
+        value.ENTITY_SHADOW_AMOUNT.8 = Árnyéktávolság 30%-a §bⓘ csak mobokra§r
+        value.ENTITY_SHADOW_AMOUNT.9 = Árnyéktávolság 40%-e §bⓘ csak mobokra§r
+        value.ENTITY_SHADOW_AMOUNT.10 = Árnyéktávolság 50%-a §bⓘ csak mobokra§r
+        value.ENTITY_SHADOW_AMOUNT.11 = Árnyéktávolság 60%-a §bⓘ csak mobokra§r
+        value.ENTITY_SHADOW_AMOUNT.12 = Árnyéktávolság 70%-e §bⓘ csak mobokra§r
+        value.ENTITY_SHADOW_AMOUNT.13 = Árnyéktávolság 80%-a §bⓘ csak mobokra§r
+        value.ENTITY_SHADOW_AMOUNT.14 = Árnyéktávolság 90%-e §bⓘ csak mobokra§r
+        value.ENTITY_SHADOW_AMOUNT.15 = Árnyéktávolság 100%-a §bⓘ csak mobokra§r
+
+    screen.Filtering = Árnyéktérkép szűrésének beállításai
+        option.SHADOW_FILTER_SAMPLE_COUNT = Alap árnyékszűrő mintái
+        option.Min_Shadow_Filter_Radius = Árnyékszűrő legkisebb sugara
+        option.Variable_Penumbra_Shadows = Változó félárnyékú árnyékok
+        option.VPS_Search_Samples = VPS-szűrő mintái
+        option.Max_Shadow_Filter_Radius = Árnyékszűrő legnagyobb sugara
+        option.Max_Filter_Depth = Nap méretszorzója
+
+    option.LIGHTLEAKFIX_MODE = "fényszivárgás-javító" mód
+        value.LIGHTLEAKFIX_MODE.0 = §cKI§r §bⓘ a napfény átszivárog a falakon§r
+        value.LIGHTLEAKFIX_MODE.1 = réskitöltés/nagyítás. §bⓘ szögletes árnyékok§r
+        value.LIGHTLEAKFIX_MODE.2 = égfényszint szerint. §bⓘ gyenge fényben nincs napfény§r
+
+ ###################################################### ↑↑↑ THIS SUBMENU'S DESCRIPTIONS
+
+    screen.Direct_Light.comment = A Nappal és az árnyékokkal kapcsolatos beállítások.
+    option.SCREENSPACE_CONTACT_SHADOWS.comment = §bⓘ Mi ez?§r Ezek a távoli dolgok és a közeli apró részletek árnyékai. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsonytól közepesig; nagyobb felbontáson többe kerül.
+    option.shadowMapResolution.comment = §bⓘ Mi ez?§r A világ dolgai által vetett napárnyékok minősége. Az árnyéktérkép egy saját kamera, amely független a játékos kamerájától, és saját "képernyőfelbontása" van. §a⚠ TELJESÍTMÉNYIGÉNY:§r közepestől nagyon magasig; az árnyékokhoz a 3D-s világot másodszor is ki kell rajzolni a Nap nézőpontjából, ezért felezi meg a teljesítményt.
+    option.shadowDistance.comment = §bⓘ Mi ez?§r A legnagyobb távolság, ameddig az árnyéktérkép kirajzolja a világot. §c⚠⚠⚠ NEM TUD MESSZEBBRE RAJZOLNI, MINT A VANILLA LÁTÓTÁVOLSÁG - HA NAGYOBBRA ÁLLÍTOD, AZ OK NÉLKÜL RONTJA AZ ÁRNYÉKOK MINŐSÉGÉT§r. §a⚠ TELJESÍTMÉNYIGÉNY:§r közepestől nagyon magasig; ha a chunkok látótávolsága nagy, az árnyékok többe kerülnek.
+    screen.Filtering.comment = Az árnyékokra alkalmazott szűrőhatások beállítása. 
+    option.SHADOW_FILTER_SAMPLE_COUNT.comment = Az alap árnyékszűrő minősége. Ez a szűrő csak lágyítja az árnyékokat. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsonytól közepesig; a növelése csökkenti a zajt az árnyékok szélén.
+    option.Min_Shadow_Filter_Radius.comment = Az alap árnyékszűrő legnagyobb lágysága.
+    option.Variable_Penumbra_Shadows.comment = Ez a hatás annál jobban lágyítja az árnyékot, minél messzebb van attól, ami veti. Jobb minőségű árnyékokhoz és a felszín alatti szóródáshoz kell. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsonytól magasig;
+    option.VPS_Search_Samples.comment = A változó félárnyékú árnyékszűrő minősége. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsonytól magasig; a növelése csökkenti a zajt a felszín alatti szóródásban és a nagyon lágy árnyékokban.
+    option.Max_Shadow_Filter_Radius.comment = Az árnyékok legnagyobb lágysága, amikor messze vannak attól, ami veti őket.
+    option.Max_Filter_Depth.comment = A Nap méretének beállítása. Ha a Nap nagyobb, az árnyékok már közelebb is lágyabbak ahhoz, ami veti őket.
+    option.TRANSLUCENT_COLORED_SHADOWS.comment = §bⓘ Mi ez?§r Ezzel a hatással az áttetsző dolgok, például a festett üveg, megszínezik a rajtuk áthaladó napfényt. §a⚠ TELJESÍTMÉNYIGÉNY:§r közepes
+    option.RENDER_PLAYER_SHADOWS.comment = §bⓘ Mi ez?§r Beállítja, hogy a játékos rákerüljön-e az árnyéktérképre. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon-nagyon alacsony
+    option.ENTITY_SHADOW_AMOUNT.comment = §bⓘ Mi ez?§r Beállítja, hogy az árnyéktávolság mekkora részén belül kerüljenek rá a mobok az árnyéktérképre. Vagy kikapcsolja az árnyéktérképet MINDEN entitásra, hogy jobb legyen a teljesítmény ott, ahol sok az entitás. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsonytól nagyon magasig
+
+ ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
+screen.Ambient_light = Környezeti fény
+
+    screen.LPV = FloodFill színes megvilágítás §cⓘ IRIS KELL§r
+        option.LPV_ENABLED = FloodFill színes megvilágítás
+        option.LPV_SIZE = FloodFill látótávolsága
+            value.LPV_SIZE.6 = 4 chunks
+            value.LPV_SIZE.7 = 8 chunks
+            value.LPV_SIZE.8 = 16 chunks
+        option.LPV_SATURATION = Fény telítettsége
+            suffix.LPV_SATURATION=%
+        option.LPV_TINT_SATURATION = Üvegszínezés telítettsége
+            suffix.LPV_TINT_SATURATION=%
+        option.LPV_NORMAL_STRENGTH = Normálok erőssége
+            suffix.LPV_NORMAL_STRENGTH = %
+            value.LPV_NORMAL_STRENGTH.0 = §cKI
+        option.LPV_ENTITY_LIGHTS = Entitások fényei
+        option.LPV_REDSTONE_LIGHTS = Redstone-fények
+        option.LPV_COLORED_CANDLES = Színes gyertyák
+        option.LPV_NOSHADOW_HACK = Iris <= 1.7.0 javítás
+        option.LPV_VL_FOG_ILLUMINATION = Fényterjedés a ködben
+        option.LPV_VL_FOG_ILLUMINATION_BRIGHTNESS = Ködbeli fényterjedés fényereje
+            suffix.LPV_VL_FOG_ILLUMINATION_BRIGHTNESS=%
+        option.VANILLA_LIGHTMAP_MASK = Vanilla fáklyafénytérkép-maszk
+
+    option.AO_in_sunlight = AO a napfényen is
+    option.AO_Strength = AO szorzója
+    option.GI_Strength = GI szorzója
+    option.LONG_RANGE_SSRT = Nagy hatótávú menetelés (SSRT)
+    option.UseQuarterResDepth = 1/4 felbontású mélységminta (SSRT)
+    option.SKY_CONTRIBUTION_IN_SSRT = Jó minőségű környezeti fény (SSRT)
+    option.ambientOcclusionLevel = Vanilla AO mennyisége
+    option.MINIMUM_OUTDOOR_LIGHT = Legkisebb fényerő §bⓘ kültéren§
+    option.MINIMUM_INDOOR_LIGHT = Legkisebb fényerő  §bⓘ beltéren§
+    option.indirect_effect = Közvetett megvilágítás módja
+        value.indirect_effect.VANILLA_AO = Vanilla AO
+            value.indirect_effect.SSAO_FILTERED = SSAO
+            value.indirect_effect.SSAO_HQ = HQ SSAO
+            value.indirect_effect.GTAO = GTAO
+            value.indirect_effect.SSRT_AO = SSRT (csak AO) §c⚠ SOK KÉPZAJ§r
+            value.indirect_effect.SSRT_AO_GI = SSRT (AO + GI) §c⚠ SOK KÉPZAJ§r
+
+    screen.INDIRECT_LIGHT_COLORS = Megvilágítás színei
+        option.ambient_brightness = Környezeti fény fényereje
+        option.AmbientLight_R = ↑ Fény színe: R
+        option.AmbientLight_G = ↑ Fény színe: G
+        option.AmbientLight_B = ↑ Fény színe: B
+    
+        option.TORCH_AMOUNT = Blokkfény fényereje
+        option.TORCH_R = ↑ Fény színe: R
+        option.TORCH_G = ↑ Fény színe: G
+        option.TORCH_B = ↑ Fény színe: B
+
+    option.HANDHELD_LIGHTSOURCE_MODE = Kézben tartott fény módja
+        value.HANDHELD_LIGHTSOURCE_MODE.0 = §cKI
+        value.HANDHELD_LIGHTSOURCE_MODE.1 = Pontfény §bⓘ világító tárgyakból§
+        value.HANDHELD_LIGHTSOURCE_MODE.2 = Zseblámpa §bⓘ világító tárgyakból§
+        value.HANDHELD_LIGHTSOURCE_MODE.3 = Zseblámpa §bⓘ mindig világít§r
+
+    screen.HANDHELD_LIGHTSOURCE_SETTINGS = Kézben tartott fény beállításai
+
+        option.HANDHELD_LIGHTSOURCE_RANGE = Kézben tartott fény hatótávja
+            value.HANDHELD_LIGHTSOURCE_RANGE.0 = Kézben tartott tárgy fényszintje
+            value.HANDHELD_LIGHTSOURCE_RANGE.1 = 1 blokk
+            suffix.HANDHELD_LIGHTSOURCE_RANGE = §c§r blokk
+
+        option.HANDHELD_LIGHTSOURCE_BRIGHTNESS = Kézben tartott fény fényereje
+        option.HANDHELD_LIGHTSOURCE_RANGE = Kézben tartott fény hatótávja
+        option.HANDHELD_LIGHTSOURCE_SPECULAR = Kézben tartott fény tükröződése
+        option.HANDHELD_LIGHTSOURCE_R = ↑ Fény színe: R
+        option.HANDHELD_LIGHTSOURCE_G = ↑ Fény színe: G
+        option.HANDHELD_LIGHTSOURCE_B = ↑ Fény színe: B
+        option.HANDHELD_LIGHTSOURCE_SSRT_SHADOWS = Kézben tartott fény árnyékai
+            value.HANDHELD_LIGHTSOURCE_SSRT_SHADOWS.0 = §cKI
+            value.HANDHELD_LIGHTSOURCE_SSRT_SHADOWS.1 = BE §bⓘ belső és külső nézet§r
+            value.HANDHELD_LIGHTSOURCE_SSRT_SHADOWS.2 = BE §bⓘ csak belső nézet§r
+
+        option.FLASHLIGHT_BOUNCED_INDIRECT = (Zseblámpa) Visszavert fény §c⚠ JELENLEG HIBÁS§r
+        option.FLASHLIGHT_FOG_ILLUMINATION = (Zseblámpa) Köd megvilágítása §c⚠ JELENLEG HIBÁS§r
+        option.FLASHLIGHT_BRIGHTNESS_MULT = (Zseblámpa) Fényerő szorzója
+        option.FLASHLIGHT_SIZE = (Zseblámpa) Zseblámpa mérete
+        option.FLASHLIGHT_BRIGHTNESS_FALLOFF_MULT = (Zseblámpa) Fénygyengülés szorzója
+
+        option.HANDHELD_LIGHTSOURCE_FLICKER_MODE = Fény vibrálásának módja
+            value.HANDHELD_LIGHTSOURCE_FLICKER_MODE.0 = §cKI
+            value.HANDHELD_LIGHTSOURCE_FLICKER_MODE.1 = Gyertyaláng
+            value.HANDHELD_LIGHTSOURCE_FLICKER_MODE.2 = Lemerülő zseblámpa
+
+ ###################################################### ↑↑↑ THIS SUBMENU'S DESCRIPTIONS
+    
+    screen.Ambient_light.comment = Az árnyékos helyek megvilágításával kapcsolatos beállítások
+    option.AO_Strength.comment = Az SSAO, a GTAO és az SSRT által létrehozott környezeti takarás erősségének beállítása. §bⓘ Mi ez?§r A környezeti takarás a sarkokban és hasonló helyeken látható apró, lágy árnyék.
+    option.GI_Strength.comment = Az SSRT által létrehozott globális megvilágítás erősségének beállítása. §bⓘ Mi ez?§r A globális megvilágítás itt azt a fényt jelenti, amely egy felületről visszaverődve egy másik területre jut.
+    option.LONG_RANGE_SSRT.comment = A nagy hatótávú képernyőtéri sugárkövetés be- vagy kikapcsolása. Ezzel az SSRT megvilágítás SOKKAL messzebbre jut el a jelenetben onnan, ahol visszaverődik vagy árnyékot vet. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon magas
+    option.SKY_CONTRIBUTION_IN_SSRT.comment = Az SSRT a teljes égboltot és a ködöt is figyelembe veszi, hogy jó minőségű megvilágítást adjon az árnyékos területeknek. Ez több zajt okozhat. §a⚠ TELJESÍTMÉNYIGÉNY:§r közepes
+
+    option.ambientOcclusionLevel.comment = A vanilla Minecraft környezeti takarása erősségének beállítása. §bⓘ Mi ez?§r Ez a környezeti takarás shaderek nélkül is megvan a Minecraftban.
+    option.ambient_brightness.comment = Az árnyékos helyek megvilágítása fényerejének beállítása
+    option.MIN_LIGHT_AMOUNT.comment = Az árnyékos helyeken lehetséges legkevesebb fény beállítása.
+    option.indirect_effect.comment = Különféle hatások közül választhatsz, amelyek jobb minőségűvé teszik az árnyékos helyek megvilágítását. §aTELJESÍTMÉNYIGÉNY:§r. Vanilla AO: nagyon alacsony. SSAO: alacsonytól közepesig. HQ SSAO: közepes. GTAO: közepestől magasig. SSRT: magastól nagyon magasig - a GI lassabb
+
+    screen.Ambient_Colors.comment = Az árnyékos területek fénye színének beállítása.
+    screen.Torch_Colors.comment = A fáklyák és más lehelyezett fényforrások fénye színének beállítása.
+
+    option.LPV_SIZE.comment = Beállítja a színes megvilágítás térfogatának méretét.
+    option.LPV_SATURATION.comment = Beállítja, mennyire erős a színes megvilágítás színe.
+    option.LPV_TINT_SATURATION.comment = Beállítja, mennyire erős az áttetsző dolgokon, például festett üvegen áthaladó színes megvilágítás színe.
+    option.LPV_NORMAL_STRENGTH.comment = Beállítja, mennyire hatnak a felületi normálok a megvilágítás irányára.
+    option.LPV_ENTITY_LIGHTS.comment = Az entitások is hozzájárulhatnak a színes megvilágításhoz.
+    option.LPV_REDSTONE_LIGHTS.comment = A redstone-blokkok is hozzájárulhatnak a színes megvilágításhoz.
+    option.LPV_COLORED_CANDLES.comment = A színes gyertyák a színüknek megfelelő színes fényt adnak.
+    option.LPV_NOSHADOW_HACK.comment = Javítás az Iris 1.7.0 és régebbi verzióihoz! Ezzel a floodfill a Netherben és az Enden is működik, de kikapcsolja az entitások és az eldobott tárgyak fényeit.
+    option.LPV_VL_FOG_ILLUMINATION.comment = A színes megvilágítás a körülötte lévő levegőt is megvilágítja.
+    option.LPV_VL_FOG_ILLUMINATION_BRIGHTNESS.comment = A megvilágított köd fényerejének beállítása.
+
+ ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
+screen.Resource_Pack_Support = Anyagok / Forráscsomag-támogatás
+
+    screen.SPECULAR = Tükröződések
+        option.DEFERRED_SPECULAR = Tükröződések a terepen
+        option.DEFERRED_SSR_QUALITY =^ Környezet tükröződései
+            value.DEFERRED_SSR_QUALITY.0 =§cKI
+            value.DEFERRED_SSR_QUALITY.1 = tükrözött nézet mód
+            suffix.DEFERRED_SSR_QUALITY = §§ minta
+        option.DEFERRED_BACKGROUND_REFLECTION =^ Háttér tükröződései
+        option.DEFERRED_ROUGH_REFLECTION =^ Érdes tükröződések §c⚠ KÉPZAJT OKOZHAT§r
+        option.FORWARD_SPECULAR = Tükröződések vízen, üvegen
+        option.FORWARD_SSR_QUALITY =^ Környezet tükröződései
+            value.FORWARD_SSR_QUALITY.0 =§cKI
+            value.FORWARD_SSR_QUALITY.1 = tükrözött nézet mód
+            suffix.FORWARD_SSR_QUALITY = §§ minta
+        option.FORWARD_BACKGROUND_REFLECTION =^ Háttér tükröződései
+        option.FORWARD_ROUGH_REFLECTION =^ Érdes tükröződések §c⚠ KÉPZAJT OKOZHAT§r
+        option.SUN_SPECULAR_MULT = Nap/Hold tükröződése
+            value.SUN_SPECULAR_MULT.0 =§cKI
+            value.SUN_SPECULAR_MULT.1 = BE
+            suffix.SUN_SPECULAR_MULT =x fényesebb
+        option.ROUGHNESS_TRESHOLD = Tükröződések láthatósági küszöbe
+            value.ROUGHNESS_TRESHOLD.0.0 = nincs küszöb
+
+    screen.Emissives = Világító textúrák
+        option.Emissive_Brightness = Fénykibocsátás szorzója
+        option.Emissive_Curve = Fénykibocsátás-görbe
+        option.EMISSIVE_TYPE = Mód
+            value.EMISSIVE_TYPE.0 = §cKI§r
+            value.EMISSIVE_TYPE.1 = Csak beépített
+            value.EMISSIVE_TYPE.2 = Beépített + LabPBR fénykibocsátás
+            value.EMISSIVE_TYPE.3 = Csak LabPBR fénykibocsátás
+
+    screen.Subsurface_Scattering = Felszín alatti szóródás
+        option.SSS_TYPE = Felszín alatti szóródás módja
+            value.SSS_TYPE.0 = §cKI§r
+            value.SSS_TYPE.1 = Csak beépített
+            value.SSS_TYPE.2 = Beépített + LabPBR SSS
+            value.SSS_TYPE.3 = Csak LabPBR SSS
+        option.LabSSS_Curve = LabPBR SSS görbéje
+        option.MISC_BLOCK_SSS = SSS vegyes blokkokra
+        option.MOB_SSS = SSS mobokra
+        option.DIRECT_SSS_DENSITY_MULT = SSS sűrűségszorzója
+            suffix.DIRECT_SSS_DENSITY_MULT =x
+        option.Ambient_SSS = Közvetett fény SSS
+        option.ambientsss_brightness = Közvetett fény SSS fényereje
+            suffix.ambientsss_brightness =x
+        option.INDIRECT_SSS_ABSORBANCE_AMOUNT  = Közvetett fény SSS telítettségnövelése
+            suffix.INDIRECT_SSS_ABSORBANCE_AMOUNT =%
+            value.INDIRECT_SSS_ABSORBANCE_AMOUNT.0 = §cKI
+        option.DIRECT_SSS_BRIGHTNESS = Közvetlen fény SSS fényereje
+            suffix.DIRECT_SSS_BRIGHTNESS =x
+        option.DIRECT_SSS_ABSORBANCE_AMOUNT = Közvetlen fény SSS telítettségnövelése
+            suffix.DIRECT_SSS_ABSORBANCE_AMOUNT =%
+            value.DIRECT_SSS_ABSORBANCE_AMOUNT.0 = §cKI
+        option.DISTANT_SSS = Képernyőtéri árnyék SSS
+        option.SCREENSPACE_DIRECT_SSS_BLENDING = Képernyőtéri árnyék SSS keverése §bⓘ Csak az árnyéktérképen belül
+
+
+    screen.POM = Parallaxis takarásleképezés / POM
+        option.POM = Parallaxis takarásleképezés / POM
+        option.MAX_ITERATIONS = Minőség
+            suffix.MAX_ITERATIONS = §r lépés
+        option.POM_DEPTH = Mélység
+            suffix.POM_DEPTH = §r centiméter
+            value.POM_DEPTH.1 = 1 centiméter
+            value.POM_DEPTH.100 = 1 méter
+        option.MAX_DIST = Legnagyobb távolság
+            suffix.MAX_DIST = §r méter
+        option.Adaptive_Step_length = Dinamikus minőség
+        option.Horrible_slope_normals = Borzalmas lejtőnormálok
+        option.POM_OFFSET_SHADOW_BIAS = Önárnyékolás javítása §bⓘ mélységíró POM kell§r §c⚠ fényszivárgást okozhat§r
+        option.DEPTH_WRITE_POM = Mélységíró POM
+
+    option.LABEL_0 = §bⓘ A nedvességhez be kell kapcsolni a "Tükröződések a terepen" beállítást
+    value.LABEL_0.0 = §bⓘ§r
+    screen.WETNESS = Nedvesség / Tócsák / Porozitás
+        option.PUDDLE_MODE = Nedvesség esőben
+            value.PUDDLE_MODE.0 = Nincs nedvesség
+            value.PUDDLE_MODE.1 = Tócsák + teljes nedvesség
+            value.PUDDLE_MODE.2 = Csak tócsák
+            value.PUDDLE_MODE.3 = Csak teljes nedvesség
+        option.Puddle_Size = Tócsák méretszorzója
+
+    option.MATERIAL_AO = Anyagok környezeti takarása
+    option.NORMAL_MAP_MULT = Normáltérkép szorzója
+    value.NORMAL_MAP_MULT.1.0 = Alapértelmezett 1.0 §aa forráscsomagok ezt várják
+    suffix.NORMAL_MAP_MULT = §c ⚠ a forráscsomagok NEM ezt várják
+    option.RESOURCEPACK_SKY = Forráscsomag égboltja
+        value.RESOURCEPACK_SKY.0 = Nincs használva
+        value.RESOURCEPACK_SKY.1 = Égbolt + shader Nap/Hold
+        value.RESOURCEPACK_SKY.2 = Teljes égbolt
+        value.RESOURCEPACK_SKY.3 = Shader égbolt + RP Nap/Hold
+
+ ###################################################### ↑↑↑ THIS SUBMENU'S DESCRIPTIONS
+
+    screen.Resource_Pack_Support.comment = Néhány hatás, amely a forráscsomag által megadott információkat használja.
+    screen.SPECULAR.comment = A tükröződések beállítása. Ezek fel tudják használni egy LabPBR forráscsomag információit.
+    option.DEFERRED_SPECULAR.comment = A részletes tükröződések be- vagy kikapcsolása minden tömör tárgyon. §bⓘ Mi ez?§r A "tömör" mindent jelent, amin nem látsz át, például: kő, fa, fű, levelek
+    option.FORWARD_SPECULAR.comment = A részletes tükröződések be- vagy kikapcsolása minden áttetsző tárgyon. §bⓘ Mi ez?§r Az "áttetsző" azt jelenti, amin átlátsz, például: üveg, víz, jég, nyálka
+
+    option.DEFERRED_SSR_QUALITY.comment = A körülötted lévő világ terepen látható tükröződései minőségének beállítása. §bⓘ Mi ez?§r Beállítja, hány mintát vegyen az SSR (képernyőtéri tükröződés) a világ tükörképének elkészítéséhez. A §b"tükrözött nézet mód"§r szó szerint az a kép, amit látsz, csak minden felületen tükrözve - RENDKÍVÜL gyenge minőség. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsonytól nagyon magasig
+    option.FORWARD_SSR_QUALITY.comment = A körülötted lévő világ vízen, üvegen és más áttetsző dolgokon látható tükröződései minőségének beállítása. §bⓘ Mi ez?§r Beállítja, hány mintát vegyen az SSR (képernyőtéri tükröződés) a világ tükörképének elkészítéséhez. A §b"tükrözött nézet mód"§r szó szerint az a kép, amit látsz, csak minden felületen tükrözve - RENDKÍVÜL gyenge minőség. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsonytól nagyon magasig
+
+    option.DEFERRED_BACKGROUND_REFLECTION.comment = Az égbolt, a felhők és a köd terepen látható tükröződéseinek be- vagy kikapcsolása. §bⓘ Mi ez?§r Olyan dolgok tükröződései, mint az égbolt, a felhők és a köd. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsony
+    option.FORWARD_BACKGROUND_REFLECTION.comment = Az égbolt, a felhők és a köd vízen, üvegen és más áttetsző dolgokon látható tükröződéseinek be- vagy kikapcsolása. §bⓘ Mi ez?§r Olyan dolgok tükröződései, mint az égbolt, a felhők és a köd. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsony
+
+    option.DEFERRED_ROUGH_REFLECTION.comment = A terepen látható érdes tükröződések be- vagy kikapcsolása. §bⓘ Mi ez?§r Azt mutatja, mennyire "terül szét" a tükröződés attól függően, mennyire "sima" a felület: a nagyon egyenetlen felületek erősen szétszórják a tükröződést, a simák pedig tükörnek látszanak. §a⚠ TELJESÍTMÉNYIGÉNY:§r közepes
+    option.FORWARD_ROUGH_REFLECTION.comment = A vízen, üvegen és más áttetsző dolgokon látható érdes tükröződések be- vagy kikapcsolása. §bⓘ Mi ez?§r Azt mutatja, mennyire "terül szét" a tükröződés attól függően, mennyire "sima" a felület: a nagyon egyenetlen felületek erősen szétszórják a tükröződést, a simák pedig tükörnek látszanak. §a⚠ TELJESÍTMÉNYIGÉNY:§r közepes
+
+    option.ROUGHNESS_TRESHOLD.comment = Beállít egy küszöböt, amelynél a környezet és a háttér tükröződései már nem látszanak. §bEz nem hat a Nap/Hold tükröződésére§r. §a⚠ TELJESÍTMÉNYIGÉNY:§r a magas küszöb javíthat a teljesítményen - az alacsony küszöb ronthat rajta
+    option.SUN_SPECULAR_MULT.comment = A Nap vagy a Hold tükröződésének be- vagy kikapcsolása, illetve fényesebbé tétele. §bAkkor is látszik, ha a környezet és a háttér tükröződései is ki vannak kapcsolva§r. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony
+
+    screen.Subsurface_Scattering.comment = §bⓘ Mi ez?§r A felszín alatti szóródás az, amikor erős fényt teszel a kezedhez, és az világítani kezd. A Nap valójában ugyanezt teszi a növényekkel, a szövettel, a bőrrel és más dolgokkal.
+    option.SSS_TYPE.comment = Beállítja, hogyan kerül a felszín alatti szóródás a világra.  §bBeépített:§r A shader dönti el, mi kapja meg. §bLabPBR SSS:§r A forráscsomag dönti el, mi kapja meg. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony
+    option.MOB_SSS.comment = §bⓘ Mi ez?§r A felszín alatti szóródás be- vagy kikapcsolása a mobokon. A játékosok is ide tartoznak. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony
+    option.MISC_BLOCK_SSS.comment = §bⓘ Mi ez?§r A felszín alatti szóródás be- vagy kikapcsolása vegyes blokkokon, amelyekhez talán nem illik. Ez főleg a fűre és a homokra vonatkozik. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony
+    option.Ambient_SSS.comment = §bⓘ Mi ez?§r Felszín alatti szóródás az égboltról érkező fényből, nem a Napéból. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsonytól közepesig; ha az SSAO be van kapcsolva, nagyon kevésbe kerül, de többe, ha az SSAO ki van kapcsolva
+    option.ambientsss_brightness.comment = §bⓘ Mi ez?§r Az égbolt fényéből származó felszín alatti szóródás fényerejének beállítása
+    option.DIRECT_SSS_DENSITY_MULT.comment = §bⓘ Mi ez?§r Beállítja, milyen mélyre hatolhat a fény a blokkokba, amikor szóródik bennük. §a⚠ TELJESÍTMÉNYIGÉNY:§r semmi
+    option.SCREENSPACE_DIRECT_SSS_BLENDING.comment = §bⓘ Mi ez?§r Beállítja, mennyire keveredhetnek a képernyőtéri árnyékok az árnyéktérképpel az SSS-en belül. §a⚠ TELJESÍTMÉNYIGÉNY:§r semmi
+    option.DIRECT_SSS_ABSORBANCE_AMOUNT.comment = §bⓘ Mi ez?§r Beállítja, mennyire lesz színes a megvilágítás, ahogy a fény mélyebbre hatol a blokkba. §a⚠ TELJESÍTMÉNYIGÉNY:§r semmi
+    option.INDIRECT_SSS_ABSORBANCE_AMOUNT.comment = §bⓘ Mi ez?§r Beállítja, mennyire lesz színes a megvilágítás, ahogy a fény mélyebbre hatol a blokkba. §a⚠ TELJESÍTMÉNYIGÉNY:§r semmi
+    option.DIRECT_SSS_BRIGHTNESS.comment = §bⓘ Mi ez?§r A Nap/Hold fényéből származó felszín alatti szóródás fényerejének beállítása.
+    
+    screen.Emissives.comment = §bⓘ Mi ez?§r A fénykibocsátás egyszerűen az, hogy valami mennyi fényt ad ki, vagyis mennyire világít.
+    option.Emissive_Brightness.comment = Beállítja, milyen fényes legyen a textúrák fénykibocsátása.
+    option.EMISSIVE_TYPE.comment = Beállítja, hogyan kerül a textúrák fénykibocsátása a világra.  §bBeépített:§r A shader dönti el, mi kapja meg. §bLabPBR SSS:§r A forráscsomag dönti el, mi kapja meg. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony
+    option.Emissive_Curve.comment = Ez határozza meg, milyen gyorsan éri el a világító textúra a legfényesebb pontját. Az 1.0 lineáris.
+
+    screen.POM.comment = A parallaxis takarásleképezés beállításai, amely a forráscsomag által megadott információkat használja.
+    option.POM.comment = §bⓘ Mi ez?§r Ez a hatás 3D-s felületet próbál létrehozni ott, ahol addig nem volt, a forráscsomag egy különleges képe alapján. Lényegében csak befelé tud nyomni, ezért meredek szögből nézve képhibák látszhatnak. §a⚠ TELJESÍTMÉNYIGÉNY:§r közepestől magasig
+    option.MAX_ITERATIONS.comment = A parallaxis takarásleképezés minőségének beállítása. Ha közelről külön rétegeket látsz, a növelése több réteget készít, így nehezebb lesz észrevenni őket. §a⚠ TELJESÍTMÉNYIGÉNY:§r magas
+    option.POM_DEPTH.comment = Milyen mélyre hatolhat a parallaxis takarásleképezés a felületbe. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony
+    option.MAX_DIST.comment = A kamerától mért legnagyobb távolság, ameddig a parallaxis takarásleképezés megjelenik. §a⚠ TELJESÍTMÉNYIGÉNY:§r magas
+    option.Adaptive_Step_length.comment = Javítja a látványt anélkül, hogy a tényleges minőséget növelni kellene. Képhibákat okoz, ha nagyon közelről nézed, vagy ha a magasságtérkép nagyon mozgalmas, élesen változó magasságokkal. 
+    option.Horrible_slope_normals.comment = Ez egy gyengén sikerült megoldás, amely felületet ad a parallaxis takarásleképezés oldalainak. Nem ajánlom. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsony
+    
+    option.DEPTH_WRITE_POM.comment = §bⓘ Mi ez?§r Mivel a POM eredménye bekerül a mélységpufferekbe, minden megvilágítási hatás, amely a mélységpuffert használja, helyesen működik együtt a POM-mal. §a⚠ TELJESÍTMÉNYIGÉNY:§r közepes
+    option.POM_OFFSET_SHADOW_BIAS.comment = §bⓘ Mi ez?§r Ha a "Mélységíró POM" be van kapcsolva, az árnyéktérkép nem tudja, hogy a POM megváltoztatja a felület mélységét, ezért egy láthatatlan felület csúnya árnyékot vet a POM mélyebb részeire. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony
+
+    screen.Porosity.comment = A nedvességgel és a tócsákkal kapcsolatos beállítások
+    option.Porosity.comment = §bⓘ Mi ez?§r A porozitás azt írja le, mennyire lyukacsos egy anyag, vagyis lényegében mennyi vizet tud magában tartani. Például a szivacs nagyon porózus: a víz megmarad benne, és ettől sötétebb lesz. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsony
+    option.Puddles.comment = A tócsák be- vagy kikapcsolása esőben. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsony
+    option.Puddle_Size.comment = A tócsák méretének beállítása.
+
+    option.FAKE_REFRACTION_AMOUNT.comment = Beállítja, mennyire torzít a fénytörés. §bⓘ Mi ez?§r A fénytörés az, amikor a fény megtörik, ahogy vízen vagy üvegen halad át, ezért a rajtuk keresztül nézett dolgok megnyúltnak, összenyomottnak, torznak látszanak. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony
+    option.FAKE_DISPERSION_AMOUNT.comment = A fénytörésen belüli színszóródás mennyiségének beállítása. §bⓘ Mi ez?§r Fénytöréskor az erősen torzuló részek "kromatikus aberrációt" kapnak, ami szivárványra vagy fényprizmára hasonlít. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony
+    option.REFRACTION_SMUDGE_AMOUNT.comment = A fénytörésen belüli elmaszatolás mennyiségének beállítása. §bⓘ Mi ez?§r Fénytöréskor az erősen torzuló részek elmaszatolódnak. §cKépzajt okoz a fénytörésen belül. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony
+    option.RESOURCEPACK_SKY.comment =§bⓘ Mi ez?§r A forráscsomagból vagy modból származó egyéni skybox-képek támogatásának be- vagy kikapcsolása. Beállíthatod, hogy a forráscsomag teljes égboltját használja, vagy megtartsa a shader Napját és Holdját. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony
+    option.MATERIAL_AO.comment = A forráscsomag által megadott környezeti takarás használatának be- vagy kikapcsolása. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony
+    option.SNELLS_WINDOW.comment = §bⓘ Mi ez?§r Ez az a sötét, tükröződő kör, amelyet a víz alatt látsz. Egy valóságos jelenség, a "teljes visszaverődés" közelítése. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon-nagyon-nagyon kicsi.
+    
+ ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
+screen.Post_Processing = Utófeldolgozás
+
+    option.TONEMAP = Tónusleképező operátor
+    screen.Exposure = Expozíció beállításai
+        option.Manual_exposure_value = Kézi expozíciószint §a(EHHEZ KAPCSOLD KI AZ AUTOEXPOZÍCIÓT)
+        option.EXPOSURE_MULTIPLIER = Expozíció szorzója
+        option.AUTO_EXPOSURE = Autoexpozíció
+        option.AUTO_EXPOSURE_ADJUST_RATE = Autoexpozíció sebessége
+        option.EXPOSURE_DARKENING = Sötétítés erőssége
+        option.EXPOSURE_BRIGHTENING = Világosítás erőssége
+    screen.DepthOfField = Mélységélesség beállításai
+    screen.Purkinje_effect = Purkinje-effektus beállításai
+        option.PURKINJE_AMOUNT = Purkinje-effektus keverési mértéke
+        value.PURKINJE_AMOUNT.0 = §cKI
+        suffix.PURKINJE_AMOUNT =%
+    option.SHARPENING_AMOUNT = Élesítés mértéke
+        value.SHARPENING_AMOUNT.0 = §cKI
+        suffix.SHARPENING_AMOUNT =%
+    option.BLOOM_STRENGTH = Bloom szorzója
+    screen.TAA_OPTIONS = Élsimítás beállításai
+        option.SCREENSHOT_MODE = Képernyőkép mód §bⓘ Rejtsd el a HUD-ot/GUI-t hozzá§r
+        option.TAA_MODE = TAA mód
+        value.TAA_MODE.0 = §cKI
+        value.TAA_MODE.1 = Normál
+        value.TAA_MODE.2 = Gyors reagálású
+        value.TAA_MODE.3 = Időbeli felskálázás
+        option.BLEND_FACTOR = Keverési tényező
+        option.BLEND_FACTOR_DURING_MOVEMENT = Keverési tényező kameramozgáskor
+        option.NEIGHBORHOOD_CLAMP_RADIUS_MULT_DURING_MOVEMENT = Korlátozás sugara kameramozgáskor
+        value.NEIGHBORHOOD_CLAMP_RADIUS_MULT_DURING_MOVEMENT.100 = §cKI
+        suffix.NEIGHBORHOOD_CLAMP_RADIUS_MULT_DURING_MOVEMENT =%
+        option.NEIGHBORHOOD_CLAMP_RADIUS_MULT_DURING_MOVEMENT.comment = Az alacsonyabb érték kevesebb szellemképet ad mozgás közben, de több vibrálást és zajt... ez a keverési tényező állításának alternatívája
+
+        option.SCALE_FACTOR = Méretezési tényező §a(a TAA mód legyen "Időbeli felskálázás")
+            prefix.SCALE_FACTOR = §fFelskálázás innen: 
+            suffix.SCALE_FACTOR = x §fablakfelbontás
+        
+        option.TAA_TEXTURE_FILTERING_MODE = Mintavevő szűrési módja
+            value.TAA_TEXTURE_FILTERING_MODE.0 = Legközelebbi szomszéd §bⓘ Legélesebb, de szemcsés§r
+            value.TAA_TEXTURE_FILTERING_MODE.1 = Lineáris §bⓘ Legtisztább, de kissé elmosódott§r
+            value.TAA_TEXTURE_FILTERING_MODE.2 = Legközelebbi (aktuális képkocka) + lineáris (szomszédos mintavételezés)
+        option.VARIANCE_CLIP_GAMMA_VAR = Varianciavágás hangolása
+            
+    option.MOTION_BLUR_AMOUNT =  Mozgási elmosódás
+        suffix.MOTION_BLUR_AMOUNT =%
+        value.MOTION_BLUR_AMOUNT.0 = §cKI
+    option.CHROMATIC_ABERRATION_AMOUNT = Kromatikus aberráció mértéke
+        suffix.CHROMATIC_ABERRATION_AMOUNT =%
+        value.CHROMATIC_ABERRATION_AMOUNT.0 = §cKI
+    option.VIGNETTE_AMOUNT = Vinyetta mértéke
+        suffix.VIGNETTE_AMOUNT =%
+        value.VIGNETTE_AMOUNT.0 = §cKI
+    option.FILM_GRAIN_AMOUNT =  Filmszemcse mértéke
+        suffix.FILM_GRAIN_AMOUNT =%
+        value.FILM_GRAIN_AMOUNT.0 = §cKI
+
+    screen.FLASHLIGHT_SETTING = Zseblámpa beállításai
+    screen.GAMEPLAY_EFFECTS = Játék közbeni képernyőhatások
+    option.MOTION_AMOUNT = Mozgás mértéke minden játék közbeni hatásban
+    option.WATER_ON_CAMERA_EFFECT_AMOUNT = Vízbe lépés/kilépés hatásának mértéke
+        suffix.WATER_ON_CAMERA_EFFECT_AMOUNT =%
+        value.WATER_ON_CAMERA_EFFECT_AMOUNT.0 = §cKI
+
+    option.ON_FIRE_DISTORT_EFFECT_AMOUNT = Égés hatásának mértéke
+        suffix.ON_FIRE_DISTORT_EFFECT_AMOUNT =%
+        value.ON_FIRE_DISTORT_EFFECT_AMOUNT.0 = §cKI
+
+    option.LOW_HEALTH_EFFECT_START = Életerő, amely alatt az alacsony életerő hatása megjelenik
+        suffix.LOW_HEALTH_EFFECT_START = §r életerő
+        value.LOW_HEALTH_EFFECT_START.0 = §cKI
+
+    option.CRITICALLY_LOW_HEALTH_EFFECT_START = Életerő, amely alatt a kritikusan alacsony életerő hatása megjelenik
+        suffix.CRITICALLY_LOW_HEALTH_EFFECT_START = §r életerő
+        value.CRITICALLY_LOW_HEALTH_EFFECT_START.0 = §cKI
+
+    option.MINOR_DAMAGE_TAKEN_EFFECT_START = Életerő-vesztés a kisebb sebzés hatásához
+        suffix.MINOR_DAMAGE_TAKEN_EFFECT_START = §r életerő-vesztés
+        value.MINOR_DAMAGE_TAKEN_EFFECT_START.0 = §cKI
+
+    option.CRITICAL_DAMAGE_TAKEN_EFFECT_START = Életerő-vesztés a kritikus sebzés hatásához
+        suffix.CRITICAL_DAMAGE_TAKEN_EFFECT_START = §r életerő-vesztés
+        value.CRITICAL_DAMAGE_TAKEN_EFFECT_START.0 = §cKI
+
+ ###################################################### ↑↑↑ THIS SUBMENU'S DESCRIPTIONS
+
+    screen.Post_Processing.comment = Az összes utófeldolgozási hatás beállításai, az élsimítástól a tónusleképezésig.
+    screen.Tonemapping.comment = A színekkel és a tónusleképezéssel kapcsolatos beállítások.
+    screen.Exposure.comment = Az expozícióval kapcsolatos beállítások.
+    screen.DepthOfField.comment = A mélységélességgel kapcsolatos beállítások.
+    screen.Purkinje_effect.comment = A Purkinje-effektussal kapcsolatos beállítások.
+    option.SHARPENING_AMOUNT.comment = A képre alkalmazott kontrasztadaptív élesítés mértékének beállítása. Ez jól visszahozza az élsimítás vagy a felskálázás miatt elveszett részleteket.
+    option.BLOOM_STRENGTH.comment = A képre alkalmazott bloom mértékének beállítása. §bⓘ Mi ez?§r A bloom az a lágy ragyogás mindenen, amely megmutatja, hogy valami fényes-e vagy sem.
+    screen.TAA_OPTIONS.comment = Az élsimítással kapcsolatos beállítások.
+    option.SCREENSHOT_MODE.comment = §aEZ SEMMILYEN MÓDON NEM VÁLTOZTAT A GRAFIKA MINŐSÉGÉN§r. A képkockák halmozásának be- vagy kikapcsolása, hogy kevés zajú képet kapj. §bⓘ Mi ez?§r A korábbi képkockákat rárakja a következőre, így olyan, mint egy hosszú expozíciós fénykép.
+    option.TAA.comment = Az időbeli élsimítás be- vagy kikapcsolása. Eltünteti a dolgok összes recés élét, lágyítja a képet, és sok hatásnál segít eltüntetni a zajt. Szellemképet vagy csíkhúzást okoz, mert korábbi képkockákból szerez további információt a világról. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsony
+    option.BLEND_FACTOR.comment = Beállítja, mennyit használ fel a korábbi képkockákból. A magas értékek kevésbé támaszkodnak a korábbi képkockákra, ezért a kép vibrálhat és zajos lehet. Az alacsony értékek jobban támaszkodnak rájuk, ezért a kép kevésbé zajos, de maszatosabb, és jobban csíkot húz.
+    option.TAA_UPSCALING.comment = Az időbeli felskálázás be- vagy kikapcsolása. Felskálázáskor sokat megőriz a kisebb felbontású kép minőségéből. Így a kép a szokásos felskálázáshoz képest nagy felbontásúnak látszik, a teljesítmény mégis jobb.
+    option.SCALE_FACTOR.comment = Beállítja, hogy a felbontásod mekkora részéről skálázzon fel - §a0.50x alatt nem ajánlott, az csak a móka kedvéért engedélyezett!§r
+
+    screen.COLOR_GRADING.comment = Speciális színkorrekciós beállítások
+    option.LUMINANCE_CURVE.comment = A tónusgörbe bekapcsolása. Ez független a színkorrekciótól, és elsőként kerül a képre.
+    option.COLOR_GRADING_ENABLED.comment = A színkorrekció bekapcsolása. Az RGB csúszkák nem hatnak a fényerőre. Ez a tónusgörbe után kerül a képre
+
+    option.TAA_MODE.comment = §bNormál:§r ez simítja a legjobban az éleket - több remegtetési eltolást használ, de több korábbi képkocka kell hozzá (állítsd lejjebb a keverési tényezőt), jobban vibrál, és több mozgási képhibája van. §bGyors reagálású:§r ez simítja a leggyengébben az éleket - kevesebb remegtetési eltolást használ, kevesebb korábbi képkocka kell hozzá (állítsd feljebb a keverési tényezőt), így kevesebb mozgási képhibája lehet. §bIdőbeli felskálázás:§r A shader az ablaknál kisebb felbontáson rajzol, majd a jobb teljesítményért a képernyő méretére nagyítja a képet - SOK képhibája van.
+    option.MOTION_BLUR_AMOUNT.comment = §bⓘ Mi ez?§r Ez a hatás az egész képernyőt elmossa abba az irányba, amerre a kamerát mozgatod, vagy amerre a világban mozogsz. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony
+    option.CHROMATIC_ABERRATION_AMOUNT.comment = §bⓘ Mi ez?§r Ez a hatás a képernyő szélein vörös és kék színeltolódást okoz. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon-nagyon alacsony
+    option.VIGNETTE_AMOUNT.comment = §bⓘ Mi ez?§r Ez a hatás a képernyő széleihez közeledve egyre sötétebbé teszi a képet. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon-nagyon alacsony
+    option.FILM_GRAIN_AMOUNT.comment = §bⓘ Mi ez?§r "Szemcsésséget" vagy "képzajt" ad a képernyőhöz. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon-nagyon alacsony
+    
+    option.WATER_ON_CAMERA_EFFECT_AMOUNT.comment = §bⓘ Mi ez?§r Ez az a hatás, amely vízcseppeknek vagy vízsugárnak látszik, amikor belépsz a vízbe vagy kilépsz belőle. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon-nagyon alacsony
+    option.ON_FIRE_DISTORT_EFFECT_AMOUNT.comment = §bⓘ Mi ez?§r Ez a hőremegés hatása, amikor égsz vagy lávában úszol. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon-nagyon alacsony
+
+    option.LOW_HEALTH_EFFECT_START.comment = §bⓘ Mi ez?§r Ez a lüktető vörös színhatás, amely alacsony életerőnél jelenik meg. Beállítja, mekkora életerő alatt kapcsoljon be ez a képernyőhatás. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon-nagyon alacsony
+    option.CRITICALLY_LOW_HEALTH_EFFECT_START.comment =§bⓘ Mi ez?§r Ez a szürkeárnyalatos színhatás, amely NAGYON alacsony életerőnél jelenik meg. Beállítja, mekkora életerő alatt kapcsoljon be ez a képernyőhatás. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon-nagyon alacsony.
+    option.MINOR_DAMAGE_TAKEN_EFFECT_START.comment = §bⓘ Mi ez?§r Ez a vörös villanás, amely sebződéskor jelenik meg.  Beállítja, mekkora hirtelen életerő-vesztés kell ahhoz, hogy ez a képernyőhatás bekapcsoljon. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon-nagyon alacsony
+    option.CRITICAL_DAMAGE_TAKEN_EFFECT_START.comment = §bⓘ Mi ez?§r Ez az erős vörös, csíkot húzó hatás, amely akkor jelenik meg, amikor NAGYON SOKAT sebződsz. Beállítja, mekkora hirtelen életerő-vesztés kell ahhoz, hogy ez a képernyőhatás bekapcsoljon. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon-nagyon alacsony
+
+    option.TAA_TEXTURE_FILTERING_MODE.comment = §bⓘ Mi ez?§r A TAA-hoz használt textúraszűrés beállítása. §a⚠ TELJESÍTMÉNYIGÉNY:§r lényegében semmi
+    option.VARIANCE_CLIP_GAMMA_VAR.comment = §bⓘ Mi ez?§r A varianciavágás korlátozza a TAA korábbi képkockáit, hogy kevesebb legyen a szellemkép és a mozgás közbeni csíkhúzás. Az alacsony értékek kevesebb csíkhúzást adnak, de jobban vibrálnak és elmosódottabbak. A magas értékek tisztább és stabilabb képet adnak, de több a mozgás közbeni csíkhúzás. §a⚠ TELJESÍTMÉNYIGÉNY:§r lényegében semmi
+
+ ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
+screen.Color_Processing = Színfeldolgozás
+    
+    option.SATURATION = Telítettség
+        value.SATURATION.0.0 = 0.0 (semleges)
+    option.CROSSTALK = Színáthallás
+        value.CROSSTALK.0.0 = 0.0 (semleges)
+    option.WHITE_BALANCE = Fehéregyensúly
+        value.WHITE_BALANCE.6500 = 6500 (semleges)
+
+	screen.COLOR_GRADING = Színkorrekció
+		option.LUMINANCE_CURVE = Tónusgörbe
+		option.LOWER_CURVE = Alsó görbe
+		option.UPPER_CURVE = Felső görbe
+		option.COLOR_GRADING_ENABLED=Színkorrekció
+		option.SHADOWS_GRADE_R = Árnyékok §cvörös
+		option.SHADOWS_GRADE_G = Árnyékok §azöld
+		option.SHADOWS_GRADE_B = Árnyékok §9kék
+		option.SHADOWS_GRADE_MUL = Árnyékok fényereje
+		option.MIDS_GRADE_R = Középtónusok §cvörös
+		option.MIDS_GRADE_G = Középtónusok §azöld
+		option.MIDS_GRADE_B = Középtónusok §9kék
+		option.MIDS_GRADE_MUL = Középtónusok fényereje
+		option.HIGHLIGHTS_GRADE_R = Csúcsfények §cvörös
+		option.HIGHLIGHTS_GRADE_G = Csúcsfények §azöld
+		option.HIGHLIGHTS_GRADE_B = Csúcsfények §9kék
+		option.HIGHLIGHTS_GRADE_MUL = Csúcsfények fényereje
+
+ ###################################################### ↑↑↑ THIS SUBMENU'S DESCRIPTIONS
+
+    option.TONEMAP.comment = §bⓘ Mi ez?§r A shader belső HDR vagy egyéb színtartományát úgy igazítja, hogy jól nézzen ki az SDR monitorodon. Ez irányítja az általános színfeldolgozást - a kontrasztot, a telítettséget, a fehérpontot, a feketepontot, a színezeteltolást, a fehérbe vezető utat stb. - mindegyiknek más a látványa
+    option.SATURATION.comment = §bⓘ Mi ez?§r Azt szabályozza, mennyire "színes" a kép. A negatív értékek elveszik a színeket - a pozitívak erősebbé teszik őket.
+    option.CROSSTALK.comment = §bⓘ Mi ez?§r Ez a telítettség módosítója - a kép FÉNYES részeinek telítettségét tolja el.
+    option.WHITE_BALANCE.comment = §bⓘ Mi ez?§r Azt szabályozza, mennyire látszik melegnek vagy hidegnek a kép - a kékeket és a vöröseket egyensúlyozza.
+    
+ ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
+screen.Camera_Settings = Kamerabeállítások
+
+    option.CAMERA_GRIDLINES = Kamera rácsvonalai
+
+    option.DOF_QUALITY=Mélységélesség
+        value.DOF_QUALITY.-1=§cKI
+        value.DOF_QUALITY.0=Hatszögletű
+        value.DOF_QUALITY.1=Alacsony
+        value.DOF_QUALITY.2=Közepes
+        value.DOF_QUALITY.3=Magas
+        value.DOF_QUALITY.4=Ultra
+        value.DOF_QUALITY.5=Remegtetés §aKAPCSOLD KI AZ AUTOFÓKUSZT ÉS BE A KÉPERNYŐKÉP MÓDOT
+    	option.MANUAL_FOCUS=Fókusz
+    	suffix.MANUAL_FOCUS=m
+        option.DOF_ANAMORPHIC_RATIO=Anamorf arány
+        value.MANUAL_FOCUS.-2=Autofókusz
+    	value.MANUAL_FOCUS.-1=Fényerő-csúszka
+    	option.focal = Gyújtótávolság
+        option.aperture = Rekesznyílás
+        option.DoF_Adaptation_Speed = Autofókusz sebessége
+        option.FAR_BLUR_ONLY = Nincs közeli elmosódás
+        option.REMOVE_HAND_BLUR = Nincs elmosódás a kézen
+        option.DOF_DISPERSION_MULT = Kromatikus aberráció eltolása
+
+    	screen.JITTER_DOF=Remegtetéses DOF
+    		option.JITTER_STRENGTH=Remegtetés erőssége
+    		option.FOCUS_LASER_COLOR=Fókusz
+    		value.FOCUS_LASER_COLOR.0=Vörös
+    		value.FOCUS_LASER_COLOR.1=Zöld
+    		value.FOCUS_LASER_COLOR.2=Kék
+    		value.FOCUS_LASER_COLOR.3=Rózsaszín
+    		value.FOCUS_LASER_COLOR.4=Sárga
+    		value.FOCUS_LASER_COLOR.5=Fehér
+
+    option.CINEMATIC_BORDER_COVERAGE_VERTICAL = Mozis fekete sávok §bⓘ függőleges
+        suffix.CINEMATIC_BORDER_COVERAGE_VERTICAL = % képernyőlefedés
+        value.CINEMATIC_BORDER_COVERAGE_VERTICAL.0 = §cKI
+
+    option.CINEMATIC_BORDER_COVERAGE_HORIZONTAL = Mozis fekete sávok §bⓘ vízszintes
+        suffix.CINEMATIC_BORDER_COVERAGE_HORIZONTAL = % képernyőlefedés
+        value.CINEMATIC_BORDER_COVERAGE_HORIZONTAL.0 = §cKI
+    
+    screen.COLOR_KEYING_SETTINGS = Színkulcs / zöld háttér
+    option.COLOR_KEYING = Színkulcs / zöld háttér
+    option.COLOR_KEY_R = Vörös mennyisége
+    option.COLOR_KEY_G = Zöld mennyisége
+    option.COLOR_KEY_B = Kék mennyisége
+    option.COLOR_KEY_INVERT = Terület megfordítása
+    option.COLOR_KEY_RANGE = Távolság a kamerától
+        value.COLOR_KEY_RANGE.-1 = §bⓘ Végtelen távolság
+        suffix.COLOR_KEY_RANGE=m
+    option.COLOR_KEY_WIDTH = Színezett terület szélessége
+        value.COLOR_KEY_WIDTH.0 = §bⓘ Megadott távolságtól
+        suffix.COLOR_KEY_WIDTH=m
+
+ ###################################################### ↑↑↑ THIS SUBMENU'S DESCRIPTIONS
+
+    option.DOF_QUALITY.comment= §bⓘ Mi ez?§r Ez az "életlen" elmosódás a háttérben és az előtérben, amikor a kamera lencséje valamire fókuszál; néha "bokeh" néven emlegetik. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsonytól magasig
+    option.MANUAL_FOCUS.comment= §bⓘ Mi ez?§r Azt szabályozza, hogyan fókuszál a kamera lencséje. Az "Autofókusz" arra fókuszál, amire nézel. A "Fényerő-csúszka" módban kézzel fókuszálhatsz a videobeállítások fényerő beállításával. A "Kézi fókusz" csak egy rögzített pontra fókuszál, amely méterben megadott távolságra van a kamerától.
+    option.DOF_ANAMORPHIC_RATIO.comment= §bⓘ Mi ez?§r Ez az anamorf lencse torzításának utánzata, amely megnyújtja az életlen részeket, vagyis a bokeht. 
+    option.DoF_Adaptation_Speed.comment = §bⓘ Mi ez?§r Azt szabályozza, milyen gyorsan áll át az autofókusz oda, ahová nézel.
+    option.FAR_BLUR_ONLY.comment = §bⓘ Mi ez?§r Így a közeli tárgyak nem lesznek életlenül elmosva, csak a távoliak.
+    option.REMOVE_HAND_BLUR.comment = §bⓘ Mi ez?§r Eltávolít minden elmosódást a kezedről.
+    option.DOF_DISPERSION_MULT.comment = §bⓘ Mi ez?§r Színeltolást ad a vöröshöz és a kékhez, egy menő hatásért.
+    option.CINEMATIC_BORDER_COVERAGE_VERTICAL.comment = §bⓘ Mi ez?§r Ezek a fekete sávok a képernyő tetején és alján, amilyeneket filmekben láthattál. §a⚠ TELJESÍTMÉNYIGÉNY:§r lényegében semmi
+    option.CINEMATIC_BORDER_COVERAGE_HORIZONTAL.comment = §bⓘ Mi ez?§r Ezek a fekete sávok a képernyő bal és jobb oldalán, amilyeneket filmekben láthattál. §a⚠ TELJESÍTMÉNYIGÉNY:§r lényegében semmi
+
+ ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
+screen.VOLUMETRICS = Volumetrika
+
+    option.VL_RENDERING_RESOLUTION_SCALE = Volumetrika megjelenítési aránya
+    suffix.VL_RENDERING_RESOLUTION_SCALE = x
+    option.VL_SAMPLES = Ködminták
+    option.BLOOMY_FOG = Bloomos köd szorzója
+    option.RAIN_SNOW_BLOOMY_FOG = Bloomos eső/hó szorzója
+    option.UNDERWATER_BLOOMY_FOG = Víz alatti bloomos köd szorzója
+    option.Haze_amount = Légköri pára sűrűsége
+    option.RainFog_amount = Esőköd szorzója
+    option.BorderFog = Chunkok peremköde
+
+    screen.TOD_fog = Napszak szerinti köd
+        option.TOD_FOG_AMOUNT = Köd mennyisége
+        value.TOD_FOG_AMOUNT.0 = §cKI
+        suffix.TOD_FOG_AMOUNT = %
+        option.Morning_Uniform_Fog = Reggeli köd sűrűsége
+        option.Noon_Uniform_Fog = Déli köd sűrűsége
+        option.Evening_Uniform_Fog = Esti köd sűrűsége
+        option.Night_Uniform_Fog = Éjszakai köd sűrűsége
+        option.Morning_Cloudy_Fog = Reggeli foltos köd sűrűsége
+        option.Noon_Cloudy_Fog = Déli foltos köd sűrűsége
+        option.Evening_Cloudy_Fog = Esti foltos köd sűrűsége
+        option.Night_Cloudy_Fog = Éjszakai foltos köd sűrűsége
+
+        screen.BIOME_EFFECTS = Biomhatások
+
+    screen.Cave_Fog = Barlangi köd
+        option.Cave_Fog = Barlangi köd
+        option.CaveFogFallOff = Köd lecsengése
+        option.CaveFogColor_R = Köd R
+        option.CaveFogColor_G = Köd G
+        option.CaveFogColor_B = Köd B
+
+    screen.END_AND_NETHER_FOG = Nether/End köde
+        option.END_STORM_DENSTIY = End-vihar sűrűsége
+        option.NETHER_PLUME_DENSITY = Nether-füst sűrűsége
+
+    option.SMALL_CUMULUS_LABEL = Kis gomolyfelhők rétege
+    option.LARGE_CUMULUS_LABEL = Nagy gomolyfelhők rétege
+    option.ALTOSTRATUS_LABEL =   Lepelfelhők rétege
+    value.SMALL_CUMULUS_LABEL.0 = §f↓
+    value.LARGE_CUMULUS_LABEL.0 = §f↓
+    value.ALTOSTRATUS_LABEL.0 = §f↓
+
+    option.CLOUD_SHADOW_AMOUNT = Felhőárnyék láthatósága
+        value.CLOUD_SHADOW_AMOUNT.0 = §cKI
+        suffix.CLOUD_SHADOW_AMOUNT = %
+    option.Cloud_Speed = Felhősebesség szorzója
+    option.SCENE_CONTROLLER_TRANSITION_RATE = Előbeállítás-váltás sebessége
+        suffix.SCENE_CONTROLLER_TRANSITION_RATE = %
+        value.SCENE_CONTROLLER_TRANSITION_RATE.9999 = Azonnali váltás
+    option.CLOUD_ANIMATION_MODE = Felhőanimáció alapja
+        value.CLOUD_ANIMATION_MODE.0 = Világidő
+        value.CLOUD_ANIMATION_MODE.1 = Játék futási ideje
+
+    option.CloudLayer0 = Kis gomolyfelhők
+    option.CloudLayer1 = Nagy gomolyfelhők
+    option.CloudLayer2 = Lepelfelhők
+    screen.CloudLayer0_config = Kis gomolyfelhők beállításai §cIDEIGLENES ALMENÜ§r 
+    screen.CloudLayer1_config = Nagy gomolyfelhők beállításai §cIDEIGLENES ALMENÜ§r 
+    screen.CloudLayer2_config = Lepelfelhők beállításai §cIDEIGLENES ALMENÜ§r 
+
+    option.CloudLayer0_height   = Magasság
+    option.CloudLayer0_scale    = Méret
+    option.CloudLayer0_tallness = Vastagság
+    option.CloudLayer1_height   = Magasság
+    option.CloudLayer1_scale    = Méret
+    option.CloudLayer1_tallness = Vastagság
+    option.CloudLayer2_height   = Magasság
+    option.CloudLayer2_scale    = Méret
+    option.CloudLayer2_tallness = Vastagság
+    
+ ###################################################### ↑↑↑ THIS SUBMENU'S DESCRIPTIONS
+
+    screen.Fog.comment = A sugármeneteléssel (raymarching) számolt volumetrikus köd és a távolságalapú köd beállításai.
+    option.VL_RENDERING_RESOLUTION_SCALE.comment = §bⓘ Mi ez?§r Állítsd be, hogy a volumetrikus effektek (felhők, köd) a képernyő felbontásának mekkora hányadán jelenjenek meg. §a⚠ TELJESÍTMÉNYIGÉNY:§r magas
+    option.VL_SAMPLES.comment = Állítsd be a volumetrikus köd minőségét. §a⚠ TELJESÍTMÉNYIGÉNY:§r magas
+    option.BLOOMY_FOG.comment = Állítsd be a ködre alkalmazott bloom erősségét. §bⓘ Mi ez?§r Ettől az effekttől a köd lágyabbnak látszik, és a zajt is segít egy kicsit elrejteni. A részletes éleken látható vibrálást okozhat. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony
+    option.Haze_amount.comment = Állítsd be, milyen sűrű legyen körülötted a légkör. §bⓘ Mi ez?§r Ez az a kék pára, amelyet a távolban látsz.
+    option.RainFog_amount.comment = Állítsd be, milyen sűrű legyen a köd esőben.
+    option.BorderFog.comment = §bⓘ Mi ez?§r Kapcsold be vagy ki azt a ködöt, amely megpróbálja elrejteni a betöltődő chunkokat. Mivel azonban az égbolt nagyon változatos, ezt nehéz jól megoldani. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon-nagyon alacsony
+
+    screen.TOD_fog.comment = Állítsd be az egyes napszakokban megjelenő köd sűrűségét.
+    option.TOD_FOG_AMOUNT.comment = Állítsd be, összesen mennyi köd jelenjen meg az egyes napszakokban. Ez nem hat a légköri párára. 
+
+    screen.Cave_Fog.comment = A nagyon sötét helyeken, például barlangokban megjelenő köd beállításai.
+    option.Cave_Fog.comment = Kapcsold be vagy ki a sötét helyeken megjelenő ködöt. Egy shader nem tudja pontosan megállapítani, mikor vagy barlangban, ezért ez a köd olyan helyeken is megjelenhet, amelyek nem barlangok. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsony
+    option.CaveFogFallOff.comment = Állítsd be, milyen gyorsan érje el a köd színátmenete a legvilágosabb részét.
+
+    option.END_STORM_DENSTIY.comment =  §bⓘ Mi ez?§r Ez a sötét, felhős köd az Endben. Állítsd be az End-vihar sűrűségét.
+    option.NETHER_PLUME_DENSITY.comment =  §bⓘ Mi ez?§r Ezek a sűrű, világító füstoszlopok a Netherben. Állítsd be a Nether-füst sűrűségét.
+   
+ ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
+screen.ATMOSPHERICS = Légköri hatások
+    option.WIND_SYSTEM_MODE = Szélrendszer
+        value.WIND_SYSTEM_MODE.-1 = §cKI§r
+        value.WIND_SYSTEM_MODE.0 = §bⓘ BE, növényzet nélkül
+        value.WIND_SYSTEM_MODE.1 = §bⓘ BE
+
+    screen.DAILY_WEATHER = Napi időjárás előbeállításai
+    option.USE_CUSTOM_DAILY_WEATHER_PROFILE = Napi időjárás módja
+        value.USE_CUSTOM_DAILY_WEATHER_PROFILE.0 = Beépített
+        value.USE_CUSTOM_DAILY_WEATHER_PROFILE.1 =§f↓§r Csak az 1. előbeállítás §f↓§r
+        value.USE_CUSTOM_DAILY_WEATHER_PROFILE.2 =§f↓§r 1–2. előbeállítás §f↓§r
+        value.USE_CUSTOM_DAILY_WEATHER_PROFILE.3 =§f↓§r 1–3. előbeállítás §f↓§r
+        value.USE_CUSTOM_DAILY_WEATHER_PROFILE.4 =§f↓§r 1–4. előbeállítás §f↓§r
+        value.USE_CUSTOM_DAILY_WEATHER_PROFILE.5 =§f↓§r 1–5. előbeállítás §f↓§r
+        value.USE_CUSTOM_DAILY_WEATHER_PROFILE.6 =§f↓§r 1–6. előbeállítás §f↓§r
+    
+    screen.DAILY_WEATHER_PROFILE_1 = 1. előbeállítás
+    screen.DAILY_WEATHER_PROFILE_2 = 2. előbeállítás
+    screen.DAILY_WEATHER_PROFILE_3 = 3. előbeállítás
+    screen.DAILY_WEATHER_PROFILE_4 = 4. előbeállítás
+    screen.DAILY_WEATHER_PROFILE_5 = 5. előbeállítás
+    screen.DAILY_WEATHER_PROFILE_6 = 6. előbeállítás
+
+    screen.RAINY_WEATHER = Esős időjárás előbeállításai
+    option.USE_CUSTOM_DAILY_RAIN_PROFILE = Esős időjárás módja
+        value.USE_CUSTOM_DAILY_RAIN_PROFILE.0 = Beépített
+        value.USE_CUSTOM_DAILY_RAIN_PROFILE.1 =§f↓§r Csak az 1. előbeállítás §f↓§r
+        value.USE_CUSTOM_DAILY_RAIN_PROFILE.2 =§f↓§r 1–2. előbeállítás §f↓§r
+        value.USE_CUSTOM_DAILY_RAIN_PROFILE.3 =§f↓§r 1–3. előbeállítás §f↓§r
+        value.USE_CUSTOM_DAILY_RAIN_PROFILE.4 =§f↓§r 1–4. előbeállítás §f↓§r
+        value.USE_CUSTOM_DAILY_RAIN_PROFILE.5 =§f↓§r 1–5. előbeállítás §f↓§r
+        value.USE_CUSTOM_DAILY_RAIN_PROFILE.6 =§f↓§r 1–6. előbeállítás §f↓§r
+    
+    screen.RAINY_WEATHER_PROFILE_1 = 1. előbeállítás
+    screen.RAINY_WEATHER_PROFILE_2 = 2. előbeállítás
+    screen.RAINY_WEATHER_PROFILE_3 = 3. előbeállítás
+    screen.RAINY_WEATHER_PROFILE_4 = 4. előbeállítás
+    screen.RAINY_WEATHER_PROFILE_5 = 5. előbeállítás
+    screen.RAINY_WEATHER_PROFILE_6 = 6. előbeállítás
+
+    option.DAILY_PROFILE_1_LAYER0_COVERAGE = Borítottság
+    option.DAILY_PROFILE_1_LAYER0_DENSITY = Sűrűség
+    option.DAILY_PROFILE_1_LAYER1_COVERAGE = Borítottság
+    option.DAILY_PROFILE_1_LAYER1_DENSITY = Sűrűség
+    option.DAILY_PROFILE_1_LAYER2_COVERAGE = Borítottság
+    option.DAILY_PROFILE_1_LAYER2_DENSITY = Sűrűség
+
+    option.DAILY_PROFILE_2_LAYER0_COVERAGE = Borítottság
+    option.DAILY_PROFILE_2_LAYER0_DENSITY = Sűrűség
+    option.DAILY_PROFILE_2_LAYER1_COVERAGE = Borítottság
+    option.DAILY_PROFILE_2_LAYER1_DENSITY = Sűrűség
+    option.DAILY_PROFILE_2_LAYER2_COVERAGE = Borítottság
+    option.DAILY_PROFILE_2_LAYER2_DENSITY = Sűrűség
+
+    option.DAILY_PROFILE_3_LAYER0_COVERAGE = Borítottság
+    option.DAILY_PROFILE_3_LAYER0_DENSITY = Sűrűség
+    option.DAILY_PROFILE_3_LAYER1_COVERAGE = Borítottság
+    option.DAILY_PROFILE_3_LAYER1_DENSITY = Sűrűség
+    option.DAILY_PROFILE_3_LAYER2_COVERAGE = Borítottság
+    option.DAILY_PROFILE_3_LAYER2_DENSITY = Sűrűség
+
+    option.DAILY_PROFILE_4_LAYER0_COVERAGE = Borítottság
+    option.DAILY_PROFILE_4_LAYER0_DENSITY = Sűrűség
+    option.DAILY_PROFILE_4_LAYER1_COVERAGE = Borítottság
+    option.DAILY_PROFILE_4_LAYER1_DENSITY = Sűrűség
+    option.DAILY_PROFILE_4_LAYER2_COVERAGE = Borítottság
+    option.DAILY_PROFILE_4_LAYER2_DENSITY = Sűrűség
+
+    option.DAILY_PROFILE_5_LAYER0_COVERAGE = Borítottság
+    option.DAILY_PROFILE_5_LAYER0_DENSITY = Sűrűség
+    option.DAILY_PROFILE_5_LAYER1_COVERAGE = Borítottság
+    option.DAILY_PROFILE_5_LAYER1_DENSITY = Sűrűség
+    option.DAILY_PROFILE_5_LAYER2_COVERAGE = Borítottság
+    option.DAILY_PROFILE_5_LAYER2_DENSITY = Sűrűség
+
+    option.DAILY_PROFILE_6_LAYER0_COVERAGE = Borítottság
+    option.DAILY_PROFILE_6_LAYER0_DENSITY = Sűrűség
+    option.DAILY_PROFILE_6_LAYER1_COVERAGE = Borítottság
+    option.DAILY_PROFILE_6_LAYER1_DENSITY = Sűrűség
+    option.DAILY_PROFILE_6_LAYER2_COVERAGE = Borítottság
+    option.DAILY_PROFILE_6_LAYER2_DENSITY = Sűrűség
+
+    option.RAINY_PROFILE_1_LAYER0_COVERAGE = Borítottság
+    option.RAINY_PROFILE_1_LAYER0_DENSITY = Sűrűség
+    option.RAINY_PROFILE_1_LAYER1_COVERAGE = Borítottság
+    option.RAINY_PROFILE_1_LAYER1_DENSITY = Sűrűség
+    option.RAINY_PROFILE_1_LAYER2_COVERAGE = Borítottság
+    option.RAINY_PROFILE_1_LAYER2_DENSITY = Sűrűség
+    option.RAINY_PROFILE_1_UNIFORM_FOG_DENSITY = Egyenletes köd sűrűsége
+    option.RAINY_PROFILE_1_CLUMPY_FOG_DENSITY = Foltos köd sűrűsége
+
+    option.RAINY_PROFILE_2_LAYER0_COVERAGE = Borítottság
+    option.RAINY_PROFILE_2_LAYER0_DENSITY = Sűrűség
+    option.RAINY_PROFILE_2_LAYER1_COVERAGE = Borítottság
+    option.RAINY_PROFILE_2_LAYER1_DENSITY = Sűrűség
+    option.RAINY_PROFILE_2_LAYER2_COVERAGE = Borítottság
+    option.RAINY_PROFILE_2_LAYER2_DENSITY = Sűrűség
+    option.RAINY_PROFILE_2_UNIFORM_FOG_DENSITY = Egyenletes köd sűrűsége
+    option.RAINY_PROFILE_2_CLUMPY_FOG_DENSITY = Foltos köd sűrűsége
+
+    option.RAINY_PROFILE_3_LAYER0_COVERAGE = Borítottság
+    option.RAINY_PROFILE_3_LAYER0_DENSITY = Sűrűség
+    option.RAINY_PROFILE_3_LAYER1_COVERAGE = Borítottság
+    option.RAINY_PROFILE_3_LAYER1_DENSITY = Sűrűség
+    option.RAINY_PROFILE_3_LAYER2_COVERAGE = Borítottság
+    option.RAINY_PROFILE_3_LAYER2_DENSITY = Sűrűség
+    option.RAINY_PROFILE_3_UNIFORM_FOG_DENSITY = Egyenletes köd sűrűsége
+    option.RAINY_PROFILE_3_CLUMPY_FOG_DENSITY = Foltos köd sűrűsége
+
+    option.RAINY_PROFILE_4_LAYER0_COVERAGE = Borítottság
+    option.RAINY_PROFILE_4_LAYER0_DENSITY = Sűrűség
+    option.RAINY_PROFILE_4_LAYER1_COVERAGE = Borítottság
+    option.RAINY_PROFILE_4_LAYER1_DENSITY = Sűrűség
+    option.RAINY_PROFILE_4_LAYER2_COVERAGE = Borítottság
+    option.RAINY_PROFILE_4_LAYER2_DENSITY = Sűrűség
+    option.RAINY_PROFILE_4_UNIFORM_FOG_DENSITY = Egyenletes köd sűrűsége
+    option.RAINY_PROFILE_4_CLUMPY_FOG_DENSITY = Foltos köd sűrűsége
+
+    option.RAINY_PROFILE_5_LAYER0_COVERAGE = Borítottság
+    option.RAINY_PROFILE_5_LAYER0_DENSITY = Sűrűség
+    option.RAINY_PROFILE_5_LAYER1_COVERAGE = Borítottság
+    option.RAINY_PROFILE_5_LAYER1_DENSITY = Sűrűség
+    option.RAINY_PROFILE_5_LAYER2_COVERAGE = Borítottság
+    option.RAINY_PROFILE_5_LAYER2_DENSITY = Sűrűség
+    option.RAINY_PROFILE_5_UNIFORM_FOG_DENSITY = Egyenletes köd sűrűsége
+    option.RAINY_PROFILE_5_CLUMPY_FOG_DENSITY = Foltos köd sűrűsége
+
+    option.RAINY_PROFILE_6_LAYER0_COVERAGE = Borítottság
+    option.RAINY_PROFILE_6_LAYER0_DENSITY = Sűrűség
+    option.RAINY_PROFILE_6_LAYER1_COVERAGE = Borítottság
+    option.RAINY_PROFILE_6_LAYER1_DENSITY = Sűrűség
+    option.RAINY_PROFILE_6_LAYER2_COVERAGE = Borítottság
+    option.RAINY_PROFILE_6_LAYER2_DENSITY = Sűrűség
+    option.RAINY_PROFILE_6_UNIFORM_FOG_DENSITY = Egyenletes köd sűrűsége
+    option.RAINY_PROFILE_6_CLUMPY_FOG_DENSITY = Foltos köd sűrűsége
+
+    option.USE_CUSTOM_HOT_BIOME_RAIN_PROFILE = Esős idő módja meleg biomban
+
+        value.USE_CUSTOM_HOT_BIOME_RAIN_PROFILE.-1 = §cKI
+        value.USE_CUSTOM_HOT_BIOME_RAIN_PROFILE.0 = Beépített
+        value.USE_CUSTOM_HOT_BIOME_RAIN_PROFILE.1 = §f↓§r Csak az 1. előbeállítás §f↓§r
+        value.USE_CUSTOM_HOT_BIOME_RAIN_PROFILE.2 = §f↓§r 1–2. előbeállítás §f↓§r
+        value.USE_CUSTOM_HOT_BIOME_RAIN_PROFILE.3 = §f↓§r 1–3. előbeállítás §f↓§r
+        screen.HOT_BIOME_RAINY_WEATHER_PROFILE_1 = 1. előbeállítás
+        screen.HOT_BIOME_RAINY_WEATHER_PROFILE_2 = 2. előbeállítás
+        screen.HOT_BIOME_RAINY_WEATHER_PROFILE_3 = 3. előbeállítás
+    
+    option.USE_CUSTOM_COLD_BIOME_RAIN_PROFILE = Esős idő módja hideg biomban
+
+        value.USE_CUSTOM_COLD_BIOME_RAIN_PROFILE.-1 = §cKI
+        value.USE_CUSTOM_COLD_BIOME_RAIN_PROFILE.0 = Beépített
+        value.USE_CUSTOM_COLD_BIOME_RAIN_PROFILE.1 = §f↓§r Csak az 1. előbeállítás §f↓§r
+        value.USE_CUSTOM_COLD_BIOME_RAIN_PROFILE.2 = §f↓§r 1–2. előbeállítás §f↓§r
+        value.USE_CUSTOM_COLD_BIOME_RAIN_PROFILE.3 = §f↓§r 1–3. előbeállítás §f↓§r
+        screen.COLD_BIOME_RAINY_WEATHER_PROFILE_1 = 1. előbeállítás
+        screen.COLD_BIOME_RAINY_WEATHER_PROFILE_2 = 2. előbeállítás
+        screen.COLD_BIOME_RAINY_WEATHER_PROFILE_3 = 3. előbeállítás
+
+        option.HOT_BIOME_RAINY_PROFILE_1_UNIFORM_FOG_DENSITY = Egyenletes köd sűrűsége
+        option.HOT_BIOME_RAINY_PROFILE_1_CLUMPY_FOG_DENSITY = Foltos köd sűrűsége
+        option.HOT_BIOME_RAINY_PROFILE_1_FOG_COLOR_R = Köd színe – vörös
+        option.HOT_BIOME_RAINY_PROFILE_1_FOG_COLOR_G = Köd színe – zöld
+        option.HOT_BIOME_RAINY_PROFILE_1_FOG_COLOR_B = Köd színe – kék
+        option.HOT_BIOME_RAINY_PROFILE_2_UNIFORM_FOG_DENSITY = Egyenletes köd sűrűsége
+        option.HOT_BIOME_RAINY_PROFILE_2_CLUMPY_FOG_DENSITY = Foltos köd sűrűsége
+        option.HOT_BIOME_RAINY_PROFILE_2_FOG_COLOR_R = Köd színe – vörös
+        option.HOT_BIOME_RAINY_PROFILE_2_FOG_COLOR_G = Köd színe – zöld
+        option.HOT_BIOME_RAINY_PROFILE_2_FOG_COLOR_B = Köd színe – kék
+        option.HOT_BIOME_RAINY_PROFILE_3_UNIFORM_FOG_DENSITY = Egyenletes köd sűrűsége
+        option.HOT_BIOME_RAINY_PROFILE_3_CLUMPY_FOG_DENSITY = Foltos köd sűrűsége
+        option.HOT_BIOME_RAINY_PROFILE_3_FOG_COLOR_R = Köd színe – vörös
+        option.HOT_BIOME_RAINY_PROFILE_3_FOG_COLOR_G = Köd színe – zöld
+        option.HOT_BIOME_RAINY_PROFILE_3_FOG_COLOR_B = Köd színe – kék
+
+        option.COLD_BIOME_RAINY_PROFILE_1_UNIFORM_FOG_DENSITY = Egyenletes köd sűrűsége
+        option.COLD_BIOME_RAINY_PROFILE_1_CLUMPY_FOG_DENSITY = Foltos köd sűrűsége
+        option.COLD_BIOME_RAINY_PROFILE_1_FOG_COLOR_R = Köd színe – vörös
+        option.COLD_BIOME_RAINY_PROFILE_1_FOG_COLOR_G = Köd színe – zöld
+        option.COLD_BIOME_RAINY_PROFILE_1_FOG_COLOR_B = Köd színe – kék
+        option.COLD_BIOME_RAINY_PROFILE_2_UNIFORM_FOG_DENSITY = Egyenletes köd sűrűsége
+        option.COLD_BIOME_RAINY_PROFILE_2_CLUMPY_FOG_DENSITY = Foltos köd sűrűsége
+        option.COLD_BIOME_RAINY_PROFILE_2_FOG_COLOR_R = Köd színe – vörös
+        option.COLD_BIOME_RAINY_PROFILE_2_FOG_COLOR_G = Köd színe – zöld
+        option.COLD_BIOME_RAINY_PROFILE_2_FOG_COLOR_B = Köd színe – kék
+        option.COLD_BIOME_RAINY_PROFILE_3_UNIFORM_FOG_DENSITY = Egyenletes köd sűrűsége
+        option.COLD_BIOME_RAINY_PROFILE_3_CLUMPY_FOG_DENSITY = Foltos köd sűrűsége
+        option.COLD_BIOME_RAINY_PROFILE_3_FOG_COLOR_R = Köd színe – vörös
+        option.COLD_BIOME_RAINY_PROFILE_3_FOG_COLOR_G = Köd színe – zöld
+        option.COLD_BIOME_RAINY_PROFILE_3_FOG_COLOR_B = Köd színe – kék
+
+        option.USE_CUSTOM_SWAMP_CATEGORY_PROFILE = Mocsár biom módja
+        value.USE_CUSTOM_SWAMP_CATEGORY_PROFILE.-1 = §cKI
+        value.USE_CUSTOM_SWAMP_CATEGORY_PROFILE.0 = Beépített
+        value.USE_CUSTOM_SWAMP_CATEGORY_PROFILE.1 = §f↓§r Egyéni előbeállítás §f↓§r
+        screen.CUSTOM_SWAMP_CATEGORY_PROFILE_1 = Egyéni előbeállítás
+
+        option.USE_CUSTOM_JUNGLE_CATEGORY_PROFILE = Dzsungel biom módja
+        value.USE_CUSTOM_JUNGLE_CATEGORY_PROFILE.-1 = §cKI
+        value.USE_CUSTOM_JUNGLE_CATEGORY_PROFILE.0 = Beépített
+        value.USE_CUSTOM_JUNGLE_CATEGORY_PROFILE.1 = §f↓§r Egyéni előbeállítás §f↓§r
+        screen.CUSTOM_JUNGLE_CATEGORY_PROFILE_1 = Egyéni előbeállítás
+
+        option.CUSTOM_SWAMP_PROFILE_UNIFORM_FOG_DENSITY = Egyenletes köd sűrűsége
+        option.CUSTOM_SWAMP_PROFILE_CLUMPY_FOG_DENSITY = Foltos köd sűrűsége
+        option.CUSTOM_SWAMP_PROFILE_FOG_COLOR_R = Köd színe – vörös
+        option.CUSTOM_SWAMP_PROFILE_FOG_COLOR_G = Köd színe – zöld
+        option.CUSTOM_SWAMP_PROFILE_FOG_COLOR_B = Köd színe – kék
+
+        option.CUSTOM_JUNGLE_PROFILE_UNIFORM_FOG_DENSITY = Egyenletes köd sűrűsége
+        option.CUSTOM_JUNGLE_PROFILE_CLUMPY_FOG_DENSITY  = Foltos köd sűrűsége
+        option.CUSTOM_JUNGLE_PROFILE_FOG_COLOR_R = Köd színe – vörös
+        option.CUSTOM_JUNGLE_PROFILE_FOG_COLOR_G = Köd színe – zöld
+        option.CUSTOM_JUNGLE_PROFILE_FOG_COLOR_B = Köd színe – kék
+
+        option.USE_CUSTOM_PALE_GARDEN_PROFILE = Sápadt liget biom módja
+        value.USE_CUSTOM_PALE_GARDEN_PROFILE.-1 = §cKI
+        value.USE_CUSTOM_PALE_GARDEN_PROFILE.0 = Beépített
+        value.USE_CUSTOM_PALE_GARDEN_PROFILE.1 = §f↓§r Egyéni előbeállítás §f↓§r
+        screen.CUSTOM_PALE_GARDEN_PROFILE_1 = Egyéni előbeállítás
+
+        option.CUSTOM_PALE_GARDEN_PROFILE_UNIFORM_FOG_DENSITY = Egyenletes köd sűrűsége
+        option.CUSTOM_PALE_GARDEN_PROFILE_CLUMPY_FOG_DENSITY = Foltos köd sűrűsége
+        option.CUSTOM_PALE_GARDEN_PROFILE_FOG_COLOR_R = Köd színe – vörös
+        option.CUSTOM_PALE_GARDEN_PROFILE_FOG_COLOR_G = Köd színe – zöld
+        option.CUSTOM_PALE_GARDEN_PROFILE_FOG_COLOR_B = Köd színe – kék
+
+ ###################################################### ↑↑↑ THIS SUBMENU'S DESCRIPTIONS
+
+    screen.Clouds.comment = A sugármeneteléssel (raymarching) számolt volumetrikus felhők beállításai.
+    ption.CLOUD_SHADOW_AMOUNT.comment = §bⓘ Mi ez?§r Állítsd be azokat az árnyékokat, amelyeket a felhők a talajra és az alattuk lévő ködre vetnek. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsony–közepes
+    ption.DAILY_WEATHER_PROFILE.comment = Kapcsold be vagy ki a naponta változó időjárást. §bⓘ Mi ez?§r 10 időjárásprofil van, amelyeket a shader naponta váltogat. Amíg ez be van kapcsolva, a felhőborítottság beállításait nem módosíthatod. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsony
+    ption.CHOOSE_RANDOM_WEATHER_PROFILE.comment = §bⓘ Mi ez?§r Ha be van kapcsolva, a shader véletlenszerűen választja ki az időjárást a lenti napok egyikéből. Ha ki van kapcsolva, a shader sorrendben választja a napokat.
+    ption.Cloud_Speed.comment = §bⓘ Mi ez?§r Állítsd be, milyen gyorsan mozogjanak a felhők a nap folyamán. §a⚠ TELJESÍTMÉNYIGÉNY:§r nincs
+    ption.Rain_coverage.comment = Állítsd be, hogy esőben az égbolt mekkora részét takarják a felhők.
+
+    option.CloudLayer0.comment          = Kapcsold be vagy ki a kis felhők rétegét. §a⚠ TELJESÍTMÉNYIGÉNY:§r közepes
+    option.CloudLayer0_coverage.comment = Állítsd be, hogy ezek a felhők az égbolt mekkora részét takarják.
+    option.CloudLayer0_density.comment  = Állítsd be, milyen sűrűek, vagyis vastagok legyenek ezek a felhők.
+    option.CloudLayer0_height.comment   = Állítsd be, milyen magasan szálljanak ezek a felhők.
+
+    option.CloudLayer1.comment          = Kapcsold be vagy ki a nagy felhők rétegét. §a⚠ TELJESÍTMÉNYIGÉNY:§r közepes
+    option.CloudLayer1_coverage.comment = Állítsd be, hogy ezek a felhők az égbolt mekkora részét takarják.
+    option.CloudLayer1_density.comment  = Állítsd be, milyen sűrűek, vagyis vastagok legyenek ezek a felhők.
+    option.CloudLayer1_height.comment   = Állítsd be, milyen magasan szálljanak ezek a felhők. §cNEM LEHETNEK ALACSONYABBAN A KIS FELHŐKNÉL§r
+
+    option.CloudLayer2.comment          = Kapcsold be vagy ki a nagyon magasan lévő, vékony felhők rétegét. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsony
+    option.CloudLayer2_coverage.comment = Állítsd be, hogy ezek a felhők az égbolt mekkora részét takarják.
+    option.CloudLayer2_density.comment  = Állítsd be, milyen sűrűek, vagyis vastagok legyenek ezek a felhők.
+    option.CloudLayer2_height.comment   = Állítsd be, milyen magasan szálljanak ezek a felhők. §cNEM LEHETNEK ALACSONYABBAN A NAGY FELHŐKNÉL§r
+
+ ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
+screen.Climate = Éghajlat-beállítások
+    
+    option.Seasons = Évszakok színei
+    option.Season_Length = Évszak hossza (napban)
+	option.Start_Season = Kezdő évszak
+		value.Start_Season.0 = Nyár (alapértelmezett)
+		value.Start_Season.1 = Ősz
+		value.Start_Season.2 = Tél
+		value.Start_Season.3 = Tavasz
+    option.Snowy_Winter = Hó télen
+    screen.Summer_colors = Nyári színek
+        option.Summer_R = Vörös mennyisége
+        option.Summer_G = Zöld mennyisége
+        option.Summer_B = Kék mennyisége
+        option.Summer_Leaf_R = Vörös mennyisége (levelek)
+        option.Summer_Leaf_G = Zöld mennyisége (levelek)
+        option.Summer_Leaf_B = Kék mennyisége (levelek)
+
+    screen.Fall_colors = Őszi színek
+        option.Fall_R = Vörös mennyisége
+        option.Fall_G = Zöld mennyisége
+        option.Fall_B = Kék mennyisége
+        option.Fall_Leaf_R = Vörös mennyisége (levelek)
+        option.Fall_Leaf_G = Zöld mennyisége (levelek)
+        option.Fall_Leaf_B = Kék mennyisége (levelek)
+
+    screen.Winter_colors = Téli színek
+        option.Winter_R = Vörös mennyisége
+        option.Winter_G = Zöld mennyisége
+        option.Winter_B = Kék mennyisége
+        option.Winter_Leaf_R = Vörös mennyisége (levelek)
+        option.Winter_Leaf_G = Zöld mennyisége (levelek)
+        option.Winter_Leaf_B = Kék mennyisége (levelek)
+
+    screen.Spring_colors = Tavaszi színek
+        option.Spring_R = Vörös mennyisége
+        option.Spring_G = Zöld mennyisége
+        option.Spring_B = Kék mennyisége
+        option.Spring_Leaf_R = Vörös mennyisége (levelek)
+        option.Spring_Leaf_G = Zöld mennyisége (levelek)
+        option.Spring_Leaf_B = Kék mennyisége (levelek)
+        
+    screen.SWAMP = Mocsár
+        option.SWAMP_ENV = Mocsári környezet
+        option.SWAMP_UNIFORM_DENSITY = Egyenletes köd sűrűsége
+        option.SWAMP_CLOUDY_DENSITY = Foltos köd sűrűsége
+        option.SWAMP_R = Vörös mennyisége
+        option.SWAMP_G = Zöld mennyisége
+        option.SWAMP_B = Kék mennyisége
+
+    screen.JUNGLE = Dzsungel
+        option.JUNGLE_ENV = Dzsungelkörnyezet
+        option.JUNGLE_UNIFORM_DENSITY = Egyenletes köd sűrűsége
+        option.JUNGLE_CLOUDY_DENSITY = Foltos köd sűrűsége
+        option.JUNGLE_R = Vörös mennyisége
+        option.JUNGLE_G = Zöld mennyisége
+        option.JUNGLE_B = Kék mennyisége
+
+    screen.DARKFOREST = Sötét erdő
+        option.DARKFOREST_ENV = Sötét erdei környezet
+        option.DARKFOREST_UNIFORM_DENSITY = Egyenletes köd sűrűsége
+        option.DARKFOREST_CLOUDY_DENSITY = Foltos köd sűrűsége
+        option.DARKFOREST_R = Vörös mennyisége
+        option.DARKFOREST_G = Zöld mennyisége
+        option.DARKFOREST_B = Kék mennyisége
+
+ ###################################################### ↑↑↑ THIS SUBMENU'S DESCRIPTIONS
+
+    screen.Climate.comment = Az éghajlat beállításai, például az évszakok színei, a napi időjárás és a biomonként eltérő köd.
+    screen.Seasons.comment = Évszakonként változó színek: nyár, ősz, tél és tavasz váltja egymást.
+    option.Seasons.comment = Évszakonként változó színek: nyár, ősz, tél és tavasz váltja egymást. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsony
+    option.Season_Length.comment = Állítsd be, hány Minecraft-napig tartson egy évszak.
+    option.Snowy_Winter.comment = Kapcsold be vagy ki a havat télen. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsony
+    screen.Summer_colors.comment = Állítsd be a növényzet nyári színeit.
+    screen.Fall_colors.comment = Állítsd be a növényzet őszi színeit.
+    screen.Winter_colors.comment = Állítsd be a növényzet téli színeit.
+    screen.Spring_colors.comment = Állítsd be a növényzet tavaszi színeit.
+    option.PER_BIOME_ENVIRONMENT.comment = Kapcsold be vagy ki az összes különleges környezetet, amely csak bizonyos biomokban jelenik meg. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsony
+    screen.SWAMP.comment = Állítsd be a környezetet ebben a biomtípusban.
+    option.SWAMP_ENV.comment = Kapcsold be vagy ki a környezetet csak ennél a biomtípusnál. A többi biom környezete akkor is aktív marad, ha ez ki van kapcsolva.
+    screen.JUNGLE.comment = Állítsd be a környezetet ebben a biomtípusban.
+    option.JUNGLE_ENV.comment = Kapcsold be vagy ki a környezetet csak ennél a biomtípusnál. A többi biom környezete akkor is aktív marad, ha ez ki van kapcsolva.
+    screen.DARKFOREST.comment = Állítsd be a környezetet ebben a biomtípusban.
+    option.DARKFOREST_ENV.comment = Kapcsold be vagy ki a környezetet csak ennél a biomtípusnál. A többi biom környezete akkor is aktív marad, ha ez ki van kapcsolva.
+    
+ ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
+screen.Water = Vízbeállítások
+
+    option.WATER_WAVE_STRENGTH = Hullámok teljes erőssége
+    option.WATER_WAVE_SPEED = Hullámanimáció sebessége
+    option.WAVES_A_RADIUS = Hullámgyakoriság §bⓘ Belső foltok
+    option.WAVES_B_RADIUS = Hullámgyakoriság §bⓘ Külső foltok
+    option.PATCHY_WAVE_BLEND = Belső/külső foltok átmenete
+    option.SNELLS_WINDOW = Snell-ablak
+    option.USE_WATER_BLOCK_TEXTURE = Vízblokk textúrája
+    option.MINIMUM_WATER_ABSORBANCE = Víz minimális fényelnyelése
+        value.MINIMUM_WATER_ABSORBANCE.-1 = AUTO
+
+    option.FAKE_REFRACTION_AMOUNT = Fénytörés mennyisége
+    value.FAKE_REFRACTION_AMOUNT.0 = §cKI
+    suffix.FAKE_REFRACTION_AMOUNT =%
+
+    option.FAKE_DISPERSION_AMOUNT = Szivárványos szórás mennyisége
+    value.FAKE_DISPERSION_AMOUNT.0 = §cKI
+    suffix.FAKE_DISPERSION_AMOUNT =%
+
+    option.REFRACTION_SMUDGE_AMOUNT = Elkenés mennyisége
+    value.REFRACTION_SMUDGE_AMOUNT.0 = §cKI
+    suffix.REFRACTION_SMUDGE_AMOUNT =%
+
+    screen.WATER_DIRT_SETTINGS = Víz szennyezettsége
+        option.Dirt_Amount = Szennyezettség
+        option.Dirt_Scatter_R = Szórás – vörös
+        option.Dirt_Scatter_G = Szórás – zöld
+        option.Dirt_Scatter_B = Szórás – kék
+        option.Dirt_Absorb_R = Elnyelés – vörös
+        option.Dirt_Absorb_G = Elnyelés – zöld
+        option.Dirt_Absorb_B = Elnyelés – kék
+    
+    screen.WATER_ABSORPTION_SETTINGS = Víz fényelnyelése
+        option.WATER_DEPTH_FREQUENCY_ALL_LIGHT = Elnyelés üteme §bⓘ Minden fény
+        option.WATER_DEPTH_FREQUENCY_DIRECTLIGHT = Elnyelés üteme §bⓘ Közvetlen fény
+        option.WATER_DEPTH_FREQUENCY_INDIRECTLIGHT = Elnyelés üteme §bⓘ Környezeti fény
+        option.MINIMUM_UNDERWATER_FOG_BRIGHTNESS = Víz alatti köd minimális fényereje
+        option.Water_Absorb_R = Elnyelés – vörös
+        option.Water_Absorb_G = Elnyelés – zöld
+        option.Water_Absorb_B = Elnyelés – kék
+
+ ###################################################### ↑↑↑ THIS SUBMENU'S DESCRIPTIONS
+
+    option.Dirt_Amount.comment = §bⓘ Mi ez?§r Állítsd be, mennyi szennyeződés keveredjen a vízbe. §a⚠ TELJESÍTMÉNYIGÉNY:§r nincs
+    option.Dirt_Scatter_R.comment = §bⓘ Mi ez?§r Úgy képzeld el, hogy ez az, amennyi színt a szennyeződés "hozzáad".
+    option.Dirt_Scatter_G.comment = §bⓘ Mi ez?§r Úgy képzeld el, hogy ez az, amennyi színt a szennyeződés "hozzáad".
+    option.Dirt_Scatter_B.comment = §bⓘ Mi ez?§r Úgy képzeld el, hogy ez az, amennyi színt a szennyeződés "hozzáad".
+    option.Dirt_Absorb_R.comment = §bⓘ Mi ez?§r Úgy képzeld el, hogy ez az, amennyi fényt a szennyeződés "felszív".
+    option.Dirt_Absorb_G.comment = §bⓘ Mi ez?§r Úgy képzeld el, hogy ez az, amennyi fényt a szennyeződés "felszív".
+    option.Dirt_Absorb_B.comment = §bⓘ Mi ez?§r Úgy képzeld el, hogy ez az, amennyi fényt a szennyeződés "felszív".
+    option.Water_Absorb_R.comment = §bⓘ Mi ez?§r Úgy képzeld el, hogy ez az, amennyi fényt a víz "felszív".
+    option.Water_Absorb_G.comment = §bⓘ Mi ez?§r Úgy képzeld el, hogy ez az, amennyi fényt a víz "felszív".
+    option.Water_Absorb_B.comment = §bⓘ Mi ez?§r Úgy képzeld el, hogy ez az, amennyi fényt a víz "felszív".
+    option.WATER_DEPTH_FREQUENCY_ALL_LIGHT.comment = §bⓘ Mi ez?§r Állítsd be, milyen gyorsan nyelje el a víz a fényt a távolsággal. Magas érték = a fény gyorsan elnyelődik, így a víz sötétebb, és rosszabbul látsz benne. Alacsony érték = a fény kevésbé nyelődik el, így messzebbre látsz, mert a fény szabadon terjedhet a távolba.
+    option.WATER_DEPTH_FREQUENCY_DIRECTLIGHT.comment = §bⓘ Mi ez?§r Állítsd be, milyen gyorsan nyelje el a víz a fényt a távolsággal. Magas érték = a fény gyorsan elnyelődik, így a víz sötétebb, és rosszabbul látsz benne. Alacsony érték = a fény kevésbé nyelődik el, így messzebbre látsz, mert a fény szabadon terjedhet a távolba.
+    option.WATER_DEPTH_FREQUENCY_INDIRECTLIGHT.comment = §bⓘ Mi ez?§r Állítsd be, milyen gyorsan nyelje el a víz a fényt a távolsággal. Magas érték = a fény gyorsan elnyelődik, így a víz sötétebb, és rosszabbul látsz benne. Alacsony érték = a fény kevésbé nyelődik el, így messzebbre látsz, mert a fény szabadon terjedhet a távolba.
+    option.USE_WATER_BLOCK_TEXTURE.comment = §bⓘ Mi ez?§r Bekapcsolja a vanilla vízblokk textúráját a vízben. §a⚠ TELJESÍTMÉNYIGÉNY:§r nincs
+    option.PATCHY_WAVE_BLEND.comment =  §bⓘ Mi ez?§r Állítsd be, hogyan olvadjanak és menjenek át egymásba a belső és a külső foltok. §a⚠ TELJESÍTMÉNYIGÉNY:§r nincs
+    option.WAVES_A_RADIUS.comment = §bⓘ Mi ez?§r Állítsd be, mennyire legyenek "mozgalmasak" a hullámok a belső hullámfoltokban. §a⚠ TELJESÍTMÉNYIGÉNY:§r gyakorlatilag nincs
+    option.WAVES_B_RADIUS.comment = §bⓘ Mi ez?§r Állítsd be, mennyire legyenek "mozgalmasak" a hullámok a külső hullámfoltokban. §a⚠ TELJESÍTMÉNYIGÉNY:§r gyakorlatilag nincs
+    option.WATER_WAVE_SPEED.comment = §bⓘ Mi ez?§r Állítsd be, milyen gyorsan mozogjanak a hullámok. §a⚠ TELJESÍTMÉNYIGÉNY:§r nincs
+    option.WATER_WAVE_STRENGTH.comment = §bⓘ Mi ez?§r Állítsd be, összességében milyen erősnek látsszanak a hullámok. §a⚠ TELJESÍTMÉNYIGÉNY:§r nincs
+    option.MINIMUM_WATER_ABSORBANCE.comment = §bⓘ Mi ez?§r Azt szabályozza, mennyire "tiszta" a víz a sekély részeken. Az AUTO a szabadban tiszta vizet enged, zárt térben viszont legalább 7-es értékre állítja, hogy a víz jól látható legyen. §dEZ A BEÁLLÍTÁS NEM HAT A VÍZ ALATTI LÁTVÁNYRA. §a⚠ TELJESÍTMÉNYIGÉNY:§r nincs
+    option.MINIMUM_UNDERWATER_FOG_BRIGHTNESS.comment = §bⓘ Mi ez?§r Állítsd be a háttérben megmaradó víz alatti köd fényerejét. Leginkább akkor látszik, amikor a víz alatti köd nagyon sötét.
+
+###################################################### ↓↓↓ THIS SUBMENU'S LABELS
+screen.World = Világ
+
+    option.WAVY_SPEED = Lengő növényzet sebessége
+    option.FOLIAGE_ANIMATION_AMOUNT = Lengő növényzet mennyisége
+        value.FOLIAGE_ANIMATION_AMOUNT.0 = §cKI
+        suffix.FOLIAGE_ANIMATION_AMOUNT = %
+
+    option.CURVATURE_AMOUNT = Bolygógörbület mennyisége §bⓘ Voxyval nem működik§r
+        value.CURVATURE_AMOUNT.0 = §cKI
+        suffix.CURVATURE_AMOUNT = %
+
+    option.SKY_GROUND = Légköri talaj
+    
+    option.AEROCHROME_MODE=Aerochrome mód
+    option.AEROCHROME_PINKNESS=Aerochrome vörös:rózsaszín arány
+    option.AEROCHROME_WOOL_ENABLED=Aerochrome gyapjú
+    option.AEROCHROME_MODE.comment = Infravörös film. Keress rá a Google-ben az "Aerochrome" szóra, hogy lásd, mit csinál.
+    option.AEROCHROME_PINKNESS.comment = Magasabb = rózsaszín. Alacsonyabb = vörös
+    option.AEROCHROME_WOOL_ENABLED.comment = Technikailag a gyapjúból készült dolgokra is hatnia kellene, de az sok építményt elrontana.   Kapcsold be, ha technikailag pontosabb eredményt szeretnél.
+
+ ###################################################### ↑↑↑ THIS SUBMENU'S DESCRIPTIONS
+
+    screen.World.comment = A világban történő különféle dolgok beállításai, a lengő növényektől a vízzel kapcsolatos beállításokig.
+    screen.Water.comment = A vízzel kapcsolatos beállítások.
+    screen.Waving_Stuff.comment = A lengő dolgokkal kapcsolatos beállítások.
+    option.WAVY_PLANTS.comment = Kapcsold be vagy ki a lengő növényeket. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony
+    option.WAVY_STRENGTH.comment = Állítsd be, mennyire lengjenek a növények.
+    option.WAVY_SPEED.comment = Állítsd be, milyen gyorsan lengjenek a növények.
+    option.SKY_GROUND.comment = §bⓘ Mi ez?§r Ez az égbolt sötét alsó fele, amely a talaj LENNE, ha a Minecraftnak végtelen látótávolsága volna. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon-nagyon alacsony. §ckikapcsolva a plusz számítások miatt egy hajszállal lassabb, mint bekapcsolva.§r
+    
+ ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
+screen.MOD_SETTINGS = Támogatott modok
+
+    screen.VOXY_SETTINGS = Voxy §cⓘ IRIS SZÜKSÉGES§r
+    screen.DISTANT_HORIZONS_SETTINGS = Distant Horizons §cⓘ IRIS SZÜKSÉGES§r
+    option.DH_OVERDRAW_PREVENTION = Túlrajzolás megelőzése
+    option.OVERDRAW_MAX_DISTANCE = Túlrajzolás megelőzésének max. távolsága 
+        value.OVERDRAW_MAX_DISTANCE.0 = Korlátlan
+        value.OVERDRAW_MAX_DISTANCE.32 = 2 chunk
+        value.OVERDRAW_MAX_DISTANCE.48 = 3 chunk
+        value.OVERDRAW_MAX_DISTANCE.64 = 4 chunk
+        value.OVERDRAW_MAX_DISTANCE.80 = 5 chunk
+        value.OVERDRAW_MAX_DISTANCE.96 = 6 chunk
+        value.OVERDRAW_MAX_DISTANCE.112 = 7 chunk
+        value.OVERDRAW_MAX_DISTANCE.128 = 8 chunk
+        value.OVERDRAW_MAX_DISTANCE.144 = 9 chunk
+        value.OVERDRAW_MAX_DISTANCE.160 = 10 chunk
+        value.OVERDRAW_MAX_DISTANCE.176 = 11 chunk
+        value.OVERDRAW_MAX_DISTANCE.192 = 12 chunk
+        value.OVERDRAW_MAX_DISTANCE.208 = 13 chunk
+        value.OVERDRAW_MAX_DISTANCE.224 = 14 chunk
+        value.OVERDRAW_MAX_DISTANCE.240 = 15 chunk
+        value.OVERDRAW_MAX_DISTANCE.256 = 16 chunk
+    option.DH_AMBIENT_OCCLUSION = Környezeti takarás LOD-chunkokon
+    option.DH_SUBSURFACE_SCATTERING = Felszín alatti szóródás LOD-chunkokon
+    option.DH_SCREENSPACE_REFLECTIONS = Képernyőtéri tükröződések LOD-chunkokon
+    option.DISTANT_HORIZONS_SHADOWMAP = §c(NE HASZNÁLD, HA NEM TUDOD, MI EZ)§r DH árnyéktérkép-támogatás
+    option.TOGGLE_VL_FOG = Volumetrikus köd be/ki
+
+    screen.PHYSICS_MOD_OCEAN = Physics Mod §c⚠ OLVASD EL A LEÍRÁST§r
+
+    screen.COLORWHEEL_SETTINGS = Colorwheel beállításai §cⓘ IRIS SZÜKSÉGES§r
+
+ ###################################################### ↑↑↑ THIS SUBMENU'S DESCRIPTIONS
+
+    option.TOGGLE_VL_FOG.comment = Egy nagy gomb, amellyel az összes ködöt kikapcsolhatod.
+    option.DISTANT_HORIZONS_SHADOWMAP.comment =  §cEZ A BEÁLLÍTÁS TÖNKRETESZI A TELJESÍTMÉNYT, AZ ÁRNYÉKOK PEDIG KOCKÁSAK, VIBRÁLÓK ÉS RÉSZLETSZEGÉNYEK LESZNEK TŐLE§r. Állítsd az árnyéktávolságot 32 chunkra (vagy többre). Állítsd az árnyékfelbontást 4096-ra (vagy többre)
+    screen.PHYSICS_MOD_OCEAN.comment = A Physics Mod óceánja támogatott. A modnak saját beállításai vannak hozzá itt: §bBeállítások -> Physics settings -> Ocean§r
+    
+ ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
+option.USE_CUSTOM_DIFFUSE_LIGHTING_COLORS = Egyéni szórtfény-színek
+
+    option.DIRECTLIGHT_DIFFUSE_R = Nap R
+    option.DIRECTLIGHT_DIFFUSE_G = Nap G
+    option.DIRECTLIGHT_DIFFUSE_B = Nap B
+    option.INDIRECTLIGHT_DIFFUSE_R = Környezeti R
+    option.INDIRECTLIGHT_DIFFUSE_G = Környezeti G
+    option.INDIRECTLIGHT_DIFFUSE_B = Környezeti B
+    option.USE_CUSTOM_CLOUD_LIGHTING_COLORS = Egyéni felhőszínek
+    option.DIRECTLIGHT_CLOUDS_R = Nap R
+    option.DIRECTLIGHT_CLOUDS_G = Nap G
+    option.DIRECTLIGHT_CLOUDS_B = Nap B
+    option.INDIRECTLIGHT_CLOUDS_R = Környezeti R
+    option.INDIRECTLIGHT_CLOUDS_G = Környezeti G
+    option.INDIRECTLIGHT_CLOUDS_B = Környezeti B
+    option.USE_CUSTOM_FOG_LIGHTING_COLORS = Egyéni ködszínek
+    option.DIRECTLIGHT_FOG_R = Nap R
+    option.DIRECTLIGHT_FOG_G = Nap G
+    option.DIRECTLIGHT_FOG_B = Nap B
+    option.INDIRECTLIGHT_FOG_R = Környezeti R
+    option.INDIRECTLIGHT_FOG_G = Környezeti G
+    option.INDIRECTLIGHT_FOG_B = Környezeti B
+    option.USE_CUSTOM_SKY_GROUND_LIGHTING_COLORS = Légköri talaj egyéni színe
+    option.SKY_GROUND_R = Talaj R
+    option.SKY_GROUND_G = Talaj G
+    option.SKY_GROUND_B = Talaj B
+ ###################################################### ↑↑↑ THIS SUBMENU'S DESCRIPTIONS
+
+ ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
+screen.DEBUG_SETTINGS = §cHibakeresés§r/kísérleti beállítások
+ ###################################################### ↑↑↑ THIS SUBMENU'S DESCRIPTIONS

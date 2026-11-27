@@ -1,0 +1,66 @@
+# Graphics words to check (all five shaders use the same words)
+
+Change anything you don't like and I'll replace it in every file.
+
+## Kept in English on purpose
+Bloom, bokeh, skybox, voxel, Dithering, LOD, SSAO, FXAA, TAA, SMAA, POM, SSS, PBR / labPBR /
+IntegratedPBR+ (IPBR+), ACT, WSR, GI, ReSTIR, DoF, LUT, tonemap names (ACES, AgX, Reinhard, Lottes,
+Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile names like Ultra.
+
+## Translated
+| English | Hungarian |
+|---|---|
+| Border fog | Peremköd |
+| Atmospheric fog / Cave fog | Légköri köd / Barlangi köd |
+| Light shafts, god rays | Fénynyalábok |
+| Volumetric | Volumetrikus |
+| Real-time shadows / Shadow distance | Valós idejű árnyékok / Árnyéktávolság |
+| Shadowmap | Árnyéktérkép |
+| Edge Shadow (SSAO) | Élárnyékolás (SSAO) |
+| Ambient occlusion | Környezeti takarás |
+| Reflections / World-space / Screen-space | Tükröződések / Világtéri / Képernyőtéri |
+| Anti-aliasing | Élsimítás |
+| Texture filtering / Sharpening | Textúraszűrés / Élesítés (Képélesítés) |
+| Temporal filtering / smoothing / jitter | Időbeli szűrés / simítás / remegtetés |
+| Temporal upscaling | Időbeli felskálázás |
+| Tonemap | Tónusleképezés |
+| Exposure / Auto exposure | Expozíció / Autoexpozíció |
+| Color grading / Color balance | Színkorrekció / Színegyensúly |
+| Lens flare | Lencsecsillanás |
+| Motion blur / Depth of field | Mozgási elmosódás / Mélységélesség |
+| Vignette / Chromatic aberration | Vinyetta / Kromatikus aberráció |
+| Film grain | Filmszemcse |
+| Normal map / Generated normals | Normáltérkép / Generált normálok |
+| Coated textures | Bevont textúrák |
+| Parallax Occlusion Mapping | Parallaxis takarásleképezés (POM) |
+| Specular | Spekuláris |
+| Roughness / Porosity | Érdesség / Porozitás |
+| Emissive / Glowing | Világító |
+| Emission | Fénykibocsátás |
+| Subsurface scattering | Felszín alatti szóródás (SSS) |
+| Blocklight / Skylight | Blokkfény / Égfény |
+| Handheld light | Kézben tartott fény |
+| Lightmap | Fénytérkép |
+| Colored lighting | Színes megvilágítás |
+| Advanced Colored Tracing | Fejlett színes fénykövetés (ACT) |
+| Global illumination | Globális megvilágítás (GI) |
+| Flickering | Vibrálás |
+| Waving leaves / grass / water | Lengő levelek / Lengő fű / Hullámzó víz |
+| Water caustics / Refraction / Foam | Vízkausztika / Fénytörés / Hab |
+| Puddles | Tócsák |
+| Aurora borealis / Nebula / Shooting stars | Sarki fény / Csillagköd / Hullócsillagok |
+| Black hole / Blood moon | Fekete lyuk / Vérhold |
+| Cumulus / Altostratus / Cirrus / Cumulonimbus clouds | Gomolyfelhők / Lepelfelhők / Pehelyfelhők / Zivatarfelhők |
+| Pixelated / Posterization / Halftone / Scanline | Pixeles / Poszterizálás / Féltónus / Képsorok |
+| Letterbox | Fekete sávok |
+| Heat distortion / Shockwave | Hőremegés / Lökéshullám |
+| Preset | Előbeállítás |
+| Set by Style / Set by DQ | Stílus szerint / Részletminőség szerint |
+| Performance impact / cost | Teljesítményigény |
+| Potato (profile) | Krumpli |
+| Opacity | Láthatóság (as in our other translations) |
+| Default | Alapértelmezett (long on value buttons: "Alap" would fit better) |
+
+## Names of things in the game
+Vanilla Java Hungarian (Felvilág, Nether, Az End, End-rúd, Fénylő zuzmó, Sápadt liget…), not the Bedrock
+names our resource pack uses, because these files are meant for every Hungarian player.

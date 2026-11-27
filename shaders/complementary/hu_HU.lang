@@ -1,0 +1,1214 @@
+#shaders/lang/hu_HU.lang
+
+#Profiles
+profile.POTATO=§aKrumpli
+profile.VERYLOW=§aNagyon alacsony
+profile.LOW=§aAlacsony
+profile.MEDIUM=§aKözepes
+profile.HIGH=§eMagas (alapértelmezett)
+profile.VERYHIGH=§eNagyon magas
+profile.ULTRA=§cUltra
+profile.COMPLEMENTARY=§4§lComplementary
+profile.comment=A shaderprofilok a teljesítménybeállításokat módosítják úgy, hogy a látvány és a teljesítmény aránya a lehető legjobb legyen. §e[*]§r Érdemes ezek közül a profilok közül választanod, hacsak nem tudod pontosan, mit csinálsz. §e[*]§r Minden érintett beállítást megtalálsz a "Teljesítmény-beállítások" menüben.
+
+#Information
+screen.INFORMATION=Információ
+screen.INFORMATION.comment=Ebben a részben olyan gombok vannak, amelyek csak tájékoztatásra szolgálnak.
+
+option.info0=§bVidd az egeret egy gombra
+value.info0.0=
+option.info0.comment=Ebben a részben olyan gombok vannak, amelyek csak tájékoztatásra szolgálnak.
+
+option.info1=Hogyan lesz jobb a teljesítmény
+value.info1.0=
+option.info1.comment=- A teljesítmény bonyolult téma a Minecraftban, mert nagyon sok minden hat rá, de ezeket kipróbálhatod:. - Használd az Iris+Sodium modokat az Optifine helyett, mert az Optifine-nal sok a gond, és néha még azt sem engedi, hogy ennek a leírásnak a végét elolvasd. - Állítsd lejjebb a shader "Profil" beállítását, a profilokat gondosan teszteltem, hogy a látvány és a teljesítmény aránya a legjobb legyen. - Csökkentsd a látótávolságot; azt ajánlom, hogy 2-4 chunkkal legyen nagyobb a választott "Profil" "árnyéktávolságánál", tehát például 16 chunk látótávolság a "Magas" profilhoz, 6 chunk a Krumpli profilhoz. - Figyelj rá, hogy a felbontásod ne legyen túl nagy: az 1920x1080 remek a középkategóriás gépekre, az 1440p az erős gépeken használható, a 4k már túlzás. - Figyelj rá, hogy ne legyen rengeteg modod; még ha a legtöbbjük "optimalizáló mod" is, a shadereknél ezek általában nem sokat segítenek. Azt is érdemes megemlíteni, hogy egyes forráscsomagok, különösen azok, amelyek összetettebb növényzetet vagy leveleket adnak a játékhoz, rengeteg teljesítménybe kerülnek.
+
+option.info2=Melyek a legjobb beállítások
+value.info2.0=
+option.info2.comment=- Hogy melyek a legjobb beállítások, az ízlés dolga, de a legtöbb embernek az alapértelmezett "Profil" beállítások szinte a legjobbak. - Az alapértelmezett beállításokat a közösség sokéves értékelése, tesztelése és visszajelzései formálták, miközben nagyon figyeltem a látvány és a teljesítmény arányára. - De ettől még nyugodtan állítgasd őket kedvedre, és érezd jól magad közben!
+
+option.info3=Mi a Profil és a Vizuális stílus
+value.info3.0=
+option.info3.comment=- A "Profil" beállítás a "Teljesítmény-beállítások" menüben található beállításokat módosítja, az ízlés szerinti beállításokat viszont nem érinti. - A "Vizuális stílus" a sok ízlés szerinti beállításnál megtalálható "Stílus szerint" értékeket változtatja meg, de a teljesítményre nincs számottevő hatása. - A Complementary Reimagined és az Unbound között az egyetlen különbség a "Vizuális stílus" alapértelmezett értéke
+
+option.info4=Mi a Forráscsomag-támogatás
+value.info4.0=
+option.info4.comment=- A Forráscsomag-támogatás beállítás határozza meg, hogyan kezeli a shadercsomag a Minecraft különféle blokkjait. - Például az §bIntegratedPBR+§r az aranyblokkot tükröződő felületként kezeli, míg a §elabPBR§r vagy a §eseuspbr§r esetén telepítened kell egy forráscsomagot, amely ezt megmondja a shadernek. - Ha a Forráscsomag-támogatást §aAlap§r értékre állítod, egyetlen blokk sem lesz "különleges", néhány kivételtől (például a víztől) eltekintve.
+
+option.info5=Mik a sárga beállítások
+value.info5.0=
+option.info5.comment=- Ha egy beállítás neve sárga, az azt jelenti, hogy a beállítás mérhetően hat a teljesítményre, noha nem a "Teljesítmény-beállítások" kategóriában van. - Ha a bekapcsolása után a beállítás szövege vörös lesz, az azt jelenti, hogy nagyon sok teljesítménybe kerül.
+
+option.info6=Vannak-e ajánlott modok
+value.info6.0=
+option.info6.comment=- Az Iris és a Sodium mellett, amelyek nélkülözhetetlenek, a jobb teljesítményért ajánlok egy blokkentitásokat optimalizáló modot, például az "Optimized Block Entities" vagy az "Enhanced Block Entities" modot. - Ezenkívül a "RenderScale" mod is jól jöhet a felbontás egyszerű állításához. - Érdemes megemlíteni a "Voxy" és a "Distant Horizons" modot is, amelyekkel rendkívül nagy látótávolságot kaphatsz nem rendkívüli teljesítményigénnyel; azt ajánlom, hogy 64 és 256 chunk közötti Voxy-látótávolságot, illetve 64 és 128 chunk közötti Distant Horizons-távolságot használj, 8-12 chunk rendes látótávolsággal, ha valamelyik modot használod. - Végül ott van az "Euphoria Patches" mod, amely egy módosított, több funkciót és beállítást kínáló Complementaryt ad a shaderlistádhoz; emellett több Iris-javítást és -finomítást is hoz akkor is, ha nem a módosított Complementary-Euphoria shadercsomagot használod, például a színes megvilágítás nagyon távoli világkoordinátákon is működni fog.
+
+option.info7=Hol kérdezhetsz, hol jelenthetsz hibát
+value.info7.0=
+option.info7.comment=- Kérlek, a kérdéseiddel a Complementary Discord-szerverét keresd fel, vagy használd a Github-oldal "issues" részét. - www.complementary.dev/discord. - www.complementary.dev/github
+
+option.info8=Hogyan lehetsz a közösség tagja
+value.info8.0=
+option.info8.comment=- Csatlakozz a Complementary Discord-szerveréhez, hogy barátságos közösségünk tagja legyél, és elérd a fejlesztőket vagy a közösség tapasztalt tagjait. - www.complementary.dev/discord
+
+option.info9=Hogyan támogathatod a Complementaryt
+value.info9.0=
+option.info9.comment=- A Complementaryt azzal támogathatod a legjobban, ha megosztod a barátaiddal vagy a közösségi médiában, de a fő fejlesztőt (engem!) közvetlenül is támogathatod a Patreonon. - www.patreon.com/emingt
+
+option.info10=Közreműködők
+value.info10.0=
+option.info10.comment=- EminGT: a Complementary fő fejlesztője. - Capt Tatsu: a BSL Shaders fejlesztője, az ő nagylelkűsége tette egyáltalán lehetővé a Complementaryt. - Külön köszönet: IMS212, sp614x, Chocapic13, Robobo1221, SixthSurge, null511, fayer3, catlikecoding, Builderb0y, Jessie, SpacEagle17, isuewo, flytrap, gri573, FoZy-STYLE, plazmal, aceralex
+
+#Style
+option.SHADER_STYLE=Vizuális stílus
+option.SHADER_STYLE.comment=A shadercsomag alapértelmezett vizuális stílusát határozza meg. §bReimagined§r: kiegészíti a Minecraftot, megőrizve annak egyedi látványelemeit. §dUnbound§r: félig valósághű, fantasy stílusban dolgozza át a Minecraft látványát. §e[*]§r Érintett beállítások: Víz stílusa, Felhők stílusa, Nap/Hold stílusa, Nap/Hold szöge, Sarki fény stílusa, Világító ércek.
+value.SHADER_STYLE.1=§bReimagined
+value.SHADER_STYLE.4=§dUnbound
+
+#Screens
+screen.PERFORMANCE_SETTINGS=§eTeljesítmény-beállítások§r
+screen.PERFORMANCE_SETTINGS.comment=Olyan beállítások, amelyek közvetlenül a teljesítményre hatnak, és amelyeket a különböző shaderprofilok módosítanak.
+
+screen.ATMOSPHERE_SETTINGS=Légkör
+screen.ATMOSPHERE_SETTINGS.comment=A légkörrel kapcsolatos beállítások.
+
+screen.ATM_COLOR_SETTINGS=Légkör színszorzói
+screen.ATM_COLOR_SETTINGS.comment=Lehetővé teszi a légkör színeinek testreszabását; ezek főleg az égbolton és a ködben látszanak.
+
+screen.MORNING_ATM_MULTS=Napkelte/napnyugta
+screen.NOON_ATM_MULTS=Dél
+screen.NIGHT_ATM_MULTS=Éjszaka
+screen.RAIN_ATM_MULTS=Esős idő
+screen.NETHER_ATM_MULTS=Nether dimenzió
+screen.END_ATM_MULTS=End dimenzió
+
+screen.CLOUD_SETTINGS=Felhők
+screen.CLOUD_SETTINGS.comment=A felhőkkel kapcsolatos beállítások.
+
+screen.CLOUD_COLOR_SETTINGS=Felhők színe
+screen.CLOUD_COLOR_SETTINGS.comment=Beállítások a felhők színének megváltoztatásához.
+
+screen.CLOUD_UNBOUND_SETTINGS=Unbound felhőbeállítások
+screen.CLOUD_REIMAGINED_SETTINGS=Reimagined felhőbeállítások
+
+screen.FOG_SETTINGS=Köd
+screen.FOG_SETTINGS.comment=A különféle ködfajtákkal kapcsolatos beállítások.
+
+screen.SUN_MOON_SETTINGS=Nap / Hold
+screen.SUN_MOON_SETTINGS.comment=A Nappal és a Holddal kapcsolatos beállítások.
+
+screen.NETHER_SETTINGS=Nether dimenzió
+screen.NETHER_SETTINGS.comment=A Nether dimenzióval kapcsolatos beállítások.
+
+screen.END_SETTINGS=End dimenzió
+screen.END_SETTINGS.comment=Az End dimenzióval kapcsolatos beállítások.
+
+screen.WEATHER_SETTINGS=Eső / időjárás
+screen.WEATHER_SETTINGS.comment=Az időjárási viszonyokkal kapcsolatos beállítások
+
+screen.CAMERA_SETTINGS=Kamera
+screen.CAMERA_SETTINGS.comment=A nézettel és a kamerával kapcsolatos beállítások.
+
+screen.TONEMAP_SETTINGS=Színegyensúly
+screen.TONEMAP_SETTINGS.comment=A látvány színegyensúlyát meghatározó beállítások.
+
+screen.COLORGRADING_SETTINGS=Színkorrekció
+screen.COLORGRADING_SETTINGS.comment=Beállítások a végső színcsatornák keveréséhez.
+
+screen.WORLD_BLUR_SETTINGS=Világ elmosódása
+screen.WORLD_BLUR_SETTINGS.comment=A világot látványosan elmosó effektek beállításai.
+
+screen.TAA_SETTINGS=Időbeli szűrés beállításai
+screen.TAA_SETTINGS.comment=Az időbeli élsimítás (TAA) működését meghatározó beállítások.
+
+screen.MATERIAL_SETTINGS=Anyagok
+screen.MATERIAL_SETTINGS.comment=A Minecraft anyagaival kapcsolatos beállítások.
+
+screen.IPBR_SETTINGS=IntegratedPBR+ anyagok
+screen.IPBR_SETTINGS.comment=Az IntegratedPBR+ funkcióival kapcsolatos beállítások.
+
+screen.GLOWING_ORE_SETTINGS=Világító ércek
+screen.GLOWING_ORE_SETTINGS.comment=Beállítások az ércblokkok fénykibocsátásának állításához.
+
+screen.GLOWING_STUFF_SETTINGS=Világító dolgok
+screen.GLOWING_STUFF_SETTINGS.comment=Beállítások egyéb blokkok fénykibocsátásának állításához.
+
+screen.OTHER_IPBR_SETTINGS=Egyéb IPBR+ funkciók
+screen.OTHER_IPBR_SETTINGS.comment=Egyéb IntegratedPBR+ beállítások.
+
+screen.CUSTOM_PBR_SETTINGS=labPBR/seuspbr anyagok
+screen.CUSTOM_PBR_SETTINGS.comment=A labPBR/seuspbr funkcióival kapcsolatos beállítások.
+
+screen.LIGHTING_SETTINGS=Megvilágítás
+screen.LIGHTING_SETTINGS.comment=A megvilágítással kapcsolatos beállítások.
+
+screen.LIGHT_COLOR_SETTINGS=Megvilágítás színszorzói
+screen.LIGHT_COLOR_SETTINGS.comment=Lehetővé teszi a megvilágítás színeinek testreszabását; ezek minden felületen látszanak.
+
+screen.MORNING_LIGHT_MULTS=Napkelte/napnyugta
+screen.NOON_LIGHT_MULTS=Dél
+screen.NIGHT_LIGHT_MULTS=Éjszaka
+screen.RAIN_LIGHT_MULTS=Esős idő
+screen.NETHER_LIGHT_MULTS=Nether dimenzió
+screen.END_LIGHT_MULTS=End dimenzió
+
+screen.BLOCKLIGHT_SETTINGS=Blokkfény §e[*]§r
+screen.BLOCKLIGHT_SETTINGS.comment=Beállítások a fényforrásblokkok által kibocsátott fény állításához. §e[*]§r A vörös/zöld/kék színbeállítások a legtöbb fényre nem hatnak, ha a Fejlett színes fénykövetés be van kapcsolva.
+
+screen.MOON_PHASE_INF_SETTINGS=Holdfázis hatása
+screen.MOON_PHASE_INF_SETTINGS.comment=Beállítások annak meghatározásához, hogyan hatnak a különböző holdfázisok az éjszakai megvilágításra.
+
+screen.ACT_FEATURES_SETTINGS=ACT-exkluzív funkciók §e[*]§r
+screen.ACT_FEATURES_SETTINGS.comment=Olyan funkciók beállításai, amelyek csak a Fejlett színes fénykövetéssel érhetők el. §e[*]§r Ezek a funkciók csak akkor működnek, ha a Fejlett színes fénykövetés be van kapcsolva a Teljesítmény-beállításokban, és a rendszered támogatja.
+
+screen.PIXELATED_LIGHTING_SETTINGS=Pixeles megvilágítás
+screen.PIXELATED_LIGHTING_SETTINGS.comment=Beállítások, amelyekkel egyes fényhatások pixelessé tehetők.
+
+screen.WATER_SETTINGS=Víz
+screen.WATER_SETTINGS.comment=A vízzel kapcsolatos beállítások.
+
+screen.WATER_COLOR_SETTINGS=Vízfelszín színe
+
+screen.UNDERWATER_COLOR_SETTINGS=Víz alatti szín
+
+screen.WATER_WAVE_SETTINGS=Hullámzó víz normáljai §e[*]§r
+screen.WATER_WAVE_SETTINGS.comment=Beállítások a víz felszínének irányát módosító hullámok (normálok) testreszabásához. §e[*]§r Ezek a beállítások csak akkor működnek, ha a Víz stílusa "Reimagined + hullámok" vagy "Unbound".
+
+screen.WAVING_SETTINGS=Mozgó textúrák
+screen.WAVING_SETTINGS.comment=A mozgó textúrákkal kapcsolatos beállítások.
+
+screen.OTHER_SETTINGS=Egyéb
+screen.OTHER_SETTINGS.comment=Olyan beállítások, amelyek egyik másik kategóriába sem illenek.
+
+screen.SELECT_OUTLINE_SETTINGS=Kijelölés körvonala
+screen.SELECT_OUTLINE_SETTINGS.comment=A blokk-kijelölés körvonalát módosító beállítások.
+
+screen.WORLD_OUTLINE_SETTINGS=Világ körvonala
+screen.WORLD_OUTLINE_SETTINGS.comment=A választható körvonaleffektek beállításai.
+
+#Settings
+option.RP_MODE=Forráscsomag-támogatás
+option.RP_MODE.comment=Sok belső számítást megváltoztat, amelyek meghatározzák, hogyan jelennek meg a különböző blokkok és anyagok. §bIntegrated PBR+§r: számított PBR és extra effektek, a legtöbb esetben erősen ajánlott. §aAlap§r: nincs PBR és nincsenek extra effektek. §elabPBR/seuspbr§r: az anyagok a szükséges PBR-forráscsomagokból származnak.
+value.RP_MODE.0=§aAlap
+value.RP_MODE.1=§bIntegrated PBR+
+value.RP_MODE.2=§eseuspbr (csomag kell)
+value.RP_MODE.3=§elabPBR (csomag kell)
+
+option.WATER_REFLECT_QUALITY=Víztükröződés minősége
+option.WATER_REFLECT_QUALITY.comment=Az áttetsző felületeken megjelenő tükröződések minőségét állítja. §cKözepes§r: képernyőtéri, sugárkövetéses tükröződések a vízen és az áttetsző felületeken. §eKrumpli§r: a víz és az áttetsző felületek tükröződését egy gyorsabb módszerrel váltja ki, ami bizonyos helyzetekben hibásan nézhet ki. §aKI§r: nincs tükröződés.
+value.WATER_REFLECT_QUALITY.-1=§aKI
+value.WATER_REFLECT_QUALITY.0=§aCsak égbolt
+value.WATER_REFLECT_QUALITY.1=§eKrumpli
+value.WATER_REFLECT_QUALITY.2=§cKözepes
+
+option.BLOCK_REFLECT_QUALITY=Blokktükröződés minősége §e[*]§r
+option.BLOCK_REFLECT_QUALITY.comment=A tömör anyagokon megjelenő tükröződések minőségét állítja. §cMagas§r: a Nap/Hold csillanásai + fejlett tükröző visszaverődések. §eAlacsony§r: csak a Nap/Hold csillanásai. §e[*]§r Ahhoz, hogy bármilyen tükröző visszaverődés megjelenjen, a Forráscsomag-támogatás beállítás nem lehet Alap értéken.
+value.BLOCK_REFLECT_QUALITY.0=§aKI
+value.BLOCK_REFLECT_QUALITY.1=§eAlacsony
+value.BLOCK_REFLECT_QUALITY.3=§cMagas
+
+option.SHADOW_QUALITY=Valós idejű árnyékok
+option.SHADOW_QUALITY.comment=Az árnyékok minőségét állítja. Minden magasabb fokozat tovább csökkenti az árnyékok zajos képhibáit, az §eAlacsony§r és a §eNagyon alacsony§r egyszerűbb árnyékszűrést használ, a §eNagyon alacsony§r a színes árnyékokat is kikapcsolja, a §aKI§r teljesen kikapcsolja az árnyékokat és a fénynyalábokat. §e[*]§r Ez a beállítás belsőleg legfeljebb "Alacsony" lehet, ha kikapcsolod az Időbeli szűrést, vagy bekapcsolod a Pixeles árnyékok beállítást.
+value.SHADOW_QUALITY.-1=§aKI
+value.SHADOW_QUALITY.0=§eNagyon alacsony
+value.SHADOW_QUALITY.1=§eAlacsony
+value.SHADOW_QUALITY.2=§eKözepes
+value.SHADOW_QUALITY.3=§cMagas
+value.SHADOW_QUALITY.4=§cNagyon magas
+value.SHADOW_QUALITY.5=§4§lUltra
+
+option.LIGHTSHAFT_QUALI_DEFINE=Fénynyalábok minősége §e[*]§r
+option.LIGHTSHAFT_QUALI_DEFINE.comment=A fénynyalábok minőségét állítja. Minden magasabb fokozat tovább csökkenti a zajos képhibákat. §e[*]§r A fénynyalábok csak akkor működnek, ha a "Valós idejű árnyékok" beállítás nem KI értéken áll. §e[*]§r Ez a beállítás az End-nyalábok minőségét is szabályozza, azzal a kivétellel, hogy a "KI" érték ott "Alacsony"-nak számít.
+value.LIGHTSHAFT_QUALI_DEFINE.0=§aKI
+value.LIGHTSHAFT_QUALI_DEFINE.1=§eAlacsony
+value.LIGHTSHAFT_QUALI_DEFINE.2=§eKözepes
+value.LIGHTSHAFT_QUALI_DEFINE.3=§cMagas
+value.LIGHTSHAFT_QUALI_DEFINE.4=§4§lNagyon magas
+
+option.shadowDistance=Árnyéktávolság
+option.shadowDistance.comment=Azt állítja, hogy a játékostól milyen távolságig jelennek meg a valós idejű árnyékok. §c[-]§r Alacsonyabb értékeknél a fénynyalábok túlzottan átszivároghatnak.
+value.shadowDistance.64.0=§a4 chunk §c[-]
+value.shadowDistance.80.0=§a5 chunk §c[-]
+value.shadowDistance.96.0=§a6 chunk §c[-]
+value.shadowDistance.112.0=§a7 chunk §c[-]
+value.shadowDistance.128.0=§a8 chunk
+value.shadowDistance.160.0=§e10 chunk
+value.shadowDistance.192.0=§e12 chunk
+value.shadowDistance.224.0=§e14 chunk
+value.shadowDistance.256.0=§c16 chunk
+value.shadowDistance.320.0=§c20 chunk
+value.shadowDistance.384.0=§4§l24 chunk
+value.shadowDistance.512.0=§4§l32 chunk
+value.shadowDistance.768.0=§4§l§n§o48 chunk
+value.shadowDistance.1024.0=§4§k-§r§4§l§n§o64 chunk§r§4§k-
+
+option.ENTITY_SHADOW=Entitások árnyéka
+option.ENTITY_SHADOW.comment=Bekapcsolja az entitások és a blokkentitások által vetett árnyékokat. A "Sima entitások" például az állatokat és a szörnyeket jelenti, a "Teljes" érték pedig a blokkentitásokat, például a ládákat is magában foglalja. §c[-]§r Az entitások árnyéka a vártnál sokkal jobban hat a teljesítményre, egyes esetekben az FPS-ed több mint 50%-át is elviheti.
+value.ENTITY_SHADOW.-1=§aKI
+value.ENTITY_SHADOW.1=§cSima entitások
+value.ENTITY_SHADOW.2=§4§k-§r§4§l§n§oTeljes§r§4§k- §r§c[-]
+
+option.DETAIL_QUALITY=Részletminőség
+option.DETAIL_QUALITY.comment=Több apróságot állít, amelyek hatnak a teljesítményre. Ezek minőségét állítja: a víz anyaga, TAA, megvilágítási finomítások, éjszakai csillagköd, Nether-vihar, az égi effektek tükröződése, az esőtócsák pontossága, hullámzó és lengő effektek, mozgási elmosódás, tükröződésjavítások, textúraszűrés az áttetsző felületeken
+value.DETAIL_QUALITY.0=§aKrumpli
+value.DETAIL_QUALITY.2=§eKözepes
+value.DETAIL_QUALITY.3=§cMagas
+value.DETAIL_QUALITY.4=§4§k-§r§4§l§n§oUltra§r§4§k-
+
+option.CLOUD_QUALITY=Felhők minősége
+option.CLOUD_QUALITY.comment=A Reimagined/Unbound stílusú felhők megvilágításának, részletességének és mintavételezésének minőségét állítja. §e[*]§r Ez a beállítás csak a "Reimagined" vagy az "Unbound" felhőstílussal működik.
+value.CLOUD_QUALITY.0=§aKI
+value.CLOUD_QUALITY.1=§aAlacsony
+value.CLOUD_QUALITY.2=§eKözepes
+value.CLOUD_QUALITY.3=§cMagas
+
+option.FXAA_DEFINE=Élsimítás (FXAA)
+option.FXAA_DEFINE.comment=Bekapcsolja a gyors közelítő élsimítást (FXAA), amely lényegében egy simább képet adó effekt.
+value.FXAA_DEFINE.-1=§aKI
+value.FXAA_DEFINE.1=§eBE
+
+option.SSAO_QUALI_DEFINE=Élárnyékolás (SSAO) minősége
+option.SSAO_QUALI_DEFINE.comment=A képernyőtéri környezeti takarás (SSAO) minőségét állítja, amely extra környezeti árnyékolást ad a jelenet éleihez. Minden magasabb fokozat tovább csökkenti az SSAO zajos képhibáit.
+value.SSAO_QUALI_DEFINE.0=§aKI
+value.SSAO_QUALI_DEFINE.2=§eKözepes
+value.SSAO_QUALI_DEFINE.3=§cMagas
+
+option.ANISOTROPIC_FILTER=Textúraszűrés
+option.ANISOTROPIC_FILTER.comment=Anizotróp szűréssel javítja a MIP-leképezett textúrák minőségét. §e[*]§r Ügyelj rá, hogy a videobeállításokban a "MIP-leképezés mértéke" a legnagyobb (4) legyen, különben nem kapsz jó eredményt.
+value.ANISOTROPIC_FILTER.0=§aKI
+value.ANISOTROPIC_FILTER.4=§e4x
+value.ANISOTROPIC_FILTER.8=§e8x
+value.ANISOTROPIC_FILTER.16=§4§l16x
+
+option.COLORED_LIGHTING=Fejlett színes fénykövetés §e[*]§r
+option.COLORED_LIGHTING.comment=Voxelizálással és elárasztásos (floodfill) megvilágítással színt ad a blokkfénynek, emellett néhány új fényt is bevezet. §e[*]§r Ez a funkció csak Irisen és a támogatott platformokon működik. §e[*]§r Ez a beállítás kikapcsol, ha a "Valós idejű árnyékok" KI értéken áll. §a[+]§r A Fejlett színes fénykövetés rendszere néhány további funkciót is elérhetővé tesz, amelyeket egyenként be- és kikapcsolhatsz az "Egyéb" -> "ACT-exkluzív funkciók" menüben. §c[-]§r Ennél az effektnél a magas chunkértékek a vártnál sokkal jobban hatnak a teljesítményre, minden lépés több mint kétszer annyi teljesítménybe kerülhet, mint az előző fokozat. §c[-]§r A színes megvilágításnál előfordulhat, hogy a fény színe átszivárog a nem teljes blokkoknál vagy a modok blokkjainál.
+value.COLORED_LIGHTING.0=§aKI
+value.COLORED_LIGHTING.128=§c4 chunk
+value.COLORED_LIGHTING.192=§c6 chunk
+value.COLORED_LIGHTING.256=§4§l8 chunk
+value.COLORED_LIGHTING.384=§4§l12 chunk
+value.COLORED_LIGHTING.512=§4§l§n§o16 chunk
+value.COLORED_LIGHTING.768=§4§l§n§o24 chunk §r§c[-]
+value.COLORED_LIGHTING.1024=§4§k-§r§4§l§n§o32 chunk§r§4§k- §r§c[-]
+
+option.WORLD_SPACE_REFLECTIONS=Világtéri tükröződések §e[*]§r
+option.WORLD_SPACE_REFLECTIONS.comment=A tükröződéseket a képernyőtér helyett a világtérben számítja ki. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színes fénykövetés be van kapcsolva a Teljesítmény-beállításokban, és a rendszered támogatja. §e[*]§r Az effekt legnagyobb távolsága a Fejlett színes fénykövetés távolságától függ, de technikai okokból belsőleg legfeljebb 16 chunk lehet. §c[-]§r Ez az effekt súlyosan ronthatja a teljesítményt, különösen a Fejlett színes fénykövetés nagyobb távolságainál. §c[-]§r A világtéri tükröződéseknél többféle hiba is előfordulhat modokkal vagy forráscsomagokkal.
+value.WORLD_SPACE_REFLECTIONS.-1=§aKI
+value.WORLD_SPACE_REFLECTIONS.1=§4§l§n§oBE
+
+option.WORLD_SPACE_REF_MODE=WSR mód §e[*]§r
+option.WORLD_SPACE_REF_MODE.comment=A világtéri tükröződések működési módját határozza meg. §e[*]§r A "Csak WSR" mód arra jó, hogy megszüntesse a képernyőtéri tükröződések összes képhibáját, mert csak a világtéri tükröződéseket mutatja, a "WSR + SSR" mód viszont összességében részletesebb tükröződést ad, mert a képernyőtéri tükröződések a képernyőn látható minden részlethez hozzáférnek, és nem korlátozódnak a blokkokra vagy egy adott távolságra.
+value.WORLD_SPACE_REF_MODE.1=Csak WSR
+value.WORLD_SPACE_REF_MODE.2=WSR + SSR
+
+option.WORLD_SPACE_PLAYER_REF=Játékos tükröződése (WSR)
+option.WORLD_SPACE_PLAYER_REF.comment=A saját játékosod modellje is megjelenik a világtéri tükröződésekben.
+value.WORLD_SPACE_PLAYER_REF.-1=KI
+value.WORLD_SPACE_PLAYER_REF.1=BE
+
+option.SSAO_I=Élárnyékolás intenzitása (SSAO)
+option.SSAO_I.comment=A képernyőtéri környezeti takarás (SSAO) erősségét határozza meg, amely extra környezeti árnyékolást ad a jelenet éleihez. §e[*]§r Ez a beállítás nem működik, ha az SSAO ki van kapcsolva a "Teljesítmény-beállítások" menüben.
+value.SSAO_I.0=KI
+
+option.VANILLAAO_I=Élárnyékolás intenzitása (vanilla)
+option.VANILLAAO_I.comment=A Minecraft saját környezeti takarásának erősségét határozza meg, amely extra környezeti árnyékolást ad a jelenet éleihez.
+value.VANILLAAO_I.0=KI
+
+option.BORDER_FOG=Peremköd
+option.BORDER_FOG.comment=Sűrű köd a betöltött világ szélén, amely elrejti a chunkok határát. §e[*]§r 8 chunknál kisebb látótávolságnál érdemes kikapcsolni a Peremködöt.
+
+option.ATM_FOG_MULT=Légköri köd
+option.ATM_FOG_MULT.comment=A magasságtól függő köd intenzitását állítja.
+value.ATM_FOG_MULT.0.50=Nagyon finom
+value.ATM_FOG_MULT.0.65=Finom
+value.ATM_FOG_MULT.0.80=Normál
+value.ATM_FOG_MULT.0.95=Erős
+
+option.ATM_FOG_DISTANCE=Légköri köd távolsága
+option.ATM_FOG_DISTANCE.comment=Azt állítja, hogy a kamerától milyen távolságban kezd megjelenni a légköri köd. §e[*]§r Vedd figyelembe, hogy a köd távolságát a Videobeállítások Látótávolság beállítása is automatikusan módosítja.
+
+option.ATM_FOG_ALTITUDE=Légköri köd magassága
+option.ATM_FOG_ALTITUDE.comment=Azt a magasságot határozza meg, ahol a légköri köd a legerősebben látszik.
+
+option.CAVE_FOG=Barlangi köd
+option.CAVE_FOG.comment=Extra ködöt kapcsol be a mélyen a föld alatt lévő területeken.
+
+option.LIGHTSHAFT_BEHAVIOUR=Fénynyalábok módja
+option.LIGHTSHAFT_BEHAVIOUR.comment=A fénynyalábok viselkedését határozza meg. §a[+]§r A jelenetfüggő fénynyalábok automatikusan váltanak a hagyományos és az extrém mód között, hogy a legjobb eredményt adják. §c[-]§r Az extrém mód általános játékhoz nem ajánlott, és súlyosan ronthatja a teljesítményt.
+value.LIGHTSHAFT_BEHAVIOUR.0=KI
+value.LIGHTSHAFT_BEHAVIOUR.1=Jelenetfüggő §a[+]
+value.LIGHTSHAFT_BEHAVIOUR.2=Hagyományos
+value.LIGHTSHAFT_BEHAVIOUR.3=Extrém §c[-]
+
+option.LIGHTSHAFT_SMOKE=§eFüstös fénynyalábok§r
+option.LIGHTSHAFT_SMOKE.comment=Volumetrikus füstöt ad a fénynyalábokhoz. §c[-]§r Ez az effekt súlyosan ronthatja a teljesítményt.
+
+option.SPECIAL_PALE_GARDEN_LIGHTSHAFTS=Sápadt liget különleges nyalábjai
+option.SPECIAL_PALE_GARDEN_LIGHTSHAFTS.comment=Különösen látványossá teszi a fénynyalábokat a "Sápadt liget" biomban.
+
+option.LIGHTSHAFT_NOON_I=Fénynyalábok déli szorzója
+option.LIGHTSHAFT_SUNSET_I=Fénynyalábok napnyugtai szorzója
+option.LIGHTSHAFT_NIGHT_I=Fénynyalábok éjszakai szorzója
+option.LIGHTSHAFT_RAIN_I=Fénynyalábok esős szorzója
+option.LIGHTSHAFT_WATER_I=Fénynyalábok víz alatti szorzója
+
+option.LIGHTSHAFT_SUNSET_SATURATION=Fénynyalábok színe napnyugtakor
+option.LIGHTSHAFT_SUNSET_SATURATION.comment=Azt állítja, mennyi extra színtelítettséget kap a fénynyalábok színe napkeltekor és napnyugtakor. A magasabb értékek vöröses narancssárgát adnak, az alacsonyabbak a sárga felé tolják el a színt.
+
+option.CLOUD_STYLE_DEFINE=Felhők stílusa
+option.CLOUD_STYLE_DEFINE.comment=A felhők stílusát határozza meg. §e[*]§r A "Stílus szerint" azt jelenti, hogy a beállítást automatikusan a shaderbeállítások főmenüjében található "Vizuális stílus" határozza meg. §e[*]§r A "Vanilla" stílushoz a felhőknek bekapcsolva kell lenniük a Videobeállításokban.
+value.CLOUD_STYLE_DEFINE.-1=Stílus szerint
+value.CLOUD_STYLE_DEFINE.0=KI
+value.CLOUD_STYLE_DEFINE.1=Reimagined
+value.CLOUD_STYLE_DEFINE.3=Unbound
+value.CLOUD_STYLE_DEFINE.50=Vanilla §e[*]
+
+option.CLOUD_SHADOWS=Felhők árnyéka
+option.CLOUD_SHADOWS.comment=Bekapcsolja a felhők által vetett árnyékokat. §e[*]§r Ez a beállítás csak a "Reimagined" vagy az "Unbound" felhőstílussal működik. §e[*]§r Ha a Felhők stílusa "Unbound", a felhők árnyéka véletlenszerűen jön létre, mert az Unbound felhők összetettebbek.
+
+option.CLOUD_CLOSED_AREA_CHECK=Nincs felhő beltérben
+option.CLOUD_CLOSED_AREA_CHECK.comment=További ellenőrzéseket végez, hogy zárt térben ne jelenjenek meg felhők. §e[*]§r Ez a beállítás csak a "Reimagined" vagy az "Unbound" felhőstílussal működik. §e[*]§r Ez a beállítás kikapcsol, ha a "Valós idejű árnyékok" KI értéken áll.
+
+option.CLOUD_ALT1=Felhők magassága §e[*]§r
+option.CLOUD_ALT1.comment=Azt a világmagasságot határozza meg, ahol a felhők megjelennek. §e[*]§r Ezt az értéket a dimenzió beállításai és a modok belsőleg növelhetik vagy csökkenthetik. §e[*]§r Ez a beállítás csak a "Reimagined" vagy az "Unbound" felhőstílussal működik.
+
+option.CLOUD_SPEED_MULT=Felhők sebessége
+option.CLOUD_SPEED_MULT.comment=Azt határozza meg, milyen gyorsan mozognak a felhők. A "Világidőhöz igazítva" érték a Minecraft világidejével lépteti a felhők helyzetét; így az azonos szerveren lévő játékosok ugyanolyannak látják a felhőket. §e[*]§r Ez a beállítás csak a "Reimagined" vagy az "Unbound" felhőstílussal működik.
+value.CLOUD_SPEED_MULT.100=Világidőhöz igazítva
+
+option.CLOUD_R=Felhők vörös szorzója
+option.CLOUD_G=Felhők zöld szorzója
+option.CLOUD_B=Felhők kék szorzója
+
+option.CLOUD_UNBOUND_AMOUNT=Felhők mennyisége
+option.CLOUD_UNBOUND_AMOUNT.comment=Az Unbound felhők mennyiségét állítja.
+
+option.CLOUD_UNBOUND_SIZE_MULT=Felhők aprósága §c[-]§r
+option.CLOUD_UNBOUND_SIZE_MULT.comment=Az Unbound felhők méretét állítja. A magasabb értékek kisebb felhőket adnak. §c[-]§r Ha megváltoztatod ezt a beállítást, kikapcsol a Complementary "felhők szinkronizálása az azonos szerveren lévő játékosok között" funkciója.
+
+option.CLOUD_UNBOUND_RAIN_ADD=Többletfelhő esőben
+option.CLOUD_UNBOUND_RAIN_ADD.comment=Azt állítja, mennyivel nő a felhők mennyisége esőben és hóesésben.
+prefix.CLOUD_UNBOUND_RAIN_ADD=+
+
+option.DOUBLE_REIM_CLOUDS=Dupla Reimagined felhők
+option.DOUBLE_REIM_CLOUDS.comment=Bekapcsol egy második Reimagined felhőréteget. §e[*]§r Ez a beállítás csak a "Reimagined" felhőstílussal működik.
+
+option.CLOUD_ALT2=2. felhőréteg magassága
+option.CLOUD_ALT2.comment=Azt a világmagasságot határozza meg, ahol a második réteg felhői megjelennek. §e[*]§r Ez a beállítás csak akkor működik, ha a "Dupla Reimagined felhők" be van kapcsolva a "Reimagined" felhőstílus mellett.
+
+option.NETHER_STORM=§eNether-vihar§r
+option.NETHER_STORM.comment=Füstszerű volumetrikus effektet ad a Nether dimenzióhoz. §c[-]§r Ez az effekt ronthatja a teljesítményt.
+
+option.NETHER_STORM_I=Nether-vihar láthatósága
+option.NETHER_STORM_I.comment=A Nether-vihar láthatóságát állítja.
+
+option.NETHER_STORM_LOWER_ALT=Nether-vihar alsó határa
+option.NETHER_STORM_LOWER_ALT.comment=A Nether-vihar alsó kezdőpontját határozza meg. A Nether-vihar e magasság alatt nem jelenik meg, és közvetlenül e magasság fölött a legfényesebb.
+
+option.NETHER_STORM_HEIGHT=Nether-vihar magassága
+option.NETHER_STORM_HEIGHT.comment=Azt határozza meg, milyen magasra nyúlik a Nether-vihar. Ha csökkented ezt az értéket, a Nether-vihar a "Nether-vihar alsó határa" közelében gyűlik össze.
+
+option.NETHER_VIEW_LIMIT=§eNether látáskorlátja§r
+option.NETHER_VIEW_LIMIT.comment=Azt a legnagyobb távolságot határozza meg, ameddig a köd engedi ellátni a Netherben. §c[-]§r Ennek a beállításnak a növelése ronthatja a teljesítményt, ha a "Nether-vihar" be van kapcsolva.
+value.NETHER_VIEW_LIMIT.96.0=6 chunk
+value.NETHER_VIEW_LIMIT.112.0=7 chunk
+value.NETHER_VIEW_LIMIT.128.0=8 chunk
+value.NETHER_VIEW_LIMIT.160.0=10 chunk
+value.NETHER_VIEW_LIMIT.192.0=12 chunk
+value.NETHER_VIEW_LIMIT.224.0=14 chunk
+value.NETHER_VIEW_LIMIT.256.0=16 chunk
+value.NETHER_VIEW_LIMIT.320.0=20 chunk
+value.NETHER_VIEW_LIMIT.384.0=24 chunk
+value.NETHER_VIEW_LIMIT.512.0=32 chunk §c[-]
+value.NETHER_VIEW_LIMIT.768.0=48 chunk §c[-]
+value.NETHER_VIEW_LIMIT.1024.0=64 chunk §c[-]
+value.NETHER_VIEW_LIMIT.99999.0=Korlátlan §c[-]
+
+option.NETHER_COLOR_MODE=Színmód
+option.NETHER_COLOR_MODE.comment=Azt határozza meg, hogyan kezeli a shader a környezet színeit a Netherben. Állandó: a színek nem változnak a biomok között. Biomfüggő: a színek a biomtól függően változnak. Biomfüggő (módosított): biomfüggő, de a színeket újra kiegyensúlyoztam, hogy jobban illjenek a Complementary alapértelmezett látványvilágához.
+value.NETHER_COLOR_MODE.3=Biomfüggő (módosított)
+value.NETHER_COLOR_MODE.2=Biomfüggő
+value.NETHER_COLOR_MODE.0=Állandó
+
+option.END_BEAM_INTENSITY=End-nyalábok intenzitása
+option.END_BEAM_INTENSITY.comment=Az End dimenzióban látható nyalábok fényerejét állítja.
+
+option.END_STAR_INTENSITY=End-csillagok intenzitása
+option.END_STAR_INTENSITY.comment=Az End dimenzióban látható csillagok fényerejét állítja.
+
+option.END_FLASHES=End-villanások
+option.END_FLASHES.comment=Bekapcsolja a Minecraft 1.21.9-ben bevezetett "End-villanás" környezeti jelenség támogatását. Az égen látható villanások intenzitása közvetlenül az End-nyalábok intenzitásához kötődik.
+
+option.END_BEAM_CENTER_ALT=End-nyalábok középmagassága
+option.END_BEAM_CENTER_ALT.comment=Azt állítja, hogy a világ melyik y-szintje legyen az End-nyalábok középmagassága.
+
+option.END_BEAM_HEIGHT=End-nyalábok magassága
+option.END_BEAM_HEIGHT.comment=Az End-nyalábok tényleges magasságát állítja.
+
+option.TM_EXPOSURE=Általános fényerő
+option.TM_EXPOSURE.comment=Más néven "Tónusleképezés expozíciója". A teljes kép általános fényerejét állítja.
+
+option.TM_CONTRAST=Általános kontraszt
+option.TM_CONTRAST.comment=Azt állítja, mennyire sötétek a sötét színek, és mennyire világosak a világos színek.
+
+option.T_SATURATION=Telítettség
+option.T_SATURATION.comment=A kép általános színességét állítja.
+
+option.T_VIBRANCE=Halványabb színek telítettsége
+option.T_VIBRANCE.comment=Más néven "Vibrance". A kép színességét állítja, de az eleve színes képpontokra kevésbé hat.
+
+option.TM_DARK_DESATURATION=Fakítás sötétben
+option.TM_DARK_DESATURATION.comment=Azt állítja, mennyire fakulnak ki a színek a sötétebb területeken.
+
+option.TM_WHITE_PATH=Fehér elérhetősége
+option.TM_WHITE_PATH.comment=Azt állítja, milyen könnyen érik el a világosabb színek a fehéret.
+
+option.COLORGRADING=§eSzínkorrekció
+option.COLORGRADING.comment=Bekapcsolja azokat a beállításokat, amelyekkel szabadon keverheted a végső színcsatornákat.
+option.GR_RR=Vörösből vörös
+option.GR_RG=Vörösből zöld
+option.GR_RB=Vörösből kék
+option.GR_RC=Vörös görbe
+option.GR_GR=Zöldből vörös
+option.GR_GG=Zöldből zöld
+option.GR_GB=Zöldből kék
+option.GR_GC=Zöld görbe
+option.GR_BR=Kékből vörös
+option.GR_BG=Kékből zöld
+option.GR_BB=Kékből kék
+option.GR_BC=Kék görbe
+
+option.WATER_STYLE_DEFINE=Víz stílusa
+option.WATER_STYLE_DEFINE.comment=A víz stílusát határozza meg. §e[*]§r A "Stílus szerint" azt jelenti, hogy a beállítást automatikusan a shaderbeállítások főmenüjében található "Vizuális stílus" határozza meg.
+value.WATER_STYLE_DEFINE.-1=Stílus szerint
+value.WATER_STYLE_DEFINE.1=Reimagined
+value.WATER_STYLE_DEFINE.2=Reimagined + hullámok
+value.WATER_STYLE_DEFINE.3=Unbound
+
+option.WATER_CAUSTIC_STYLE_DEFINE=Vízkausztika stílusa
+option.WATER_CAUSTIC_STYLE_DEFINE.comment=A víz árnyékainak, más néven a vízkausztikának a stílusát határozza meg.
+value.WATER_CAUSTIC_STYLE_DEFINE.-1=Mint a víz
+value.WATER_CAUSTIC_STYLE_DEFINE.1=Reimagined
+value.WATER_CAUSTIC_STYLE_DEFINE.3=Unbound
+
+option.WATER_REFRACTION_DEFINE=Víz fénytörése
+option.WATER_REFRACTION_DEFINE.comment=Fénytörés-effektet ad a vízhez és a Nether-portálokhoz.
+value.WATER_REFRACTION_DEFINE.-1=§aRészletminőség szerint
+value.WATER_REFRACTION_DEFINE.0=§aKI
+value.WATER_REFRACTION_DEFINE.1=§cBE
+
+option.WATER_REFRACTION_INTENSITY=Vízfénytörés intenzitása §e[*]§r
+option.WATER_REFRACTION_INTENSITY.comment=A víz fénytörésének és a víz alatti torzításnak az intenzitását állítja. §e[*]§r Ez a beállítás csak akkor működik teljesen, ha a Részletminőség "Magas", különben csak a finom víz alatti torzításra hat.
+
+option.WATER_FOAM_I=Vízhab intenzitása
+option.WATER_FOAM_I.comment=A víz szélein látható hab láthatóságát határozza meg. §e[*]§r Ez a beállítás csak akkor működik, ha a Részletminőség Közepes vagy magasabb.
+
+option.WATER_ALPHA_MULT=Vízláthatóság tényezője
+option.WATER_ALPHA_MULT.comment=Azt állítja, mennyire átlátszatlan a víz. §c[-]§r A szélsőséges értékek felborítják a víz megvilágításának egyensúlyát. §e[*]§r Ez a beállítás csak akkor működik, ha a Részletminőség Közepes vagy magasabb.
+
+option.WATER_FOG_MULT=Vízköd tényezője
+option.WATER_FOG_MULT.comment=Azt állítja, milyen közelinek látszik a víz köde. A magasabb értékek közelebbi ködöt adnak. §c[-]§r A szélsőséges értékek felborítják a víz megvilágításának egyensúlyát.
+
+option.WATERCOLOR_R=Vízfelszín vörös szorzója
+option.WATERCOLOR_G=Vízfelszín zöld szorzója
+option.WATERCOLOR_B=Vízfelszín kék szorzója
+
+option.WATERCOLOR_MODE=Színmód
+option.WATERCOLOR_MODE.comment=Azt határozza meg, hogyan kezeli a shader a víz színét. Állandó: a víz színe nem változik a biomok között. Biomfüggő: a szín a biomtól függően változik. Biomfüggő (korlátozott): biomfüggő, de megakadályozza, hogy a felszín színe bizonyos biomokban furcsa legyen. §e[*]§r Ez a beállítás az 1.13 előtti Minecraft-verziókban nem működik helyesen.
+value.WATERCOLOR_MODE.3=Biomfüggő (korlátozott)
+value.WATERCOLOR_MODE.2=Biomfüggő
+value.WATERCOLOR_MODE.0=Állandó
+
+option.BRIGHT_CAVE_WATER=Világosabb sekély/barlangi víz
+option.BRIGHT_CAVE_WATER.comment=Világosabbá teszi a sekély vizet és a zárt térben lévő vizet, hogy a barlangokban jobban lehessen látni, és több színrészletet ad az óceánok sekély részeinek. §e[*]§r Technikai okokból ez az effekt nem működik, ha a Vízláthatóság tényezője 199-nél magasabb.
+
+option.UNDERWATERCOLOR_R=Víz alatti vörös szorzó
+option.UNDERWATERCOLOR_G=Víz alatti zöld szorzó
+option.UNDERWATERCOLOR_B=Víz alatti kék szorzó
+
+option.WATER_BUMPINESS=Hullámerősség
+option.WATER_BUMPINESS.comment=A víz felszínének irányát módosító hullámok (normálok) intenzitását állítja.
+
+option.WATER_BUMP_SMALL=Hullámerősség – kis hullámok
+option.WATER_BUMP_SMALL.comment=A többinél kisebb hullámok intenzitását állítja.
+
+option.WATER_BUMP_MED=Hullámerősség – közepes hullámok
+option.WATER_BUMP_MED.comment=A többihez képest átlagos méretű hullámok intenzitását állítja.
+
+option.WATER_BUMP_BIG=Hullámerősség – nagy hullámok
+option.WATER_BUMP_BIG.comment=A többinél nagyobb hullámok intenzitását állítja.
+
+option.WATER_SPEED_MULT=Hullámsebesség
+option.WATER_SPEED_MULT.comment=A víz felszínének irányát módosító hullámok (normálok) mozgási sebességét állítja.
+
+option.WATER_SIZE_MULT=Hullámméret
+option.WATER_SIZE_MULT.comment=Azt állítja, mekkorának látszanak a víz felszínének irányát módosító hullámok (normálok).
+
+option.SUN_ANGLE=Nap/Hold szöge
+option.SUN_ANGLE.comment=A Nap/Hold világhoz viszonyított szögét állítja délben. §a[+]§r A Reimagined megvilágítási modelljét kifejezetten úgy terveztem, hogy a "0" napszög ugyanolyan jól működjön, mint a többi.
+value.SUN_ANGLE.-1=Stílus szerint
+value.SUN_ANGLE.0=0 §r(§bReimagined§r)
+value.SUN_ANGLE.-40=-40 §r(§dUnbound§r)
+
+option.SUN_MOON_STYLE_DEFINE=Nap/Hold stílusa
+option.SUN_MOON_STYLE_DEFINE.comment=A Nap/Hold stílusát határozza meg. §e[*]§r Ez a beállítás egyes forráscsomagokkal hibásan működhet, mert a Napot, a Holdat és a skyboxot csak korlátozottan lehet megkülönböztetni.
+value.SUN_MOON_STYLE_DEFINE.-1=Stílus szerint
+value.SUN_MOON_STYLE_DEFINE.1=Reimagined
+value.SUN_MOON_STYLE_DEFINE.2=Unbound
+value.SUN_MOON_STYLE_DEFINE.3=Unbound – kisebb
+
+option.SUN_MOON_HORIZON=Nap/Hold horizontja
+option.SUN_MOON_HORIZON.comment=Megakadályozza, hogy a Nap/Hold a horizont vonala alatt megjelenjen.
+
+option.SUN_MOON_DURING_RAIN=Nap/Hold esőben §e[*]§r
+option.SUN_MOON_DURING_RAIN.comment=Azt határozza meg, hogy esőben látszik-e a Nap és a Hold. §e[*]§r Ez a beállítás az esőben látható megvilágítás egyensúlyát is megváltoztatja.
+
+option.IMPROVED_RAIN_DEFINE=Javított időjárás-textúrák
+option.IMPROVED_RAIN_DEFINE.comment=Bekapcsolja az időjárás-textúrák javított kezelését, amely jobb színeket ad, és kijavítja azt a Minecraft-hibát is, hogy az eső/hó nem látszik a színes vagy módosított üveg mögött.
+value.IMPROVED_RAIN_DEFINE.0=KI
+value.IMPROVED_RAIN_DEFINE.1=BE
+
+option.NIGHT_STAR_AMOUNT=Csillagok mennyisége
+option.NIGHT_STAR_AMOUNT.comment=Az éjszakai égbolt csillagainak mennyiségét határozza meg.
+value.NIGHT_STAR_AMOUNT.0=Ki
+value.NIGHT_STAR_AMOUNT.1=Alacsony
+value.NIGHT_STAR_AMOUNT.2=Közepes
+value.NIGHT_STAR_AMOUNT.3=Magas
+value.NIGHT_STAR_AMOUNT.4=Nagyon magas
+
+option.RAINBOWS=Szivárványok
+option.RAINBOWS.comment=Bekapcsolja a szivárványokat, amelyek reggel és este a Nappal átellenes oldalon jelennek meg.
+value.RAINBOWS.0=KI
+value.RAINBOWS.1=Eső után
+value.RAINBOWS.3=Mindig
+
+option.RAINBOW_STYLE_DEFINE=Szivárvány stílusa
+option.RAINBOW_STYLE_DEFINE.comment=A szivárványok stílusát határozza meg. §e[*]§r A "Stílus szerint" azt jelenti, hogy a beállítást automatikusan a shaderbeállítások főmenüjében található "Vizuális stílus" határozza meg.
+value.RAINBOW_STYLE_DEFINE.-1=Stílus szerint
+value.RAINBOW_STYLE_DEFINE.1=Reimagined
+value.RAINBOW_STYLE_DEFINE.4=Unbound
+
+option.AURORA_STYLE_DEFINE=Sarki fény stílusa
+option.AURORA_STYLE_DEFINE.comment=Az éjszakai égbolton megjelenő sarki fény stílusát határozza meg.
+value.AURORA_STYLE_DEFINE.-1=Stílus szerint
+value.AURORA_STYLE_DEFINE.0=KI
+value.AURORA_STYLE_DEFINE.1=Reimagined
+value.AURORA_STYLE_DEFINE.2=Unbound
+
+option.AURORA_CONDITION=Sarki fény feltétele
+option.AURORA_CONDITION.comment=A Sarki fény feltétele beállítás azt határozza meg, milyen feltétel(ek) mellett jelenik meg a sarki fény. §e[*]§r A sarki fény ettől a beállítástól függetlenül csak éjjel jelenik meg
+value.AURORA_CONDITION.0=Minden éjjel
+value.AURORA_CONDITION.1=Telihold
+value.AURORA_CONDITION.2=Havas biom
+value.AURORA_CONDITION.3=Telihold havas biomban
+value.AURORA_CONDITION.4=Telihold vagy havas biom
+
+option.NIGHT_NEBULAE=§eÉjszakai csillagködök§r
+option.NIGHT_NEBULAE.comment=Galaxisszerű csillagködöket ad az éjszakai égbolthoz. A csillagködök procedurálisan jönnek létre, és minden éjjel máshogy néznek ki. §c[-]§r Ez az effekt ronthatja a teljesítményt. §e[*]§r Az angol névben a "Nebulae" nem elírás, hanem a Nebula (csillagköd) többes száma =D
+value.NIGHT_NEBULAE.-1=KI
+value.NIGHT_NEBULAE.1=§eBE
+
+option.NIGHT_NEBULA_I=Éjszakai csillagköd fényereje
+option.NIGHT_NEBULA_I.comment=Az éjszakai csillagködök fényerejét állítja.
+
+option.RAIN_STYLE=Esős idő stílusa
+option.RAIN_STYLE.comment=Az esős idő stílusát határozza meg.
+value.RAIN_STYLE.1=Enyhe és melegebb
+value.RAIN_STYLE.2=Heves és hidegebb
+
+option.SPECIAL_BIOME_WEATHER=Különleges hideg/száraz idő
+option.SPECIAL_BIOME_WEATHER.comment=Megváltoztatja a légkör egyensúlyát a hideg és a száraz biomokban, hogy az időjárás hóviharnak vagy homokviharnak hasson.
+
+option.WEATHER_TEX_OPACITY=Időjárás-textúrák láthatósága
+option.WEATHER_TEX_OPACITY.comment=Az eső és a hóesés időjárás-textúráinak láthatóságát állítja.
+
+option.SHADOW_SMOOTHING=§eÁrnyékok simítása§r
+option.SHADOW_SMOOTHING.comment=Az árnyékok élességét határozza meg. §c[-]§r Ha lejjebb állítod, az árnyékok jobban vibrálnak, és romlik a teljesítmény. §e[*]§r Ez a beállítás csak akkor működik, ha a "Valós idejű árnyékok" Alacsony vagy magasabb.
+value.SHADOW_SMOOTHING.4=§aNagyon sima
+value.SHADOW_SMOOTHING.3=§aSima
+value.SHADOW_SMOOTHING.2=§cÉles [-]
+value.SHADOW_SMOOTHING.1=§cNagyon éles [-]
+
+option.PIXELATED_SHADOWS=Pixeles árnyékok
+option.PIXELATED_SHADOWS.comment=Pixelessé teszi a Nap és a Hold által vetett árnyékokat.
+
+option.PIXELATED_BLOCKLIGHT=Pixeles blokkfény
+option.PIXELATED_BLOCKLIGHT.comment=Pixelessé teszi a fényforrásblokkok által vetett fényt.
+
+option.PIXELATED_AO=Pixeles élárnyékok
+option.PIXELATED_AO.comment=Pixelessé teszi a Minecraft vanilla környezeti takarását.
+
+option.PIXELATED_CLOUD_SHADOWS=Pixeles felhőárnyékok §e[*]§r
+option.PIXELATED_CLOUD_SHADOWS.comment=A felhők árnyékát a sima pixeles árnyékoknál is pixelesebbé teszi. §e[*]§r A többi pixelesítő beállítással ellentétben ez nem veszi figyelembe a "Pixelesítés mérete" beállítást. §e[*]§r A funkció csak akkor működik, ha a Felhők árnyéka be van kapcsolva a felhőbeállításokban.
+
+option.PIXEL_SCALE=Pixelesítés mérete
+option.PIXEL_SCALE.comment=A textúrák felbontásához viszonyított méretezés.
+value.PIXEL_SCALE.-2=0.25x
+value.PIXEL_SCALE.-1=0.5x
+value.PIXEL_SCALE.1=1x
+value.PIXEL_SCALE.2=2x
+value.PIXEL_SCALE.3=4x
+value.PIXEL_SCALE.4=8x
+value.PIXEL_SCALE.5=16x
+
+option.BLOOM_ENABLED=§eBloom§r
+option.BLOOM_ENABLED.comment=Bekapcsolja a fényes tárgyak és a páratartalom okozta elmosódott ragyogást. §c[-]§r Ez az effekt ronthatja a teljesítményt.
+value.BLOOM_ENABLED.-1=KI
+value.BLOOM_ENABLED.1=§eBE
+
+option.BLOOM_STRENGTH=Bloom erőssége
+option.BLOOM_STRENGTH.comment=A fényes dolgok ragyogásának, valamint az eső és a barlangi pára okozta bloomnak az intenzitását határozza meg. §c[-]§r Túl sok bloomtól a kép a szándékoltnál elmosódottabb és világosabb lesz, különösen párás körülmények között.
+value.BLOOM_STRENGTH.0.027=15%
+value.BLOOM_STRENGTH.0.036=20%
+value.BLOOM_STRENGTH.0.045=25%
+value.BLOOM_STRENGTH.0.054=30%
+value.BLOOM_STRENGTH.0.063=35%
+value.BLOOM_STRENGTH.0.072=40%
+value.BLOOM_STRENGTH.0.081=45%
+value.BLOOM_STRENGTH.0.09=50%
+value.BLOOM_STRENGTH.0.10=55%
+value.BLOOM_STRENGTH.0.11=60%
+value.BLOOM_STRENGTH.0.12=65%
+value.BLOOM_STRENGTH.0.13=70%
+value.BLOOM_STRENGTH.0.14=75%
+value.BLOOM_STRENGTH.0.15=80% §c[-]
+value.BLOOM_STRENGTH.0.16=85% §c[-]
+value.BLOOM_STRENGTH.0.17=90% §c[-]
+value.BLOOM_STRENGTH.0.18=95% §c[-]
+value.BLOOM_STRENGTH.0.19=100% §c[-]
+value.BLOOM_STRENGTH.0.21=110% §c[-]
+value.BLOOM_STRENGTH.0.23=120% §c[-]
+value.BLOOM_STRENGTH.0.25=130% §c[-]
+value.BLOOM_STRENGTH.0.28=150% §c[-]
+value.BLOOM_STRENGTH.0.32=180% §c[-]
+value.BLOOM_STRENGTH.10.00=§cŐrült
+
+option.BLOOM_SMOOTHING=Bloom simítása §e[*]§r
+option.BLOOM_SMOOTHING.comment=Időben elsimítja a bloom változásait, hogy csökkenjen a vibrálás. §e[*]§r A bloom simítása a TAA-hoz hasonló, csíkot húzó képhibákat okozhat.
+
+option.IMAGE_SHARPENING=Képélesítés
+option.IMAGE_SHARPENING.comment=Egy szűrővel élesebbé teszi a képet. §c[-]§r A túl erős élesítés képhibákat okozhat, például recés éleket, vibrálást, zajt és enyhe fényerőváltozást.
+value.IMAGE_SHARPENING.0=KI
+value.IMAGE_SHARPENING.1=1x
+value.IMAGE_SHARPENING.2=2x
+value.IMAGE_SHARPENING.3=3x
+value.IMAGE_SHARPENING.4=4x
+value.IMAGE_SHARPENING.5=5x
+value.IMAGE_SHARPENING.6=6x §c[-]
+value.IMAGE_SHARPENING.7=7x §c[-]
+value.IMAGE_SHARPENING.8=8x §c[-]
+value.IMAGE_SHARPENING.9=9x §c[-]
+value.IMAGE_SHARPENING.10=10x §c[-]
+
+option.LENSFLARE_MODE=§eLencsecsillanás§r
+option.LENSFLARE_MODE.comment=A kameralencse tükröződésének effektjét adja a képhez, amikor a Nap vagy a Hold felé nézel. §c[-]§r Ez az effekt súlyosan ronthatja a teljesítményt.
+value.LENSFLARE_MODE.0=KI
+value.LENSFLARE_MODE.1=§cCsak Nap – kör
+value.LENSFLARE_MODE.2=§cNap és Hold – kör
+value.LENSFLARE_MODE.3=§cCsak Nap – négyzet
+value.LENSFLARE_MODE.4=§cNap és Hold – négyzet
+
+option.LENSFLARE_I=Lencsecsillanás intenzitása
+option.LENSFLARE_I.comment=A lencsecsillanás effekt erősségét állítja.
+
+option.TAA_DEFINE=§eIdőbeli szűrés§r
+option.TAA_DEFINE.comment=Bekapcsolja az időbeli élsimítást, amely segít elsimítani a szemcsés effekteket, javítja a teljesítményt azzal, hogy csökkenti néhány nehezebb effekt mintaszámát, és megfelelő beállításokkal a recés éleket is csökkentheti. §c[-]§r: Ha kikapcsolod, romlik a teljesítmény és az effektek minősége, nagyon alacsony shaderbeállításokkal párosítva viszont növelheti is a teljesítményt.
+value.TAA_DEFINE.-1=§aRészletminőség szerint
+value.TAA_DEFINE.0=§cKI [-]
+value.TAA_DEFINE.1=BE §a[+]
+
+option.TAA_SMOOTHING=Időbeli simítás
+option.TAA_SMOOTHING.comment=Azt állítja, mennyire simítson az időbeli szűrés. A magasabb értékek elmosódottabb képet adnak, de csökkentik a vibrálást és a szemcsésséget. Ha egy helyben állsz, a különbség nem fog látszani.
+value.TAA_SMOOTHING.2=Alacsony
+value.TAA_SMOOTHING.3=Közepes
+value.TAA_SMOOTHING.4=Magas
+
+option.TAA_JITTER=Időbeli remegtetés §e[*]§r
+option.TAA_JITTER.comment=A remegtetés segít az időbeli szűrésnek abban, hogy jobban simítsa a kép éleit, de vannak hátrányai is. §e[*]§r A magasabb értékek javítják az élsimítást, ugyanakkor erős vibrálást és elmosódást is okoznak. §e[*]§r Teljes remegtetéshez magas Időbeli simítás ajánlott. §c[-]§r Ha kikapcsolod a remegtetést, az élsimítás előnyei elvesznek.
+value.TAA_JITTER.0=KI §c[-]
+value.TAA_JITTER.1=Alacsony
+value.TAA_JITTER.2=Közepes
+value.TAA_JITTER.3=Teljes §e[*]
+
+option.TAA_MOVEMENT_IMPROVEMENT_FILTER=Catmull-Rom mintavételezés
+option.TAA_MOVEMENT_IMPROVEMENT_FILTER.comment=Fejlettebb mintavételezési módszerrel csökkenti az időbeli szűrés okozta elmosódást.
+value.TAA_MOVEMENT_IMPROVEMENT_FILTER.0=KI §c[-]
+value.TAA_MOVEMENT_IMPROVEMENT_FILTER.1=BE
+
+option.FXAA_STRENGTH=FXAA erőssége
+option.FXAA_STRENGTH.comment=Az FXAA hatás intenzitását állítja. A magasabb értékek jobb élsimítást adnak, cserébe a kép elmosódottabb lesz.
+value.FXAA_STRENGTH.-1=KI
+
+option.FXAA_TAA_INTERACTION=Kevesebb FXAA mozgás közben
+option.FXAA_TAA_INTERACTION.comment=Csökkenti az FXAA erősségét, amikor a kamera mozog. A magasabb értékek élesebb képet adnak, de a vibrálás is erősebb lesz.
+value.FXAA_TAA_INTERACTION.0=KI
+value.FXAA_TAA_INTERACTION.2=20
+value.FXAA_TAA_INTERACTION.4=40
+value.FXAA_TAA_INTERACTION.6=60
+value.FXAA_TAA_INTERACTION.8=80
+value.FXAA_TAA_INTERACTION.10=100
+
+option.DISTANT_LIGHT_BOKEH=Távoli fények bokehje
+option.DISTANT_LIGHT_BOKEH.comment=A távoli fényforrásokat szórt fényűvé teszi azzal, hogy a távolban egyetlen pixelnyi elmosódást alkalmaz. §a[+]§r Ez a hatás jól jár az IntegratedPBR+ használatával (nem kötelező), mert az a távoli fényforrásokat szebbre igazítja.
+
+option.MOTION_BLUR_EFFECT=§eMozgási elmosódás§r
+option.MOTION_BLUR_EFFECT.comment=Elmossa a képet, amikor a kamera mozog. §c[-]§r Ez a hatás ronthatja a teljesítményt.
+value.MOTION_BLUR_EFFECT.-1=KI
+value.MOTION_BLUR_EFFECT.1=§eBE
+
+option.MOTION_BLURRING_STRENGTH=Mozgási elmosódás erőssége
+option.MOTION_BLURRING_STRENGTH.comment=A mozgási elmosódás intenzitását állítja.
+
+option.WORLD_BLUR=§eVilág elmosódása§r
+option.WORLD_BLUR.comment=Bekapcsolja a világ elmosódását. Távoli elmosódás: az elmosódás a ködhöz hasonlóan, a kamerától mért távolság szerint jelenik meg. Mélységélesség: az elmosódás a kamera fókuszpontjától függ. §c[-]§r Ez a hatás súlyosan ronthatja a teljesítményt.
+value.WORLD_BLUR.-1=§aKI
+value.WORLD_BLUR.1=§cTávoli elmosódás
+value.WORLD_BLUR.2=§cMélységélesség
+
+option.WB_FOV_SCALED=FOV-arányos elmosódás
+option.WB_FOV_SCALED.comment=A világ elmosódását a kamera látószögéhez igazítja. Ha ez be van kapcsolva, a világ elmosódása erősebb lesz, amikor ránagyítasz.
+
+option.WB_CHROMATIC=Kromatikus elmosódás
+option.WB_CHROMATIC.comment=Kromatikus aberrációt alkalmaz az elmosódott területeken, vagyis ott szétválasztja a különböző színeket.
+
+option.WB_ANAMORPHIC=Anamorf elmosódás
+option.WB_ANAMORPHIC.comment=Egy irányban megnyújtja az elmosódást. §c[-]§r Ez a beállítás ronthatja a világ elmosódásának minőségét
+
+option.WB_DOF_I=Mélységélesség erőssége
+option.WB_DOF_FOCUS=Mélységélesség fókusza
+option.WB_DOF_FOCUS.comment=Meghatározza a kamera fókusztávolságát. Automatikus: a fókuszpont a képernyő középpontjához igazodik. Fényerő: a fókuszpontot a Videobeállítások "Fényerő" csúszkája határozza meg.
+value.WB_DOF_FOCUS.-1=Fényerő §e[*]
+value.WB_DOF_FOCUS.0=Automatikus
+
+option.WB_DB_DAY_I=Táv. elmosódás – nappal
+option.WB_DB_NIGHT_I=Táv. elmosódás – éjjel és beltér
+option.WB_DB_RAIN_I=Táv. elmosódás – eső és hó
+option.WB_DB_WATER_I=Táv. elmosódás – víz alatt
+option.WB_DB_NETHER_I=Táv. elmosódás – Nether
+option.WB_DB_END_I=Táv. elmosódás – End
+
+option.VIGNETTE_R=Vinyetta
+option.VIGNETTE_R.comment=Sötétíti a képernyő széleit.
+
+option.CHROMA_ABERRATION=Kromatikus aberráció
+option.CHROMA_ABERRATION.comment=A képernyő szélei felé szétválasztja a különböző színeket. §c[-]§r A kromatikus aberrációtól a kép elmosódottnak hathat; játék közben a magas értékek nem ajánlottak.
+value.CHROMA_ABERRATION.4=4 §c[-]
+value.CHROMA_ABERRATION.5=5 §c[-]
+value.CHROMA_ABERRATION.6=6 §c[-]
+value.CHROMA_ABERRATION.7=7 §c[-]
+value.CHROMA_ABERRATION.8=8 §c[-]
+
+option.IPBR_EMISSIVE_MODE=IPBR+ fénykibocsátási mód
+option.IPBR_EMISSIVE_MODE.comment=Meghatározza, hogyan kezelje az IntegratedPBR+ a világító felületeket. A labPBR vagy a seuspbr lehetőséget választva a kompatibilis forráscsomagok teljesen felülírhatják az IPBR+ világító felületeit azokon a blokkokon, amelyekhez specular textúra tartozik. §c[-]§r Nem ajánlott ezt a beállítást megváltoztatni, hacsak nem tudod, mit csinálsz.
+value.IPBR_EMISSIVE_MODE.1=Csak IPBR+
+value.IPBR_EMISSIVE_MODE.3=labPBR > IPBR+
+value.IPBR_EMISSIVE_MODE.2=seuspbr > IPBR+
+
+option.IPBR_COMPAT_MODE_DEFINE=IPBR+ kompatibilitási mód
+option.IPBR_COMPAT_MODE_DEFINE.comment=Az IPBR+ néhány funkcióját visszafogottabban számolja, hogy kevesebb gondot okozzon a forráscsomagokkal vagy a modokkal.
+
+option.IPBR_PARTICLE_FEATURES=IPBR+ részecskefunkciók
+option.IPBR_PARTICLE_FEATURES.comment=Több funkciót is bekapcsol a részecskéken, például a világító lávarészecskéket és a jobb színű vízrészecskéket.
+
+option.FANCY_GLASS=Javított üveg §c[-]§r
+option.FANCY_GLASS.comment=Javítja a sima üveget azzal, hogy egy áttetsző réteget ad hozzá. §c[-]§r Régebbi Iris-verziókon nem működik. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia.
+
+option.GREEN_SCREEN_LIME=Zöld háttér világoszöld blokkból
+option.GREEN_SCREEN_LIME.comment=A "Világoszöld beton", a "Világoszöld gyapjú" és a "Világoszöld szőnyeg" blokkokat zöld háttérré alakítja videószerkesztéshez. 1. tipp: Kapcsold ki a "Bloom" beállítást, hogy jobban elváljon a háttér. 2. tipp: Tegyél fényforrásokat a világoszöld szőnyegek alá a megvilágításhoz. 3. tipp: A Teljesítmény-beállításokban kikapcsolhatod az Élsimítás (FXAA) beállítást, a Részletminőséget pedig Krumplira állíthatod; így minden szűrés kikapcsol, és pixelpontos lesz az elválasztás.
+
+option.MIRROR_TINTED_GLASS=Tükörszerű sötétített üveg
+option.MIRROR_TINTED_GLASS.comment=Növeli a sötétített üveg blokkok tükröződését és átlátszatlanságát. A legjobb eredményhez kapcsold be a Világtéri tükröződéseket. §c[-]§r A 100% tükör értéket nem ajánlom általános játékhoz, mert nagyon feltűnővé tesz sok tükröződési hibát.
+value.MIRROR_TINTED_GLASS.0=KI
+value.MIRROR_TINTED_GLASS.35=35% tükör
+value.MIRROR_TINTED_GLASS.70=70% tükör
+value.MIRROR_TINTED_GLASS.100=100% tükör §c[-]
+
+option.MORE_REFLECTIVE_DISTANT_GLASS=Jobban tükröző távoli üveg
+option.MORE_REFLECTIVE_DISTANT_GLASS.comment=Növeli a távoli üveg tükröződését és átlátszatlanságát, hogy az üvegablakos épületek szebben nézzenek ki.
+
+option.HIDE_ARMOR=Páncél elrejtése §e[*]§r
+option.HIDE_ARMOR.comment=Elrejti a játékos vagy az összes entitás által viselt páncélt és kitinszárnyat. A kitinszárny csak repülés közben látszik. §e[*]§r Ez a beállítás csak Irisen működik. §e[*]§r A "Saját játékoson" lehetőség furcsán nézhet ki, ha más, páncélt viselő entitások nagyon közel kerülnek a saját játékosodhoz.
+value.HIDE_ARMOR.0=KI
+value.HIDE_ARMOR.1=Saját játékoson §e[*]§r
+value.HIDE_ARMOR.2=Minden entitáson
+
+option.HAND_SWAYING=Kéz ringása
+option.HAND_SWAYING.comment=Lassú mozgást ad a játékos kezének, hogy a lélegzést utánozza.
+value.HAND_SWAYING.0=KI
+value.HAND_SWAYING.1=Finom
+value.HAND_SWAYING.2=Normál
+value.HAND_SWAYING.3=Erős
+
+option.LESS_LAVA_FOG=Kevesebb köd lávában és hóban
+option.LESS_LAVA_FOG.comment=Csökkenti a lávában és a porhóban látható ködöt, hogy jobban láss bennük.
+
+option.REDUCE_CLOSE_PARTICLES=Közeli részecskék halványítása
+option.REDUCE_CLOSE_PARTICLES.comment=Halványítja a kamerához közeli részecskéket, hogy jobban láss.
+
+option.SNOWY_WORLD=Havas világ
+option.SNOWY_WORLD.comment=Az egész világot hóval borítja.
+
+option.SHOW_LIGHT_LEVEL=Fényszintek mutatása
+option.SHOW_LIGHT_LEVEL.comment=A Felvilágban: a sárga azt jelenti, hogy éjszaka teremhetnek ott szörnyek, a vörös azt, hogy bármikor. A Netherben és az Endben: a sárga azt jelenti, hogy néhány szörny teremhet ott, a vörös azt, hogy az összes. §e[*]§r A pontos eredményhez kapcsold ki a Simított megvilágítást.
+value.SHOW_LIGHT_LEVEL.0=KI
+value.SHOW_LIGHT_LEVEL.1=Pókszemmel a kézben
+value.SHOW_LIGHT_LEVEL.2=Fényforrással a kézben
+value.SHOW_LIGHT_LEVEL.3=Mindig BE
+
+option.COLOR_CODED_PROGRAMS=Színkódolt programok §c[-]§r
+option.COLOR_CODED_PROGRAMS.comment=Megmutatja, mely shaderprogramok rajzolják ki a geometriát. §c[-]§r Ez a beállítás csak fejlesztési célokra való, játékhoz ne használd. §e[*]§r A színértékeket a shadercsomag fájljai között találod: shaders/lib/misc/colorCodedPrograms.glsl
+
+option.GLOWING_COLORED_PARTICLES=Világító részecskék kényszerítése §c[-]§r
+option.GLOWING_COLORED_PARTICLES.comment=Világítóvá tesz minden olyan részecskét, amely technikailag "színezett". §c[-]§r Ezt a beállítást nem ajánlom általános játékhoz, mert sok olyan részecske is ragyogni kezd tőle, amelynek az anyaga egyáltalán nem világíthatna.
+
+option.CAVE_LIGHTING=Barlangi megvilágítás szorzója
+option.CAVE_LIGHTING.comment=További megvilágítást ad azoknak a területeknek, ahová nem jut égfény. §e[*]§r A barlangi megvilágításra a Videobeállítások "Fényerő" csúszkája is hat. §c[-]§r Ha nagyon megváltoztatod ezt a beállítást, felborulhat a megvilágítás egyensúlya.
+
+option.AMBIENT_MULT=Árnyékfény szorzója
+option.AMBIENT_MULT.comment=Meghatározza, mennyi környezeti fény látszik az árnyékokban. §c[-]§r Ha nagyon megváltoztatod ezt a beállítást, felborulhat a megvilágítás egyensúlya.
+
+option.PLAYER_SHADOW=Játékos árnyéka §e[*]§r
+option.PLAYER_SHADOW.comment=Meghatározza, hogy a játékos vessen-e árnyékot. §e[*]§r Ez a beállítás csak Irisen működik teljesen. §e[*]§r Ez a beállítás nem működik, ha a "Valós idejű árnyékok" értéke KI.
+value.PLAYER_SHADOW.-1=KI
+value.PLAYER_SHADOW.1=BE
+
+option.LEAF_SHADOW_OPTIMISATION_DEFINE=§eLevélárnyék-optimalizálás§r
+option.LEAF_SHADOW_OPTIMISATION_DEFINE.comment=A sötétebb területeken kikapcsolja a levelek és az indák árnyékát, hogy javuljon a teljesítmény. §c[-]§r Ennek az optimalizálásnak az a fő hátránya, hogy néhány díszesebb leveleket adó forráscsomaggal elrontja a megvilágítást. §e[*]§r A "Részletminőség szerint" azt jelenti, hogy ezt a beállítást a Teljesítmény-beállítások "Részletminőség" beállítása határozza meg, amíg meg nem változtatod.
+value.LEAF_SHADOW_OPTIMISATION_DEFINE.-1=§aRészletminőség szerint
+value.LEAF_SHADOW_OPTIMISATION_DEFINE.0=§cKI
+value.LEAF_SHADOW_OPTIMISATION_DEFINE.1=§aBE
+
+option.SKY_EFFECT_REFLECTION_DEFINE=§eÉgi hatások tükröződése§r
+option.SKY_EFFECT_REFLECTION_DEFINE.comment=Láthatóvá teszi a tükröződésekben az égi hatásokat, például a felhőket, a csillagokat és a sarki fényt. A "BE – víz" lehetőség a vízen és az áttetsző felületek tükröződésében kapcsolja be az égi hatásokat, a "BE – teljes" pedig a blokkok tükröződésében is. §e[*]§r A "Részletminőség szerint" azt jelenti, hogy ezt a beállítást a Teljesítmény-beállítások "Részletminőség" beállítása határozza meg, amíg meg nem változtatod.
+value.SKY_EFFECT_REFLECTION_DEFINE.-1=§aRészletminőség szerint
+value.SKY_EFFECT_REFLECTION_DEFINE.0=§aKI
+value.SKY_EFFECT_REFLECTION_DEFINE.1=§cBE – víz
+value.SKY_EFFECT_REFLECTION_DEFINE.2=§4§l§n§oBE – teljes
+
+option.GENERATED_NORMALS=Generált normálok
+option.GENERATED_NORMALS.comment=Automatikusan generált, domború részleteket ad a felületekhez. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia. §e[*]§r Furcsán nézhet ki néhány olyan forráscsomaggal vagy moddal, amely nem szabványos felbontású textúrákat használ.
+
+option.COATED_TEXTURES=Bevont textúrák
+option.COATED_TEXTURES.comment=Automatikusan generált, poros részleteket ad a textúrákhoz. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia. §e[*]§r Furcsán nézhet ki néhány olyan forráscsomaggal vagy moddal, amely nem szabványos felbontású textúrákat használ.
+
+option.ENTITY_GN_AND_CT=GN és CT entitásokon
+option.ENTITY_GN_AND_CT.comment=Eldönti, hogy a generált normálok és a bevont textúrák megjelenhetnek-e az entitásokon. §e[*]§r Ez nem kapcsolja be a GN-t vagy a CT-t az entitásokon, ha a fő GN vagy CT beállítás ki van kapcsolva.
+
+option.GENERATED_NORMAL_MULT=Generált normálok erőssége
+option.GENERATED_NORMAL_MULT.comment=A felületek automatikusan generált, domború részleteinek erősségét állítja.
+
+option.GENERATED_NORMAL_RES=Generált normálok felbontása
+option.GENERATED_NORMAL_RES.comment=A felületek automatikusan generált, domború részleteinek felbontását/méretét állítja. §e[*]§r Vedd figyelembe, hogy a GN felbontása az egyes textúrák saját felbontásától is függ, ezért a forráscsomagok és a modok elronthatják a GN felbontását egyes blokkokon.
+
+option.COATED_TEXTURE_MULT=Bevont textúrák erőssége
+option.COATED_TEXTURE_MULT.comment=A textúrák automatikusan generált, poros részleteinek erősségét állítja.
+
+option.GLOWING_ORE_MASTER=§eVilágító ércek bekapcsolása
+option.GLOWING_ORE_MASTER.comment=Bekapcsolja a világító ércek működését. §e[*]§r A "Stílus szerint" lehetőség csak akkor kapcsolja be a világító érceket, ha a "Vizuális stílus" értéke "Unbound". §e[*]§r Az alábbi beállítások nem működnek, ha ez nincs bekapcsolva.
+value.GLOWING_ORE_MASTER.0=KI
+value.GLOWING_ORE_MASTER.1=Stílus szerint
+value.GLOWING_ORE_MASTER.2=§aBE
+
+option.GLOWING_ORE_MULT=Ércragyogás erőssége
+option.GLOWING_ORE_MULT.comment=Meghatározza a világító ércek fénykibocsátásának erősségét.
+
+option.GLOWING_ORE_IRON=Világító vasérc
+option.GLOWING_ORE_GOLD=Világító aranyérc
+option.GLOWING_ORE_COPPER=Világító rézérc
+option.GLOWING_ORE_REDSTONE=Világító redstone-érc §e[*]§r
+option.GLOWING_ORE_REDSTONE.comment=§e[*]§r Az "aktivált" redstone-ércek ettől a beállítástól függetlenül mindig világítanak.
+option.GLOWING_ORE_LAPIS=Világító lazuritérc
+option.GLOWING_ORE_EMERALD=Világító smaragdérc
+option.GLOWING_ORE_DIAMOND=Világító gyémántérc
+option.GLOWING_ORE_NETHERQUARTZ=Világító netherkvarcérc
+option.GLOWING_ORE_NETHERGOLD=Világító netheraranyérc
+option.GLOWING_ORE_GILDEDBLACKSTONE=Világító aranyozott feketekő
+option.GLOWING_ORE_ANCIENTDEBRIS=Világító ősi törmelék
+option.GLOWING_ORE_MODDED=Világító modolt ércek §e[*]§r
+option.GLOWING_ORE_MODDED.comment=§e[*]§r A modolt ércek azonosítóit a "Complementary-->shaders-->block.properties" fájlba írhatod be, hogy azok is világítsanak. A block.properties fájlt bármilyen szövegszerkesztővel megnyithatod, például a Jegyzettömbbel, majd a modolt ércblokkok azonosítóit a "block.10024=" után írd be.
+
+option.GLOWING_AMETHYST=Világító ametiszt
+value.GLOWING_AMETHYST.0=KI
+value.GLOWING_AMETHYST.1=Kristály
+value.GLOWING_AMETHYST.2=Kristály és blokk
+
+option.GLOWING_LICHEN=Világító fénylő zuzmó
+value.GLOWING_LICHEN.0=KI
+value.GLOWING_LICHEN.1=Zárt térben
+value.GLOWING_LICHEN.2=Mindig
+
+option.EMISSIVE_REDSTONE_BLOCK=Világító redstone-blokk
+
+option.EMISSIVE_LAPIS_BLOCK=Világító lazuritblokk
+
+option.GLOWING_ARMOR_TRIM=Világító páncéldísz §e[*]§r
+option.GLOWING_ARMOR_TRIM.comment=Világítóvá teszi a páncéldíszeket. §e[*]§r Ez a funkció csak Irisen működik, mert az Optifine nem tudja felismerni a páncéldíszeket.
+
+option.NORMAL_MAP_STRENGTH=Normáltérkép erőssége
+option.NORMAL_MAP_STRENGTH.comment=A felületek domború részleteinek erősségét állítja. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
+
+option.CUSTOM_EMISSION_INTENSITY=Egyéni fénykibocsátás intenzitása
+option.CUSTOM_EMISSION_INTENSITY.comment=A világító felületek intenzitását állítja. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
+
+option.POM=§eParallaxis takarásleképezés§r
+option.POM.comment=3D hatást kapcsol be a felületeken. §c[-]§r Ez a hatás súlyosan ronthatja a teljesítményt. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
+value.POM.false=KI
+value.POM.true=BE §c[-]
+
+option.POM_DEPTH=POM mélysége
+option.POM_DEPTH.comment=A parallaxis takarásleképezés mélységét állítja. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
+
+option.POM_QUALITY=§ePOM minősége§r
+option.POM_QUALITY.comment=A parallaxis takarásleképezés élességét/pontosságát állítja. §c[-]§r A 200-nál magasabb értékek súlyosan ronthatják a teljesítményt. §e[*]§r A 100-nál alacsonyabb értékek a "POM megvilágítási módja" beállítást "Sima" értékre kényszerítik. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
+value.POM_QUALITY.16=16 §e[*]
+value.POM_QUALITY.32=32 §e[*]
+value.POM_QUALITY.64=64 §e[*]
+value.POM_QUALITY.256=256 §c[-]
+value.POM_QUALITY.512=512 §c[-]
+
+option.POM_DISTANCE=§ePOM távolsága§r
+option.POM_DISTANCE.comment=Azt állítja, milyen messzire számolja a játék a parallaxis takarásleképezést. §e[*]§r Ajánlott ezt az értéket 50 alatt tartani, mert így egy kicsit javul a teljesítmény. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
+value.POM_DISTANCE.64=64 §e[*]
+value.POM_DISTANCE.128=128 §e[*]
+value.POM_DISTANCE.256=256 §e[*]
+value.POM_DISTANCE.512=512 §e[*]
+value.POM_DISTANCE.1024=1024 §e[*]
+
+option.POM_LIGHTING_MODE=POM megvilágítási módja
+option.POM_LIGHTING_MODE.comment=A POM által érintett felületek megvilágítási stílusát állítja. Éles: a POM-falak nem kapnak fényt, ha nem a fény felé néznek. Sima: a POM-falak akkor is kapnak fényt, mintha nem is falak lennének. §e[*]§r Ez a beállítás "Sima" értékre kényszerül, ha a POM minősége 100-nál alacsonyabb.
+value.POM_LIGHTING_MODE.1=Sima
+value.POM_LIGHTING_MODE.2=Éles
+
+option.POM_ALLOW_CUTOUT=§ePOM kivágott felületeken §c[-]§r
+option.POM_ALLOW_CUTOUT.comment=Lehetővé teszi, hogy a POM a blokkok kivágott részein is működjön (például a levelek résein). §c[-]§r Ez a hatás súlyosan ronthatja a teljesítményt.
+
+option.DIRECTIONAL_BLOCKLIGHT=§eIrányított blokkfény§r
+option.DIRECTIONAL_BLOCKLIGHT.comment=A felület normálja alapján mélységet ad a blokkfénynek. §c[-]§r Bizonyos helyzetekben képhibákat okozhat. §c[-]§r Ez a hatás ronthatja a teljesítményt. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
+value.DIRECTIONAL_BLOCKLIGHT.0=KI
+value.DIRECTIONAL_BLOCKLIGHT.3=Finom §c[-]
+value.DIRECTIONAL_BLOCKLIGHT.7=Normál §c[-]
+value.DIRECTIONAL_BLOCKLIGHT.11=Erős §c[-]
+
+option.HELD_LIGHTING_MODE=Dinamikus kézben tartott fény
+option.HELD_LIGHTING_MODE.comment=Lehetővé teszi, hogy a kézben tartott fényforrások megvilágítsák a környezetet.
+value.HELD_LIGHTING_MODE.0=KI
+value.HELD_LIGHTING_MODE.1=Finom
+value.HELD_LIGHTING_MODE.2=Normál
+
+option.BLOCKLIGHT_FLICKERING=Blokkfény vibrálása
+option.BLOCKLIGHT_FLICKERING.comment=Vibráló hatást ad a blokkok által kibocsátott fénynek.
+value.BLOCKLIGHT_FLICKERING.0=KI
+
+option.WAVING_SPEED=Mozgás sebessége
+option.WAVING_SPEED.comment=Azt állítja, milyen gyorsan mozogjanak a lengő és hullámzó dolgok.
+
+option.WAVING_I=Mozgás intenzitása
+option.WAVING_I.comment=Azt állítja, mennyire mozduljanak el a blokkok mozgás közben. §c[-]§r Túl nagy intenzitásnál a mozgó blokkok belelóghatnak más blokkokba, majd újra kibújhatnak belőlük.
+value.WAVING_I.1.25=1.25 §c[-]
+value.WAVING_I.1.50=1.50 §c[-]
+value.WAVING_I.1.75=1.75 §c[-]
+value.WAVING_I.2.00=2.00 §c[-]
+value.WAVING_I.50.0=§cŐrült
+
+option.NO_WAVING_INDOORS=Nincs mozgás zárt térben
+option.NO_WAVING_INDOORS.comment=Az égfény alapján megakadályozza, hogy a blokkok zárt térben mozogjanak. §c[-]§r Ha ez be van kapcsolva, az gondot okozhat néhány forráscsomaggal vagy moddal.
+
+option.WAVING_I_RAIN_MULT=§eMozgás szorzója esőben§r
+option.WAVING_I_RAIN_MULT.comment=Megszorozza a mozgás sebességét és intenzitását esőben. §c[-]§r Túl nagy intenzitásnál a mozgó blokkok belelóghatnak más blokkokba, majd újra kibújhatnak belőlük. §c[-]§r Ez a beállítás 100 fölé emelve ronthatja a teljesítményt.
+value.WAVING_I.125=125 §c[-]
+value.WAVING_I.150=150 §c[-]
+value.WAVING_I.175=175 §c[-]
+value.WAVING_I.200=200 §c[-]
+
+option.WAVING_FOLIAGE=Lengő fű
+option.WAVING_FOLIAGE.comment=Mozgást ad a fűnek és a hozzá hasonló növényzetnek, hogy a szelet utánozza.
+
+option.WAVING_LEAVES=Lengő levelek
+option.WAVING_LEAVES.comment=Mozgást ad a leveleknek, hogy a szelet utánozza.
+
+option.WAVING_LAVA=Hullámzó lávatextúra
+option.WAVING_LAVA.comment=Folyamatos mozgást ad a lávának. §e[*]§r Éppen a láva hullámzására nem hat a "Nincs mozgás zárt térben" beállítás.
+
+option.WAVING_LILY_PAD=Lengő tavirózsa §c[-]§r
+option.WAVING_LILY_PAD.comment=Mozgást ad a tavirózsáknak és a békapetéknek, hogy a víz hullámainak hatását utánozza. §c[-]§r Emiatt a vízzel telített blokkokon lévő tavirózsák láthatatlanná válnak
+
+option.WAVING_WATER_VERTEX=Hullámzó víz magassága
+option.WAVING_WATER_VERTEX.comment=Mozgatja a víz felszínének helyzetét, hogy a szelet utánozza. §e[*]§r Ez a beállítás nem függ össze a "Hullámerősség" beállítással.
+
+option.WATER_NOISE_COLORING=Hullámzó víz fényereje
+option.WATER_NOISE_COLORING.comment=Enyhe színeltéréseket ad az óceánoknak, amitől hullámosabbnak látszanak. §e[*]§r A "Részletminőség szerint" azt jelenti, hogy ezt a beállítást a Teljesítmény-beállítások "Részletminőség" beállítása határozza meg, amíg meg nem változtatod.
+value.WATER_NOISE_COLORING.-1=§aRészletminőség szerint
+value.WATER_NOISE_COLORING.0=§aKI
+value.WATER_NOISE_COLORING.1=§cBE
+
+option.WAVING_RAIN=Mozgó eső-/hótextúra
+option.WAVING_RAIN.comment=Mozgást ad a hulló eső és hó textúrájának, hogy elevenebbnek hasson.
+
+option.SPECIAL_PORTAL_EFFECT=Különleges portálhatások
+option.SPECIAL_PORTAL_EFFECT.comment=Különleges animációkat és fénykibocsátást ad a Nether-portáloknak, az End-portáloknak és az End-kapuknak.
+value.SPECIAL_PORTAL_EFFECT.0=KI
+value.SPECIAL_PORTAL_EFFECT.1=End-portál
+value.SPECIAL_PORTAL_EFFECT.2=Nether-portál
+value.SPECIAL_PORTAL_EFFECT.3=Teljes
+
+option.REFLECTION_RES=§eTükröződések felbontása§r
+option.REFLECTION_RES.comment=Megváltoztatja a blokkok PBR-tükröződéseinek felbontását (és a világtéri tükröződésekét is, ha az a beállítás be van kapcsolva), hogy javuljon a teljesítmény. §c[-]§r A "Teljes" felbontású tükröződések egyes helyzetekben a vártnál sokkal jobban ronthatják a teljesítményt. §e[*]§r Ez a funkció Optifine-on nem működik.
+value.REFLECTION_RES.1.0=§4§l§n§oTeljes
+value.REFLECTION_RES.0.5=§aFél
+
+option.WORLD_OUTLINE=§eVilág körvonala§r
+option.WORLD_OUTLINE.comment=Világos körvonalat ad a blokkoknak. §c[-]§r Ez a hatás ronthatja a teljesítményt.
+
+option.WORLD_OUTLINE_THICKNESS=§eVilág körvonalának vastagsága§r
+option.WORLD_OUTLINE_THICKNESS.comment=Meghatározza a Világ körvonala hatás vastagságát. §c[-]§r Ennek a beállításnak a növelése ronthatja a teljesítményt.
+
+option.WORLD_OUTLINE_I=Világ körvonalának fényereje
+option.WORLD_OUTLINE_I.comment=Meghatározza, milyen erős legyen a Világ körvonala hatás.
+
+option.WORLD_OUTLINE_ON_ENTITIES=Világ körvonala entitásokon
+option.WORLD_OUTLINE_ON_ENTITIES.comment=Meghatározza, hogy a Világ körvonala hatás az entitásokra is vonatkozzon-e. §c[-]§r Ez a beállítás néhány egyéni PBR-forráscsomaggal nem működik tökéletesen.
+
+option.WORLD_OUTLINE_SCALED=Távolságarányos világkörvonal
+option.WORLD_OUTLINE_SCALED.comment=A világ körvonalának méretét a távolsághoz igazítja.
+
+option.DARK_OUTLINE=§eSötét körvonal§r
+option.DARK_OUTLINE.comment=Sötét körvonalat ad a blokkoknak. §c[-]§r Ez a hatás ronthatja a teljesítményt.
+
+option.DARK_OUTLINE_THICKNESS=§eSötét körvonal vastagsága§r
+option.DARK_OUTLINE_THICKNESS.comment=Meghatározza a Sötét körvonal hatás vastagságát. §c[-]§r Ennek a beállításnak a növelése ronthatja a teljesítményt.
+
+option.RAIN_PUDDLES=Esőtócsák
+option.RAIN_PUDDLES.comment=Esőben víztócsákat ad a terephez. §e[*]§r Ehhez a "Blokktükröződés minősége" beállításnak bekapcsolva kell lennie. §e[*]§r Az esőtócsáknak van egy hibájuk: épületek belsejében is megjelenhetnek, ha a tető üvegből van, de ezt a "Fejlett színes fénykövetés" rendszer kijavítja, ha az a beállítás be van kapcsolva.
+value.RAIN_PUDDLES.0=§aKI
+value.RAIN_PUDDLES.1=§cTócsák esőben
+value.RAIN_PUDDLES.2=§cTeljes fedés esőben
+value.RAIN_PUDDLES.3=§cTócsák mindig
+value.RAIN_PUDDLES.4=§cTeljes fedés mindig
+
+option.UNDERWATER_DISTORTION=Víz alatti torzítás
+option.UNDERWATER_DISTORTION.comment=Finom fénytörést ad a képernyőnek, amikor a kamera víz alatt van.
+
+option.SELECT_OUTLINE=Kijelölés körvonala
+option.SELECT_OUTLINE.comment=Meghatározza a blokk kijelölését mutató körvonal színét.
+value.SELECT_OUTLINE.0=KI
+value.SELECT_OUTLINE.1=Alapértelmezett
+value.SELECT_OUTLINE.2=Szivárvány
+value.SELECT_OUTLINE.3=Választott szín
+value.SELECT_OUTLINE.4=Sokoldalú
+
+option.SELECT_OUTLINE_AUTO_HIDE=Körvonal automatikus elrejtése
+option.SELECT_OUTLINE_AUTO_HIDE.comment=Elrejti a blokk kijelölését mutató körvonalat, ha a játékos semmit sem tart a domináns kezében.
+
+option.SELECT_OUTLINE_I=SO fényerő
+option.SELECT_OUTLINE_R=SO vörös
+option.SELECT_OUTLINE_G=SO zöld
+option.SELECT_OUTLINE_B=SO kék
+
+option.MOON_PHASE_INF_LIGHT=Holdfázis szerinti éjjeli fény
+option.MOON_PHASE_INF_LIGHT.comment=Bekapcsolja, hogy a holdfázisok megváltoztassák az éjszakai megvilágítás fényerejét.
+
+option.MOON_PHASE_INF_ATMOSPHERE=Holdfázis szerinti éjjeli légkör
+option.MOON_PHASE_INF_ATMOSPHERE.comment=Bekapcsolja, hogy a holdfázisok megváltoztassák az éjszakai légkör fényerejét.
+
+option.MOON_PHASE_INF_REFLECTION=Holdfázis szerinti holdtükröződés
+option.MOON_PHASE_INF_REFLECTION.comment=Bekapcsolja, hogy a holdfázisok megváltoztassák a Hold tükröződésének fényerejét.
+
+option.MOON_PHASE_FULL=Telihold intenzitása
+option.MOON_PHASE_FULL.comment=A holdfázis hatását állítja telihold idején (ez a legfényesebb fázis).
+
+option.MOON_PHASE_PARTIAL=Részleges hold intenzitása
+option.MOON_PHASE_PARTIAL.comment=A holdfázis hatását állítja a telihold és az újhold közötti összes holdfázisban. A Minecraftban ezt a fázist látod a legtöbbször.
+
+option.MOON_PHASE_DARK=Újhold intenzitása
+option.MOON_PHASE_DARK.comment=A holdfázis hatását állítja újhold idején (ez a legsötétebb fázis).
+
+option.CONNECTED_GLASS_EFFECT=Összekapcsolt üveg
+option.CONNECTED_GLASS_EFFECT.comment=Összekapcsolja egymással az üveg minden fajtáját. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színes fénykövetés be van kapcsolva a Teljesítmény-beállításokban, és a géped támogatja. §e[*]§r Ez a funkció magától kikapcsol, ha a "Continuity" mod telepítve van.
+
+option.PORTAL_EDGE_EFFECT=Világító portálszélek
+option.PORTAL_EDGE_EFFECT.comment=Világító szegélyt ad az End- és a Nether-portáloknak. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színes fénykövetés be van kapcsolva a Teljesítmény-beállításokban, és a géped támogatja.
+
+option.PUDDLE_VOXELIZATION=Tócsák javítása üveg alatt
+option.PUDDLE_VOXELIZATION.comment=Megakadályozza, hogy esőtócsák keletkezzenek üvegtetős zárt terekben, amikor az Esőtócsák beállítás be van kapcsolva. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színes fénykövetés be van kapcsolva, és a Részletminőség Magas vagy annál jobb.
+
+option.COLORED_CANDLE_LIGHT=Színes gyertyafény
+option.COLORED_CANDLE_LIGHT.comment=A gyertyák fénye ugyanolyan színű lesz, mint maga a gyertya. §e[*]§r A fakó színű gyertyák továbbra is a szokásos tűzszínt használják.
+
+option.COLORED_LIGHT_SATURATION=Színes megvilágítás telítettsége
+option.COLORED_LIGHT_SATURATION.comment=Azt állítja, mennyire legyenek telítettek a Fejlett színes fénykövetés által előállított színek, a fáklyákét is beleértve §e[*]§r Nem ajánlott ezt az értéket megváltoztatni, mert a látvány az alapértelmezett telítettséggel a legkiegyensúlyozottabb.
+
+option.ACT_FIRE_COLOR_WARMNESS=Fáklya/tűz színmelegsége
+option.ACT_FIRE_COLOR_WARMNESS.comment=A fáklya, a tűz és a lámpás fényszínének melegségét állítja, amikor a Fejlett színes fénykövetés be van kapcsolva. Vedd figyelembe, hogy a színre a "Színes megvilágítás telítettsége" beállítás is hat. §e[*]§r Nem ajánlott ezt az értéket egy egészen kicsinél jobban megváltoztatni, mert a látvány az alapértelmezett szinttel a legkiegyensúlyozottabb.
+value.ACT_FIRE_COLOR_WARMNESS.100=Normál
+
+option.COLORED_LIGHT_FOG=§eSzínes fényköd§r
+option.COLORED_LIGHT_FOG.comment=Volumetrikus blokkfényködöt ad a környezethez, amely éjszaka és a föld alatt látszik a legjobban. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színes fénykövetés be van kapcsolva a Teljesítmény-beállításokban, és a géped támogatja. §c[-]§r Ez a hatás súlyosan ronthatja a teljesítményt.
+
+option.COLORED_LIGHT_FOG_I=Fényköd intenzitása
+option.COLORED_LIGHT_FOG_I.comment=Meghatározza a Színes fényköd fényerejét.
+
+option.COLORED_DYNAMIC_LIGHTING=§eSzínes dinamikus megvilágítás [*]§r
+option.COLORED_DYNAMIC_LIGHTING.comment=Lehetővé teszi, hogy a dinamikus fényforrások, például a földre dobott fáklyák, színes fényt vessenek. §e[*]§r Ez a funkció csak akkor működik, ha a "Fejlett színes fénykövetés" és (a sima entitásokhoz) az "Entitások árnyéka" be van kapcsolva a Teljesítmény-beállításokban. §c[-]§r Ez a hatás ronthatja a teljesítményt.
+
+option.LIGHT_COLOR_MULTS=§eMegvilágítás színszorzói
+option.LIGHT_COLOR_MULTS.comment=Lehetővé teszi a minden felületen látható megvilágítási színek testreszabását.
+
+option.ATM_COLOR_MULTS=§eLégkör színszorzói
+option.ATM_COLOR_MULTS.comment=Lehetővé teszi a légkör színeinek testreszabását, amelyek főleg az égbolton és a ködben látszanak.
+
+option.LIGHT_MORNING_R=Megvilágítás vörös szorzója
+option.LIGHT_MORNING_G=Megvilágítás zöld szorzója
+option.LIGHT_MORNING_B=Megvilágítás kék szorzója
+option.LIGHT_MORNING_I=Megvilágítás intenzitásszorzója
+option.ATM_MORNING_R=Légkör vörös szorzója
+option.ATM_MORNING_G=Légkör zöld szorzója
+option.ATM_MORNING_B=Légkör kék szorzója
+option.ATM_MORNING_I=Légkör intenzitásszorzója
+option.LIGHT_NOON_R=Megvilágítás vörös szorzója
+option.LIGHT_NOON_G=Megvilágítás zöld szorzója
+option.LIGHT_NOON_B=Megvilágítás kék szorzója
+option.LIGHT_NOON_I=Megvilágítás intenzitásszorzója
+option.ATM_NOON_R=Légkör vörös szorzója
+option.ATM_NOON_G=Légkör zöld szorzója
+option.ATM_NOON_B=Légkör kék szorzója
+option.ATM_NOON_I=Légkör intenzitásszorzója
+option.LIGHT_NIGHT_R=Megvilágítás vörös szorzója
+option.LIGHT_NIGHT_G=Megvilágítás zöld szorzója
+option.LIGHT_NIGHT_B=Megvilágítás kék szorzója
+option.LIGHT_NIGHT_I=Megvilágítás intenzitásszorzója
+option.ATM_NIGHT_R=Légkör vörös szorzója
+option.ATM_NIGHT_G=Légkör zöld szorzója
+option.ATM_NIGHT_B=Légkör kék szorzója
+option.ATM_NIGHT_I=Légkör intenzitásszorzója
+option.LIGHT_RAIN_R=Megvilágítás vörös szorzója
+option.LIGHT_RAIN_G=Megvilágítás zöld szorzója
+option.LIGHT_RAIN_B=Megvilágítás kék szorzója
+option.LIGHT_RAIN_I=Megvilágítás intenzitásszorzója
+option.ATM_RAIN_R=Légkör vörös szorzója
+option.ATM_RAIN_G=Légkör zöld szorzója
+option.ATM_RAIN_B=Légkör kék szorzója
+option.ATM_RAIN_I=Légkör intenzitásszorzója
+option.LIGHT_NETHER_R=Megvilágítás vörös szorzója
+option.LIGHT_NETHER_G=Megvilágítás zöld szorzója
+option.LIGHT_NETHER_B=Megvilágítás kék szorzója
+option.LIGHT_NETHER_I=Megvilágítás intenzitásszorzója
+option.ATM_NETHER_R=Légkör vörös szorzója
+option.ATM_NETHER_G=Légkör zöld szorzója
+option.ATM_NETHER_B=Légkör kék szorzója
+option.ATM_NETHER_I=Légkör intenzitásszorzója
+option.LIGHT_END_R=Megvilágítás vörös szorzója
+option.LIGHT_END_G=Megvilágítás zöld szorzója
+option.LIGHT_END_B=Megvilágítás kék szorzója
+option.LIGHT_END_I=Megvilágítás intenzitásszorzója
+option.ATM_END_R=Légkör vörös szorzója
+option.ATM_END_G=Légkör zöld szorzója
+option.ATM_END_B=Légkör kék szorzója
+option.ATM_END_I=Légkör intenzitásszorzója
+
+option.XLIGHT_R=Blokkfény vörös szorzója
+option.XLIGHT_G=Blokkfény zöld szorzója
+option.XLIGHT_B=Blokkfény kék szorzója
+option.XLIGHT_I=Blokkfény intenzitása
+
+option.XLIGHT_CURVE=Blokkfény kontrasztja
+option.XLIGHT_CURVE.comment=Azt állítja, milyen gyorsan halványul a blokkfény, ahogy távolodik a fényforrástól.
