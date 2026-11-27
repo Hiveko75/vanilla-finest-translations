@@ -151,7 +151,7 @@ screen.Foliage = Növényzet
 screen.Direct_Light = Közvetlen fény
     screen.Shadows = Árnyékok
         option.TRANSLUCENT_COLORED_SHADOWS = Színes árnyékok
-        option.SCREENSPACE_CONTACT_SHADOWS = Képernyőtéri árnyékok
+        option.SCREENSPACE_CONTACT_SHADOWS = Képernyőalapú árnyékok
             value.SCREENSPACE_CONTACT_SHADOWS.0 = Ki
             value.SCREENSPACE_CONTACT_SHADOWS.1 = Árnyéktávolságon kívül
             value.SCREENSPACE_CONTACT_SHADOWS.2 = Be
@@ -1042,7 +1042,7 @@ screen.Shadows.comment = Állítsd be kedved szerint a Nap árnyékait.
 screen.Ambient_light.comment = Az árnyékos helyek megvilágításával kapcsolatos beállítások
     option.AO_Strength.comment = Állítsd be az SSAO, a GTAO és az SSRT által létrehozott környezeti árnyékolás erősségét. §bMi ez?§r A környezeti árnyékolás a sarkokban és hasonló helyeken látható apró, lágy árnyék.
     option.GI_Strength.comment = Állítsd be az SSRT által létrehozott globális megvilágítás erősségét. §bMi ez?§r A globális megvilágítás itt azt a fényt jelenti, amely egy felületről visszaverődve egy másik területre jut.
-    option.HQ_SSGI.comment = Kapcsold be vagy ki a nagy hatótávú képernyőtéri sugárkövetést. Így az SSRT megvilágítás SOKKAL messzebbre jut el a jelenetben onnan, ahol visszaverődik vagy árnyékot vet. §aTELJESÍTMÉNYIGÉNY:§r nagyon magas
+    option.HQ_SSGI.comment = Kapcsold be vagy ki a nagy hatótávú képernyőalapú sugárkövetést. Így az SSRT megvilágítás SOKKAL messzebbre jut el a jelenetben onnan, ahol visszaverődik vagy árnyékot vet. §aTELJESÍTMÉNYIGÉNY:§r nagyon magas
     option.Hand_Held_lights.comment = Kapcsold be vagy ki a shader által számolt, kézi fényforrásokat. §aTELJESÍTMÉNYIGÉNY:§r nagyon alacsony
     option.SKY_CONTRIBUTION_IN_SSRT.comment = Az SSRT a teljes égboltot és a ködöt is figyelembe veszi, hogy jó minőségű megvilágítást adjon az árnyékos területeknek. Ez több zajt okozhat. §aTELJESÍTMÉNYIGÉNY:§r közepes
 
@@ -1071,8 +1071,8 @@ screen.Resource_Pack_Support.comment = Néhány hatás, amely a forráscsomag á
         option.DEFERRED_SPECULAR.comment = Kapcsold be vagy ki a részletes tükröződéseket minden tömör tárgyon. §bMi ez?§r A "tömör" mindent jelent, amin nem látsz át, például: kő, fa, fű, levelek
         option.FORWARD_SPECULAR.comment = Kapcsold be vagy ki a részletes tükröződéseket minden áttetsző tárgyon. §bMi ez?§r Az "áttetsző" azt jelenti, amin átlátsz, például: üveg, víz, jég, nyálka
         
-        option.DEFERRED_SSR_QUALITY.comment = Állítsd be a körülötted lévő világ terepen látható tükröződéseinek minőségét. §bMi ez?§r Beállítja, hány mintát vegyen az SSR (képernyőtéri tükröződés) a világ tükörképének elkészítéséhez. A §b"tükrözött nézet mód"§r szó szerint az a kép, amit látsz, csak minden felületen tükrözve - RENDKÍVÜL gyenge minőség. §aTELJESÍTMÉNYIGÉNY:§r alacsonytól nagyon magasig
-        option.FORWARD_SSR_QUALITY.comment = Állítsd be a körülötted lévő világ vízen, üvegen és más áttetsző dolgokon látható tükröződéseinek minőségét. §bMi ez?§r Beállítja, hány mintát vegyen az SSR (képernyőtéri tükröződés) a világ tükörképének elkészítéséhez. A §b"tükrözött nézet mód"§r szó szerint az a kép, amit látsz, csak minden felületen tükrözve - RENDKÍVÜL gyenge minőség. §aTELJESÍTMÉNYIGÉNY:§r alacsonytól nagyon magasig
+        option.DEFERRED_SSR_QUALITY.comment = Állítsd be a körülötted lévő világ terepen látható tükröződéseinek minőségét. §bMi ez?§r Beállítja, hány mintát vegyen az SSR (képernyőalapú tükröződés) a világ tükörképének elkészítéséhez. A §b"tükrözött nézet mód"§r szó szerint az a kép, amit látsz, csak minden felületen tükrözve - RENDKÍVÜL gyenge minőség. §aTELJESÍTMÉNYIGÉNY:§r alacsonytól nagyon magasig
+        option.FORWARD_SSR_QUALITY.comment = Állítsd be a körülötted lévő világ vízen, üvegen és más áttetsző dolgokon látható tükröződéseinek minőségét. §bMi ez?§r Beállítja, hány mintát vegyen az SSR (képernyőalapú tükröződés) a világ tükörképének elkészítéséhez. A §b"tükrözött nézet mód"§r szó szerint az a kép, amit látsz, csak minden felületen tükrözve - RENDKÍVÜL gyenge minőség. §aTELJESÍTMÉNYIGÉNY:§r alacsonytól nagyon magasig
 
         option.DEFERRED_BACKGROUND_REFLECTION.comment = Kapcsold be vagy ki az égbolt, a felhők és a köd terepen látható tükröződéseit. §bMi ez?§r Olyan dolgok tükröződései, mint az égbolt, a felhők és a köd. §aTELJESÍTMÉNYIGÉNY:§r alacsony
         option.FORWARD_BACKGROUND_REFLECTION.comment = Kapcsold be vagy ki az égbolt, a felhők és a köd vízen, üvegen és más áttetsző dolgokon látható tükröződéseit. §bMi ez?§r Olyan dolgok tükröződései, mint az égbolt, a felhők és a köd. §aTELJESÍTMÉNYIGÉNY:§r alacsony
@@ -1274,7 +1274,7 @@ option.DH_CHUNK_FADING = Chunkok beúszása
 
 option.DH_AMBIENT_OCCLUSION = Környezeti árnyékolás LOD-chunkokon
 option.DH_SUBSURFACE_SCATTERING = Felszín alatti szóródás LOD-chunkokon
-option.DH_SCREENSPACE_REFLECTIONS = Képernyőtéri tükröződések LOD-chunkokon
+option.DH_SCREENSPACE_REFLECTIONS = Képernyőalapú tükröződések LOD-chunkokon
 
 option.DISTANT_HORIZONS_SHADOWMAP = §c(NE HASZNÁLD, HA NEM TUDOD, MI EZ)§r DH árnyéktérkép-támogatás
 option.DISTANT_HORIZONS_SHADOWMAP.comment =  §cEZ A BEÁLLÍTÁS TÖNKRETESZI A TELJESÍTMÉNYT, AZ ÁRNYÉKOK PEDIG KOCKÁSAK, VIBRÁLÓK ÉS RÉSZLETSZEGÉNYEK LESZNEK TŐLE§r. Állítsd az árnyéktávolságot 32 chunkra (vagy többre). Állítsd az árnyékfelbontást 4096-ra (vagy többre)
@@ -1284,7 +1284,7 @@ option.TOGGLE_VL_FOG.comment = Egy nagy gomb, amellyel az összes ködöt kikapc
 screen.VOXY_SETTINGS = Voxy beállításai
     option.VOXY_AMBIENT_OCCLUSION = Környezeti árnyékolás LOD-chunkokon
     option.VOXY_SSS = Felszín alatti szóródás LOD-chunkokon
-    option.VOXY_REFLECTIONS = Képernyőtéri tükröződések LOD-chunkokon
+    option.VOXY_REFLECTIONS = Képernyőalapú tükröződések LOD-chunkokon
 
 screen.PHOTONICS_SETTINGS = Photonics beállításai
     option.PHOTONICS_ACTIVE = Photonics bekapcsolása
@@ -1297,8 +1297,8 @@ screen.PHOTONICS_SETTINGS = Photonics beállításai
     option.PHOTONICS_ALPHA_MODE = Alfa mód
     option.PHOTONICS_MAX_SAMPLES = Max. minták
     option.PHOTONICS_MAX_LIGHTS = Max. fények
-    option.VOXEL_REFLECTIONS_SOLID = Világtéri tükröződések (terep)
-    option.VOXEL_REFLECTIONS_TRANSLUCENT = Világtéri tükröződések (víz)
+    option.VOXEL_REFLECTIONS_SOLID = Térbeli tükröződések (terep)
+    option.VOXEL_REFLECTIONS_TRANSLUCENT = Térbeli tükröződések (víz)
     option.TRANSLUCENT_IN_REFLECTIONS = Áttetszők a tükröződésekben
     option.MIRROR_IRON = Tükröző vasblokk
     option.VOXEL_REFLECTIONS_FOG = Köd a tükröződésekben

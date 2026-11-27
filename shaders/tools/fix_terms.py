@@ -19,6 +19,11 @@ RULES = [
     (re.compile(r'^Szivárványfelhők$'), 'Szivárványszínű felhők'),  # EP Rainbow Clouds (27 Nov)
     (re.compile(r'([Ff])ejlett színes fénykövetés'), r'\1ejlett színkövetés'),  # ACT (27 Nov)
     (re.compile(r'([Rr])észletminőség'), r'\1észletesség'),  # Detail Quality (27 Nov)
+    # screen space = képernyőalapú (from the picture on screen), world space = térbeli (3D world) (27 Nov)
+    (re.compile(r'a képernyőtér helyett a világtérben számítja ki'), 'a képernyőn látható kép helyett a 3D világból számítja ki'),
+    (re.compile(r'([Kk])épernyőtéri'), r'\1épernyőalapú'),
+    (re.compile(r'Világtéri'), 'Térbeli'),
+    (re.compile(r'világtéri'), 'térbeli'),
     (re.compile(r'([Kk])ézben tartott fényforrás'), r'\1ézi fényforrás'),  # handheld light (27 Nov)
     (re.compile(r'^Villanás magasságszorzója$'), 'Sugármagasság villanáskor'),  # EP End flash settings (27 Nov)
     (re.compile(r'^Villanás hatványszorzója$'), 'Sugárerősség villanáskor'),

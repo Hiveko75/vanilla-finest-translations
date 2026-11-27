@@ -198,7 +198,7 @@ value.RP_MODE.2=§eseuspbr (csomag kell)
 value.RP_MODE.3=§elabPBR (csomag kell)
 
 option.WATER_REFLECT_QUALITY=Víztükröződés minősége
-option.WATER_REFLECT_QUALITY.comment=Az áttetsző felületeken megjelenő tükröződések minőségét állítja. §cKözepes§r: képernyőtéri, sugárkövetéses tükröződések a vízen és az áttetsző felületeken. §eKrumpli§r: a víz és az áttetsző felületek tükröződését egy gyorsabb módszerrel váltja ki, ami bizonyos helyzetekben hibásan nézhet ki. §aKI§r: nincs tükröződés.
+option.WATER_REFLECT_QUALITY.comment=Az áttetsző felületeken megjelenő tükröződések minőségét állítja. §cKözepes§r: képernyőalapú, sugárkövetéses tükröződések a vízen és az áttetsző felületeken. §eKrumpli§r: a víz és az áttetsző felületek tükröződését egy gyorsabb módszerrel váltja ki, ami bizonyos helyzetekben hibásan nézhet ki. §aKI§r: nincs tükröződés.
 value.WATER_REFLECT_QUALITY.-1=§aKI
 value.WATER_REFLECT_QUALITY.0=§aCsak égbolt
 value.WATER_REFLECT_QUALITY.1=§eKrumpli
@@ -271,7 +271,7 @@ value.FXAA_DEFINE.-1=§aKI
 value.FXAA_DEFINE.1=§eBE
 
 option.SSAO_QUALI_DEFINE=Élárnyékolás (SSAO) minősége
-option.SSAO_QUALI_DEFINE.comment=A képernyőtéri környezeti árnyékolás (SSAO) minőségét állítja, amely extra környezeti árnyékolást ad a jelenet éleihez. Minden magasabb fokozat tovább csökkenti az SSAO zajos képhibáit.
+option.SSAO_QUALI_DEFINE.comment=A képernyőalapú környezeti árnyékolás (SSAO) minőségét állítja, amely extra környezeti árnyékolást ad a jelenet éleihez. Minden magasabb fokozat tovább csökkenti az SSAO zajos képhibáit.
 value.SSAO_QUALI_DEFINE.0=§aKI
 value.SSAO_QUALI_DEFINE.2=§eKözepes
 value.SSAO_QUALI_DEFINE.3=§cMagas
@@ -294,23 +294,23 @@ value.COLORED_LIGHTING.512=§4§l§n§o16 chunk
 value.COLORED_LIGHTING.768=§4§l§n§o24 chunk §r§c[-]
 value.COLORED_LIGHTING.1024=§4§k-§r§4§l§n§o32 chunk§r§4§k- §r§c[-]
 
-option.WORLD_SPACE_REFLECTIONS=Világtéri tükröződések §e[*]§r
-option.WORLD_SPACE_REFLECTIONS.comment=A tükröződéseket a képernyőtér helyett a világtérben számítja ki. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színkövetés be van kapcsolva a Teljesítmény-beállításokban, és a rendszered támogatja. §e[*]§r Az effekt legnagyobb távolsága a Fejlett színkövetés távolságától függ, de technikai okokból belsőleg legfeljebb 16 chunk lehet. §c[-]§r Ez az effekt súlyosan ronthatja a teljesítményt, különösen a Fejlett színkövetés nagyobb távolságainál. §c[-]§r A világtéri tükröződéseknél többféle hiba is előfordulhat modokkal vagy forráscsomagokkal.
+option.WORLD_SPACE_REFLECTIONS=Térbeli tükröződések §e[*]§r
+option.WORLD_SPACE_REFLECTIONS.comment=A tükröződéseket a képernyőn látható kép helyett a 3D világból számítja ki. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színkövetés be van kapcsolva a Teljesítmény-beállításokban, és a rendszered támogatja. §e[*]§r Az effekt legnagyobb távolsága a Fejlett színkövetés távolságától függ, de technikai okokból belsőleg legfeljebb 16 chunk lehet. §c[-]§r Ez az effekt súlyosan ronthatja a teljesítményt, különösen a Fejlett színkövetés nagyobb távolságainál. §c[-]§r A térbeli tükröződéseknél többféle hiba is előfordulhat modokkal vagy forráscsomagokkal.
 value.WORLD_SPACE_REFLECTIONS.-1=§aKI
 value.WORLD_SPACE_REFLECTIONS.1=§4§l§n§oBE
 
 option.WORLD_SPACE_REF_MODE=WSR mód §e[*]§r
-option.WORLD_SPACE_REF_MODE.comment=A világtéri tükröződések működési módját határozza meg. §e[*]§r A "Csak WSR" mód arra jó, hogy megszüntesse a képernyőtéri tükröződések összes képhibáját, mert csak a világtéri tükröződéseket mutatja, a "WSR + SSR" mód viszont összességében részletesebb tükröződést ad, mert a képernyőtéri tükröződések a képernyőn látható minden részlethez hozzáférnek, és nem korlátozódnak a blokkokra vagy egy adott távolságra.
+option.WORLD_SPACE_REF_MODE.comment=A térbeli tükröződések működési módját határozza meg. §e[*]§r A "Csak WSR" mód arra jó, hogy megszüntesse a képernyőalapú tükröződések összes képhibáját, mert csak a térbeli tükröződéseket mutatja, a "WSR + SSR" mód viszont összességében részletesebb tükröződést ad, mert a képernyőalapú tükröződések a képernyőn látható minden részlethez hozzáférnek, és nem korlátozódnak a blokkokra vagy egy adott távolságra.
 value.WORLD_SPACE_REF_MODE.1=Csak WSR
 value.WORLD_SPACE_REF_MODE.2=WSR + SSR
 
 option.WORLD_SPACE_PLAYER_REF=Játékos tükröződése (WSR)
-option.WORLD_SPACE_PLAYER_REF.comment=A saját játékosod modellje is megjelenik a világtéri tükröződésekben.
+option.WORLD_SPACE_PLAYER_REF.comment=A saját játékosod modellje is megjelenik a térbeli tükröződésekben.
 value.WORLD_SPACE_PLAYER_REF.-1=KI
 value.WORLD_SPACE_PLAYER_REF.1=BE
 
 option.SSAO_I=Élárnyékolás intenzitása (SSAO)
-option.SSAO_I.comment=A képernyőtéri környezeti árnyékolás (SSAO) erősségét határozza meg, amely extra környezeti árnyékolást ad a jelenet éleihez. §e[*]§r Ez a beállítás nem működik, ha az SSAO ki van kapcsolva a "Teljesítmény-beállítások" menüben.
+option.SSAO_I.comment=A képernyőalapú környezeti árnyékolás (SSAO) erősségét határozza meg, amely extra környezeti árnyékolást ad a jelenet éleihez. §e[*]§r Ez a beállítás nem működik, ha az SSAO ki van kapcsolva a "Teljesítmény-beállítások" menüben.
 value.SSAO_I.0=KI
 
 option.VANILLAAO_I=Élárnyékolás intenzitása (vanilla)
@@ -820,7 +820,7 @@ option.GREEN_SCREEN_LIME=Zöld háttér világoszöld blokkból
 option.GREEN_SCREEN_LIME.comment=A "Világoszöld beton", a "Világoszöld gyapjú" és a "Világoszöld szőnyeg" blokkokat zöld háttérré alakítja videószerkesztéshez. 1. tipp: Kapcsold ki a "Bloom" beállítást, hogy jobban elváljon a háttér. 2. tipp: Tegyél fényforrásokat a világoszöld szőnyegek alá a megvilágításhoz. 3. tipp: A Teljesítmény-beállításokban kikapcsolhatod az Élsimítás (FXAA) beállítást, a Részletességet pedig Krumplira állíthatod; így minden szűrés kikapcsol, és pixelpontos lesz az elválasztás.
 
 option.MIRROR_TINTED_GLASS=Tükörszerű sötétített üveg
-option.MIRROR_TINTED_GLASS.comment=Növeli a sötétített üveg blokkok tükröződését és átlátszatlanságát. A legjobb eredményhez kapcsold be a Világtéri tükröződéseket. §c[-]§r A 100% tükör értéket nem ajánlom általános játékhoz, mert nagyon feltűnővé tesz sok tükröződési hibát.
+option.MIRROR_TINTED_GLASS.comment=Növeli a sötétített üveg blokkok tükröződését és átlátszatlanságát. A legjobb eredményhez kapcsold be a Térbeli tükröződéseket. §c[-]§r A 100% tükör értéket nem ajánlom általános játékhoz, mert nagyon feltűnővé tesz sok tükröződési hibát.
 value.MIRROR_TINTED_GLASS.0=KI
 value.MIRROR_TINTED_GLASS.35=35% tükör
 value.MIRROR_TINTED_GLASS.70=70% tükör
@@ -1055,7 +1055,7 @@ value.SPECIAL_PORTAL_EFFECT.2=Nether-portál
 value.SPECIAL_PORTAL_EFFECT.3=Teljes
 
 option.REFLECTION_RES=§eTükröződések felbontása§r
-option.REFLECTION_RES.comment=Megváltoztatja a blokkok PBR-tükröződéseinek felbontását (és a világtéri tükröződésekét is, ha az a beállítás be van kapcsolva), hogy javuljon a teljesítmény. §c[-]§r A "Teljes" felbontású tükröződések egyes helyzetekben a vártnál sokkal jobban ronthatják a teljesítményt. §e[*]§r Ez a funkció Optifine-on nem működik.
+option.REFLECTION_RES.comment=Megváltoztatja a blokkok PBR-tükröződéseinek felbontását (és a térbeli tükröződésekét is, ha az a beállítás be van kapcsolva), hogy javuljon a teljesítmény. §c[-]§r A "Teljes" felbontású tükröződések egyes helyzetekben a vártnál sokkal jobban ronthatják a teljesítményt. §e[*]§r Ez a funkció Optifine-on nem működik.
 value.REFLECTION_RES.1.0=§4§l§n§oTeljes
 value.REFLECTION_RES.0.5=§aFél
 
