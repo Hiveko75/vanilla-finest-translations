@@ -5,5 +5,11 @@
   "key.reachbehind.toggle_reaching_behind_blocks.unavailable": "A blokkok mögé nyúlást a szerver szabályozza.",
   "reachbehind.configuration.title": "Reach Behind beállításai",
   "reachbehind.configuration.requires_empty_hand": "Csak üres kézzel",
-  "reachbehind.configuration.requires_empty_hand.tooltip": "Csak üres kézzel kattinthatsz át a rögzített blokkokon. Így a rögzített blokkot továbbra is használhatod, például festéket vagy tintát tehetsz a táblákra."
+  "reachbehind.configuration.requires_empty_hand.tooltip": "Csak üres kézzel kattinthatsz át a rögzített blokkokon. Így a rögzített blokkot továbbra is használhatod, például festéket vagy tintát tehetsz a táblákra.",
+  "reachbehind.configuration.pass_clicks_to_attached_block": "Kattintás a tartóblokkra",
+  "reachbehind.configuration.pass_clicks_to_attached_block.tooltip": "Ha egy rögzített blokkra kattintasz, előbb a tartóblokkal próbál meg kölcsönhatásba lépni, és csak utána a megkattintott blokkal.\nÍgy a rögzített ládákat és barkácsasztalokat is kinyithatod anélkül, hogy közvetlenül rájuk kattintanál.",
+  "reachbehind.configuration.passes_block_clicks_through": "Átengedő blokkok",
+  "reachbehind.configuration.passes_block_clicks_through.tooltip": "Azok a felakasztott blokkok, amelyek átengedik a kattintást arra a blokkra, amelyhez rögzítve vannak.\nCsak akkor számít, ha olyan többjátékos szerveren játszol, amelyen nincs fent ez a mod. Minden más esetben a megfelelő címkét állítsd be.",
+  "reachbehind.configuration.passes_entity_clicks_through": "Átengedő entitások",
+  "reachbehind.configuration.passes_entity_clicks_through.tooltip": "Azok a felakasztott entitások, amelyek átengedik a kattintást arra a blokkra, amelyhez rögzítve vannak.\nCsak akkor számít, ha olyan többjátékos szerveren játszol, amelyen nincs fent ez a mod. Minden más esetben a megfelelő címkét állítsd be."
 }
