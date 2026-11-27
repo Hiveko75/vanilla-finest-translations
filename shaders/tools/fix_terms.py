@@ -5,6 +5,7 @@ RULES = [
     (re.compile(r'^Takarás (erőssége|mérete)$'), r'Árnyékolás \1'),  # Mellow AO Strength / AO Scale
     (re.compile(r'Csatornakeverő'), 'Színcsatorna-keverő'),           # colour channel mixer (27 Nov)
     (re.compile(r'csatornakeverő'), 'színcsatorna-keverő'),
+    (re.compile(r'\b([Ff])ilmszemcse\b'), lambda m: m.group(1) + 'ilmszemcsézettség'),  # film grain (27 Nov)
     # jitter = szórás (27 Nov); whole words, because the endings change with vowel harmony
     (re.compile(r'\b([Rr])emegtetéses\b'), lambda m: ('S' if m.group(1) == 'R' else 's') + 'zórásos'),
     (re.compile(r'\b([Rr])emegtetéshez\b'), lambda m: ('S' if m.group(1) == 'R' else 's') + 'záshoz'.replace('záshoz', 'zóráshoz')),

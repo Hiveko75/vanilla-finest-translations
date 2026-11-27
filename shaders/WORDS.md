@@ -31,7 +31,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Lens flare | Lencsecsillanás |
 | Motion blur / Depth of field (DoF) | Mozgási elmosódás / Mélységélesség (written out, no abbreviation) |
 | Vignette / Chromatic aberration | Vinyetta / Kromatikus aberráció |
-| Film grain | Filmszemcse |
+| Film grain | Filmszemcsézettség |
 | Normal map / Generated normals | Normáltérkép / Generált normálok |
 | Coated textures | Bevont textúrák |
 | Parallax Occlusion Mapping | Parallaxis takarásleképezés (POM) |

@@ -459,7 +459,7 @@ screen.Post_Processing = Utófeldolgozás
     option.VIGNETTE_AMOUNT = Vinyetta mértéke
         suffix.VIGNETTE_AMOUNT =%
         value.VIGNETTE_AMOUNT.0 = §cKI
-    option.FILM_GRAIN_AMOUNT =  Filmszemcse mértéke
+    option.FILM_GRAIN_AMOUNT =  Filmszemcsézettség mértéke
         suffix.FILM_GRAIN_AMOUNT =%
         value.FILM_GRAIN_AMOUNT.0 = §cKI
 
