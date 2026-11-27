@@ -2401,7 +2401,7 @@ option.RAIN_TEX_OPACITY_MULTIPLIER.comment=Az eső részecsketextúrájának lá
 option.SNOW_TEX_OPACITY_MULTIPLIER=Hó láthatóságának szorzója
 option.SNOW_TEX_OPACITY_MULTIPLIER.comment=A hó részecsketextúrájának láthatóságát állítja, amitől a havazás sűrűbbnek vagy gyérebbnek látszik.
 
-option.DOF_SNEAKING=Mélységélesség: lopakodás, távcső
+option.DOF_SNEAKING=Csak lopakodva, távcsővel
 option.DOF_SNEAKING.comment=A világ elmosódása csak akkor kapcsol be, ha lopakodsz, és távcső van a kezedben.
 
 option.CLEAR_SKY_WHEN_RAINING=Tisztább égbolt esőben
