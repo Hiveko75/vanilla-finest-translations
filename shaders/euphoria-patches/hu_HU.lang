@@ -2401,7 +2401,7 @@ option.RAIN_TEX_OPACITY_MULTIPLIER.comment=Az eső részecsketextúrájának lá
 option.SNOW_TEX_OPACITY_MULTIPLIER=Hó láthatóságának szorzója
 option.SNOW_TEX_OPACITY_MULTIPLIER.comment=A hó részecsketextúrájának láthatóságát állítja, amitől a havazás sűrűbbnek vagy gyérebbnek látszik.
 
-option.DOF_SNEAKING=DoF lopakodva és távcsővel
+option.DOF_SNEAKING=Mélységélesség: lopakodás, távcső
 option.DOF_SNEAKING.comment=A világ elmosódása csak akkor kapcsol be, ha lopakodsz, és távcső van a kezedben.
 
 option.CLEAR_SKY_WHEN_RAINING=Tisztább égbolt esőben
@@ -2535,8 +2535,8 @@ option.TILT_SHIFT2=Döntés Y
 option.TILT_SHIFT2.comment=Tilt-shift effekt – függőleges
 value.TILT_SHIFT2.0=KI
 
-option.DOF_VIEW_FOCUS_NEW2=§cDOF fókuszsík és távcső
-option.DOF_VIEW_FOCUS_NEW2.comment=Láthatóvá teszi a DOF fókuszsíkját, amikor a GUI látszik, és távcső van a kezedben.
+option.DOF_VIEW_FOCUS_NEW2=§cFókuszsík és távcső
+option.DOF_VIEW_FOCUS_NEW2.comment=Láthatóvá teszi a mélységélesség fókuszsíkját, amikor a GUI látszik, és távcső van a kezedben.
 
 option.DOF_SHAPE=Alak
 option.DOF_SHAPE.comment=A mélységélesség alakja

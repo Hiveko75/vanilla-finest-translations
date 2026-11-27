@@ -8,7 +8,7 @@ check this list, so if you think a choice below is wrong, still use it and say s
 Complementary, Complementary Shaders, Reimagined, Unbound, Euphoria Patches, EP, EuphoriaPatcher, BSL, Iris,
 Sodium, OptiFine, Voxy, Distant Horizons, Photonics, WindLink, Modrinth, Patreon, Discord, Github, EminGT,
 SpacEagle17, Capt Tatsu and every other person's name; IntegratedPBR+, IPBR+, labPBR, seuspbr, PBR, SSAO, FXAA,
-TAA, POM, SSS, ACT, WSR, GI, GN, CT, SO, DoF/DOF, RGB, HDR, FPS, ReSTIR, Catmull-Rom; tonemap names (ACES, ACES
+TAA, POM, SSS, ACT, WSR, GI, GN, CT, SO, RGB, HDR, FPS, ReSTIR, Catmull-Rom; tonemap names (ACES, ACES
 Red Modified, AgX, Burgess, Lottes, Uncharted 2 - Filmic, Reinhard2, Filmic, Gran Turismo, Uchimura, Complementary
 Default, BSL/Complementary); Bloom (kept: Hungarian gamers say "bloom"), bokeh, skybox, voxel, Dithering;
 "Bad Apple", "Deltarune", "Emin B O A T", "Renko's Cut of EP" (titles/jokes); X.Y.Z; URLs.
@@ -50,8 +50,8 @@ Saturation → telítettség · Desaturation → fakítás ("Darkness Desaturati
 - Colour channel → színcsatorna (Channel Mixer → Színcsatorna-keverő; Hiveko, 27 Nov)
 - Tonemap → tónusleképezés · Exposure → expozíció · Color grading → színkorrekció · Color balance →
   színegyensúly · Curve → görbe (White Curve → fehérgörbe) · Lightmap → fénytérkép
-- Lens flare → lencsecsillanás · Anamorphic → anamorf · Motion blur → mozgási elmosódás · Depth of field →
-  mélységélesség · Focus → fókusz · Blur → elmosódás (Distance Blur, "Dis. Blur" → távoli elmosódás, short "Táv.
+- Lens flare → lencsecsillanás · Anamorphic → anamorf · Motion blur → mozgási elmosódás · Depth of field (DoF) →
+  mélységélesség (written out, never "DoF" or an abbreviation; Hiveko, 27 Nov) · Focus → fókusz · Blur → elmosódás (Distance Blur, "Dis. Blur" → távoli elmosódás, short "Táv.
   elmosódás") · Vignette → vinyetta · Chromatic aberration → kromatikus aberráció · Chromatic blur → kromatikus
   elmosódás · Panini Projection → Panini-vetítés · Render scale → megjelenítési arány
 - Materials → anyagok · Normal map → normáltérkép · Generated normals → generált normálok · Coated textures →

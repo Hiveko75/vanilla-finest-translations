@@ -587,7 +587,7 @@ screen.Camera_Settings = Kamerabeállítások
         option.REMOVE_HAND_BLUR = Nincs elmosódás a kézen
         option.DOF_DISPERSION_MULT = Kromatikus aberráció eltolása
 
-    	screen.JITTER_DOF=Remegtetéses DOF
+    	screen.JITTER_DOF=Remegtetéses mélységélesség
     		option.JITTER_STRENGTH=Remegtetés erőssége
     		option.FOCUS_LASER_COLOR=Fókusz
     		value.FOCUS_LASER_COLOR.0=Vörös

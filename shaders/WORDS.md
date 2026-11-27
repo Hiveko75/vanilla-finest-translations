@@ -4,7 +4,7 @@ Change anything you don't like and I'll replace it in every file.
 
 ## Kept in English on purpose
 Bloom, bokeh, skybox, voxel, Dithering, LOD, SSAO, FXAA, TAA, SMAA, POM, SSS, PBR / labPBR /
-IntegratedPBR+ (IPBR+), ACT, WSR, GI, ReSTIR, DoF, LUT, tonemap names (ACES, AgX, Reinhard, Lottes,
+IntegratedPBR+ (IPBR+), ACT, WSR, GI, ReSTIR, LUT, tonemap names (ACES, AgX, Reinhard, Lottes,
 Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile names like Ultra.
 
 ## Translated
@@ -28,7 +28,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Color grading / Color balance | Színkorrekció / Színegyensúly |
 | Color channel / Channel mixer | Színcsatorna / Színcsatorna-keverő |
 | Lens flare | Lencsecsillanás |
-| Motion blur / Depth of field | Mozgási elmosódás / Mélységélesség |
+| Motion blur / Depth of field (DoF) | Mozgási elmosódás / Mélységélesség (written out, no abbreviation) |
 | Vignette / Chromatic aberration | Vinyetta / Kromatikus aberráció |
 | Film grain | Filmszemcse |
 | Normal map / Generated normals | Normáltérkép / Generált normálok |
