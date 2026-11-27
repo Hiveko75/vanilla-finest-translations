@@ -64,7 +64,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Heat distortion / Shockwave | Hőremegés / Lökéshullám |
 | X Settings (menu button) | X beállítása ("Felhők beállítása", not "Felhőbeállítások") |
 | Preset | Előbeállítás |
-| Set by Style / Set by DQ | Stílus szerint / Részletminőség szerint |
+| Set by Style / Set by DQ | Stílus szerint / Részletesség szerint |
 | Performance impact / cost | Teljesítményigény |
 | Potato (profile) | Krumpli |
 | Opacity | Láthatóság (as in our other translations) |

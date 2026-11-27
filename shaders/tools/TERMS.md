@@ -16,8 +16,8 @@ Default, BSL/Complementary); Bloom (kept: Hungarian gamers say "bloom"), bokeh, 
 
 ## UI words
 ON / OFF → BE / KI (keep the § colour codes) · On / Off → Be / Ki · Default → Alapértelmezett ("(Default)" →
-"(alapértelmezett)") · Set by Style → Stílus szerint · Set By DQ → Részletminőség szerint (DQ = Detail Quality =
-Részletminőség) · Custom → Egyéni · Both → Mindkettő · Always → Mindig · Never → Soha · Normal → Normál · Subtle →
+"(alapértelmezett)") · Set by Style → Stílus szerint · Set By DQ → Részletesség szerint (DQ = Detail Quality =
+Részletesség; Hiveko, 27 Nov) · Custom → Egyéni · Both → Mindkettő · Always → Mindig · Never → Soha · Normal → Normál · Subtle →
 Finom · Simple → Egyszerű · Auto → Automatikus · Potato / Very Low / Low / Medium / High / Very High / Ultra →
 Krumpli / Nagyon alacsony / Alacsony / Közepes / Magas / Nagyon magas / Ultra · Performance → Teljesítmény ·
 Performance Settings → Teljesítmény-beállítások · Profile → Profil · Visual Style → Vizuális stílus · Information →

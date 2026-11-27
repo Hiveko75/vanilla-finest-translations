@@ -22,6 +22,7 @@ RULES = [
     (re.compile(r'^Szivárványcsillagok$'), 'Szivárványszínű csillagok'),  # Mellow Rainbow Stars (27 Nov)
     (re.compile(r'^Szivárványfelhők$'), 'Szivárványszínű felhők'),  # EP Rainbow Clouds (27 Nov)
     (re.compile(r'([Ff])ejlett színes fénykövetés'), r'\1ejlett színkövetés'),  # ACT (27 Nov)
+    (re.compile(r'([Rr])észletminőség'), r'\1észletesség'),  # Detail Quality (27 Nov)
     (re.compile(r'([Kk])ézben tartott fényforrás'), r'\1ézi fényforrás'),  # handheld light (27 Nov)
     (re.compile(r'^Villanás magasságszorzója$'), 'Sugármagasság villanáskor'),  # EP End flash settings (27 Nov)
     (re.compile(r'^Villanás hatványszorzója$'), 'Sugárerősség villanáskor'),

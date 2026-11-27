@@ -305,7 +305,7 @@ value.ENTITY_SHADOW.-1=§aKI
 value.ENTITY_SHADOW.1=§cSima entitások
 value.ENTITY_SHADOW.2=§4§k-§r§4§l§n§oTeljes§r§4§k- §r§c[-]
 
-option.DETAIL_QUALITY=Részletminőség
+option.DETAIL_QUALITY=Részletesség
 option.DETAIL_QUALITY.comment=Több apróságot állít, amelyek hatnak a teljesítményre. Ezek minőségét állítja: a víz anyaga, TAA, megvilágítási finomítások, éjszakai csillagköd, Nether-vihar, az égi effektek tükröződése, az esőtócsák pontossága, hullámzó és lengő effektek, mozgási elmosódás, tükröződésjavítások, textúraszűrés az áttetsző felületeken
 value.DETAIL_QUALITY.0=§aKrumpli
 value.DETAIL_QUALITY.2=§eKözepes
@@ -559,18 +559,18 @@ value.WATER_CAUSTIC_STYLE_DEFINE.3=Unbound
 
 option.WATER_REFRACTION_DEFINE=Víz fénytörése
 option.WATER_REFRACTION_DEFINE.comment=Fénytörés-effektet ad a vízhez és a Nether-portálokhoz.
-value.WATER_REFRACTION_DEFINE.-1=§aRészletminőség szerint
+value.WATER_REFRACTION_DEFINE.-1=§aRészletesség szerint
 value.WATER_REFRACTION_DEFINE.0=§aKI
 value.WATER_REFRACTION_DEFINE.1=§cBE
 
 option.WATER_REFRACTION_INTENSITY=Vízfénytörés intenzitása §e[*]§r
-option.WATER_REFRACTION_INTENSITY.comment=A víz fénytörésének és a víz alatti torzításnak az intenzitását állítja. §e[*]§r Ez a beállítás csak akkor működik teljesen, ha a Részletminőség "Magas", különben csak a finom víz alatti torzításra hat.
+option.WATER_REFRACTION_INTENSITY.comment=A víz fénytörésének és a víz alatti torzításnak az intenzitását állítja. §e[*]§r Ez a beállítás csak akkor működik teljesen, ha a Részletesség "Magas", különben csak a finom víz alatti torzításra hat.
 
 option.WATER_FOAM_I=Vízhab intenzitása
-option.WATER_FOAM_I.comment=A víz szélein látható hab láthatóságát határozza meg. §e[*]§r Ez a beállítás csak akkor működik, ha a Részletminőség Közepes vagy magasabb.
+option.WATER_FOAM_I.comment=A víz szélein látható hab láthatóságát határozza meg. §e[*]§r Ez a beállítás csak akkor működik, ha a Részletesség Közepes vagy magasabb.
 
 option.WATER_ALPHA_MULT=Vízláthatóság tényezője
-option.WATER_ALPHA_MULT.comment=Azt állítja be, mennyire átlátszatlan a víz. §c[-]§r A szélsőséges értékek felborítják a víz megvilágításának egyensúlyát. §e[*]§r Ez a beállítás csak akkor működik, ha a Részletminőség Közepes vagy magasabb.
+option.WATER_ALPHA_MULT.comment=Azt állítja be, mennyire átlátszatlan a víz. §c[-]§r A szélsőséges értékek felborítják a víz megvilágításának egyensúlyát. §e[*]§r Ez a beállítás csak akkor működik, ha a Részletesség Közepes vagy magasabb.
 
 option.WATER_FOG_MULT=Víz opálossága
 option.WATER_FOG_MULT.comment=Azt állítja be, milyen közelről válik opálossá a víz. Magasabb értéknél közelebbről. §c[-]§r A szélsőséges értékek felborítják a víz megvilágításának egyensúlyát.
@@ -780,7 +780,7 @@ option.LENSFLARE_I.comment=A lencsecsillanás effekt erősségét állítja.
 
 option.TAA_DEFINE=§eIdőbeli szűrés§r
 option.TAA_DEFINE.comment=Bekapcsolja az időbeli élsimítást, amely segít elsimítani a szemcsés effekteket, javítja a teljesítményt azzal, hogy csökkenti néhány nehezebb effekt mintaszámát, és megfelelő beállításokkal a recés éleket is csökkentheti. §c[-]§r: Ha kikapcsolod, romlik a teljesítmény és az effektek minősége, nagyon alacsony shaderbeállításokkal párosítva viszont növelheti is a teljesítményt.
-value.TAA_DEFINE.-1=§aRészletminőség szerint
+value.TAA_DEFINE.-1=§aRészletesség szerint
 value.TAA_DEFINE.0=§cKI [-]
 value.TAA_DEFINE.1=BE §a[+]
 
@@ -881,7 +881,7 @@ option.FANCY_GLASS=Javított üveg §c[-]§r
 option.FANCY_GLASS.comment=Javítja a sima üveget azzal, hogy egy áttetsző réteget ad hozzá. §c[-]§r Régebbi Iris-verziókon nem működik. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia.
 
 option.GREEN_SCREEN_LIME=Zöld háttér világoszöld blokkból
-option.GREEN_SCREEN_LIME.comment=A "Világoszöld beton", a "Világoszöld gyapjú" és a "Világoszöld szőnyeg" blokkokat zöld háttérré alakítja videószerkesztéshez. 1. tipp: Kapcsold ki a "Bloom" beállítást, hogy jobban elváljon a háttér. 2. tipp: Tegyél fényforrásokat a világoszöld szőnyegek alá a megvilágításhoz. 3. tipp: A Teljesítmény-beállításokban kikapcsolhatod az Élsimítás (FXAA) beállítást, a Részletminőséget pedig Krumplira állíthatod; így minden szűrés kikapcsol, és pixelpontos lesz az elválasztás.
+option.GREEN_SCREEN_LIME.comment=A "Világoszöld beton", a "Világoszöld gyapjú" és a "Világoszöld szőnyeg" blokkokat zöld háttérré alakítja videószerkesztéshez. 1. tipp: Kapcsold ki a "Bloom" beállítást, hogy jobban elváljon a háttér. 2. tipp: Tegyél fényforrásokat a világoszöld szőnyegek alá a megvilágításhoz. 3. tipp: A Teljesítmény-beállításokban kikapcsolhatod az Élsimítás (FXAA) beállítást, a Részletességet pedig Krumplira állíthatod; így minden szűrés kikapcsol, és pixelpontos lesz az elválasztás.
 
 option.MIRROR_TINTED_GLASS=Tükörszerű sötétített üveg
 option.MIRROR_TINTED_GLASS.comment=Növeli a sötétített üveg blokkok tükröződését és átlátszatlanságát. A legjobb eredményhez kapcsold be a Világtéri tükröződéseket. §c[-]§r A 100% tükör értéket nem ajánlom általános játékhoz, mert nagyon feltűnővé tesz sok tükröződési hibát.
@@ -940,14 +940,14 @@ value.PLAYER_SHADOW.-1=KI
 value.PLAYER_SHADOW.1=BE
 
 option.LEAF_SHADOW_OPTIMISATION_DEFINE=§eLevélárnyék-optimalizálás§r
-option.LEAF_SHADOW_OPTIMISATION_DEFINE.comment=A sötétebb területeken kikapcsolja a levelek és az indák árnyékát, hogy javuljon a teljesítmény. §c[-]§r Ennek az optimalizálásnak az a fő hátránya, hogy néhány díszesebb leveleket adó forráscsomaggal elrontja a megvilágítást. §e[*]§r A "Részletminőség szerint" azt jelenti, hogy ezt a beállítást a Teljesítmény-beállítások "Részletminőség" beállítása határozza meg, amíg meg nem változtatod.
-value.LEAF_SHADOW_OPTIMISATION_DEFINE.-1=§aRészletminőség szerint
+option.LEAF_SHADOW_OPTIMISATION_DEFINE.comment=A sötétebb területeken kikapcsolja a levelek és az indák árnyékát, hogy javuljon a teljesítmény. §c[-]§r Ennek az optimalizálásnak az a fő hátránya, hogy néhány díszesebb leveleket adó forráscsomaggal elrontja a megvilágítást. §e[*]§r A "Részletesség szerint" azt jelenti, hogy ezt a beállítást a Teljesítmény-beállítások "Részletesség" beállítása határozza meg, amíg meg nem változtatod.
+value.LEAF_SHADOW_OPTIMISATION_DEFINE.-1=§aRészletesség szerint
 value.LEAF_SHADOW_OPTIMISATION_DEFINE.0=§cKI
 value.LEAF_SHADOW_OPTIMISATION_DEFINE.1=§aBE
 
 option.SKY_EFFECT_REFLECTION_DEFINE=§eÉgi hatások tükröződése§r
-option.SKY_EFFECT_REFLECTION_DEFINE.comment=Láthatóvá teszi a tükröződésekben az égi hatásokat, például a felhőket, a csillagokat és a sarki fényt. A "BE – víz" lehetőség a vízen és az áttetsző felületek tükröződésében kapcsolja be az égi hatásokat, a "BE – teljes" pedig a blokkok tükröződésében is. §e[*]§r A "Részletminőség szerint" azt jelenti, hogy ezt a beállítást a Teljesítmény-beállítások "Részletminőség" beállítása határozza meg, amíg meg nem változtatod.
-value.SKY_EFFECT_REFLECTION_DEFINE.-1=§aRészletminőség szerint
+option.SKY_EFFECT_REFLECTION_DEFINE.comment=Láthatóvá teszi a tükröződésekben az égi hatásokat, például a felhőket, a csillagokat és a sarki fényt. A "BE – víz" lehetőség a vízen és az áttetsző felületek tükröződésében kapcsolja be az égi hatásokat, a "BE – teljes" pedig a blokkok tükröződésében is. §e[*]§r A "Részletesség szerint" azt jelenti, hogy ezt a beállítást a Teljesítmény-beállítások "Részletesség" beállítása határozza meg, amíg meg nem változtatod.
+value.SKY_EFFECT_REFLECTION_DEFINE.-1=§aRészletesség szerint
 value.SKY_EFFECT_REFLECTION_DEFINE.0=§aKI
 value.SKY_EFFECT_REFLECTION_DEFINE.1=§cBE – víz
 value.SKY_EFFECT_REFLECTION_DEFINE.2=§4§l§n§oBE – teljes
@@ -1107,8 +1107,8 @@ option.WAVING_WATER_VERTEX=Hullámzó víz magassága
 option.WAVING_WATER_VERTEX.comment=Mozgatja a víz felszínének helyzetét, hogy a szelet utánozza. §e[*]§r Ez a beállítás nem függ össze a "Hullámerősség" beállítással.
 
 option.WATER_NOISE_COLORING=Hullámzó víz fényereje
-option.WATER_NOISE_COLORING.comment=Enyhe színeltéréseket ad az óceánoknak, amitől hullámosabbnak látszanak. §e[*]§r A "Részletminőség szerint" azt jelenti, hogy ezt a beállítást a Teljesítmény-beállítások "Részletminőség" beállítása határozza meg, amíg meg nem változtatod.
-value.WATER_NOISE_COLORING.-1=§aRészletminőség szerint
+option.WATER_NOISE_COLORING.comment=Enyhe színeltéréseket ad az óceánoknak, amitől hullámosabbnak látszanak. §e[*]§r A "Részletesség szerint" azt jelenti, hogy ezt a beállítást a Teljesítmény-beállítások "Részletesség" beállítása határozza meg, amíg meg nem változtatod.
+value.WATER_NOISE_COLORING.-1=§aRészletesség szerint
 value.WATER_NOISE_COLORING.0=§aKI
 value.WATER_NOISE_COLORING.1=§cBE
 
@@ -1200,7 +1200,7 @@ option.PORTAL_EDGE_EFFECT=Világító portálszélek
 option.PORTAL_EDGE_EFFECT.comment=Világító szegélyt ad az End- és a Nether-portáloknak. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színkövetés be van kapcsolva a Teljesítmény-beállításokban, és a géped támogatja.
 
 option.PUDDLE_VOXELIZATION=Tócsák javítása üveg alatt
-option.PUDDLE_VOXELIZATION.comment=Megakadályozza, hogy esőtócsák keletkezzenek üvegtetős zárt terekben, amikor az Esőtócsák beállítás be van kapcsolva. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színkövetés be van kapcsolva, és a Részletminőség Magas vagy annál jobb.
+option.PUDDLE_VOXELIZATION.comment=Megakadályozza, hogy esőtócsák keletkezzenek üvegtetős zárt terekben, amikor az Esőtócsák beállítás be van kapcsolva. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színkövetés be van kapcsolva, és a Részletesség Magas vagy annál jobb.
 
 option.COLORED_CANDLE_LIGHT=Színes gyertyafény
 option.COLORED_CANDLE_LIGHT.comment=A gyertyák fénye ugyanolyan színű lesz, mint maga a gyertya. §e[*]§r A fakó színű gyertyák továbbra is a szokásos tűzszínt használják.
