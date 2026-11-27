@@ -18,6 +18,14 @@
   compass (É, K, D, Ny), Cloth Config's "Érték:" and "Keresés...", macOS Input Fixes' options on the
   Mouse Settings screen, and MiniHUD's day ("1. nap" instead
   of "Day 1").
+- Better Happy Ghast Controls' settings screen (72 texts), Debugify's 90 bug titles and the option values of
+  Cherished Worlds' settings screen, also through Vanilla Finest Fixes (needs its 26.3 build from 27 Nov).
+- Cherished Worlds' option name and description, and Cool Rain's whole settings screen (34 options: its
+  MidnightLib entries use their English names as text keys, which the pack now fills).
+- Cloth Config's own Hungarian rewritten in sentence case and plain words ("Mentés és kilépés",
+  "Változtatások elvetése", "Érvénytelen szám!").
+- **New add-on: Hungarian Translations - Axiom Editor** (`addons/axiom-editor/`, 817 texts): Axiom's
+  full-screen editor with its menus, windows, tutorial, tools and history. Separate from the main pack.
 - Mod Menu descriptions for every mod in the 26.3 packs (220 more, 242 in all), including the libraries
   bundled inside other mods and the Fabric API modules. Mod Menu shows them for any mod with that id, so
   the other packs benefit too.

@@ -3,5 +3,7 @@
   "selectWorld.cherishedworlds.unfavorite": "Eltávolítás a kedvencek közül",
   "gui.cherishedworlds.config.backupWorldType": "Azt határozza meg, mely világoknál kérdez rá a játék a biztonsági mentésre, ha újabb Minecraft-verzióval töltöd be őket.",
   "gui.narrate.cherishedworlds.favorite": "%s hozzáadása a kedvencekhez",
-  "gui.narrate.cherishedworlds.unfavorite": "%s eltávolítása a kedvencek közül"
+  "gui.narrate.cherishedworlds.unfavorite": "%s eltávolítása a kedvencek közül",
+  "gui.cherishedworlds.config.backupWorldType.name": "Mentés kérése",
+  "gui.cherishedworlds.config.backupWorldType.description": "Azt határozza meg, mely világoknál kérdez rá a játék a biztonsági mentésre, ha újabb Minecraft-verzióval töltöd be őket."
 }

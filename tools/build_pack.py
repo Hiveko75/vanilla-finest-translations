@@ -1,6 +1,9 @@
 """Puts checked translations into the pack.
 
-    python3 tools/build_pack.py <minecraft version> <batch dir> [<batch dir> ...]
+    python3 tools/build_pack.py [--into <pack folder>] <minecraft version> <batch dir> [<batch dir> ...]
+
+--into puts the texts into another pack folder of this repository instead of pack/ (an add-on such as
+addons/axiom-editor); its assets/<namespace>/lang/hu_hu.json files are made the same way.
 
 Each batch dir has input.json ({"namespace": {"key": {"en": ..., "current"?: ..., "review"?: true}}}) and
 hu.json ({"namespace": {"key": "Hungarian"}}), checked with tools/check.py. The Hungarian texts are merged into
@@ -11,7 +14,11 @@ changed. Review items (a mod's own Hungarian that was improved) go in only when 
 import json, os, sys, subprocess
 
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-version, dirs = sys.argv[1], sys.argv[2:]
+args = sys.argv[1:]
+into = 'pack'
+if args[:1] == ['--into']:
+    into, args = args[1].rstrip('/'), args[2:]
+version, dirs = args[0], args[1:]
 src_file = os.path.join(root, 'source', version, 'en_us.json')
 source = json.load(open(src_file, encoding='utf-8')) if os.path.exists(src_file) else {}
 added = {}
@@ -30,7 +37,7 @@ for d in dirs:
             source.setdefault(ns, {})[k] = item['en']
 total = 0
 for ns, keys in sorted(added.items()):
-    f = os.path.join(root, 'pack', 'assets', ns, 'lang', 'hu_hu.json')
+    f = os.path.join(root, into, 'assets', ns, 'lang', 'hu_hu.json')
     os.makedirs(os.path.dirname(f), exist_ok=True)
     cur = json.load(open(f, encoding='utf-8')) if os.path.exists(f) else {}
     cur.update(keys)

@@ -35,19 +35,30 @@ the 26.3 pack's mods and 2 resource packs):
 | Everywhere | key bindings and their categories of all mods, the descriptions of every mod in Mod Menu (also libraries and Fabric API modules) |
 | Resource packs | Dungeons and Taverns (structures, maps, items, enchantments, advancements, potions), Chat Reporting Helper |
 
-Still English: Axiom's Editor UI and its tools (about 820 texts). Not planned: emoji names (Twemoji), Fabric tag
+Axiom's full-screen editor (its menus, windows, tutorial, all tools and the history, 817 texts) is in a separate
+add-on, **Hungarian Translations - Axiom Editor** (see below). Not planned: emoji names (Twemoji), Fabric tag
 names, and biome names of mods that aren't in the packs. Config option ids that MaLiLib mods show as option names
 (e.g. `tweakFlexibleBlockPlacement`) stay as they are; their readable names and descriptions are Hungarian.
 Texts that mods write into their code can't be translated by a resource pack alone. With **Vanilla Finest
 Fixes** (26.3 packs) these become translatable and are in Hungarian here (`assets/vanilla-finest-fixes`):
 Screenshot Gallery (the gallery, its menus, messages and settings), Better Advancements' settings screen,
 Head Tracker's compass letters (É, K, D, Ny), Cloth Config's "Érték:" and "Keresés...", macOS Input Fixes'
-options on the Mouse Settings screen, and MiniHUD's day
+options on the Mouse Settings screen, Better Happy Ghast Controls' settings screen, Debugify's bug titles,
+the option values on Cherished Worlds' settings screen, and MiniHUD's day
 ("1. nap"). Without that mod
 they stay English.
 
 Resource packs with their own Hungarian (Sodium Translations, Brewing Guide) are left to them; the packs that only add icons to vanilla names (Blob's Ench Icons, Enhanced Banner
 Tooltip) are not copied, because their icons need the pack's own font.
+
+## Add-on: Axiom Editor
+
+`addons/axiom-editor/` (zipped as `Hungarian Translations - Axiom Editor.zip`) has the 817 texts of Axiom's
+full-screen editor: the menus, every window, the tutorial, all tools with their options and hints, tool masks
+and the history entries. Axiom outside the editor (Alt menu, capabilities, colour picker, settings, key
+bindings) stays in the main pack, so the two never overlap and their order doesn't matter. It is separate so
+the editor can stay English for players who follow English Axiom tutorials. About 150 texts that Axiom writes
+into its code (the paste options, some File and Window menu items, error messages) stay English.
 
 ## Add-on: Darkmode Colourful Containers
 
@@ -66,6 +77,7 @@ Containers and above Hungarian Translations, in the profiles that have Colourful
   English texts changed.
 - `tools/`: `extract_texts.py` (all mod texts of a folder of jars), `check.py` (checks a batch: every key,
   placeholders, § codes, line breaks), `build_pack.py` (puts checked batches into `pack/`), `STYLE.md`.
+- `addons/axiom-editor/`: the Axiom editor add-on (`tools/build_pack.py --into addons/axiom-editor`).
 - `addons/colourful-containers/`: the add-on pack above, zipped as
   `Hungarian Translations - Colourful Containers.zip` (its README.md is left out of the zip).
 - `Hungarian Translations.zip` (and the add-on zip) are built only by hand: Actions → Build and release →
