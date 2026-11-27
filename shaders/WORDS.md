@@ -60,6 +60,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Pixelated / Posterization / Halftone / Scanline | Pixeles / Poszterizálás / Féltónus / Képsorok |
 | Letterbox | Fekete sávok |
 | Heat distortion / Shockwave | Hőremegés / Lökéshullám |
+| X Settings (menu button) | X beállítása ("Felhők beállítása", not "Felhőbeállítások") |
 | Preset | Előbeállítás |
 | Set by Style / Set by DQ | Stílus szerint / Részletminőség szerint |
 | Performance impact / cost | Teljesítményigény |

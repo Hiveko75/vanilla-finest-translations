@@ -53,7 +53,7 @@ screen.SunOptions = Nap beállításai
 screen.Smoothing_Settings = Simítás beállításai
 screen.SMOOTHING_DISCLAIMER = §c HA A NAP HOSSZÁT MÓDOSÍTÓ MODOT HASZNÁLSZ: ÁLLÍTSD EZEKET A MOD ÉRTÉKEIRE
 screen.SMOOTHING_DISCLAIMER2 = §c KÜLÖNBEN NE VÁLTOZTASD MEG ŐKET 
-screen.CUSTOM_MOON_SETTINGS = Egyéni Hold-beállítások
+screen.CUSTOM_MOON_SETTINGS = Egyéni Hold beállítása
     option.REALMOON = Valósághű Hold-textúra
     option.MOON_NORMALS = Valósághű Hold-normálok §c(egyéni Hold-forgás kell!)§r
     option.CUSTOM_MOON_ROTATION = Egyéni Hold-forgás
@@ -99,7 +99,7 @@ screen.Misc_Settings = Egyéb beállítások
 screen.EXPERIMENTAL_STUFF = Kísérleti dolgok
     value.MAX_COLORS_PER_CHANNEL.0 = Korlátlan
 
-screen.DEBUG_STUFF = §cDebugbeállítások§r
+screen.DEBUG_STUFF = §cDebug beállítása§r
 screen.LEGACY_STUFF = Régi beállítások
 screen.Mod_support = Támogatott modok beállításai
 
@@ -318,7 +318,7 @@ screen.Ambient_light = Környezeti fény
         option.TORCH_B = Kék mennyisége
         
 
-screen.Fog = Ködbeállítások
+screen.Fog = Köd beállítása
     option.VL_RENDER_SCALE = Volumetrikus felbontás aránya
     option.VL_SAMPLES = Ködminták
     option.FOG_START_HEIGHT = Köd kezdőmagassága
@@ -364,7 +364,7 @@ screen.Fog = Ködbeállítások
             option.END_LIGHTNING_COL_G = End-villám – zöld
             option.END_LIGHTNING_COL_B = End-villám – kék
 
-screen.Clouds = Felhőbeállítások
+screen.Clouds = Felhők beállítása
     option.VOLUMETRIC_CLOUDS = Volumetrikus felhők
     option.HQ_CLOUD_UPSAMPLE = Pontosabb felskálázás
     option.HQ_CLOUD_UPSAMPLE.comment = Csökkenti a fényszivárgást az élek körül. §aTELJESÍTMÉNYIGÉNY:§r alacsony
@@ -589,7 +589,7 @@ option.CHOOSE_RANDOM_WEATHER_PROFILE = Véletlen időjárásprofil
         option.DAY9_cfog_density = Foltos köd sűrűsége
         
 
-screen.Climate = Éghajlat-beállítások
+screen.Climate = Éghajlat beállítása
     option.Seasons = Évszakok színei
     option.Season_Length = Évszak hossza (napban)
 	option.Start_Season = Kezdő évszak
@@ -664,7 +664,7 @@ screen.Climate = Éghajlat-beállítások
 
 screen.World = Világ
     screen.Sky_coefficients = Égbolt együtthatói
-    screen.Water = Vízbeállítások
+    screen.Water = Víz beállítása
         option.FAKE_REFRACTION_EFFECT = Fénytörés vízben/üvegben
         option.FAKE_DISPERSION_EFFECT = Színszóródás vízben
         option.REFRACTION_SMUDGE = Fénytörés elkenése
@@ -800,7 +800,7 @@ screen.Post_Processing = Utófeldolgozás
             value.CROSSTALK.0.0 = 0.0 (semleges)
         option.WHITE_BALANCE = Fehéregyensúly
             value.WHITE_BALANCE.6500 = 6500 (semleges)
-    screen.Camera_Settings = Kamerabeállítások
+    screen.Camera_Settings = Kamera beállítása
         option.CAMERA_GRIDLINES = Kamera rácsvonalai
     option.MOTION_BLUR = Mozgási elmosódás
     option.MOTION_BLUR_STRENGTH = Mozgási elmosódás

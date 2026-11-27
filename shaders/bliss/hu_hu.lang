@@ -563,7 +563,7 @@ screen.Color_Processing = Színfeldolgozás
     option.WHITE_BALANCE.comment = §bⓘ Mi ez?§r Azt szabályozza, mennyire látszik melegnek vagy hidegnek a kép - a kékeket és a vöröseket egyensúlyozza.
     
  ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
-screen.Camera_Settings = Kamerabeállítások
+screen.Camera_Settings = Kamera beállítása
 
     option.CAMERA_GRIDLINES = Kamera rácsvonalai
 
@@ -976,7 +976,7 @@ screen.ATMOSPHERICS = Légköri hatások
     option.CloudLayer2_height.comment   = Állítsd be, milyen magasan szálljanak ezek a felhők. §cNEM LEHETNEK ALACSONYABBAN A NAGY FELHŐKNÉL§r
 
  ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
-screen.Climate = Éghajlat-beállítások
+screen.Climate = Éghajlat beállítása
     
     option.Seasons = Évszakok színei
     option.Season_Length = Évszak hossza (napban)
@@ -1062,7 +1062,7 @@ screen.Climate = Éghajlat-beállítások
     option.DARKFOREST_ENV.comment = Kapcsold be vagy ki a környezetet csak ennél a biomtípusnál. A többi biom környezete akkor is aktív marad, ha ez ki van kapcsolva.
     
  ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
-screen.Water = Vízbeállítások
+screen.Water = Víz beállítása
 
     option.WATER_WAVE_STRENGTH = Hullámok teljes erőssége
     option.WATER_WAVE_SPEED = Hullámanimáció sebessége

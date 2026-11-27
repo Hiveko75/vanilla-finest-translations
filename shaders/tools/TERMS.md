@@ -21,8 +21,8 @@ Finom · Simple → Egyszerű · Auto → Automatikus · Potato / Very Low / Low
 Krumpli / Nagyon alacsony / Alacsony / Közepes / Magas / Nagyon magas / Ultra · Performance → Teljesítmény ·
 Performance Settings → Teljesítmény-beállítások · Profile → Profil · Visual Style → Vizuális stílus · Information →
 Információ · Credits → Közreműködők · Frequently Asked Questions → Gyakori kérdések · Page 2 → 2. oldal · Popular
-Settings → Népszerű beállítások · Miscellaneous / Other → Egyéb · Settings (in a menu name) → "…beállítások" as one
-word when short ("Felhőbeállítások"), else "X beállításai" · Condition → Feltétel · Preset → Előbeállítás · Mode →
+Settings → Népszerű beállítások · Miscellaneous / Other → Egyéb · Settings (in a menu name) → "X beállítása"
+("Felhők beállítása", "Csillagok beállítása"; never one word like "Felhőbeállítások"; Hiveko, 27 Nov; vanilla's "Videobeállítások" and EP's "Teljesítmény-beállítások" stay) · Condition → Feltétel · Preset → Előbeállítás · Mode →
 mód · Style → stílus · Quality → minőség · Resolution → felbontás · Distance → távolság · Size → méret · Speed →
 sebesség · Amount → mennyiség · Density → sűrűség · Intensity → intenzitás · Strength → erősség · Multiplier / Mult
 → szorzó · Opacity → láthatóság · Transparency → átlátszóság · Influence → hatás · Offset → eltolás · Scale →
