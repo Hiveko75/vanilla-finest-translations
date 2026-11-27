@@ -5,6 +5,10 @@ RULES = [
     (re.compile(r'^Takarás (erőssége|mérete)$'), r'Árnyékolás \1'),  # Mellow AO Strength / AO Scale
     (re.compile(r'Csatornakeverő'), 'Színcsatorna-keverő'),           # colour channel mixer (27 Nov)
     (re.compile(r'csatornakeverő'), 'színcsatorna-keverő'),
+    # jitter = szórás (27 Nov); whole words, because the endings change with vowel harmony
+    (re.compile(r'\b([Rr])emegtetéses\b'), lambda m: ('S' if m.group(1) == 'R' else 's') + 'zórásos'),
+    (re.compile(r'\b([Rr])emegtetéshez\b'), lambda m: ('S' if m.group(1) == 'R' else 's') + 'záshoz'.replace('záshoz', 'zóráshoz')),
+    (re.compile(r'\b([Rr])emegtetés(t|i|e)?\b'), lambda m: ('S' if m.group(1) == 'R' else 's') + 'zórás' + (m.group(2) or '')),
 ]
 def fix(text):
     for rx, rep in RULES:

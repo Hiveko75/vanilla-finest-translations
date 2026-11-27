@@ -723,8 +723,8 @@ value.TAA_SMOOTHING.2=Alacsony
 value.TAA_SMOOTHING.3=Közepes
 value.TAA_SMOOTHING.4=Magas
 
-option.TAA_JITTER=Időbeli remegtetés §e[*]§r
-option.TAA_JITTER.comment=A remegtetés segít az időbeli szűrésnek abban, hogy jobban simítsa a kép éleit, de vannak hátrányai is. §e[*]§r A magasabb értékek javítják az élsimítást, ugyanakkor erős vibrálást és elmosódást is okoznak. §e[*]§r Teljes remegtetéshez magas Időbeli simítás ajánlott. §c[-]§r Ha kikapcsolod a remegtetést, az élsimítás előnyei elvesznek.
+option.TAA_JITTER=Időbeli szórás §e[*]§r
+option.TAA_JITTER.comment=A szórás segít az időbeli szűrésnek abban, hogy jobban simítsa a kép éleit, de vannak hátrányai is. §e[*]§r A magasabb értékek javítják az élsimítást, ugyanakkor erős vibrálást és elmosódást is okoznak. §e[*]§r Teljes szóráshoz magas Időbeli simítás ajánlott. §c[-]§r Ha kikapcsolod a szórást, az élsimítás előnyei elvesznek.
 value.TAA_JITTER.0=KI §c[-]
 value.TAA_JITTER.1=Alacsony
 value.TAA_JITTER.2=Közepes
