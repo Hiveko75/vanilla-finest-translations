@@ -971,7 +971,7 @@ option.EMISSIVE_TRIMS_STRENGTH = Világító páncéldíszek fényereje
 option.PLANET_CURVATURE = Bolygógörbület §c(VOXYVAL NEM MŰKÖDIK!)
 option.CURVATURE_AMOUNT = Görbület mértéke
 
-option.SHADER_END_PORTAL = Shaderes Endportál hatás §c(1.21.11 és régebbi!)
+option.SHADER_END_PORTAL = Shader Endportál-hatása §c(1.21.11 és régebbi!)
 
 option.VANILLA_CHUNK_FADING = Chunkok beúszása §c(Iris 1.10.3+)
 value.VANILLA_CHUNK_FADING.0 = Ki
@@ -1156,12 +1156,12 @@ screen.World.comment = A világban történő különféle dolgok beállításai
         option.Puddle_Size = Tócsák méretszorzója
         option.Puddle_Reflection_Sharpness = Tócsák tükröződésének élessége
         option.Puddle_Reflection_Sharpness.comment = A tócsák elmosódottságát szabályozza. Az 1.0 tükörszerűt jelent
-        option.ShaderSnow = Shaderes hóhatás
+        option.ShaderSnow = Shader hóhatása
             value.ShaderSnow.0 = Ki
             value.ShaderSnow.1 = Havazáskor
             value.ShaderSnow.2 = Havas biomban
             value.ShaderSnow.3 = Mindig be
-        option.ShaderSnowStrength = Shaderes hó erőssége
+        option.ShaderSnowStrength = Shader hóhatásának erőssége
         option.RIPPLE_WATER = Fodrozódás a vízen
         option.RIPPLE_PUDDLES = Fodrozódás a tócsákon
         option.RIPPLE_INTENSITY = Fodrozódás intenzitása
