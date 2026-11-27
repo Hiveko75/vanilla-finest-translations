@@ -488,8 +488,8 @@ value.WATER_STYLE_DEFINE.1=Reimagined
 value.WATER_STYLE_DEFINE.2=Reimagined + hullámok
 value.WATER_STYLE_DEFINE.3=Unbound
 
-option.WATER_CAUSTIC_STYLE_DEFINE=Vízkausztika stílusa
-option.WATER_CAUSTIC_STYLE_DEFINE.comment=A víz árnyékainak, más néven a vízkausztikának a stílusát határozza meg.
+option.WATER_CAUSTIC_STYLE_DEFINE=Víz alatti fényjáték stílusa
+option.WATER_CAUSTIC_STYLE_DEFINE.comment=A víz árnyékainak, más néven a víz alatti fényjátéknak a stílusát határozza meg.
 value.WATER_CAUSTIC_STYLE_DEFINE.-1=Mint a víz
 value.WATER_CAUSTIC_STYLE_DEFINE.1=Reimagined
 value.WATER_CAUSTIC_STYLE_DEFINE.3=Unbound

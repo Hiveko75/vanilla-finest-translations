@@ -551,8 +551,8 @@ value.WATER_STYLE_DEFINE.1=Reimagined
 value.WATER_STYLE_DEFINE.2=Reimagined + hullámok
 value.WATER_STYLE_DEFINE.3=Unbound
 
-option.WATER_CAUSTIC_STYLE_DEFINE=Vízkausztika stílusa
-option.WATER_CAUSTIC_STYLE_DEFINE.comment=A víz árnyékainak, más néven a vízkausztikának a stílusát határozza meg.
+option.WATER_CAUSTIC_STYLE_DEFINE=Víz alatti fényjáték stílusa
+option.WATER_CAUSTIC_STYLE_DEFINE.comment=A víz árnyékainak, más néven a víz alatti fényjátéknak a stílusát határozza meg.
 value.WATER_CAUSTIC_STYLE_DEFINE.-1=Mint a víz
 value.WATER_CAUSTIC_STYLE_DEFINE.1=Reimagined
 value.WATER_CAUSTIC_STYLE_DEFINE.3=Unbound
@@ -1479,7 +1479,7 @@ screen.MODDED_SKYBOX_SETTINGS=Skybox beállításai
 screen.MODDED_SKYBOX_SETTINGS.comment=Az égboltot módosító modokkal kapcsolatos beállítások.
 
 option.DAYLIGHT_CYCLE_FROZEN=Megállított napszakváltás
-option.DAYLIGHT_CYCLE_FROZEN.comment=Kikapcsolja azt, hogy a felhők, a sarki fény, a kausztika és más hatások akkor is maguktól mozogjanak, amikor a doDaylightCycle/advance_time játékszabály ki van kapcsolva. Ha ez be van kapcsolva, ezek animációja megáll.
+option.DAYLIGHT_CYCLE_FROZEN.comment=Kikapcsolja azt, hogy a felhők, a sarki fény, a víz alatti fényjáték és más hatások akkor is maguktól mozogjanak, amikor a doDaylightCycle/advance_time játékszabály ki van kapcsolva. Ha ez be van kapcsolva, ezek animációja megáll.
 
 option.SMOOTH_WORLD_ANIMATIONS=Sima világanimációk
 option.SMOOTH_WORLD_ANIMATIONS.comment=Sima animációt kapcsol be a felhőkön, a csillagokon és minden máson, amikor parancsokkal ugrasz az időben.
@@ -2862,8 +2862,8 @@ option.ACT_ORE_INTENSITY=ACT ércintenzitás
 option.ACT_ORE_INTENSITY.comment=Az ércek ACT-fényének intenzitását állítja.
 value.ACT_ORE_INTENSITY.0.0=KI
 
-option.WATER_CAUSTIC_STRENGTH=Vízkausztika erőssége
-option.WATER_CAUSTIC_STRENGTH.comment=A vízkausztika erősségét állítja.
+option.WATER_CAUSTIC_STRENGTH=Víz alatti fényjáték erőssége
+option.WATER_CAUSTIC_STRENGTH.comment=A víz alatti fényjáték erősségét állítja.
 
 option.REFLECTION_ROUGHNESS_MULT=Érdesség erőssége
 option.REFLECTION_ROUGHNESS_MULT.comment=Megszorozza az anyagok érdességét. 1.0 fölött érdesebbek, 1.0 alatt simábbak lesznek.
@@ -2978,8 +2978,8 @@ option.NETHER_HEAT_DISTORTION_SPEED.comment=A hőremegés sebességét állítja
 option.NETHER_HEAT_DISTORTION_SCALE=Méret
 option.NETHER_HEAT_DISTORTION_SCALE.comment=A hőremegés méretét állítja.
 
-option.BLOCKLIGHT_CAUSTICS=Blokkfény-kausztika
-option.BLOCKLIGHT_CAUSTICS.comment=Víz alatt kausztikát ad a blokkfényhez.
+option.BLOCKLIGHT_CAUSTICS=Blokkfény fényjátéka
+option.BLOCKLIGHT_CAUSTICS.comment=Víz alatt fényjátékot ad a blokkfényhez.
 
 option.LENS_FLARE_RADIUS=Lencsecsillanás mérete
 option.LENS_FLARE_RADIUS.comment=A lencsecsillanás teljes méretét állítja.

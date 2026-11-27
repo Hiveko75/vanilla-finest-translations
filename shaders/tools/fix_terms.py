@@ -68,6 +68,12 @@ RULES = [
     (re.compile(r'^End volumetrikái$'), 'End volumetrikus hatásai'),
     (re.compile(r'([Vv])olumetrikus effekt(ek|et|re|\b)'),
      lambda m: m.group(1) + 'olumetrikus hatás' + {'ek': 'ok', 'et': 't', 're': 'ra', '': ''}[m.group(2)]),
+    # caustics = víz alatti fényjáték (Hiveko, 27 Nov)
+    (re.compile(r'([Vv])ízkausztiká(nak|t)'), lambda m: ('V' if m.group(1) == 'V' else 'v') + 'íz alatti fényjáték' + {'nak': 'nak', 't': 'ot'}[m.group(2)]),
+    (re.compile(r'([Vv])ízkausztika'), r'\1íz alatti fényjáték'),
+    (re.compile(r'^Blokkfény-kausztika$'), 'Blokkfény fényjátéka'),
+    (re.compile(r'Víz alatt kausztikát ad a blokkfényhez\.'), 'Víz alatt fényjátékot ad a blokkfényhez.'),
+    (re.compile(r'a sarki fény, a kausztika'), 'a sarki fény, a víz alatti fényjáték'),
 ]
 def fix(text):
     for rx, rep in RULES:
