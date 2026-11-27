@@ -351,6 +351,8 @@
   "filled_map.pale_garden_camp_map": "Fakó kerti tábor térképe",
   "options.accessibility.text_background_opacity": "Háttér láthatósága",
   "options.chat.opacity": "Szöveg láthatósága",
+  "options.hideLightningFlashes": "Ég villanásainak elrejtése",
+  "options.hideLightningFlashes.tooltip": "Megakadályozza, hogy az égbolt felvillanjon villámláskor vagy más környezeti hatások (például End-villanás) miatt. Maguk a villanások forrásai továbbra is láthatók maradnak.",
   "trim_pattern.minecraft.bolt": "Villám-páncéldísz",
   "item.minecraft.bolt_armor_trim_smithing_template.new": "Villám-páncéldísz",
   "trim_pattern.minecraft.coast": "Parti páncéldísz",

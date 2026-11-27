@@ -6,6 +6,8 @@
   settings, Xaero's Minimap and World Map, Jade and tooltips, menus and screens, key bindings, Mod Menu),
   and the Dungeons and Taverns and Chat Reporting Helper resource packs.
 - Improved Hungarian for Xaero's Minimap, Iris and Mod Menu, whose own Hungarian had typos and Title Case.
+- "Hide Sky Flashes" is "Ég villanásainak elrejtése" (vanilla: "Ég villogásának elrejtése"), and its tooltip now
+  says it also hides End flashes, as the English does (the vanilla Hungarian still mentions only lightning).
 - Bedrock's Hungarian names for about 240 blocks, items, mobs, effects and enchantments (Boldog Ghast,
   Sorvasztó, Zombi falusi…), with the vanilla texts that mention them; "páncél" names, Lángpallos, Sorvadás
   and the netherite names stay as in Java. The Pale Garden is Fakó kert (Bedrock's name), to match
