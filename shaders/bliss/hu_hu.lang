@@ -1078,7 +1078,7 @@ screen.Water = Vízbeállítások
     value.FAKE_REFRACTION_AMOUNT.0 = §cKI
     suffix.FAKE_REFRACTION_AMOUNT =%
 
-    option.FAKE_DISPERSION_AMOUNT = Szivárványos szórás mennyisége
+    option.FAKE_DISPERSION_AMOUNT = Színszóródás mennyisége
     value.FAKE_DISPERSION_AMOUNT.0 = §cKI
     suffix.FAKE_DISPERSION_AMOUNT =%
 
@@ -1088,9 +1088,9 @@ screen.Water = Vízbeállítások
 
     screen.WATER_DIRT_SETTINGS = Víz szennyezettsége
         option.Dirt_Amount = Szennyezettség
-        option.Dirt_Scatter_R = Szórás – vörös
-        option.Dirt_Scatter_G = Szórás – zöld
-        option.Dirt_Scatter_B = Szórás – kék
+        option.Dirt_Scatter_R = Szóródás – vörös
+        option.Dirt_Scatter_G = Szóródás – zöld
+        option.Dirt_Scatter_B = Szóródás – kék
         option.Dirt_Absorb_R = Elnyelés – vörös
         option.Dirt_Absorb_G = Elnyelés – zöld
         option.Dirt_Absorb_B = Elnyelés – kék

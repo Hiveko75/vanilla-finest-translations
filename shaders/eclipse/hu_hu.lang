@@ -738,9 +738,9 @@ screen.World = Világ
            value.REFRACTION_SMUDGE_AMOUNT.8 = 2.00x
 
         screen.Water_fog_color = Vízi köd beállításai
-            option.Dirt_Scatter_R = Szórás – vörös (kosz)
-            option.Dirt_Scatter_G = Szórás – zöld (kosz)
-            option.Dirt_Scatter_B = Szórás – kék (kosz)
+            option.Dirt_Scatter_R = Szóródás – vörös (kosz)
+            option.Dirt_Scatter_G = Szóródás – zöld (kosz)
+            option.Dirt_Scatter_B = Szóródás – kék (kosz)
             option.Dirt_Absorb_R = Elnyelés – vörös (kosz)
             option.Dirt_Absorb_G = Elnyelés – zöld (kosz)
             option.Dirt_Absorb_B = Elnyelés – kék (kosz)

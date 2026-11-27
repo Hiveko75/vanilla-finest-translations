@@ -45,7 +45,7 @@ Saturation → telítettség · Desaturation → fakítás ("Darkness Desaturati
   képernyőtéri (Screenspace Colored Lighting → képernyőtéri színes megvilágítás)
 - Anti-Aliasing → élsimítás · Texture filtering → textúraszűrés · anisotropic → anizotróp · Image sharpening →
   képélesítés · Temporal filtering → időbeli szűrés · Temporal smoothing → időbeli simítás · Temporal jitter →
-  időbeli remegtetés · Sampling → mintavételezés · Samples → minták · Denoiser → zajszűrő · Accumulation frames →
+  időbeli szórás (jitter = szórás; scatter = szóródás; dispersion = színszóródás; Hiveko, 27 Nov) · Sampling → mintavételezés · Samples → minták · Denoiser → zajszűrő · Accumulation frames →
   halmozott képkockák
 - Colour channel → színcsatorna (Channel Mixer → Színcsatorna-keverő; Hiveko, 27 Nov)
 - Tonemap → tónusleképezés · Exposure → expozíció · Color grading → színkorrekció · Color balance →

@@ -21,7 +21,8 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Reflections / World-space / Screen-space | Tükröződések / Világtéri / Képernyőtéri |
 | Anti-aliasing | Élsimítás |
 | Texture filtering / Sharpening | Textúraszűrés / Élesítés (Képélesítés) |
-| Temporal filtering / smoothing / jitter | Időbeli szűrés / simítás / remegtetés |
+| Temporal filtering / smoothing / jitter | Időbeli szűrés / simítás / szórás (jitter = szórás everywhere) |
+| Scatter / Dispersion | Szóródás / Színszóródás |
 | Temporal upscaling | Időbeli felskálázás |
 | Tonemap | Tónusleképezés |
 | Exposure / Auto exposure | Expozíció / Autoexpozíció |
