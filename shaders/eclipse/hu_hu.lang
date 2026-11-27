@@ -251,7 +251,7 @@ screen.Direct_Light = Közvetlen fény
             value.LPV_VL_FOG_ILLUMINATION.2 = Be
         option.LPV_VL_FOG_ILLUMINATION_BRIGHTNESS = Ködbeli fényterjedés fényereje
             suffix.LPV_VL_FOG_ILLUMINATION_BRIGHTNESS=%
-        option.LPV_VL_FOG_ILLUMINATION_HANDHELD_WATER = Kézi fényforrás fénye vízködben
+        option.LPV_VL_FOG_ILLUMINATION_HANDHELD_WATER = Kézi fényforrás fénye opálos vízben
 	    option.VANILLA_LIGHTMAP_MASK = Vanilla fénytérkép-maszk
         option.LPV_HANDHELD_SHADOWS = Kézi fényforrás árnyékai
         option.LPV_HANDHELD_SHADOWS_STRENGTH = Kézi fényforrás árnyékainak erőssége
@@ -737,7 +737,7 @@ screen.World = Világ
            value.REFRACTION_SMUDGE_AMOUNT.7 = 1.75x
            value.REFRACTION_SMUDGE_AMOUNT.8 = 2.00x
 
-        screen.Water_fog_color = Vízi köd beállításai
+        screen.Water_fog_color = Víz opálosságának beállítása
             option.Dirt_Scatter_R = Szóródás – vörös (kosz)
             option.Dirt_Scatter_G = Szóródás – zöld (kosz)
             option.Dirt_Scatter_B = Szóródás – kék (kosz)
@@ -1145,7 +1145,7 @@ screen.World.comment = A világban történő különféle dolgok beállításai
     screen.Water.comment = A vízzel kapcsolatos beállítások.
         option.Dirt_Amount.comment = Állítsd be, mennyi szennyeződés legyen a vízben. Ez szabályozza, mennyi köd van a vízben.
         option.Water_Top_Layer.comment = Állítsd be, melyik Y-koordinátán legyen az óceán a világban.
-    screen.Water_fog_color.comment = Állítsd be a vízi köd színeit.
+    screen.Water_fog_color.comment = Állítsd be a víz opálosságának színeit.
 
     screen.Weather_Effects = Időjárási hatások
         option.PUDDLE_MODE = Tócsák

@@ -1099,7 +1099,7 @@ screen.Water = Víz beállítása
         option.WATER_DEPTH_FREQUENCY_ALL_LIGHT = Elnyelés üteme §bⓘ Minden fény
         option.WATER_DEPTH_FREQUENCY_DIRECTLIGHT = Elnyelés üteme §bⓘ Közvetlen fény
         option.WATER_DEPTH_FREQUENCY_INDIRECTLIGHT = Elnyelés üteme §bⓘ Környezeti fény
-        option.MINIMUM_UNDERWATER_FOG_BRIGHTNESS = Víz alatti köd minimális fényereje
+        option.MINIMUM_UNDERWATER_FOG_BRIGHTNESS = Minimális víz alatti fényerő
         option.Water_Absorb_R = Elnyelés – vörös
         option.Water_Absorb_G = Elnyelés – zöld
         option.Water_Absorb_B = Elnyelés – kék
@@ -1126,7 +1126,7 @@ screen.Water = Víz beállítása
     option.WATER_WAVE_SPEED.comment = §bⓘ Mi ez?§r Állítsd be, milyen gyorsan mozogjanak a hullámok. §a⚠ TELJESÍTMÉNYIGÉNY:§r nincs
     option.WATER_WAVE_STRENGTH.comment = §bⓘ Mi ez?§r Állítsd be, összességében milyen erősnek látsszanak a hullámok. §a⚠ TELJESÍTMÉNYIGÉNY:§r nincs
     option.MINIMUM_WATER_ABSORBANCE.comment = §bⓘ Mi ez?§r Azt szabályozza, mennyire "tiszta" a víz a sekély részeken. Az AUTO a szabadban tiszta vizet enged, zárt térben viszont legalább 7-es értékre állítja, hogy a víz jól látható legyen. §dEZ A BEÁLLÍTÁS NEM HAT A VÍZ ALATTI LÁTVÁNYRA. §a⚠ TELJESÍTMÉNYIGÉNY:§r nincs
-    option.MINIMUM_UNDERWATER_FOG_BRIGHTNESS.comment = §bⓘ Mi ez?§r Állítsd be a háttérben megmaradó víz alatti köd fényerejét. Leginkább akkor látszik, amikor a víz alatti köd nagyon sötét.
+    option.MINIMUM_UNDERWATER_FOG_BRIGHTNESS.comment = §bⓘ Mi ez?§r Állítsd be, milyen világos maradjon víz alatt a háttér. Leginkább akkor látszik, amikor a víz alatti opálosság nagyon sötét.
 
 ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
 screen.World = Világ

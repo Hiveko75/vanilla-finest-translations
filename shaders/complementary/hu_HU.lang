@@ -509,8 +509,8 @@ option.WATER_FOAM_I.comment=A víz szélein látható hab láthatóságát hatá
 option.WATER_ALPHA_MULT=Vízláthatóság tényezője
 option.WATER_ALPHA_MULT.comment=Azt állítja be, mennyire átlátszatlan a víz. §c[-]§r A szélsőséges értékek felborítják a víz megvilágításának egyensúlyát. §e[*]§r Ez a beállítás csak akkor működik, ha a Részletminőség Közepes vagy magasabb.
 
-option.WATER_FOG_MULT=Vízköd tényezője
-option.WATER_FOG_MULT.comment=Azt állítja be, milyen közelinek látszik a víz köde. A magasabb értékek közelebbi ködöt adnak. §c[-]§r A szélsőséges értékek felborítják a víz megvilágításának egyensúlyát.
+option.WATER_FOG_MULT=Víz opálossága
+option.WATER_FOG_MULT.comment=Azt állítja be, milyen közelről válik opálossá a víz. Magasabb értéknél közelebbről. §c[-]§r A szélsőséges értékek felborítják a víz megvilágításának egyensúlyát.
 
 option.WATERCOLOR_R=Vízfelszín vörös szorzója
 option.WATERCOLOR_G=Vízfelszín zöld szorzója
