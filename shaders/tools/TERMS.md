@@ -33,11 +33,12 @@ szorzója", "Cave Fog - Red" → "Barlangi köd – vörös") · Colour → szí
 Saturation → telítettség · Desaturation → színtelítettség csökkentése ("Darkness Desaturation" → "Színtelítettség csökkentése sötétben"; never "fakítás"; Hiveko, 27 Nov).
 
 ## Graphics terms
+- Tooltips that say what a setting sets: "Azt állítja be, hogy…" / "Azt állítja be, mennyi…" (never "Azt állítja, …", which means "it claims")
 - Shader → shader (shaderek), shader pack → shadercsomag · resource pack (RP) → forráscsomag; "RP Support" →
   "Forráscsomag-támogatás"
 - Atmosphere → légkör · Atmospheric fog → légköri köd · Border fog → peremköd (the fog at the edge of the render
-  distance) · Cave fog → barlangi köd · Fog → köd · Volumetric → volumetrikus · Light shafts → fénynyalábok
-  (also god rays) · Beams → nyalábok (End Beams → End-nyalábok, Ender Beams → Ender-nyalábok, Overworld Beams →
+  distance) · Cave fog → barlangi köd · Fog → köd · Volumetric → volumetrikus · Light shafts → fénysugarak
+  (also god rays; Hiveko, 27 Nov) · Beams → nyalábok (End Beams → End-nyalábok, Ender Beams → Ender-nyalábok, Overworld Beams →
   Felvilág-nyalábok)
 - Real-Time Shadows → valós idejű árnyékok · Shadow distance → árnyéktávolság · Entity shadows → entitások
   árnyéka (vanilla) · Edge Shadow (SSAO) → élárnyékolás (SSAO) · Ambient occlusion → környezeti árnyékolás (Hiveko, 27 Nov)

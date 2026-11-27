@@ -10,6 +10,12 @@ RULES = [
     (re.compile(r'\b([Rr])emegtetéses\b'), lambda m: ('S' if m.group(1) == 'R' else 's') + 'zórásos'),
     (re.compile(r'\b([Rr])emegtetéshez\b'), lambda m: ('S' if m.group(1) == 'R' else 's') + 'záshoz'.replace('záshoz', 'zóráshoz')),
     (re.compile(r'\b([Rr])emegtetés(t|i|e)?\b'), lambda m: ('S' if m.group(1) == 'R' else 's') + 'zórás' + (m.group(2) or '')),
+    # light shafts / god rays = fénysugarak (27 Nov); End/Ender/Felvilág beams stay nyalábok
+    (re.compile(r'([Ff])énynyalábok'), r'\1énysugarak'),
+    (re.compile(r'\b([Ff])énynyaláb\b'), r'\1énysugár'),
+    (re.compile(r'különleges nyalábjai'), 'különleges fénysugarai'),  # Pale Garden light shafts
+    # "Azt állítja, hogy…" means "it claims that…"; the tooltips mean "it sets…"
+    (re.compile(r'\b([Aa])zt állítja,'), r'\1zt állítja be,'),
 ]
 def fix(text):
     for rx, rep in RULES:
