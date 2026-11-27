@@ -47,6 +47,7 @@ Saturation → telítettség · Desaturation → fakítás ("Darkness Desaturati
   képélesítés · Temporal filtering → időbeli szűrés · Temporal smoothing → időbeli simítás · Temporal jitter →
   időbeli remegtetés · Sampling → mintavételezés · Samples → minták · Denoiser → zajszűrő · Accumulation frames →
   halmozott képkockák
+- Colour channel → színcsatorna (Channel Mixer → Színcsatorna-keverő; Hiveko, 27 Nov)
 - Tonemap → tónusleképezés · Exposure → expozíció · Color grading → színkorrekció · Color balance →
   színegyensúly · Curve → görbe (White Curve → fehérgörbe) · Lightmap → fénytérkép
 - Lens flare → lencsecsillanás · Anamorphic → anamorf · Motion blur → mozgási elmosódás · Depth of field →
