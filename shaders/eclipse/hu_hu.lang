@@ -110,9 +110,9 @@ option.RESOURCEPACK_SKY = Forráscsomag égboltja – §cFIGYELEM:§r olvasd el 
     value.RESOURCEPACK_SKY.3 = Shader égbolt + RP Nap/Hold
 
 screen.Foliage = Növényzet
-    option.WAVY_PLANTS = Lengő növények
-    option.WAVY_STRENGTH = Lengés erőssége
-    option.WAVY_SPEED = Lengés sebessége
+    option.WAVY_PLANTS = Hullámzó növények
+    option.WAVY_STRENGTH = Hullámzás erőssége
+    option.WAVY_SPEED = Hullámzás sebessége
 
     option.SHADER_GRASS_SETTING = Shaderfű §c(1.21.1+)
     option.GRASS_BASE_THICKNESS = Fűszál alapvastagsága
@@ -142,7 +142,7 @@ screen.Foliage = Növényzet
         value.GRASS_QUALITY.1 = Közepes
         value.GRASS_QUALITY.2 = Magas
     option.GRASS_RANGE = Fű legnagyobb távolsága
-    option.GRASS_WAVY_STRENGTH = Fű lengésének erőssége
+    option.GRASS_WAVY_STRENGTH = Fű hullámzásának erőssége
     option.GRASS_RANDOMNESS = Fű véletlenszerűségének erőssége
     option.GRASS_NOISE1_SCALE = Fű 1. véletlenzajának mérete
     option.GRASS_NOISE2_SCALE = Fű 2. véletlenzajának mérete
@@ -1141,7 +1141,7 @@ screen.Clouds.comment = A sugármeneteléssel (raymarching) számolt volumetriku
     option.Thunder_coverage.comment = További felhőborítottságot ad zivatarban. (Az esős borítottság is hozzáadódik!)
 
 
-screen.World.comment = A világban történő különféle dolgok beállításai, a lengő növényektől a vízzel kapcsolatos beállításokig.
+screen.World.comment = A világban történő különféle dolgok beállításai, a hullámzó növényektől a vízzel kapcsolatos beállításokig.
     screen.Water.comment = A vízzel kapcsolatos beállítások.
         option.Dirt_Amount.comment = Állítsd be, mennyi szennyeződés legyen a vízben. Ez szabályozza, mennyi köd van a vízben.
         option.Water_Top_Layer.comment = Állítsd be, melyik Y-koordinátán legyen az óceán a világban.
@@ -1193,9 +1193,9 @@ screen.Climate.comment = Az éghajlat beállításai, például az évszakok sz�
 
 
 screen.Foliage.comment = Állítsd be a növényzettel kapcsolatos beállításokat.
-    option.WAVY_PLANTS.comment = Kapcsold be vagy ki a lengő növényeket. §aTELJESÍTMÉNYIGÉNY:§r nagyon alacsony
-    option.WAVY_STRENGTH.comment = Állítsd be, mennyire lengjenek a növények.
-    option.WAVY_SPEED.comment = Állítsd be, milyen gyorsan lengjenek a növények.
+    option.WAVY_PLANTS.comment = Kapcsold be vagy ki a hullámzó növényeket. §aTELJESÍTMÉNYIGÉNY:§r nagyon alacsony
+    option.WAVY_STRENGTH.comment = Állítsd be, mennyire hullámozzanak a növények.
+    option.WAVY_SPEED.comment = Állítsd be, milyen gyorsan hullámozzanak a növények.
 
 screen.Post_Processing.comment = Az összes utófeldolgozási hatás beállításai, az élsimítástól a tónusleképezésig.
     screen.Tonemapping.comment = A színekkel és a tónusleképezéssel kapcsolatos beállítások.

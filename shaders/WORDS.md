@@ -50,7 +50,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Advanced Colored Tracing | Fejlett színes fénykövetés (ACT) |
 | Global illumination | Globális megvilágítás (GI) |
 | Flickering | Vibrálás |
-| Waving leaves / grass / water | Lengő levelek / Lengő fű / Hullámzó víz |
+| Waving blocks / leaves / grass / water | Hullámzó blokkok / levelek / fű / víz (waving is always hullámzó) |
 | Water caustics / Refraction / Foam | Vízkausztika / Fénytörés / Hab |
 | Puddles | Tócsák |
 | Aurora borealis / Nebula / Shooting stars | Sarki fény / Csillagköd / Hullócsillagok |

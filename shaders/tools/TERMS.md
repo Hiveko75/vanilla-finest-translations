@@ -66,7 +66,9 @@ Saturation → telítettség · Desaturation → színtelítettség csökkentés
   fényforrás (you hold the source: never "kézi fény" or "kézben tartott fény"; "kézben tartott fényforrás"
   is too long; Hiveko, 27 Nov) · Colored lighting → színes megvilágítás · Advanced Colored Tracing (ACT) → fejlett színes
   fénykövetés (ACT) · Global Illumination → globális megvilágítás (GI) · Flickering → vibrálás
-- Waving → hullámzó (water, lava), lengő (leaves, grass, plants), mozgó (Waving Textures → mozgó textúrák)
+- Waving → hullámzó everywhere: blocks, grass, leaves, plants, water, lava (Hullámzó fű, Hullámzó levelek,
+  Hullámzó blokkok, Waving Textures → Hullámzó textúrák, Waving Speed → Hullámzás sebessége); never "lengő"
+  or "mozgó" (Hiveko, 27 Nov). Only things that swing like a pendulum (lanterns, chains) "lengenek"
 - Water caustics → vízkausztika (the light pattern under water) · Refraction → fénytörés · Foam → hab ·
   Underwater → víz alatti · Puddles → tócsák (Rain Puddles → esőtócsák)
 - Pixelated → pixeles · Pixelation → pixelesítés · Posterization → poszterizálás · Halftone → féltónus ·

@@ -1131,8 +1131,8 @@ screen.Water = Vízbeállítások
 ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
 screen.World = Világ
 
-    option.WAVY_SPEED = Lengő növényzet sebessége
-    option.FOLIAGE_ANIMATION_AMOUNT = Lengő növényzet mennyisége
+    option.WAVY_SPEED = Hullámzó növényzet sebessége
+    option.FOLIAGE_ANIMATION_AMOUNT = Hullámzó növényzet mennyisége
         value.FOLIAGE_ANIMATION_AMOUNT.0 = §cKI
         suffix.FOLIAGE_ANIMATION_AMOUNT = %
 
@@ -1151,12 +1151,12 @@ screen.World = Világ
 
  ###################################################### ↑↑↑ THIS SUBMENU'S DESCRIPTIONS
 
-    screen.World.comment = A világban történő különféle dolgok beállításai, a lengő növényektől a vízzel kapcsolatos beállításokig.
+    screen.World.comment = A világban történő különféle dolgok beállításai, a hullámzó növényektől a vízzel kapcsolatos beállításokig.
     screen.Water.comment = A vízzel kapcsolatos beállítások.
-    screen.Waving_Stuff.comment = A lengő dolgokkal kapcsolatos beállítások.
-    option.WAVY_PLANTS.comment = Kapcsold be vagy ki a lengő növényeket. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony
-    option.WAVY_STRENGTH.comment = Állítsd be, mennyire lengjenek a növények.
-    option.WAVY_SPEED.comment = Állítsd be, milyen gyorsan lengjenek a növények.
+    screen.Waving_Stuff.comment = A hullámzó dolgokkal kapcsolatos beállítások.
+    option.WAVY_PLANTS.comment = Kapcsold be vagy ki a hullámzó növényeket. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony
+    option.WAVY_STRENGTH.comment = Állítsd be, mennyire hullámozzanak a növények.
+    option.WAVY_SPEED.comment = Állítsd be, milyen gyorsan hullámozzanak a növények.
     option.SKY_GROUND.comment = §bⓘ Mi ez?§r Ez az égbolt sötét alsó fele, amely a talaj LENNE, ha a Minecraftnak végtelen látótávolsága volna. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon-nagyon alacsony. §ckikapcsolva a plusz számítások miatt egy hajszállal lassabb, mint bekapcsolva.§r
     
  ###################################################### ↓↓↓ THIS SUBMENU'S LABELS

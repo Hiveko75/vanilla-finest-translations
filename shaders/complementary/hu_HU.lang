@@ -174,8 +174,8 @@ screen.UNDERWATER_COLOR_SETTINGS=Víz alatti szín
 screen.WATER_WAVE_SETTINGS=Hullámzó víz normáljai §e[*]§r
 screen.WATER_WAVE_SETTINGS.comment=Beállítások a víz felszínének irányát módosító hullámok (normálok) testreszabásához. §e[*]§r Ezek a beállítások csak akkor működnek, ha a Víz stílusa "Reimagined + hullámok" vagy "Unbound".
 
-screen.WAVING_SETTINGS=Mozgó textúrák
-screen.WAVING_SETTINGS.comment=A mozgó textúrákkal kapcsolatos beállítások.
+screen.WAVING_SETTINGS=Hullámzó textúrák
+screen.WAVING_SETTINGS.comment=A hullámzó textúrákkal kapcsolatos beállítások.
 
 screen.OTHER_SETTINGS=Egyéb
 screen.OTHER_SETTINGS.comment=Olyan beállítások, amelyek egyik másik kategóriába sem illenek.
@@ -999,37 +999,37 @@ option.BLOCKLIGHT_FLICKERING=Blokkfény vibrálása
 option.BLOCKLIGHT_FLICKERING.comment=Vibráló hatást ad a blokkok által kibocsátott fénynek.
 value.BLOCKLIGHT_FLICKERING.0=KI
 
-option.WAVING_SPEED=Mozgás sebessége
-option.WAVING_SPEED.comment=Azt állítja be, milyen gyorsan mozogjanak a lengő és hullámzó dolgok.
+option.WAVING_SPEED=Hullámzás sebessége
+option.WAVING_SPEED.comment=Azt állítja be, milyen gyors legyen a hullámzás.
 
-option.WAVING_I=Mozgás intenzitása
-option.WAVING_I.comment=Azt állítja be, mennyire mozduljanak el a blokkok mozgás közben. §c[-]§r Túl nagy intenzitásnál a mozgó blokkok belelóghatnak más blokkokba, majd újra kibújhatnak belőlük.
+option.WAVING_I=Hullámzás intenzitása
+option.WAVING_I.comment=Azt állítja be, mennyire mozduljanak el a blokkok hullámzás közben. §c[-]§r Túl nagy intenzitásnál a hullámzó blokkok belelóghatnak más blokkokba, majd újra kibújhatnak belőlük.
 value.WAVING_I.1.25=1.25 §c[-]
 value.WAVING_I.1.50=1.50 §c[-]
 value.WAVING_I.1.75=1.75 §c[-]
 value.WAVING_I.2.00=2.00 §c[-]
 value.WAVING_I.50.0=§cŐrült
 
-option.NO_WAVING_INDOORS=Nincs mozgás zárt térben
+option.NO_WAVING_INDOORS=Nincs hullámzás zárt térben
 option.NO_WAVING_INDOORS.comment=Az égfény alapján megakadályozza, hogy a blokkok zárt térben mozogjanak. §c[-]§r Ha ez be van kapcsolva, az gondot okozhat néhány forráscsomaggal vagy moddal.
 
-option.WAVING_I_RAIN_MULT=§eMozgás szorzója esőben§r
-option.WAVING_I_RAIN_MULT.comment=Megszorozza a mozgás sebességét és intenzitását esőben. §c[-]§r Túl nagy intenzitásnál a mozgó blokkok belelóghatnak más blokkokba, majd újra kibújhatnak belőlük. §c[-]§r Ez a beállítás 100 fölé emelve ronthatja a teljesítményt.
+option.WAVING_I_RAIN_MULT=§eHullámzás szorzója esőben§r
+option.WAVING_I_RAIN_MULT.comment=Megszorozza a hullámzás sebességét és intenzitását esőben. §c[-]§r Túl nagy intenzitásnál a hullámzó blokkok belelóghatnak más blokkokba, majd újra kibújhatnak belőlük. §c[-]§r Ez a beállítás 100 fölé emelve ronthatja a teljesítményt.
 value.WAVING_I.125=125 §c[-]
 value.WAVING_I.150=150 §c[-]
 value.WAVING_I.175=175 §c[-]
 value.WAVING_I.200=200 §c[-]
 
-option.WAVING_FOLIAGE=Lengő fű
+option.WAVING_FOLIAGE=Hullámzó fű
 option.WAVING_FOLIAGE.comment=Mozgást ad a fűnek és a hozzá hasonló növényzetnek, hogy a szelet utánozza.
 
-option.WAVING_LEAVES=Lengő levelek
+option.WAVING_LEAVES=Hullámzó levelek
 option.WAVING_LEAVES.comment=Mozgást ad a leveleknek, hogy a szelet utánozza.
 
 option.WAVING_LAVA=Hullámzó lávatextúra
-option.WAVING_LAVA.comment=Folyamatos mozgást ad a lávának. §e[*]§r Éppen a láva hullámzására nem hat a "Nincs mozgás zárt térben" beállítás.
+option.WAVING_LAVA.comment=Folyamatos mozgást ad a lávának. §e[*]§r Éppen a láva hullámzására nem hat a "Nincs hullámzás zárt térben" beállítás.
 
-option.WAVING_LILY_PAD=Lengő tavirózsa §c[-]§r
+option.WAVING_LILY_PAD=Hullámzó tavirózsa §c[-]§r
 option.WAVING_LILY_PAD.comment=Mozgást ad a tavirózsáknak és a békapetéknek, hogy a víz hullámainak hatását utánozza. §c[-]§r Emiatt a vízzel telített blokkokon lévő tavirózsák láthatatlanná válnak
 
 option.WAVING_WATER_VERTEX=Hullámzó víz magassága
@@ -1041,7 +1041,7 @@ value.WATER_NOISE_COLORING.-1=§aRészletminőség szerint
 value.WATER_NOISE_COLORING.0=§aKI
 value.WATER_NOISE_COLORING.1=§cBE
 
-option.WAVING_RAIN=Mozgó eső-/hótextúra
+option.WAVING_RAIN=Hullámzó eső-/hótextúra
 option.WAVING_RAIN.comment=Mozgást ad a hulló eső és hó textúrájának, hogy elevenebbnek hasson.
 
 option.SPECIAL_PORTAL_EFFECT=Különleges portálhatások
