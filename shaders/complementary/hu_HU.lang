@@ -1,9 +1,9 @@
 #shaders/lang/hu_HU.lang
 
-#Profiles
 #Shader Folder (and the Vanilla Finest setup screen) show this under the pack's name; the English is in shaders/pack.json
 shaderDescription=Shaderek a részletekre fordított kivételes figyelemmel, magas minőséggel és kiváló optimalizálással. www.complementary.dev
 
+#Profiles
 profile.POTATO=§aKrumpli
 profile.VERYLOW=§aNagyon alacsony
 profile.LOW=§aAlacsony
