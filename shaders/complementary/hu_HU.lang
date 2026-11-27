@@ -343,8 +343,8 @@ value.LIGHTSHAFT_BEHAVIOUR.3=Extrém §c[-]
 option.LIGHTSHAFT_SMOKE=§eFüstös fénysugarak§r
 option.LIGHTSHAFT_SMOKE.comment=Volumetrikus füstöt ad a fénysugarakhoz. §c[-]§r Ez az effekt súlyosan ronthatja a teljesítményt.
 
-option.SPECIAL_PALE_GARDEN_LIGHTSHAFTS=Sápadt liget különleges fénysugarai
-option.SPECIAL_PALE_GARDEN_LIGHTSHAFTS.comment=Különösen látványossá teszi a fénysugarakat a "Sápadt liget" biomban.
+option.SPECIAL_PALE_GARDEN_LIGHTSHAFTS=Fakó kert különleges fénysugarai
+option.SPECIAL_PALE_GARDEN_LIGHTSHAFTS.comment=Különösen látványossá teszi a fénysugarakat a "Fakó kert" biomban.
 
 option.LIGHTSHAFT_NOON_I=Fénysugarak déli szorzója
 option.LIGHTSHAFT_SUNSET_I=Fénysugarak napnyugtai szorzója

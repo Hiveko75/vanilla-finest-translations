@@ -82,5 +82,5 @@ Saturation → telítettség · Desaturation → színtelítettség csökkentés
 - Dimensions as vanilla: Overworld → Felvilág, The Nether / Nether → Nether, The End → Az End, End → End (End
   Rod → End-rúd, End Crystal → Endkristály). Blocks, items, mobs, effects, biomes: vanilla Java Hungarian (grep
   vanilla_terms.json), e.g. Glow Lichen → Fénylő zuzmó, Froglight → Békafény, Spyglass → Távcső, Night Vision →
-  Éjjellátás, Pale Garden → Sápadt liget, Deep Dark → Mélyhomály, Soul Sand Valley → Lélekhomokvölgy.
+  Éjjellátás, Pale Garden → Fakó kert (Bedrock's name, as in our resource pack; not Java's Sápadt liget; Hiveko, 27 Nov), Deep Dark → Mélyhomály, Soul Sand Valley → Lélekhomokvölgy.
 - Chunk → chunk · Render distance → látótávolság (vanilla) · FOV → látószög (FOV) · tick → tick

@@ -939,7 +939,7 @@ screen.ATMOSPHERICS = Légköri hatások
         option.CUSTOM_JUNGLE_PROFILE_FOG_COLOR_G = Köd színe – zöld
         option.CUSTOM_JUNGLE_PROFILE_FOG_COLOR_B = Köd színe – kék
 
-        option.USE_CUSTOM_PALE_GARDEN_PROFILE = Sápadt liget biom módja
+        option.USE_CUSTOM_PALE_GARDEN_PROFILE = Fakó kert biom módja
         value.USE_CUSTOM_PALE_GARDEN_PROFILE.-1 = §cKI
         value.USE_CUSTOM_PALE_GARDEN_PROFILE.0 = Beépített
         value.USE_CUSTOM_PALE_GARDEN_PROFILE.1 = §f↓§r Egyéni előbeállítás §f↓§r

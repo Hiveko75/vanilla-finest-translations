@@ -65,5 +65,6 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Default | Alapértelmezett (long on value buttons: "Alap" would fit better) |
 
 ## Names of things in the game
-Vanilla Java Hungarian (Felvilág, Nether, Az End, End-rúd, Fénylő zuzmó, Sápadt liget…), not the Bedrock
-names our resource pack uses, because these files are meant for every Hungarian player.
+Vanilla Java Hungarian (Felvilág, Nether, Az End, End-rúd, Fénylő zuzmó…), because these files are meant
+for every Hungarian player. Exception: the Pale Garden is Fakó kert (Bedrock's name, as in our resource
+pack), not Java's Sápadt liget.

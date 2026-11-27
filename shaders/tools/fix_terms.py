@@ -16,6 +16,7 @@ RULES = [
     (re.compile(r'különleges nyalábjai'), 'különleges fénysugarai'),  # Pale Garden light shafts
     # "Azt állítja, hogy…" means "it claims that…"; the tooltips mean "it sets…"
     (re.compile(r'\b([Aa])zt állítja,'), r'\1zt állítja be,'),
+    (re.compile(r'Sápadt liget(i?)\b'), r'Fakó kert\1'),  # Pale Garden as in our resource pack (27 Nov)
 ]
 def fix(text):
     for rx, rep in RULES:

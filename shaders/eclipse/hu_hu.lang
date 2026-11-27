@@ -654,8 +654,8 @@ screen.Climate = Éghajlat-beállítások
         option.DARKFOREST_G = Zöld mennyisége
         option.DARKFOREST_B = Kék mennyisége
     
-    screen.PALE_GARDEN = Sápadt liget
-        option.PALE_GARDEN_ENV = Sápadt ligeti környezet
+    screen.PALE_GARDEN = Fakó kert
+        option.PALE_GARDEN_ENV = Fakó kerti környezet
         option.PALE_GARDEN_UNIFORM_DENSITY = Egyenletes köd sűrűsége
         option.PALE_GARDEN_CLOUDY_DENSITY = Foltos köd sűrűsége
         option.PALE_GARDEN_R = Vörös mennyisége
