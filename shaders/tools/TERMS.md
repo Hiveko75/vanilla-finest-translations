@@ -38,8 +38,8 @@ Saturation → telítettség · Desaturation → színtelítettség csökkentés
   "Forráscsomag-támogatás"
 - Atmosphere → légkör · Atmospheric fog → légköri köd · Border fog → peremköd (the fog at the edge of the render
   distance) · Cave fog → barlangi köd · Fog → köd · Volumetric → volumetrikus · Light shafts → fénysugarak
-  (also god rays; Hiveko, 27 Nov) · Beams → nyalábok (End Beams → End-nyalábok, Ender Beams → Ender-nyalábok, Overworld Beams →
-  Felvilág-nyalábok)
+  (also god rays; Hiveko, 27 Nov) · Beams → sugarak (End Beams → End-sugarak, Ender Beams → Ender-sugarak, Overworld Beams →
+  Felvilág-sugarak; Hiveko, 27 Nov)
 - Real-Time Shadows → valós idejű árnyékok · Shadow distance → árnyéktávolság · Entity shadows → entitások
   árnyéka (vanilla) · Edge Shadow (SSAO) → élárnyékolás (SSAO) · Ambient occlusion → környezeti árnyékolás (Hiveko, 27 Nov)
 - Reflections → tükröződések · World-Space Reflections (WSR) → világtéri tükröződések (WSR) · screen-space →
@@ -80,7 +80,7 @@ Saturation → telítettség · Desaturation → színtelítettség csökkentés
   vérhold · Rainbow → szivárvány · Thunderstorm → zivatar · Weather → időjárás · Seasons → évszakok (Winter / Autumn
   / Spring / Summer → tél / ősz / tavasz / nyár)
 - Dimensions as vanilla: Overworld → Felvilág, The Nether / Nether → Nether, The End → Az End, End → End (End
-  Rod → End-rúd, End Crystal → Endkristály). Blocks, items, mobs, effects, biomes: vanilla Java Hungarian (grep
+  Rod → End-rúd, End Crystal → Endkristály, End Portal → Endportál as in our resource pack). Blocks, items, mobs, effects, biomes: vanilla Java Hungarian (grep
   vanilla_terms.json), e.g. Glow Lichen → Fénylő zuzmó, Froglight → Békafény, Spyglass → Távcső, Night Vision →
   Éjjellátás, Pale Garden → Fakó kert (Bedrock's name, as in our resource pack; not Java's Sápadt liget; Hiveko, 27 Nov), Deep Dark → Mélyhomály, Soul Sand Valley → Lélekhomokvölgy.
 - Chunk → chunk · Render distance → látótávolság (vanilla) · FOV → látószög (FOV) · tick → tick

@@ -218,7 +218,7 @@ value.SHADOW_QUALITY.4=§cNagyon magas
 value.SHADOW_QUALITY.5=§4§lUltra
 
 option.LIGHTSHAFT_QUALI_DEFINE=Fénysugarak minősége §e[*]§r
-option.LIGHTSHAFT_QUALI_DEFINE.comment=A fénysugarak minőségét állítja. Minden magasabb fokozat tovább csökkenti a zajos képhibákat. §e[*]§r A fénysugarak csak akkor működnek, ha a "Valós idejű árnyékok" beállítás nem KI értéken áll. §e[*]§r Ez a beállítás az End-nyalábok minőségét is szabályozza, azzal a kivétellel, hogy a "KI" érték ott "Alacsony"-nak számít.
+option.LIGHTSHAFT_QUALI_DEFINE.comment=A fénysugarak minőségét állítja. Minden magasabb fokozat tovább csökkenti a zajos képhibákat. §e[*]§r A fénysugarak csak akkor működnek, ha a "Valós idejű árnyékok" beállítás nem KI értéken áll. §e[*]§r Ez a beállítás az End-sugarak minőségét is szabályozza, azzal a kivétellel, hogy a "KI" érték ott "Alacsony"-nak számít.
 value.LIGHTSHAFT_QUALI_DEFINE.0=§aKI
 value.LIGHTSHAFT_QUALI_DEFINE.1=§eAlacsony
 value.LIGHTSHAFT_QUALI_DEFINE.2=§eKözepes
@@ -430,20 +430,20 @@ value.NETHER_COLOR_MODE.3=Biomfüggő (módosított)
 value.NETHER_COLOR_MODE.2=Biomfüggő
 value.NETHER_COLOR_MODE.0=Állandó
 
-option.END_BEAM_INTENSITY=End-nyalábok intenzitása
-option.END_BEAM_INTENSITY.comment=Az End dimenzióban látható nyalábok fényerejét állítja.
+option.END_BEAM_INTENSITY=End-sugarak intenzitása
+option.END_BEAM_INTENSITY.comment=Az End dimenzióban látható sugarak fényerejét állítja.
 
 option.END_STAR_INTENSITY=End-csillagok intenzitása
 option.END_STAR_INTENSITY.comment=Az End dimenzióban látható csillagok fényerejét állítja.
 
 option.END_FLASHES=End-villanások
-option.END_FLASHES.comment=Bekapcsolja a Minecraft 1.21.9-ben bevezetett "End-villanás" környezeti jelenség támogatását. Az égen látható villanások intenzitása közvetlenül az End-nyalábok intenzitásához kötődik.
+option.END_FLASHES.comment=Bekapcsolja a Minecraft 1.21.9-ben bevezetett "End-villanás" környezeti jelenség támogatását. Az égen látható villanások intenzitása közvetlenül az End-sugarak intenzitásához kötődik.
 
-option.END_BEAM_CENTER_ALT=End-nyalábok középmagassága
-option.END_BEAM_CENTER_ALT.comment=Azt állítja be, hogy a világ melyik y-szintje legyen az End-nyalábok középmagassága.
+option.END_BEAM_CENTER_ALT=End-sugarak középmagassága
+option.END_BEAM_CENTER_ALT.comment=Azt állítja be, hogy a világ melyik y-szintje legyen az End-sugarak középmagassága.
 
-option.END_BEAM_HEIGHT=End-nyalábok magassága
-option.END_BEAM_HEIGHT.comment=Az End-nyalábok tényleges magasságát állítja.
+option.END_BEAM_HEIGHT=End-sugarak magassága
+option.END_BEAM_HEIGHT.comment=Az End-sugarak tényleges magasságát állítja.
 
 option.TM_EXPOSURE=Általános fényerő
 option.TM_EXPOSURE.comment=Más néven "Tónusleképezés expozíciója". A teljes kép általános fényerejét állítja.
@@ -1045,9 +1045,9 @@ option.WAVING_RAIN=Mozgó eső-/hótextúra
 option.WAVING_RAIN.comment=Mozgást ad a hulló eső és hó textúrájának, hogy elevenebbnek hasson.
 
 option.SPECIAL_PORTAL_EFFECT=Különleges portálhatások
-option.SPECIAL_PORTAL_EFFECT.comment=Különleges animációkat és fénykibocsátást ad a Nether-portáloknak, az End-portáloknak és az End-kapuknak.
+option.SPECIAL_PORTAL_EFFECT.comment=Különleges animációkat és fénykibocsátást ad a Nether-portáloknak, az Endportáloknak és az End-kapuknak.
 value.SPECIAL_PORTAL_EFFECT.0=KI
-value.SPECIAL_PORTAL_EFFECT.1=End-portál
+value.SPECIAL_PORTAL_EFFECT.1=Endportál
 value.SPECIAL_PORTAL_EFFECT.2=Nether-portál
 value.SPECIAL_PORTAL_EFFECT.3=Teljes
 

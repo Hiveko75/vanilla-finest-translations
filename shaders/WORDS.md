@@ -12,7 +12,8 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 |---|---|
 | Border fog | Peremköd |
 | Atmospheric fog / Cave fog | Légköri köd / Barlangi köd |
-| Light shafts, god rays | Fénysugarak (End / Ender / Overworld beams stay "nyalábok") |
+| Light shafts, god rays | Fénysugarak |
+| End / Ender / Overworld beams | End-sugarak / Ender-sugarak / Felvilág-sugarak |
 | Volumetric | Volumetrikus |
 | Real-time shadows / Shadow distance | Valós idejű árnyékok / Árnyéktávolság |
 | Shadowmap | Árnyéktérkép |
@@ -66,5 +67,5 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 
 ## Names of things in the game
 Vanilla Java Hungarian (Felvilág, Nether, Az End, End-rúd, Fénylő zuzmó…), because these files are meant
-for every Hungarian player. Exception: the Pale Garden is Fakó kert (Bedrock's name, as in our resource
-pack), not Java's Sápadt liget.
+for every Hungarian player. Exceptions, as in our resource pack: the Pale Garden is Fakó kert (Bedrock's
+name; Java says Sápadt liget) and the End portal is Endportál (Java: End-portál).

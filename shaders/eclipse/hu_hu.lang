@@ -971,7 +971,7 @@ option.EMISSIVE_TRIMS_STRENGTH = Világító páncéldíszek fényereje
 option.PLANET_CURVATURE = Bolygógörbület §c(VOXYVAL NEM MŰKÖDIK!)
 option.CURVATURE_AMOUNT = Görbület mértéke
 
-option.SHADER_END_PORTAL = Shaderes End-portál hatás §c(1.21.11 és régebbi!)
+option.SHADER_END_PORTAL = Shaderes Endportál hatás §c(1.21.11 és régebbi!)
 
 option.VANILLA_CHUNK_FADING = Chunkok beúszása §c(Iris 1.10.3+)
 value.VANILLA_CHUNK_FADING.0 = Ki
