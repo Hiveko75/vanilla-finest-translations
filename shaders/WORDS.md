@@ -53,6 +53,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Flickering | Vibrálás |
 | Waving blocks / leaves / grass / water | Hullámzó blokkok / levelek / fű / víz (waving is always hullámzó) |
 | Water caustics / Refraction / Foam | Vízkausztika / Fénytörés / Hab |
+| Water fog (Mellow) / Underwater fog | Víz opálossága / Víz alatti opálosság (not köd) |
 | Puddles | Tócsák |
 | Aurora borealis / Nebula / Shooting stars | Sarki fény / Csillagköd / Hullócsillagok |
 | Black hole / Blood moon | Fekete lyuk / Vérhold |
