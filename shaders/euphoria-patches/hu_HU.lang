@@ -211,13 +211,13 @@ screen.NETHER_LIGHT_MULTS=Alvilág
 screen.END_LIGHT_MULTS=Az End
 
 screen.BLOCKLIGHT_SETTINGS=Blokkfény §e[*]§r
-screen.BLOCKLIGHT_SETTINGS.comment=Beállítások a fényforrásblokkok által kibocsátott fény állításához. §e[*]§r A vörös/zöld/kék színbeállítások a legtöbb fényre nem hatnak, ha a Fejlett színes fénykövetés be van kapcsolva.
+screen.BLOCKLIGHT_SETTINGS.comment=Beállítások a fényforrásblokkok által kibocsátott fény állításához. §e[*]§r A vörös/zöld/kék színbeállítások a legtöbb fényre nem hatnak, ha a Fejlett színkövetés be van kapcsolva.
 
 screen.MOON_PHASE_INF_SETTINGS=Holdfázis hatása
 screen.MOON_PHASE_INF_SETTINGS.comment=Beállítások annak meghatározásához, hogyan hatnak a különböző holdfázisok az éjszakai megvilágításra.
 
 screen.ACT_FEATURES_SETTINGS=ACT-exkluzív funkciók §e[*]§r
-screen.ACT_FEATURES_SETTINGS.comment=Olyan funkciók beállításai, amelyek csak a Fejlett színes fénykövetéssel érhetők el. §e[*]§r Ezek a funkciók csak akkor működnek, ha a Fejlett színes fénykövetés be van kapcsolva a Teljesítmény-beállításokban, és a rendszered támogatja.
+screen.ACT_FEATURES_SETTINGS.comment=Olyan funkciók beállításai, amelyek csak a Fejlett színkövetéssel érhetők el. §e[*]§r Ezek a funkciók csak akkor működnek, ha a Fejlett színkövetés be van kapcsolva a Teljesítmény-beállításokban, és a rendszered támogatja.
 
 screen.PIXELATED_LIGHTING_SETTINGS=Pixeles megvilágítás
 screen.PIXELATED_LIGHTING_SETTINGS.comment=Beállítások, amelyekkel egyes fényhatások pixelessé tehetők.
@@ -337,8 +337,8 @@ value.ANISOTROPIC_FILTER.4=§e4x
 value.ANISOTROPIC_FILTER.8=§e8x
 value.ANISOTROPIC_FILTER.16=§4§l16x
 
-option.COLORED_LIGHTING=Fejlett színes fénykövetés §e[*]§r
-option.COLORED_LIGHTING.comment=A Complementary Shaders funkciója. Voxelizálással és elárasztásos (floodfill) megvilágítással színt ad a blokkfénynek, emellett néhány új fényt is bevezet. §e[*]§r Ez a funkció csak Irisen és a támogatott platformokon működik. §e[*]§r Ez a beállítás kikapcsol, ha a "Valós idejű árnyékok" KI értéken áll. §a[+]§r A Fejlett színes fénykövetés rendszere néhány további funkciót is elérhetővé tesz, amelyeket egyenként be- és kikapcsolhatsz az "Egyéb" -> "ACT-exkluzív funkciók" menüben. §c[-]§r Ennél az effektnél a magas chunkértékek a vártnál sokkal jobban hatnak a teljesítményre, minden lépés több mint kétszer annyi teljesítménybe kerülhet, mint az előző fokozat. §c[-]§r A színes megvilágításnál előfordulhat, hogy a fény színe átszivárog a nem teljes blokkoknál vagy a modok blokkjainál.
+option.COLORED_LIGHTING=Fejlett színkövetés §e[*]§r
+option.COLORED_LIGHTING.comment=A Complementary Shaders funkciója. Voxelizálással és elárasztásos (floodfill) megvilágítással színt ad a blokkfénynek, emellett néhány új fényt is bevezet. §e[*]§r Ez a funkció csak Irisen és a támogatott platformokon működik. §e[*]§r Ez a beállítás kikapcsol, ha a "Valós idejű árnyékok" KI értéken áll. §a[+]§r A Fejlett színkövetés rendszere néhány további funkciót is elérhetővé tesz, amelyeket egyenként be- és kikapcsolhatsz az "Egyéb" -> "ACT-exkluzív funkciók" menüben. §c[-]§r Ennél az effektnél a magas chunkértékek a vártnál sokkal jobban hatnak a teljesítményre, minden lépés több mint kétszer annyi teljesítménybe kerülhet, mint az előző fokozat. §c[-]§r A színes megvilágításnál előfordulhat, hogy a fény színe átszivárog a nem teljes blokkoknál vagy a modok blokkjainál.
 value.COLORED_LIGHTING.0=§aKI
 value.COLORED_LIGHTING.128=§c4 chunk
 value.COLORED_LIGHTING.192=§c6 chunk
@@ -349,7 +349,7 @@ value.COLORED_LIGHTING.768=§4§l§n§o24 chunk §r§c[-]
 value.COLORED_LIGHTING.1024=§4§k-§r§4§l§n§o32 chunk§r§4§k- §r§c[-]
 
 option.WORLD_SPACE_REFLECTIONS=Világtéri tükröződések §e[*]§r
-option.WORLD_SPACE_REFLECTIONS.comment=A tükröződéseket a képernyőtér helyett a világtérben számítja ki. §c[-]§r A modok blokkjaival valószínűleg hibásan működik. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színes fénykövetés be van kapcsolva a Teljesítmény-beállításokban, és a rendszered támogatja. §e[*]§r Az effekt legnagyobb távolsága a Fejlett színes fénykövetés távolságától függ, de technikai okokból belsőleg legfeljebb 16 chunk lehet. §c[-]§r Ez az effekt súlyosan ronthatja a teljesítményt, különösen a Fejlett színes fénykövetés nagyobb távolságainál. §c[-]§r A világtéri tükröződéseknél többféle hiba is előfordulhat modokkal vagy forráscsomagokkal.
+option.WORLD_SPACE_REFLECTIONS.comment=A tükröződéseket a képernyőtér helyett a világtérben számítja ki. §c[-]§r A modok blokkjaival valószínűleg hibásan működik. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színkövetés be van kapcsolva a Teljesítmény-beállításokban, és a rendszered támogatja. §e[*]§r Az effekt legnagyobb távolsága a Fejlett színkövetés távolságától függ, de technikai okokból belsőleg legfeljebb 16 chunk lehet. §c[-]§r Ez az effekt súlyosan ronthatja a teljesítményt, különösen a Fejlett színkövetés nagyobb távolságainál. §c[-]§r A világtéri tükröződéseknél többféle hiba is előfordulhat modokkal vagy forráscsomagokkal.
 value.WORLD_SPACE_REFLECTIONS.-1=§aKI
 value.WORLD_SPACE_REFLECTIONS.1=§4§l§n§oBE
 
@@ -1149,7 +1149,7 @@ option.DARK_OUTLINE_THICKNESS=§eSötét körvonal vastagsága§r
 option.DARK_OUTLINE_THICKNESS.comment=Meghatározza a Sötét körvonal hatás vastagságát. §c[-]§r Ennek a beállításnak a növelése ronthatja a teljesítményt.
 
 option.RAIN_PUDDLES=Esőtócsák
-option.RAIN_PUDDLES.comment=Esőben víztócsákat ad a terephez. §e[*]§r Ehhez a "Blokktükröződés minősége" beállításnak bekapcsolva kell lennie. §e[*]§r Az esőtócsáknak van egy hibájuk: épületek belsejében is megjelenhetnek, ha a tető üvegből van, de ezt a "Fejlett színes fénykövetés" rendszer kijavítja, ha az a beállítás be van kapcsolva.
+option.RAIN_PUDDLES.comment=Esőben víztócsákat ad a terephez. §e[*]§r Ehhez a "Blokktükröződés minősége" beállításnak bekapcsolva kell lennie. §e[*]§r Az esőtócsáknak van egy hibájuk: épületek belsejében is megjelenhetnek, ha a tető üvegből van, de ezt a "Fejlett színkövetés" rendszer kijavítja, ha az a beállítás be van kapcsolva.
 value.RAIN_PUDDLES.0=§aKI
 value.RAIN_PUDDLES.1=§cTócsák esőben
 value.RAIN_PUDDLES.2=§cTeljes fedés esőben
@@ -1194,32 +1194,32 @@ option.MOON_PHASE_DARK=Újhold intenzitása
 option.MOON_PHASE_DARK.comment=A holdfázis hatását állítja újhold idején (ez a legsötétebb fázis).
 
 option.CONNECTED_GLASS_EFFECT=Összekapcsolt üveg
-option.CONNECTED_GLASS_EFFECT.comment=Összekapcsolja egymással az üveg minden fajtáját. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színes fénykövetés be van kapcsolva a Teljesítmény-beállításokban, és a géped támogatja. §e[*]§r Ez a funkció magától kikapcsol, ha a "Continuity" mod telepítve van.
+option.CONNECTED_GLASS_EFFECT.comment=Összekapcsolja egymással az üveg minden fajtáját. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színkövetés be van kapcsolva a Teljesítmény-beállításokban, és a géped támogatja. §e[*]§r Ez a funkció magától kikapcsol, ha a "Continuity" mod telepítve van.
 
 option.PORTAL_EDGE_EFFECT=Világító portálszélek
-option.PORTAL_EDGE_EFFECT.comment=Világító szegélyt ad az End- és a Nether-portáloknak. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színes fénykövetés be van kapcsolva a Teljesítmény-beállításokban, és a géped támogatja.
+option.PORTAL_EDGE_EFFECT.comment=Világító szegélyt ad az End- és a Nether-portáloknak. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színkövetés be van kapcsolva a Teljesítmény-beállításokban, és a géped támogatja.
 
 option.PUDDLE_VOXELIZATION=Tócsák javítása üveg alatt
-option.PUDDLE_VOXELIZATION.comment=Megakadályozza, hogy esőtócsák keletkezzenek üvegtetős zárt terekben, amikor az Esőtócsák beállítás be van kapcsolva. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színes fénykövetés be van kapcsolva, és a Részletminőség Magas vagy annál jobb.
+option.PUDDLE_VOXELIZATION.comment=Megakadályozza, hogy esőtócsák keletkezzenek üvegtetős zárt terekben, amikor az Esőtócsák beállítás be van kapcsolva. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színkövetés be van kapcsolva, és a Részletminőség Magas vagy annál jobb.
 
 option.COLORED_CANDLE_LIGHT=Színes gyertyafény
 option.COLORED_CANDLE_LIGHT.comment=A gyertyák fénye ugyanolyan színű lesz, mint maga a gyertya. §e[*]§r A fakó színű gyertyák továbbra is a szokásos tűzszínt használják.
 
 option.COLORED_LIGHT_SATURATION=Színes megvilágítás telítettsége
-option.COLORED_LIGHT_SATURATION.comment=Azt állítja be, mennyire legyenek telítettek a Fejlett színes fénykövetés által előállított színek, a fáklyákét is beleértve §e[*]§r Nem ajánlott ezt az értéket megváltoztatni, mert a látvány az alapértelmezett telítettséggel a legkiegyensúlyozottabb.
+option.COLORED_LIGHT_SATURATION.comment=Azt állítja be, mennyire legyenek telítettek a Fejlett színkövetés által előállított színek, a fáklyákét is beleértve §e[*]§r Nem ajánlott ezt az értéket megváltoztatni, mert a látvány az alapértelmezett telítettséggel a legkiegyensúlyozottabb.
 
 option.ACT_FIRE_COLOR_WARMNESS=Fáklya/tűz színmelegsége
-option.ACT_FIRE_COLOR_WARMNESS.comment=A fáklya, a tűz és a lámpás fényszínének melegségét állítja, amikor a Fejlett színes fénykövetés be van kapcsolva. Vedd figyelembe, hogy a színre a "Színes megvilágítás telítettsége" beállítás is hat. §e[*]§r Nem ajánlott ezt az értéket egy egészen kicsinél jobban megváltoztatni, mert a látvány az alapértelmezett szinttel a legkiegyensúlyozottabb.
+option.ACT_FIRE_COLOR_WARMNESS.comment=A fáklya, a tűz és a lámpás fényszínének melegségét állítja, amikor a Fejlett színkövetés be van kapcsolva. Vedd figyelembe, hogy a színre a "Színes megvilágítás telítettsége" beállítás is hat. §e[*]§r Nem ajánlott ezt az értéket egy egészen kicsinél jobban megváltoztatni, mert a látvány az alapértelmezett szinttel a legkiegyensúlyozottabb.
 value.ACT_FIRE_COLOR_WARMNESS.100=Normál
 
 option.COLORED_LIGHT_FOG=§eSzínes fényköd§r
-option.COLORED_LIGHT_FOG.comment=Volumetrikus blokkfényködöt ad a környezethez, amely éjszaka és a föld alatt látszik a legjobban. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színes fénykövetés be van kapcsolva a Teljesítmény-beállításokban, és a géped támogatja. §c[-]§r Ez a hatás súlyosan ronthatja a teljesítményt.
+option.COLORED_LIGHT_FOG.comment=Volumetrikus blokkfényködöt ad a környezethez, amely éjszaka és a föld alatt látszik a legjobban. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színkövetés be van kapcsolva a Teljesítmény-beállításokban, és a géped támogatja. §c[-]§r Ez a hatás súlyosan ronthatja a teljesítményt.
 
 option.COLORED_LIGHT_FOG_I=Fényköd intenzitása
 option.COLORED_LIGHT_FOG_I.comment=Meghatározza a Színes fényköd fényerejét.
 
 option.COLORED_DYNAMIC_LIGHTING=§eSzínes dinamikus megvilágítás [*]§r
-option.COLORED_DYNAMIC_LIGHTING.comment=Lehetővé teszi, hogy a dinamikus fényforrások, például a földre dobott fáklyák, színes fényt vessenek. §e[*]§r Ez a funkció csak akkor működik, ha a "Fejlett színes fénykövetés" és (a sima entitásokhoz) az "Entitások árnyéka" be van kapcsolva a Teljesítmény-beállításokban. §c[-]§r Ez a hatás ronthatja a teljesítményt.
+option.COLORED_DYNAMIC_LIGHTING.comment=Lehetővé teszi, hogy a dinamikus fényforrások, például a földre dobott fáklyák, színes fényt vessenek. §e[*]§r Ez a funkció csak akkor működik, ha a "Fejlett színkövetés" és (a sima entitásokhoz) az "Entitások árnyéka" be van kapcsolva a Teljesítmény-beállításokban. §c[-]§r Ez a hatás ronthatja a teljesítményt.
 
 option.LIGHT_COLOR_MULTS=§eMegvilágítás színszorzói
 option.LIGHT_COLOR_MULTS.comment=Lehetővé teszi a minden felületen látható megvilágítási színek testreszabását.
@@ -1381,7 +1381,7 @@ screen.BLOCKLIGHT=Blokkfény beállításai
 screen.BLOCKLIGHT.comment=A blokkfény színével kapcsolatos beállítások.
 screen.COLORED_LIGHT=Színes megvilágítás
 screen.SSBL_SETTINGS=Képernyőtéri színes blokkfény
-screen.ACT_SETTINGS=Fejlett színes fénykövetés
+screen.ACT_SETTINGS=Fejlett színkövetés
 screen.LIGHTMAP_CURVES_SETTINGS=Fénytérképgörbék
 screen.OVERLAY_NOISE=Ráterített zaj
 screen.MOSS_NOISE_SETTINGS=Mohazaj beállításai
@@ -1454,7 +1454,7 @@ screen.RANDOM_BLOCKLIGHT_SETTINGS=Véletlen blokkfény
 screen.RANDOM_BLOCKLIGHT_SETTINGS.comment=A véletlen blokkfénnyel kapcsolatos beállítások.
 
 screen.POPULAR_SETTINGS=§dNépszerű beállítások
-screen.POPULAR_SETTINGS.comment=Ezek az Euphoria Patches legnépszerűbb beállításai közül valók. A Fejlett színes fénykövetés kivételével (amelyre sok hatásnak szüksége van) az itt található összes beállítás csak az Euphoria Patchesben érhető el, az eredeti Complementary shadercsomagban nincs meg.
+screen.POPULAR_SETTINGS.comment=Ezek az Euphoria Patches legnépszerűbb beállításai közül valók. A Fejlett színkövetés kivételével (amelyre sok hatásnak szüksége van) az itt található összes beállítás csak az Euphoria Patchesben érhető el, az eredeti Complementary shadercsomagban nincs meg.
 screen.POPULAR_SETTINGS_2=2. oldal
 screen.POPULAR_SETTINGS_3=3. oldal
 screen.EP_VERSION=Euphoria Patches §d1.11.2
@@ -2112,7 +2112,7 @@ option.LAVA_NOISE_AMOUNT=Lávazaj mennyisége
 option.LAVA_NOISE_AMOUNT.comment=A zaj mennyiségét állítja.
 
 option.LAVA_EDGE_EFFECT=Láva széleffektje
-option.LAVA_EDGE_EFFECT.comment=Szegélyt ad a lávának ott, ahol más blokkokhoz ér. §e[*]§r Ez a funkció csak akkor működik, ha a Teljesítmény-beállítások menüben be van kapcsolva a Fejlett színes fénykövetés.
+option.LAVA_EDGE_EFFECT.comment=Szegélyt ad a lávának ott, ahol más blokkokhoz ér. §e[*]§r Ez a funkció csak akkor működik, ha a Teljesítmény-beállítások menüben be van kapcsolva a Fejlett színkövetés.
 value.LAVA_EDGE_EFFECT.0=KI
 value.LAVA_EDGE_EFFECT.1=BE – világos
 value.LAVA_EDGE_EFFECT.2=BE – sötét
@@ -2368,7 +2368,7 @@ value.NETHER_NOISE.0=KI
 value.NETHER_NOISE.1=BE
 
 option.MCBL_MAIN_DEFINE=Képernyőtéri színes megvilágítás
-option.MCBL_MAIN_DEFINE.comment=Bekapcsolja a képernyőtéri színes megvilágítást, amely csak az Euphoria Patchesben érhető el. Állítsd Be + ACT értékre, ha a képernyőtéri rendszert a Fejlett színes fénykövetés mellett szeretnéd használni. Az ACT-vel ellentétben ez OptiFine-nal és Macen is működik. §e[*]§rCsak 1.16.5-ös és újabb verzión vagy Angelicával működik.
+option.MCBL_MAIN_DEFINE.comment=Bekapcsolja a képernyőtéri színes megvilágítást, amely csak az Euphoria Patchesben érhető el. Állítsd Be + ACT értékre, ha a képernyőtéri rendszert a Fejlett színkövetés mellett szeretnéd használni. Az ACT-vel ellentétben ez OptiFine-nal és Macen is működik. §e[*]§rCsak 1.16.5-ös és újabb verzión vagy Angelicával működik.
 value.MCBL_MAIN_DEFINE.0=KI
 value.MCBL_MAIN_DEFINE.1=Be
 value.MCBL_MAIN_DEFINE.2=Be + ACT
@@ -2655,7 +2655,7 @@ option.COMP_WATER_TWEAKS=Complementary vízfinomítások
 option.COMP_WATER_TWEAKS.comment=A víz színének finomításai, amelyeket a shadercsomag végez
 
 option.CAVE_SMOKE=Barlangi füst
-option.CAVE_SMOKE.comment=Barlangban füsteffektet ad a volumetrikus blokkfényködhöz. §c[-]§r Ez az effekt ronthatja a teljesítményt. §e[*]§r Ez a funkció csak akkor működik, ha a Teljesítmény-beállítások menüben be van kapcsolva a Fejlett színes fénykövetés.
+option.CAVE_SMOKE.comment=Barlangban füsteffektet ad a volumetrikus blokkfényködhöz. §c[-]§r Ez az effekt ronthatja a teljesítményt. §e[*]§r Ez a funkció csak akkor működik, ha a Teljesítmény-beállítások menüben be van kapcsolva a Fejlett színkövetés.
 
 option.WAVING_SUGAR_CANE=Hullámzó cukornád
 

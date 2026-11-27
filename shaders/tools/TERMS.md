@@ -65,8 +65,7 @@ Saturation → telítettség · Desaturation → színtelítettség csökkentés
 - Lighting → megvilágítás · Light → fény · Light level → fényerő, fényerőszint (Show Light Levels → Fényerőszintek mutatása, held item's light level
   → tárgy fényereje; never "fényszint"; Hiveko, 27 Nov) · Blocklight → blokkfény · Skylight → égfény · Handheld (light) → kézi
   fényforrás (you hold the source: never "kézi fény" or "kézben tartott fény"; "kézben tartott fényforrás"
-  is too long; Hiveko, 27 Nov) · Colored lighting → színes megvilágítás · Advanced Colored Tracing (ACT) → fejlett színes
-  fénykövetés (ACT) · Global Illumination → globális megvilágítás (GI) · Flickering → vibrálás
+  is too long; Hiveko, 27 Nov) · Colored lighting → színes megvilágítás · Advanced Colored Tracing (ACT) → fejlett színkövetés (ACT) (Hiveko, 27 Nov) · Global Illumination → globális megvilágítás (GI) · Flickering → vibrálás
 - Waving → hullámzó everywhere: blocks, grass, leaves, plants, water, lava (Hullámzó fű, Hullámzó levelek,
   Hullámzó blokkok, Waving Textures → Hullámzó textúrák, Waving Speed → Hullámzás sebessége); never "lengő"
   or "mozgó" (Hiveko, 27 Nov). Only things that swing like a pendulum (lanterns, chains) "lengenek"

@@ -48,7 +48,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Handheld light | Kézi fényforrás (you hold the source, not the light) |
 | Lightmap | Fénytérkép |
 | Colored lighting | Színes megvilágítás |
-| Advanced Colored Tracing | Fejlett színes fénykövetés (ACT) |
+| Advanced Colored Tracing | Fejlett színkövetés (ACT) |
 | Global illumination | Globális megvilágítás (GI) |
 | Flickering | Vibrálás |
 | Waving blocks / leaves / grass / water | Hullámzó blokkok / levelek / fű / víz (waving is always hullámzó) |
