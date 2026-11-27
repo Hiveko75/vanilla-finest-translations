@@ -68,6 +68,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Performance impact / cost | Teljesítményigény |
 | Potato (profile) | Krumpli |
 | Opacity | Láthatóság (as in our other translations) |
+| Multiplier, Factor | No "szorzó": what it changes, e.g. Bloom erőssége, Nap mérete, Felhők sebessége, Felhők – vörös, Expozíció |
 | Default | Alapértelmezett (long on value buttons: "Alap" would fit better) |
 
 ## Names of things in the game

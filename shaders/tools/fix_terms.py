@@ -33,6 +33,35 @@ RULES = [
     (re.compile(r'(?<![Ff]ény)([Nn])yaláb(okat|oknak|okkal|ok|jaira|jai|hatvány|\b)'),
      lambda m: ('S' if m.group(1) == 'N' else 's') + {'okat': 'ugarakat', 'oknak': 'ugaraknak', 'okkal': 'ugarakkal',
         'ok': 'ugarak', 'jaira': 'ugaraira', 'jai': 'ugarai', 'hatvány': 'ugárerősség', '': 'ugár'}[m.group(2)]),
+    # no "szorzó" in setting names (27 Nov): say what changes instead (colour channel, strength, size, speed)
+    (re.compile(r'a megvilágítás és a légkör színszorzóinak értékeit'), 'a megvilágítás és a légkör színbeállításait'),
+    (re.compile(r'az érdesség szorzójától függetlenül'), 'az érdesség erősségétől függetlenül'),
+    (re.compile(r'^Az entitások árnyéktávolságának szorzója a Felvilágban és az Endben\.'),
+     'Az entitások árnyéktávolságát állítja be a Felvilágban és az Endben.'),
+    (re.compile(r'^(.+?) (vörös|zöld|kék) szorzója$'), r'\1 – \2'),
+    (re.compile(r'^Víz alatti (vörös|zöld|kék) szorzó$'), r'Víz alatt – \1'),
+    (re.compile(r'^(Vörös|Zöld|Kék) szorzó$'), r'\1'),
+    (re.compile(r'(Légkör|Megvilágítás) színszorzói\b'), r'\1 színei'),
+    (re.compile(r'^Színszorzók összevetése$'), 'Színek összevetése'),
+    (re.compile(r'^(.+?) intenzitásszorzója$'), r'\1 erőssége'),
+    (re.compile(r'^(Nap|Fény) méretszorzója$'), r'\1 mérete (árnyékok)'),  # Bliss/Eclipse shadow softness; Eclipse also has a plain Sun Size
+    (re.compile(r'^(.+?) méretszorzója$'), r'\1 mérete'),
+    (re.compile(r'^(.+?) sebességszorzója$'), r'\1 sebessége'),
+    (re.compile(r'^(.+?) sűrűségszorzója$'), r'\1 sűrűsége'),
+    (re.compile(r'^Felhősebesség szorzója$'), 'Felhők sebessége'),
+    (re.compile(r'^Ködsűrűség szorzója$'), 'Köd sűrűsége'),
+    (re.compile(r'^Fénynyalábok (déli|esős|napnyugtai|víz alatti|éjszakai) szorzója$'),
+     lambda m: 'Fénynyalábok erőssége ' + {'déli': 'délben', 'esős': 'esőben', 'napnyugtai': 'napnyugtakor',
+        'víz alatti': 'víz alatt', 'éjszakai': 'éjjel'}[m.group(1)]),
+    (re.compile(r'^Felhők (nappali |éjszakai )?fényszorzója( napkeltekor/-nyugtakor)?$'), r'Felhők \1fénye\2'),
+    (re.compile(r'^Felhők (éjszakai )?környezetifény-szorzója( napkeltekor/-nyugtakor)?$'), r'Felhők \1környezeti fénye\2'),
+    (re.compile(r'^(Eső|Hó) láthatóságának szorzója$'), r'\1 láthatósága'),
+    (re.compile(r'^\(Zseblámpa\) (Fényerő|Fénygyengülés) szorzója$'), r'(Zseblámpa) \1'),
+    (re.compile(r'^SSS fényelnyelés szorzója$'), 'SSS fényelnyelése'),
+    (re.compile(r'^Expozíció szorzója$'), 'Expozíció'),
+    (re.compile(r'^(§e)?Hullámzás szorzója esőben'), r'\1Hullámzás esőben'),
+    (re.compile(r'^Távolságszorzó$'), 'Távolság'),
+    (re.compile(r'^(.+?) szorzója$'), r'\1 erőssége'),  # AO, GI, Bloom, Fáklyafény, Árnyékfény, Érdesség…
 ]
 def fix(text):
     for rx, rep in RULES:

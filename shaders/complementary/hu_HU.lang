@@ -75,7 +75,7 @@ screen.PERFORMANCE_SETTINGS.comment=Olyan beállítások, amelyek közvetlenül 
 screen.ATMOSPHERE_SETTINGS=Légkör
 screen.ATMOSPHERE_SETTINGS.comment=A légkörrel kapcsolatos beállítások.
 
-screen.ATM_COLOR_SETTINGS=Légkör színszorzói
+screen.ATM_COLOR_SETTINGS=Légkör színei
 screen.ATM_COLOR_SETTINGS.comment=Lehetővé teszi a légkör színeinek testreszabását; ezek főleg az égbolton és a ködben látszanak.
 
 screen.MORNING_ATM_MULTS=Napkelte/napnyugta
@@ -145,7 +145,7 @@ screen.CUSTOM_PBR_SETTINGS.comment=A labPBR/seuspbr funkcióival kapcsolatos be�
 screen.LIGHTING_SETTINGS=Megvilágítás
 screen.LIGHTING_SETTINGS.comment=A megvilágítással kapcsolatos beállítások.
 
-screen.LIGHT_COLOR_SETTINGS=Megvilágítás színszorzói
+screen.LIGHT_COLOR_SETTINGS=Megvilágítás színei
 screen.LIGHT_COLOR_SETTINGS.comment=Lehetővé teszi a megvilágítás színeinek testreszabását; ezek minden felületen látszanak.
 
 screen.MORNING_LIGHT_MULTS=Napkelte/napnyugta
@@ -349,11 +349,11 @@ option.LIGHTSHAFT_SMOKE.comment=Volumetrikus füstöt ad a fénynyalábokhoz. §
 option.SPECIAL_PALE_GARDEN_LIGHTSHAFTS=Fakó kert különleges fénynyalábjai
 option.SPECIAL_PALE_GARDEN_LIGHTSHAFTS.comment=Különösen látványossá teszi a fénynyalábokat a "Fakó kert" biomban.
 
-option.LIGHTSHAFT_NOON_I=Fénynyalábok déli szorzója
-option.LIGHTSHAFT_SUNSET_I=Fénynyalábok napnyugtai szorzója
-option.LIGHTSHAFT_NIGHT_I=Fénynyalábok éjszakai szorzója
-option.LIGHTSHAFT_RAIN_I=Fénynyalábok esős szorzója
-option.LIGHTSHAFT_WATER_I=Fénynyalábok víz alatti szorzója
+option.LIGHTSHAFT_NOON_I=Fénynyalábok erőssége délben
+option.LIGHTSHAFT_SUNSET_I=Fénynyalábok erőssége napnyugtakor
+option.LIGHTSHAFT_NIGHT_I=Fénynyalábok erőssége éjjel
+option.LIGHTSHAFT_RAIN_I=Fénynyalábok erőssége esőben
+option.LIGHTSHAFT_WATER_I=Fénynyalábok erőssége víz alatt
 
 option.LIGHTSHAFT_SUNSET_SATURATION=Fénynyalábok színe napnyugtakor
 option.LIGHTSHAFT_SUNSET_SATURATION.comment=Azt állítja be, mennyi extra színtelítettséget kap a fénynyalábok színe napkeltekor és napnyugtakor. A magasabb értékek vöröses narancssárgát adnak, az alacsonyabbak a sárga felé tolják el a színt.
@@ -379,9 +379,9 @@ option.CLOUD_SPEED_MULT=Felhők sebessége
 option.CLOUD_SPEED_MULT.comment=Azt határozza meg, milyen gyorsan mozognak a felhők. A "Világidőhöz igazítva" érték a Minecraft világidejével lépteti a felhők helyzetét; így az azonos szerveren lévő játékosok ugyanolyannak látják a felhőket. §e[*]§r Ez a beállítás csak a "Reimagined" vagy az "Unbound" felhőstílussal működik.
 value.CLOUD_SPEED_MULT.100=Világidőhöz igazítva
 
-option.CLOUD_R=Felhők vörös szorzója
-option.CLOUD_G=Felhők zöld szorzója
-option.CLOUD_B=Felhők kék szorzója
+option.CLOUD_R=Felhők – vörös
+option.CLOUD_G=Felhők – zöld
+option.CLOUD_B=Felhők – kék
 
 option.CLOUD_UNBOUND_AMOUNT=Felhők mennyisége
 option.CLOUD_UNBOUND_AMOUNT.comment=Az Unbound felhők mennyiségét állítja.
@@ -512,9 +512,9 @@ option.WATER_ALPHA_MULT.comment=Azt állítja be, mennyire átlátszatlan a víz
 option.WATER_FOG_MULT=Víz opálossága
 option.WATER_FOG_MULT.comment=Azt állítja be, milyen közelről válik opálossá a víz. Magasabb értéknél közelebbről. §c[-]§r A szélsőséges értékek felborítják a víz megvilágításának egyensúlyát.
 
-option.WATERCOLOR_R=Vízfelszín vörös szorzója
-option.WATERCOLOR_G=Vízfelszín zöld szorzója
-option.WATERCOLOR_B=Vízfelszín kék szorzója
+option.WATERCOLOR_R=Vízfelszín – vörös
+option.WATERCOLOR_G=Vízfelszín – zöld
+option.WATERCOLOR_B=Vízfelszín – kék
 
 option.WATERCOLOR_MODE=Színmód
 option.WATERCOLOR_MODE.comment=Azt határozza meg, hogyan kezeli a shader a víz színét. Állandó: a víz színe nem változik a biomok között. Biomfüggő: a szín a biomtól függően változik. Biomfüggő (korlátozott): biomfüggő, de megakadályozza, hogy a felszín színe bizonyos biomokban furcsa legyen. §e[*]§r Ez a beállítás az 1.13 előtti Minecraft-verziókban nem működik helyesen.
@@ -525,9 +525,9 @@ value.WATERCOLOR_MODE.0=Állandó
 option.BRIGHT_CAVE_WATER=Világosabb sekély/barlangi víz
 option.BRIGHT_CAVE_WATER.comment=Világosabbá teszi a sekély vizet és a zárt térben lévő vizet, hogy a barlangokban jobban lehessen látni, és több színrészletet ad az óceánok sekély részeinek. §e[*]§r Technikai okokból ez az effekt nem működik, ha a Vízláthatóság tényezője 199-nél magasabb.
 
-option.UNDERWATERCOLOR_R=Víz alatti vörös szorzó
-option.UNDERWATERCOLOR_G=Víz alatti zöld szorzó
-option.UNDERWATERCOLOR_B=Víz alatti kék szorzó
+option.UNDERWATERCOLOR_R=Víz alatt – vörös
+option.UNDERWATERCOLOR_G=Víz alatt – zöld
+option.UNDERWATERCOLOR_B=Víz alatt – kék
 
 option.WATER_BUMPINESS=Hullámerősség
 option.WATER_BUMPINESS.comment=A víz felszínének irányát módosító hullámok (normálok) intenzitását állítja.
@@ -864,10 +864,10 @@ option.COLOR_CODED_PROGRAMS.comment=Megmutatja, mely shaderprogramok rajzolják 
 option.GLOWING_COLORED_PARTICLES=Világító részecskék kényszerítése §c[-]§r
 option.GLOWING_COLORED_PARTICLES.comment=Világítóvá tesz minden olyan részecskét, amely technikailag "színezett". §c[-]§r Ezt a beállítást nem ajánlom általános játékhoz, mert sok olyan részecske is ragyogni kezd tőle, amelynek az anyaga egyáltalán nem világíthatna.
 
-option.CAVE_LIGHTING=Barlangi megvilágítás szorzója
+option.CAVE_LIGHTING=Barlangi megvilágítás erőssége
 option.CAVE_LIGHTING.comment=További megvilágítást ad azoknak a területeknek, ahová nem jut égfény. §e[*]§r A barlangi megvilágításra a Videobeállítások "Fényerő" csúszkája is hat. §c[-]§r Ha nagyon megváltoztatod ezt a beállítást, felborulhat a megvilágítás egyensúlya.
 
-option.AMBIENT_MULT=Árnyékfény szorzója
+option.AMBIENT_MULT=Árnyékfény erőssége
 option.AMBIENT_MULT.comment=Meghatározza, mennyi környezeti fény látszik az árnyékokban. §c[-]§r Ha nagyon megváltoztatod ezt a beállítást, felborulhat a megvilágítás egyensúlya.
 
 option.PLAYER_SHADOW=Játékos árnyéka §e[*]§r
@@ -1016,7 +1016,7 @@ value.WAVING_I.50.0=§cŐrült
 option.NO_WAVING_INDOORS=Nincs hullámzás zárt térben
 option.NO_WAVING_INDOORS.comment=Az égfény alapján megakadályozza, hogy a blokkok zárt térben mozogjanak. §c[-]§r Ha ez be van kapcsolva, az gondot okozhat néhány forráscsomaggal vagy moddal.
 
-option.WAVING_I_RAIN_MULT=§eHullámzás szorzója esőben§r
+option.WAVING_I_RAIN_MULT=§eHullámzás esőben§r
 option.WAVING_I_RAIN_MULT.comment=Megszorozza a hullámzás sebességét és intenzitását esőben. §c[-]§r Túl nagy intenzitásnál a hullámzó blokkok belelóghatnak más blokkokba, majd újra kibújhatnak belőlük. §c[-]§r Ez a beállítás 100 fölé emelve ronthatja a teljesítményt.
 value.WAVING_I.125=125 §c[-]
 value.WAVING_I.150=150 §c[-]
@@ -1153,64 +1153,64 @@ option.COLORED_LIGHT_FOG_I.comment=Meghatározza a Színes fényköd fényerejé
 option.COLORED_DYNAMIC_LIGHTING=§eSzínes dinamikus megvilágítás [*]§r
 option.COLORED_DYNAMIC_LIGHTING.comment=Lehetővé teszi, hogy a dinamikus fényforrások, például a földre dobott fáklyák, színes fényt vessenek. §e[*]§r Ez a funkció csak akkor működik, ha a "Fejlett színkövetés" és (a sima entitásokhoz) az "Entitások árnyéka" be van kapcsolva a Teljesítmény-beállításokban. §c[-]§r Ez a hatás ronthatja a teljesítményt.
 
-option.LIGHT_COLOR_MULTS=§eMegvilágítás színszorzói
+option.LIGHT_COLOR_MULTS=§eMegvilágítás színei
 option.LIGHT_COLOR_MULTS.comment=Lehetővé teszi a minden felületen látható megvilágítási színek testreszabását.
 
-option.ATM_COLOR_MULTS=§eLégkör színszorzói
+option.ATM_COLOR_MULTS=§eLégkör színei
 option.ATM_COLOR_MULTS.comment=Lehetővé teszi a légkör színeinek testreszabását, amelyek főleg az égbolton és a ködben látszanak.
 
-option.LIGHT_MORNING_R=Megvilágítás vörös szorzója
-option.LIGHT_MORNING_G=Megvilágítás zöld szorzója
-option.LIGHT_MORNING_B=Megvilágítás kék szorzója
-option.LIGHT_MORNING_I=Megvilágítás intenzitásszorzója
-option.ATM_MORNING_R=Légkör vörös szorzója
-option.ATM_MORNING_G=Légkör zöld szorzója
-option.ATM_MORNING_B=Légkör kék szorzója
-option.ATM_MORNING_I=Légkör intenzitásszorzója
-option.LIGHT_NOON_R=Megvilágítás vörös szorzója
-option.LIGHT_NOON_G=Megvilágítás zöld szorzója
-option.LIGHT_NOON_B=Megvilágítás kék szorzója
-option.LIGHT_NOON_I=Megvilágítás intenzitásszorzója
-option.ATM_NOON_R=Légkör vörös szorzója
-option.ATM_NOON_G=Légkör zöld szorzója
-option.ATM_NOON_B=Légkör kék szorzója
-option.ATM_NOON_I=Légkör intenzitásszorzója
-option.LIGHT_NIGHT_R=Megvilágítás vörös szorzója
-option.LIGHT_NIGHT_G=Megvilágítás zöld szorzója
-option.LIGHT_NIGHT_B=Megvilágítás kék szorzója
-option.LIGHT_NIGHT_I=Megvilágítás intenzitásszorzója
-option.ATM_NIGHT_R=Légkör vörös szorzója
-option.ATM_NIGHT_G=Légkör zöld szorzója
-option.ATM_NIGHT_B=Légkör kék szorzója
-option.ATM_NIGHT_I=Légkör intenzitásszorzója
-option.LIGHT_RAIN_R=Megvilágítás vörös szorzója
-option.LIGHT_RAIN_G=Megvilágítás zöld szorzója
-option.LIGHT_RAIN_B=Megvilágítás kék szorzója
-option.LIGHT_RAIN_I=Megvilágítás intenzitásszorzója
-option.ATM_RAIN_R=Légkör vörös szorzója
-option.ATM_RAIN_G=Légkör zöld szorzója
-option.ATM_RAIN_B=Légkör kék szorzója
-option.ATM_RAIN_I=Légkör intenzitásszorzója
-option.LIGHT_NETHER_R=Megvilágítás vörös szorzója
-option.LIGHT_NETHER_G=Megvilágítás zöld szorzója
-option.LIGHT_NETHER_B=Megvilágítás kék szorzója
-option.LIGHT_NETHER_I=Megvilágítás intenzitásszorzója
-option.ATM_NETHER_R=Légkör vörös szorzója
-option.ATM_NETHER_G=Légkör zöld szorzója
-option.ATM_NETHER_B=Légkör kék szorzója
-option.ATM_NETHER_I=Légkör intenzitásszorzója
-option.LIGHT_END_R=Megvilágítás vörös szorzója
-option.LIGHT_END_G=Megvilágítás zöld szorzója
-option.LIGHT_END_B=Megvilágítás kék szorzója
-option.LIGHT_END_I=Megvilágítás intenzitásszorzója
-option.ATM_END_R=Légkör vörös szorzója
-option.ATM_END_G=Légkör zöld szorzója
-option.ATM_END_B=Légkör kék szorzója
-option.ATM_END_I=Légkör intenzitásszorzója
+option.LIGHT_MORNING_R=Megvilágítás – vörös
+option.LIGHT_MORNING_G=Megvilágítás – zöld
+option.LIGHT_MORNING_B=Megvilágítás – kék
+option.LIGHT_MORNING_I=Megvilágítás erőssége
+option.ATM_MORNING_R=Légkör – vörös
+option.ATM_MORNING_G=Légkör – zöld
+option.ATM_MORNING_B=Légkör – kék
+option.ATM_MORNING_I=Légkör erőssége
+option.LIGHT_NOON_R=Megvilágítás – vörös
+option.LIGHT_NOON_G=Megvilágítás – zöld
+option.LIGHT_NOON_B=Megvilágítás – kék
+option.LIGHT_NOON_I=Megvilágítás erőssége
+option.ATM_NOON_R=Légkör – vörös
+option.ATM_NOON_G=Légkör – zöld
+option.ATM_NOON_B=Légkör – kék
+option.ATM_NOON_I=Légkör erőssége
+option.LIGHT_NIGHT_R=Megvilágítás – vörös
+option.LIGHT_NIGHT_G=Megvilágítás – zöld
+option.LIGHT_NIGHT_B=Megvilágítás – kék
+option.LIGHT_NIGHT_I=Megvilágítás erőssége
+option.ATM_NIGHT_R=Légkör – vörös
+option.ATM_NIGHT_G=Légkör – zöld
+option.ATM_NIGHT_B=Légkör – kék
+option.ATM_NIGHT_I=Légkör erőssége
+option.LIGHT_RAIN_R=Megvilágítás – vörös
+option.LIGHT_RAIN_G=Megvilágítás – zöld
+option.LIGHT_RAIN_B=Megvilágítás – kék
+option.LIGHT_RAIN_I=Megvilágítás erőssége
+option.ATM_RAIN_R=Légkör – vörös
+option.ATM_RAIN_G=Légkör – zöld
+option.ATM_RAIN_B=Légkör – kék
+option.ATM_RAIN_I=Légkör erőssége
+option.LIGHT_NETHER_R=Megvilágítás – vörös
+option.LIGHT_NETHER_G=Megvilágítás – zöld
+option.LIGHT_NETHER_B=Megvilágítás – kék
+option.LIGHT_NETHER_I=Megvilágítás erőssége
+option.ATM_NETHER_R=Légkör – vörös
+option.ATM_NETHER_G=Légkör – zöld
+option.ATM_NETHER_B=Légkör – kék
+option.ATM_NETHER_I=Légkör erőssége
+option.LIGHT_END_R=Megvilágítás – vörös
+option.LIGHT_END_G=Megvilágítás – zöld
+option.LIGHT_END_B=Megvilágítás – kék
+option.LIGHT_END_I=Megvilágítás erőssége
+option.ATM_END_R=Légkör – vörös
+option.ATM_END_G=Légkör – zöld
+option.ATM_END_B=Légkör – kék
+option.ATM_END_I=Légkör erőssége
 
-option.XLIGHT_R=Blokkfény vörös szorzója
-option.XLIGHT_G=Blokkfény zöld szorzója
-option.XLIGHT_B=Blokkfény kék szorzója
+option.XLIGHT_R=Blokkfény – vörös
+option.XLIGHT_G=Blokkfény – zöld
+option.XLIGHT_B=Blokkfény – kék
 option.XLIGHT_I=Blokkfény intenzitása
 
 option.XLIGHT_CURVE=Blokkfény kontrasztja
