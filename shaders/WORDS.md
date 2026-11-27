@@ -54,6 +54,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Puddles | Tócsák |
 | Aurora borealis / Nebula / Shooting stars | Sarki fény / Csillagköd / Hullócsillagok |
 | Black hole / Blood moon | Fekete lyuk / Vérhold |
+| Rainbow stars / Rainbow clouds | Szivárványszínű csillagok / Szivárványszínű felhők |
 | Cumulus / Altostratus / Cirrus / Cumulonimbus clouds | Gomolyfelhők / Lepelfelhők / Pehelyfelhők / Zivatarfelhők |
 | Pixelated / Posterization / Halftone / Scanline | Pixeles / Poszterizálás / Féltónus / Képsorok |
 | Letterbox | Fekete sávok |

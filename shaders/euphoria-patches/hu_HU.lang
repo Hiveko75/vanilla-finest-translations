@@ -1602,7 +1602,7 @@ value.CLOUD_TEXTURE.2=Régi Complementary
 
 value.CLOUD_DIRECTION.1=Nyugat–kelet
 value.CLOUD_DIRECTION.2=Észak–dél
-option.RAINBOW_CLOUD=Szivárványfelhők
+option.RAINBOW_CLOUD=Szivárványszínű felhők
 value.RAINBOW_CLOUD.0=KI
 value.RAINBOW_CLOUD.1=10% lefedettség
 value.RAINBOW_CLOUD.2=20% lefedettség

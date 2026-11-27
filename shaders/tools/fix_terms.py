@@ -20,6 +20,7 @@ RULES = [
     (re.compile(r'\b([Ee])nd-portál'), r'\1ndportál'),  # End portal as in our resource pack (27 Nov)
     (re.compile(r'^Sugárhatvány$'), 'Sugárerősség'),  # Beam Power (27 Nov)
     (re.compile(r'^Szivárványcsillagok$'), 'Szivárványszínű csillagok'),  # Mellow Rainbow Stars (27 Nov)
+    (re.compile(r'^Szivárványfelhők$'), 'Szivárványszínű felhők'),  # EP Rainbow Clouds (27 Nov)
     # beams = sugarak (End-sugarak, Ender-sugarak, Felvilág-sugarak; 27 Nov)
     (re.compile(r'([Nn])yaláb(okat|oknak|okkal|ok|jaira|jai|hatvány|\b)'),
      lambda m: ('S' if m.group(1) == 'N' else 's') + {'okat': 'ugarakat', 'oknak': 'ugaraknak', 'okkal': 'ugarakkal',
