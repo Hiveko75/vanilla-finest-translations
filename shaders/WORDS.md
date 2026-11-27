@@ -13,7 +13,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 |---|---|
 | Border fog | Peremköd |
 | Atmospheric fog / Cave fog | Légköri köd / Barlangi köd |
-| Light shafts, god rays | Fénysugarak |
+| Light shafts, god rays | Fénynyalábok |
 | End / Ender / Overworld beams | End-sugarak / Ender-sugarak / Felvilág-sugarak |
 | Volumetric | Volumetrikus |
 | Real-time shadows / Shadow distance | Valós idejű árnyékok / Árnyéktávolság |

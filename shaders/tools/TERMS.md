@@ -38,8 +38,8 @@ Saturation → telítettség · Desaturation → színtelítettség csökkentés
 - Shader → shader (shaderek), shader pack → shadercsomag · resource pack (RP) → forráscsomag; "RP Support" →
   "Forráscsomag-támogatás"
 - Atmosphere → légkör · Atmospheric fog → légköri köd · Border fog → peremköd (the fog at the edge of the render
-  distance) · Cave fog → barlangi köd · Fog → köd · Volumetric → volumetrikus · Light shafts → fénysugarak
-  (also god rays; Hiveko, 27 Nov) · Beams → sugarak (End Beams → End-sugarak, Ender Beams → Ender-sugarak, Overworld Beams →
+  distance) · Cave fog → barlangi köd · Fog → köd · Volumetric → volumetrikus · Light shafts → fénynyalábok
+  (also god rays; Hiveko, 27 Nov: back from fénysugarak) · Beams → sugarak (End Beams → End-sugarak, Ender Beams → Ender-sugarak, Overworld Beams →
   Felvilág-sugarak; Hiveko, 27 Nov)
 - Real-Time Shadows → valós idejű árnyékok · Shadow distance → árnyéktávolság · Entity shadows → entitások
   árnyéka (vanilla) · Edge Shadow (SSAO) → élárnyékolás (SSAO) · Ambient occlusion → környezeti árnyékolás (Hiveko, 27 Nov)

@@ -211,7 +211,7 @@ value.BLOCK_REFLECT_QUALITY.1=§eAlacsony
 value.BLOCK_REFLECT_QUALITY.3=§cMagas
 
 option.SHADOW_QUALITY=Valós idejű árnyékok
-option.SHADOW_QUALITY.comment=Az árnyékok minőségét állítja. Minden magasabb fokozat tovább csökkenti az árnyékok zajos képhibáit, az §eAlacsony§r és a §eNagyon alacsony§r egyszerűbb árnyékszűrést használ, a §eNagyon alacsony§r a színes árnyékokat is kikapcsolja, a §aKI§r teljesen kikapcsolja az árnyékokat és a fénysugarakat. §e[*]§r Ez a beállítás belsőleg legfeljebb "Alacsony" lehet, ha kikapcsolod az Időbeli szűrést, vagy bekapcsolod a Pixeles árnyékok beállítást.
+option.SHADOW_QUALITY.comment=Az árnyékok minőségét állítja. Minden magasabb fokozat tovább csökkenti az árnyékok zajos képhibáit, az §eAlacsony§r és a §eNagyon alacsony§r egyszerűbb árnyékszűrést használ, a §eNagyon alacsony§r a színes árnyékokat is kikapcsolja, a §aKI§r teljesen kikapcsolja az árnyékokat és a fénynyalábokat. §e[*]§r Ez a beállítás belsőleg legfeljebb "Alacsony" lehet, ha kikapcsolod az Időbeli szűrést, vagy bekapcsolod a Pixeles árnyékok beállítást.
 value.SHADOW_QUALITY.-1=§aKI
 value.SHADOW_QUALITY.0=§eNagyon alacsony
 value.SHADOW_QUALITY.1=§eAlacsony
@@ -220,8 +220,8 @@ value.SHADOW_QUALITY.3=§cMagas
 value.SHADOW_QUALITY.4=§cNagyon magas
 value.SHADOW_QUALITY.5=§4§lUltra
 
-option.LIGHTSHAFT_QUALI_DEFINE=Fénysugarak minősége §e[*]§r
-option.LIGHTSHAFT_QUALI_DEFINE.comment=A fénysugarak minőségét állítja. Minden magasabb fokozat tovább csökkenti a zajos képhibákat. §e[*]§r A fénysugarak csak akkor működnek, ha a "Valós idejű árnyékok" beállítás nem KI értéken áll. §e[*]§r Ez a beállítás az End-sugarak minőségét is szabályozza, azzal a kivétellel, hogy a "KI" érték ott "Alacsony"-nak számít.
+option.LIGHTSHAFT_QUALI_DEFINE=Fénynyalábok minősége §e[*]§r
+option.LIGHTSHAFT_QUALI_DEFINE.comment=A fénynyalábok minőségét állítja. Minden magasabb fokozat tovább csökkenti a zajos képhibákat. §e[*]§r A fénynyalábok csak akkor működnek, ha a "Valós idejű árnyékok" beállítás nem KI értéken áll. §e[*]§r Ez a beállítás az End-sugarak minőségét is szabályozza, azzal a kivétellel, hogy a "KI" érték ott "Alacsony"-nak számít.
 value.LIGHTSHAFT_QUALI_DEFINE.0=§aKI
 value.LIGHTSHAFT_QUALI_DEFINE.1=§eAlacsony
 value.LIGHTSHAFT_QUALI_DEFINE.2=§eKözepes
@@ -229,7 +229,7 @@ value.LIGHTSHAFT_QUALI_DEFINE.3=§cMagas
 value.LIGHTSHAFT_QUALI_DEFINE.4=§4§lNagyon magas
 
 option.shadowDistance=Árnyéktávolság
-option.shadowDistance.comment=Azt állítja be, hogy a játékostól milyen távolságig jelennek meg a valós idejű árnyékok. §c[-]§r Alacsonyabb értékeknél a fénysugarak túlzottan átszivároghatnak.
+option.shadowDistance.comment=Azt állítja be, hogy a játékostól milyen távolságig jelennek meg a valós idejű árnyékok. §c[-]§r Alacsonyabb értékeknél a fénynyalábok túlzottan átszivároghatnak.
 value.shadowDistance.64.0=§a4 chunk §c[-]
 value.shadowDistance.80.0=§a5 chunk §c[-]
 value.shadowDistance.96.0=§a6 chunk §c[-]
@@ -336,27 +336,27 @@ option.ATM_FOG_ALTITUDE.comment=Azt a magasságot határozza meg, ahol a légkö
 option.CAVE_FOG=Barlangi köd
 option.CAVE_FOG.comment=Extra ködöt kapcsol be a mélyen a föld alatt lévő területeken.
 
-option.LIGHTSHAFT_BEHAVIOUR=Fénysugarak módja
-option.LIGHTSHAFT_BEHAVIOUR.comment=A fénysugarak viselkedését határozza meg. §a[+]§r A jelenetfüggő fénysugarak automatikusan váltanak a hagyományos és az extrém mód között, hogy a legjobb eredményt adják. §c[-]§r Az extrém mód általános játékhoz nem ajánlott, és súlyosan ronthatja a teljesítményt.
+option.LIGHTSHAFT_BEHAVIOUR=Fénynyalábok módja
+option.LIGHTSHAFT_BEHAVIOUR.comment=A fénynyalábok viselkedését határozza meg. §a[+]§r A jelenetfüggő fénynyalábok automatikusan váltanak a hagyományos és az extrém mód között, hogy a legjobb eredményt adják. §c[-]§r Az extrém mód általános játékhoz nem ajánlott, és súlyosan ronthatja a teljesítményt.
 value.LIGHTSHAFT_BEHAVIOUR.0=KI
 value.LIGHTSHAFT_BEHAVIOUR.1=Jelenetfüggő §a[+]
 value.LIGHTSHAFT_BEHAVIOUR.2=Hagyományos
 value.LIGHTSHAFT_BEHAVIOUR.3=Extrém §c[-]
 
-option.LIGHTSHAFT_SMOKE=§eFüstös fénysugarak§r
-option.LIGHTSHAFT_SMOKE.comment=Volumetrikus füstöt ad a fénysugarakhoz. §c[-]§r Ez az effekt súlyosan ronthatja a teljesítményt.
+option.LIGHTSHAFT_SMOKE=§eFüstös fénynyalábok§r
+option.LIGHTSHAFT_SMOKE.comment=Volumetrikus füstöt ad a fénynyalábokhoz. §c[-]§r Ez az effekt súlyosan ronthatja a teljesítményt.
 
-option.SPECIAL_PALE_GARDEN_LIGHTSHAFTS=Fakó kert különleges fénysugarai
-option.SPECIAL_PALE_GARDEN_LIGHTSHAFTS.comment=Különösen látványossá teszi a fénysugarakat a "Fakó kert" biomban.
+option.SPECIAL_PALE_GARDEN_LIGHTSHAFTS=Fakó kert különleges fénynyalábjai
+option.SPECIAL_PALE_GARDEN_LIGHTSHAFTS.comment=Különösen látványossá teszi a fénynyalábokat a "Fakó kert" biomban.
 
-option.LIGHTSHAFT_NOON_I=Fénysugarak déli szorzója
-option.LIGHTSHAFT_SUNSET_I=Fénysugarak napnyugtai szorzója
-option.LIGHTSHAFT_NIGHT_I=Fénysugarak éjszakai szorzója
-option.LIGHTSHAFT_RAIN_I=Fénysugarak esős szorzója
-option.LIGHTSHAFT_WATER_I=Fénysugarak víz alatti szorzója
+option.LIGHTSHAFT_NOON_I=Fénynyalábok déli szorzója
+option.LIGHTSHAFT_SUNSET_I=Fénynyalábok napnyugtai szorzója
+option.LIGHTSHAFT_NIGHT_I=Fénynyalábok éjszakai szorzója
+option.LIGHTSHAFT_RAIN_I=Fénynyalábok esős szorzója
+option.LIGHTSHAFT_WATER_I=Fénynyalábok víz alatti szorzója
 
-option.LIGHTSHAFT_SUNSET_SATURATION=Fénysugarak színe napnyugtakor
-option.LIGHTSHAFT_SUNSET_SATURATION.comment=Azt állítja be, mennyi extra színtelítettséget kap a fénysugarak színe napkeltekor és napnyugtakor. A magasabb értékek vöröses narancssárgát adnak, az alacsonyabbak a sárga felé tolják el a színt.
+option.LIGHTSHAFT_SUNSET_SATURATION=Fénynyalábok színe napnyugtakor
+option.LIGHTSHAFT_SUNSET_SATURATION.comment=Azt állítja be, mennyi extra színtelítettséget kap a fénynyalábok színe napkeltekor és napnyugtakor. A magasabb értékek vöröses narancssárgát adnak, az alacsonyabbak a sárga felé tolják el a színt.
 
 option.CLOUD_STYLE_DEFINE=Felhők stílusa
 option.CLOUD_STYLE_DEFINE.comment=A felhők stílusát határozza meg. §e[*]§r A "Stílus szerint" azt jelenti, hogy a beállítást automatikusan a shaderbeállítások főmenüjében található "Vizuális stílus" határozza meg. §e[*]§r A "Vanilla" stílushoz a felhőknek bekapcsolva kell lenniük a Videobeállításokban.

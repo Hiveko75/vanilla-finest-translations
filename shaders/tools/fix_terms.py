@@ -10,10 +10,6 @@ RULES = [
     (re.compile(r'\b([Rr])emegtetéses\b'), lambda m: ('S' if m.group(1) == 'R' else 's') + 'zórásos'),
     (re.compile(r'\b([Rr])emegtetéshez\b'), lambda m: ('S' if m.group(1) == 'R' else 's') + 'záshoz'.replace('záshoz', 'zóráshoz')),
     (re.compile(r'\b([Rr])emegtetés(t|i|e)?\b'), lambda m: ('S' if m.group(1) == 'R' else 's') + 'zórás' + (m.group(2) or '')),
-    # light shafts / god rays = fénysugarak (27 Nov); End/Ender/Felvilág beams stay nyalábok
-    (re.compile(r'([Ff])énynyalábok'), r'\1énysugarak'),
-    (re.compile(r'\b([Ff])énynyaláb\b'), r'\1énysugár'),
-    (re.compile(r'különleges nyalábjai'), 'különleges fénysugarai'),  # Pale Garden light shafts
     # "Azt állítja, hogy…" means "it claims that…"; the tooltips mean "it sets…"
     (re.compile(r'\b([Aa])zt állítja,'), r'\1zt állítja be,'),
     (re.compile(r'Sápadt liget(i?)\b'), r'Fakó kert\1'),  # Pale Garden as in our resource pack (27 Nov)
@@ -28,7 +24,8 @@ RULES = [
     (re.compile(r'^Villanás hatványszorzója$'), 'Sugárerősség villanáskor'),
     (re.compile(r'^Villanás keskenysége$'), 'Villanási sáv keskenysége'),
     # beams = sugarak (End-sugarak, Ender-sugarak, Felvilág-sugarak; 27 Nov)
-    (re.compile(r'([Nn])yaláb(okat|oknak|okkal|ok|jaira|jai|hatvány|\b)'),
+    # light shafts / god rays stay fénynyalábok (Hiveko changed his mind, 27 Nov 21:36), so not after "fény"
+    (re.compile(r'(?<![Ff]ény)([Nn])yaláb(okat|oknak|okkal|ok|jaira|jai|hatvány|\b)'),
      lambda m: ('S' if m.group(1) == 'N' else 's') + {'okat': 'ugarakat', 'oknak': 'ugaraknak', 'okkal': 'ugarakkal',
         'ok': 'ugarak', 'jaira': 'ugaraira', 'jai': 'ugarai', 'hatvány': 'ugárerősség', '': 'ugár'}[m.group(2)]),
 ]
