@@ -557,7 +557,7 @@ screen.Color_Processing = Színfeldolgozás
 
  ###################################################### ↑↑↑ THIS SUBMENU'S DESCRIPTIONS
 
-    option.TONEMAP.comment = §bⓘ Mi ez?§r A shader belső HDR vagy egyéb színtartományát úgy igazítja, hogy jól nézzen ki az SDR monitorodon. Ez irányítja az általános színfeldolgozást - a kontrasztot, a telítettséget, a fehérpontot, a feketepontot, a színezeteltolást, a fehérbe vezető utat stb. - mindegyiknek más a látványa
+    option.TONEMAP.comment = §bⓘ Mi ez?§r A shader belső HDR vagy egyéb színtartományát úgy igazítja, hogy jól nézzen ki az SDR monitorodon. Ez irányítja az általános színfeldolgozást - a kontrasztot, a telítettséget, a fehérpontot, a feketepontot, a színezeteltolást, a fehérbe vezető utat stb.. - mindegyiknek más a látványa
     option.SATURATION.comment = §bⓘ Mi ez?§r Azt szabályozza, mennyire "színes" a kép. A negatív értékek elveszik a színeket - a pozitívak erősebbé teszik őket.
     option.CROSSTALK.comment = §bⓘ Mi ez?§r Ez a telítettség módosítója - a kép FÉNYES részeinek telítettségét tolja el.
     option.WHITE_BALANCE.comment = §bⓘ Mi ez?§r Azt szabályozza, mennyire látszik melegnek vagy hidegnek a kép - a kékeket és a vöröseket egyensúlyozza.

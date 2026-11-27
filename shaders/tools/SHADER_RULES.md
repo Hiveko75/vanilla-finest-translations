@@ -31,6 +31,11 @@ STYLE.md applies (informal "te", vanilla words, sentence case, short labels); TE
   already chosen; otherwise use TERMS.md.
 - Keep the English's ending punctuation and its capital letters only where they are names.
 
+- **Iris splits tooltips at every ". "** (period + space) into separate lines and drops those periods (and
+  a final "."). So in tooltips: write "például", not "pl."; put a no-break space after a period inside a
+  name ("Max. fényszám"); end a sentence that ends with "stb." as "stb.." so the period survives.
+  tools/fix_periods.py does this.
+
 ## Deliver
 Write `parts/*.json` as `{"ep": {"key": "Hungarian"}}` (any number of files), then run
 `python3 -I ../../check_shader.py .` in your batch folder; fix every ERROR. Write notes.md (≤25 lines): terms you
