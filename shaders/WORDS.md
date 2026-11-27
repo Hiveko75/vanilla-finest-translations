@@ -69,6 +69,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Potato (profile) | Krumpli |
 | Opacity | Láthatóság (as in our other translations) |
 | Caustics | Víz alatti fényjáték (not "kausztika"; Blocklight Caustics: Blokkfény fényjátéka) |
+| Generated Normals | Generált felületi mélység ("Water Generated Normals": Víz generált felületi mélysége) |
 | Multiplier, Factor | No "szorzó": what it changes, e.g. Bloom erőssége, Nap mérete, Felhők sebessége, Felhők – vörös, Expozíció |
 | Default | Alapértelmezett (long on value buttons: "Alap" would fit better) |
 

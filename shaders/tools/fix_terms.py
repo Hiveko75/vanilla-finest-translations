@@ -74,6 +74,9 @@ RULES = [
     (re.compile(r'^Blokkfény-kausztika$'), 'Blokkfény fényjátéka'),
     (re.compile(r'Víz alatt kausztikát ad a blokkfényhez\.'), 'Víz alatt fényjátékot ad a blokkfényhez.'),
     (re.compile(r'a sarki fény, a kausztika'), 'a sarki fény, a víz alatti fényjáték'),
+    # generated normals = generált felületi mélység (Hiveko, 28 Nov)
+    (re.compile(r'([Gg])enerált normáljai'), r'\1enerált felületi mélysége'),
+    (re.compile(r'([Gg])enerált normálok'), r'\1enerált felületi mélység'),
 ]
 def fix(text):
     for rx, rep in RULES:
