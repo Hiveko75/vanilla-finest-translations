@@ -10,7 +10,8 @@ Sodium, OptiFine, Voxy, Distant Horizons, Photonics, WindLink, Modrinth, Patreon
 SpacEagle17, Capt Tatsu and every other person's name; IntegratedPBR+, IPBR+, labPBR, seuspbr, PBR, SSAO, FXAA,
 TAA, POM, SSS, ACT, WSR, GI, GN, CT, SO, RGB, HDR, FPS, ReSTIR, Catmull-Rom; tonemap names (ACES, ACES
 Red Modified, AgX, Burgess, Lottes, Uncharted 2 - Filmic, Reinhard2, Filmic, Gran Turismo, Uchimura, Complementary
-Default, BSL/Complementary); Bloom (kept: Hungarian gamers say "bloom"), bokeh, skybox, voxel, Dithering;
+Default, BSL/Complementary); Bloom (kept: Hungarian gamers say "bloom"), bokeh, skybox (buttons only; in tooltips "égbolt", or "egyéni
+égbolt" for a resource pack's or mod's sky; Hiveko, 27 Nov), voxel, Dithering;
 "Bad Apple", "Deltarune", "Emin B O A T", "Renko's Cut of EP" (titles/jokes); X.Y.Z; URLs.
 
 ## UI words

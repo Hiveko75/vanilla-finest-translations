@@ -3,7 +3,8 @@
 Change anything you don't like and I'll replace it in every file.
 
 ## Kept in English on purpose
-Bloom, bokeh, skybox, voxel, Dithering, LOD, SSAO, FXAA, TAA, SMAA, POM, SSS, PBR / labPBR /
+Bloom, bokeh, skybox (on buttons only; tooltips say "égbolt", or "egyéni égbolt" for a resource pack's or
+mod's sky, like vanilla's Chat / csevegés), voxel, Dithering, LOD, SSAO, FXAA, TAA, SMAA, POM, SSS, PBR / labPBR /
 IntegratedPBR+ (IPBR+), ACT, WSR, GI, ReSTIR, LUT, tonemap names (ACES, AgX, Reinhard, Lottes,
 Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile names like Ultra.
 

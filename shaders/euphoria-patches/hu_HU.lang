@@ -617,7 +617,7 @@ value.SUN_ANGLE.0=0 §r(§bReimagined§r)
 value.SUN_ANGLE.-40=-40 §r(§dUnbound§r)
 
 option.SUN_MOON_STYLE_DEFINE=Nap/Hold stílusa
-option.SUN_MOON_STYLE_DEFINE.comment=A Nap/Hold stílusát határozza meg. §e[*]§r Ez a beállítás egyes forráscsomagokkal hibásan működhet, mert a Napot, a Holdat és a skyboxot csak korlátozottan lehet megkülönböztetni.
+option.SUN_MOON_STYLE_DEFINE.comment=A Nap/Hold stílusát határozza meg. §e[*]§r Ez a beállítás egyes forráscsomagokkal hibásan működhet, mert a Napot, a Holdat és az égboltot csak korlátozottan lehet megkülönböztetni.
 value.SUN_MOON_STYLE_DEFINE.-1=Stílus szerint
 value.SUN_MOON_STYLE_DEFINE.1=Reimagined
 value.SUN_MOON_STYLE_DEFINE.2=Unbound
@@ -2776,7 +2776,7 @@ option.STAR_COLOR_VARIATION_END=Színintenzitás
 value.STAR_COLOR_VARIATION_END.0.0=KI
 
 option.CELESTIAL_BOTH_HEMISPHERES=Égitestek a teljes égen
-option.CELESTIAL_BOTH_HEMISPHERES.comment=Az égitestek (csillagok, Nap, Hold, csillagköd) nem csak a horizont fölött, hanem a teljes égbolton megjelennek, így a skybox magával ragadóbb lesz.
+option.CELESTIAL_BOTH_HEMISPHERES.comment=Az égitestek (csillagok, Nap, Hold, csillagköd) nem csak a horizont fölött, hanem a teljes égbolton megjelennek, így az égbolt magával ragadóbb lesz.
 
 option.SHOOTING_STARS=Hullócsillagok
 option.SHOOTING_STARS_SIZE=Méret
@@ -3133,7 +3133,7 @@ value.PHOTONICS_MAX_ALLOWED_DISTANCE.100=Látótávolság
 
 
 option.CUSTOM_SKY_SUPPORT_SLIDER=Egyéni skybox támogatása
-option.CUSTOM_SKY_SUPPORT_SLIDER.comment=Támogatja az egyéni skyboxokat, a modokból származókat is, például a Stellar View-ét. A csúszka a skybox alfa-keverését állítja; csak akkor változtasd meg, ha hibát látsz.
+option.CUSTOM_SKY_SUPPORT_SLIDER.comment=Támogatja az egyéni égboltokat, a modokból származókat is, például a Stellar View-ét. A csúszka az egyéni égbolt keverési arányát állítja; csak akkor változtasd meg, ha hibát látsz.
 value.CUSTOM_SKY_SUPPORT_SLIDER.0=KI
 value.CUSTOM_SKY_SUPPORT_SLIDER.10=Be
 
@@ -3141,7 +3141,7 @@ option.CUSTOM_SKY_MOD_SUPPORT=Égboltmod-támogatás
 option.CUSTOM_SKY_MOD_SUPPORT.comment=Támogatja az égboltot átalakító modokat, például a Caelumot vagy az Astrocraftot. Előfordulhat, hogy elront ezt-azt, mert nem sok moddal teszteltük.
 
 option.SAVE_SKYBOX_DATA_OVERRIDE=Skybox-adatok mentése
-option.SAVE_SKYBOX_DATA_OVERRIDE.comment=Engedi, hogy a shadercsomag pufferbe mentse az egyéni skyboxot. Ez magától megtörténik, ha skyboxmod van telepítve, de néha hibát okozhat olyan modokkal, amelyek szintén módosítják a skyboxot, ezért ezzel a beállítással kikapcsolhatod.
+option.SAVE_SKYBOX_DATA_OVERRIDE.comment=Engedi, hogy a shadercsomag pufferbe mentse az egyéni égboltot. Ez magától megtörténik, ha égboltot módosító mod van telepítve, de néha hibát okozhat olyan modokkal, amelyek szintén módosítják az égboltot, ezért ezzel a beállítással kikapcsolhatod.
 
 option.DISTANT_HORIZONS_SSAO=Élárnyékolás (SSAO)
 option.DISTANT_HORIZONS_SSAO.comment=Bekapcsolja az SSAO-t (Screen Space Ambient Occlusion, képernyőtéri környezeti árnyékolás) a Distant Horizons chunkjain. §e[*]§r Ez a beállítás csak akkor működik, ha a Distant Horizons telepítve van. §e[*]§r Ehhez a Teljesítmény-beállítások menüben az Élárnyékolás (SSAO) minősége nem lehet KI értéken.
@@ -3195,7 +3195,7 @@ option.PANINI_PROJECTION.comment=Bekapcsolja a Panini-vetítést, amely csökken
 value.PANINI_PROJECTION.0=KI
 
 option.BLACK_HOLE=Fekete lyuk
-option.BLACK_HOLE.comment=Fekete lyukat ad az End skyboxához. Ez a csúszka a fekete lyuk fényerejét állítja. A helyét a Fekete lyuk helye beállításokkal adhatod meg
+option.BLACK_HOLE.comment=Fekete lyukat ad az End égboltjához. Ez a csúszka a fekete lyuk fényerejét állítja. A helyét a Fekete lyuk helye beállításokkal adhatod meg
 value.BLACK_HOLE.0=KI
 
 option.BLACK_HOLE_SHAPE=Fekete lyuk alakja

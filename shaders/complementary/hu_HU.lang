@@ -551,7 +551,7 @@ value.SUN_ANGLE.0=0 §r(§bReimagined§r)
 value.SUN_ANGLE.-40=-40 §r(§dUnbound§r)
 
 option.SUN_MOON_STYLE_DEFINE=Nap/Hold stílusa
-option.SUN_MOON_STYLE_DEFINE.comment=A Nap/Hold stílusát határozza meg. §e[*]§r Ez a beállítás egyes forráscsomagokkal hibásan működhet, mert a Napot, a Holdat és a skyboxot csak korlátozottan lehet megkülönböztetni.
+option.SUN_MOON_STYLE_DEFINE.comment=A Nap/Hold stílusát határozza meg. §e[*]§r Ez a beállítás egyes forráscsomagokkal hibásan működhet, mert a Napot, a Holdat és az égboltot csak korlátozottan lehet megkülönböztetni.
 value.SUN_MOON_STYLE_DEFINE.-1=Stílus szerint
 value.SUN_MOON_STYLE_DEFINE.1=Reimagined
 value.SUN_MOON_STYLE_DEFINE.2=Unbound
