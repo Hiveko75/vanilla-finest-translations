@@ -118,7 +118,7 @@ screen.Direct_Light = Közvetlen fény
     option.LIGHTLEAKFIX_MODE = "fényszivárgás-javító" mód
         value.LIGHTLEAKFIX_MODE.0 = §cKI§r §bⓘ a napfény átszivárog a falakon§r
         value.LIGHTLEAKFIX_MODE.1 = réskitöltés/nagyítás. §bⓘ szögletes árnyékok§r
-        value.LIGHTLEAKFIX_MODE.2 = égfényszint szerint. §bⓘ gyenge fényben nincs napfény§r
+        value.LIGHTLEAKFIX_MODE.2 = ég fényereje szerint. §bⓘ gyenge fényben nincs napfény§r
 
  ###################################################### ↑↑↑ THIS SUBMENU'S DESCRIPTIONS
 
@@ -199,7 +199,7 @@ screen.Ambient_light = Környezeti fény
     screen.HANDHELD_LIGHTSOURCE_SETTINGS = Kézi fényforrások
 
         option.HANDHELD_LIGHTSOURCE_RANGE = Kézi fényforrás hatótávja
-            value.HANDHELD_LIGHTSOURCE_RANGE.0 = Kézben tartott tárgy fényszintje
+            value.HANDHELD_LIGHTSOURCE_RANGE.0 = Tárgy fényereje szerint
             value.HANDHELD_LIGHTSOURCE_RANGE.1 = 1 blokk
             suffix.HANDHELD_LIGHTSOURCE_RANGE = §c§r blokk
 

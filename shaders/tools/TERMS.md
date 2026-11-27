@@ -61,7 +61,8 @@ Saturation → telítettség · Desaturation → színtelítettség csökkentés
 - Emissive → világító (Emissive Flowers → világító virágok) · Emission → fénykibocsátás · Glowing → világító
   (Glowing Ores → világító ércek) · Glow → ragyogás
 - Subsurface scattering (SSS) → felszín alatti szóródás (SSS)
-- Lighting → megvilágítás · Light → fény · Blocklight → blokkfény · Skylight → égfény · Handheld (light) → kézi
+- Lighting → megvilágítás · Light → fény · Light level → fényerő, fényerőszint (Show Light Levels → Fényerőszintek mutatása, held item's light level
+  → tárgy fényereje; never "fényszint"; Hiveko, 27 Nov) · Blocklight → blokkfény · Skylight → égfény · Handheld (light) → kézi
   fényforrás (you hold the source: never "kézi fény" or "kézben tartott fény"; "kézben tartott fényforrás"
   is too long; Hiveko, 27 Nov) · Colored lighting → színes megvilágítás · Advanced Colored Tracing (ACT) → fejlett színes
   fénykövetés (ACT) · Global Illumination → globális megvilágítás (GI) · Flickering → vibrálás
