@@ -631,9 +631,9 @@ screen.Camera_Settings = Kamera beállítása
     option.CINEMATIC_BORDER_COVERAGE_HORIZONTAL.comment = §bⓘ Mi ez?§r Ezek a fekete sávok a képernyő bal és jobb oldalán, amilyeneket filmekben láthattál. §a⚠ TELJESÍTMÉNYIGÉNY:§r lényegében semmi
 
  ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
-screen.VOLUMETRICS = Volumetrika
+screen.VOLUMETRICS = Volumetrikus hatások
 
-    option.VL_RENDERING_RESOLUTION_SCALE = Volumetrika megjelenítési aránya
+    option.VL_RENDERING_RESOLUTION_SCALE = Volumetrikus hatások felbontása
     suffix.VL_RENDERING_RESOLUTION_SCALE = x
     option.VL_SAMPLES = Ködminták
     option.BLOOMY_FOG = Bloomos köd erőssége
@@ -707,7 +707,7 @@ screen.VOLUMETRICS = Volumetrika
  ###################################################### ↑↑↑ THIS SUBMENU'S DESCRIPTIONS
 
     screen.Fog.comment = A sugármeneteléssel (raymarching) számolt volumetrikus köd és a távolságalapú köd beállításai.
-    option.VL_RENDERING_RESOLUTION_SCALE.comment = §bⓘ Mi ez?§r Állítsd be, hogy a volumetrikus effektek (felhők, köd) a képernyő felbontásának mekkora hányadán jelenjenek meg. §a⚠ TELJESÍTMÉNYIGÉNY:§r magas
+    option.VL_RENDERING_RESOLUTION_SCALE.comment = §bⓘ Mi ez?§r Állítsd be, hogy a volumetrikus hatások (felhők, köd) a képernyő felbontásának mekkora hányadán jelenjenek meg. §a⚠ TELJESÍTMÉNYIGÉNY:§r magas
     option.VL_SAMPLES.comment = Állítsd be a volumetrikus köd minőségét. §a⚠ TELJESÍTMÉNYIGÉNY:§r magas
     option.BLOOMY_FOG.comment = Állítsd be a ködre alkalmazott bloom erősségét. §bⓘ Mi ez?§r Ettől az effekttől a köd lágyabbnak látszik, és a zajt is segít egy kicsit elrejteni. A részletes éleken látható vibrálást okozhat. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony
     option.Haze_amount.comment = Állítsd be, milyen sűrű legyen körülötted a légkör. §bⓘ Mi ez?§r Ez az a kék pára, amelyet a távolban látsz.

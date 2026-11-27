@@ -454,7 +454,7 @@ option.CLOUD_ALT2=2. felhőréteg magassága
 option.CLOUD_ALT2.comment=Azt a világmagasságot határozza meg, ahol a második réteg felhői megjelennek. §e[*]§r Ez a beállítás csak akkor működik, ha a "Dupla Reimagined felhők" be van kapcsolva a "Reimagined" felhőstílus mellett.
 
 option.NETHER_STORM=§eNether-vihar§r
-option.NETHER_STORM.comment=Füstszerű volumetrikus effektet ad az Alvilághoz. §c[-]§r Ez az effekt ronthatja a teljesítményt.
+option.NETHER_STORM.comment=Füstszerű volumetrikus hatást ad az Alvilághoz. §c[-]§r Ez az effekt ronthatja a teljesítményt.
 
 option.NETHER_STORM_I=Nether-vihar láthatósága
 option.NETHER_STORM_I.comment=A Nether-vihar láthatóságát állítja.
@@ -1371,7 +1371,7 @@ screen.FOG_BORDER_NETHER.comment=A peremköddel kapcsolatos beállítások.
 screen.HEAT_DISTORTION_SETTINGS=Hőremegés
 screen.HEAT_DISTORTION_SETTINGS.comment=A hőremegéssel kapcsolatos beállítások.
 screen.END_WORLD=Az End
-screen.END_VOLUMETRIC_SETTINGS=End volumetrikái
+screen.END_VOLUMETRIC_SETTINGS=End volumetrikus hatásai
 screen.END_AMBIENT=End környezete
 screen.FOG_BORDER_END=Peremköd
 screen.FOG_BORDER_END.comment=A peremköddel kapcsolatos beállítások.
@@ -1766,9 +1766,9 @@ value.END_CRYSTAL_VORTEX.1=Örvény
 value.END_CRYSTAL_VORTEX.2=Gyógyító sugár
 value.END_CRYSTAL_VORTEX.3=Mindkettő
 option.DRAGON_DEATH_EFFECT=Sárkányhalál-effekt
-option.DRAGON_DEATH_EFFECT.comment=A haldokló sárkány fénysugarait volumetrikus effektre cseréli. §4[***]§r Bekapcsolja ezt: §cEntitások árnyéka§r. §e[*]§r Csak Irisszel működik. §e[*]§r MacOS-en nem működik.
+option.DRAGON_DEATH_EFFECT.comment=A haldokló sárkány fénysugarait volumetrikus hatásra cseréli. §4[***]§r Bekapcsolja ezt: §cEntitások árnyéka§r. §e[*]§r Csak Irisszel működik. §e[*]§r MacOS-en nem működik.
 value.DRAGON_DEATH_EFFECT.0=KI
-value.DRAGON_DEATH_EFFECT.1=Volumetrikus effekt
+value.DRAGON_DEATH_EFFECT.1=Volumetrikus hatás
 value.DRAGON_DEATH_EFFECT.2=Volumetrikus + eredeti sugarak
 
 option.END_CRYSTAL_VOXEL_PIXEL=Voxelpixelesítés

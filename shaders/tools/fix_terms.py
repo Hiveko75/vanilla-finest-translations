@@ -62,6 +62,12 @@ RULES = [
     (re.compile(r'^(§e)?Hullámzás szorzója esőben'), r'\1Hullámzás esőben'),
     (re.compile(r'^Távolságszorzó$'), 'Távolság'),
     (re.compile(r'^(.+?) szorzója$'), r'\1 erőssége'),  # AO, GI, Bloom, Fáklyafény, Árnyékfény, Érdesség…
+    # Volumetrics = volumetrikus hatások (Hiveko, 27 Nov)
+    (re.compile(r'^Volumetrika$'), 'Volumetrikus hatások'),
+    (re.compile(r'^Volumetrika megjelenítési aránya$'), 'Volumetrikus hatások felbontása'),
+    (re.compile(r'^End volumetrikái$'), 'End volumetrikus hatásai'),
+    (re.compile(r'([Vv])olumetrikus effekt(ek|et|re|\b)'),
+     lambda m: m.group(1) + 'olumetrikus hatás' + {'ek': 'ok', 'et': 't', 're': 'ra', '': ''}[m.group(2)]),
 ]
 def fix(text):
     for rx, rep in RULES:

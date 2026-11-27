@@ -15,7 +15,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Atmospheric fog / Cave fog | Légköri köd / Barlangi köd |
 | Light shafts, god rays | Fénynyalábok |
 | End / Ender / Overworld beams | End-sugarak / Ender-sugarak / Felvilág-sugarak |
-| Volumetric | Volumetrikus |
+| Volumetric / Volumetrics (menu) | Volumetrikus / Volumetrikus hatások (not "volumetrika", not "effekt") |
 | Real-time shadows / Shadow distance | Valós idejű árnyékok / Árnyéktávolság |
 | Shadowmap | Árnyéktérkép |
 | Edge Shadow (SSAO) | Élárnyékolás (SSAO) |

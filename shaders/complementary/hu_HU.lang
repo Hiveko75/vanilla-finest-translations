@@ -400,7 +400,7 @@ option.CLOUD_ALT2=2. felhőréteg magassága
 option.CLOUD_ALT2.comment=Azt a világmagasságot határozza meg, ahol a második réteg felhői megjelennek. §e[*]§r Ez a beállítás csak akkor működik, ha a "Dupla Reimagined felhők" be van kapcsolva a "Reimagined" felhőstílus mellett.
 
 option.NETHER_STORM=§eNether-vihar§r
-option.NETHER_STORM.comment=Füstszerű volumetrikus effektet ad az Alvilághoz. §c[-]§r Ez az effekt ronthatja a teljesítményt.
+option.NETHER_STORM.comment=Füstszerű volumetrikus hatást ad az Alvilághoz. §c[-]§r Ez az effekt ronthatja a teljesítményt.
 
 option.NETHER_STORM_I=Nether-vihar láthatósága
 option.NETHER_STORM_I.comment=A Nether-vihar láthatóságát állítja.
