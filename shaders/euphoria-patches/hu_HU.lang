@@ -1060,7 +1060,7 @@ value.DIRECTIONAL_BLOCKLIGHT.3=Finom §c[-]
 value.DIRECTIONAL_BLOCKLIGHT.7=Normál §c[-]
 value.DIRECTIONAL_BLOCKLIGHT.11=Erős §c[-]
 
-option.HELD_LIGHTING_MODE=Dinamikus kézben tartott fény
+option.HELD_LIGHTING_MODE=Kézben tartott fényforrások
 option.HELD_LIGHTING_MODE.comment=Lehetővé teszi, hogy a kézben tartott fényforrások megvilágítsák a környezetet.
 value.HELD_LIGHTING_MODE.0=KI
 value.HELD_LIGHTING_MODE.1=Finom
@@ -1980,7 +1980,7 @@ option.COATED_TEXTURE_RES.comment=Azt állítja be, milyen felbontásban jelenje
 option.DIRECTIONAL_LIGHTMAP_NORMALS=Fénytérkép-normálok
 option.DIRECTIONAL_LIGHTMAP_NORMALS.comment=Ezzel a beépített normáltérképek a blokkfénnyel is működnek. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia, és a Generált normálok beállítást be kell kapcsolni
 option.DIRECTIONAL_LIGHTMAP_NORMALS_BLOCK_STRENGTH_NEW=Blokkfény intenzitása
-option.DIRECTIONAL_LIGHTMAP_NORMALS_HANDHELD_STRENGTH=Kézi fény intenzitása
+option.DIRECTIONAL_LIGHTMAP_NORMALS_HANDHELD_STRENGTH=Kézben tartott fényforrás intenzitása
 
 option.CAVE_FOG_R_NEW=Barlangi köd – vörös
 option.CAVE_FOG_G_NEW=Barlangi köd – zöld
@@ -2630,7 +2630,7 @@ value.GLITTER_RAIN.0=KI
 value.GLITTER_RAIN.1=BE – véletlen időben
 value.GLITTER_RAIN.2=BE – mindig
 
-option.HAND_BLOCKLIGHT_FLICKERING=Kézben tartott fény vibrálása
+option.HAND_BLOCKLIGHT_FLICKERING=Kézben tartott fényforrás vibrálása
 value.HAND_BLOCKLIGHT_FLICKERING.0=KI
 
 option.SSS_STRENGTH=Felszín alatti szóródás
@@ -2821,7 +2821,7 @@ value.NIGHT_CAVE_DESATURATION.0=KI
 
 option.NIGHT_DESATURATION_REMOVE_NEAR_LIGHTS=Nincs fények közelében
 option.NIGHT_DESATURATION_REMOVE_NEAR_LIGHTS.comment=Fényforrások közelében nem csökken a színtelítettség.
-option.NIGHT_DESATURATION_REMOVE_LIGHTS_IN_HAND=Nincs kézben tartott fénnyel
+option.NIGHT_DESATURATION_REMOVE_LIGHTS_IN_HAND=Nincs, ha fényforrást tartasz
 option.NIGHT_DESATURATION_REMOVE_LIGHTS_IN_HAND.comment=Nem csökken a színtelítettség, ha fényforrást tartasz a kezedben.
 option.NIGHT_DESATURATION_REMOVE_NIGHT_VISION=Nincs éjjellátással
 option.NIGHT_DESATURATION_REMOVE_NIGHT_VISION.comment=Nem csökken a színtelítettség, ha éjjellátás hat rád.
@@ -3088,8 +3088,8 @@ suffix.PHOTONICS_VANILLA_LIGHT_FALLBACK=\%
 option.PHOTONICS_ENCHANTING_GLINT_STRENGTH=Varázscsillogás erőssége
 option.PHOTONICS_ENCHANTING_GLINT_STRENGTH.comment=A varázsolt tárgyak által kibocsátott fény erősségét állítja Photonics megvilágítás mellett.
 
-option.PHOTONICS_HANDHELD_MODE=Kézben tartott fény módja
-option.PHOTONICS_HANDHELD_MODE.comment=Azt állítja be, hogyan jelennek meg a kézben tartott fények a Photonics modban.\n\nKi - A kézben tartott fényeket a Photonics egyáltalán nem jeleníti meg\nEgyetlen - A kézben tartott fények közül csak az egyik vet árnyékot\nKülön - Mindkét kézben tartott fény külön árnyékot vet\n\n§aMinimális hatás a teljesítményre
+option.PHOTONICS_HANDHELD_MODE=Kézben tartott fényforrások módja
+option.PHOTONICS_HANDHELD_MODE.comment=Azt állítja be, hogyan jelennek meg a kézben tartott fényforrások a Photonics modban.\n\nKi - A kézben tartott fényforrásokat a Photonics egyáltalán nem jeleníti meg\nEgyetlen - A kézben tartott fényforrások közül csak az egyik vet árnyékot\nKülön - Mindkét kézben tartott fényforrás külön árnyékot vet\n\n§aMinimális hatás a teljesítményre
 value.PHOTONICS_HANDHELD_MODE.0=Ki
 value.PHOTONICS_HANDHELD_MODE.1=Külön
 value.PHOTONICS_HANDHELD_MODE.2=Egyetlen

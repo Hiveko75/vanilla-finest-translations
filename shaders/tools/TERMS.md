@@ -62,7 +62,7 @@ Saturation → telítettség · Desaturation → színtelítettség csökkentés
   (Glowing Ores → világító ércek) · Glow → ragyogás
 - Subsurface scattering (SSS) → felszín alatti szóródás (SSS)
 - Lighting → megvilágítás · Light → fény · Blocklight → blokkfény · Skylight → égfény · Handheld (light) → kézben
-  tartott (fény) · Colored lighting → színes megvilágítás · Advanced Colored Tracing (ACT) → fejlett színes
+  tartott fényforrás (you hold the source, never "kézben tartott fény" or "kézi fény"; Hiveko, 27 Nov) · Colored lighting → színes megvilágítás · Advanced Colored Tracing (ACT) → fejlett színes
   fénykövetés (ACT) · Global Illumination → globális megvilágítás (GI) · Flickering → vibrálás
 - Waving → hullámzó (water, lava), lengő (leaves, grass, plants), mozgó (Waving Textures → mozgó textúrák)
 - Water caustics → vízkausztika (the light pattern under water) · Refraction → fénytörés · Foam → hab ·
