@@ -1,5 +1,20 @@
 {
   "key.category.lockedinslots.main": "Locked In Slots",
   "key.lockedinslots.lock_slot": "Hely zárolása",
-  "screen.slot.unlock": "Tartsd nyomva a(z) %s gombot a hely feloldásához"
+  "screen.slot.unlock": "Tartsd nyomva a(z) %s gombot a hely feloldásához",
+  "lockedinslots.configuration.title": "Locked In Slots beállításai",
+  "lockedinslots.configuration.slot_must_not_be_empty": "A hely nem lehet üres",
+  "lockedinslots.configuration.slot_must_not_be_empty.tooltip": "Csak nem üres helyet zárolhatsz. Zárolt üres helyre továbbra is tehetsz tárgyat.",
+  "lockedinslots.configuration.item_must_not_be_stackable": "A tárgy nem lehet halmozható",
+  "lockedinslots.configuration.item_must_not_be_stackable.tooltip": "Csak akkor zárolhatsz egy helyet, ha a benne lévő tárgy nem halmozható, mint az eszközök és a páncélok.",
+  "lockedinslots.configuration.allow_locking_all_slots": "Minden hely zárolható",
+  "lockedinslots.configuration.allow_locking_all_slots.tooltip": "A felszerelés bármelyik helye zárolható, a páncélhelyek és a másik kéz helye is.",
+  "lockedinslots.configuration.trigger_lock_ticks": "Zárolás ideje (tick)",
+  "lockedinslots.configuration.trigger_lock_ticks.tooltip": "Legfeljebb ennyi tick alatt kapcsol át egy hely zárolása (20 tick = 1 másodperc). 0-nál azonnal, mint egy sima gombnyomásnál.",
+  "lockedinslots.configuration.gui_hotbar_overlay_alpha": "Jelölés láthatósága az eszköztáron",
+  "lockedinslots.configuration.gui_hotbar_overlay_alpha.tooltip": "Mennyire látszik a zárolt hely jelölése az eszköztáron.",
+  "lockedinslots.configuration.unlock_slot_hint": "Feloldási tipp",
+  "lockedinslots.configuration.unlock_slot_hint.tooltip": "Tipp a tárgy leírásában arról, hogyan oldhatod fel a zárolt helyet.",
+  "lockedinslots.configuration.prevent_double_click_actions_for_locked_items": "Nincs dupla kattintás zárolt tárgyakkal",
+  "lockedinslots.configuration.prevent_double_click_actions_for_locked_items.tooltip": "Nem gyűjtheted össze dupla kattintással az azonos tárgyakat, és Shift + dupla kattintással sem rakhatod át őket, ha valamelyikük zárolt helyen van. Ez kerülőmegoldás arra, hogy a szerver ilyenkor a zárolt helyekről is elvenné a tárgyakat, de sajnos részben elrontja a vanilla működést."
 }

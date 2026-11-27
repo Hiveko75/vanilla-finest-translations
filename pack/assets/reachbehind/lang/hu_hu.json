@@ -2,5 +2,8 @@
   "key.category.reachbehind.main": "Reach Behind",
   "key.reachbehind.toggle_reaching_behind_blocks": "Blokkok mögé nyúlás ki-/bekapcsolása",
   "key.reachbehind.toggle_reaching_behind_blocks.message": "Blokkok mögé nyúlás: %s",
-  "key.reachbehind.toggle_reaching_behind_blocks.unavailable": "A blokkok mögé nyúlást a szerver szabályozza."
+  "key.reachbehind.toggle_reaching_behind_blocks.unavailable": "A blokkok mögé nyúlást a szerver szabályozza.",
+  "reachbehind.configuration.title": "Reach Behind beállításai",
+  "reachbehind.configuration.requires_empty_hand": "Csak üres kézzel",
+  "reachbehind.configuration.requires_empty_hand.tooltip": "Csak üres kézzel kattinthatsz át a rögzített blokkokon. Így a rögzített blokkot továbbra is használhatod, például festéket vagy tintát tehetsz a táblákra."
 }

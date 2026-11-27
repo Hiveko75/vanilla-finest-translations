@@ -1,3 +1,6 @@
 {
-  "key.category.minecraft.toggle_nametags": "Toggle Nametags"
+  "key.category.minecraft.toggle_nametags": "Toggle Nametags",
+  "Toggle Nametags": "Névtáblák ki-/bekapcsolása",
+  "Toggle Boss Bar": "Főellenségcsík ki-/bekapcsolása",
+  "Show your own nametag": "Saját névtábla megjelenítése"
 }
