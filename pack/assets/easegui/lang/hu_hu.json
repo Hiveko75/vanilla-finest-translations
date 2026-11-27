@@ -42,7 +42,7 @@
   "easegui.editor.field.scale": "Kezdő X/Y méret:",
   "easegui.editor.field.scale_x.tooltip": "Az elem mérete az X tengely mentén az átalakítás kezdetén.",
   "easegui.editor.field.scale_y.tooltip": "Az elem mérete az Y tengely mentén az átalakítás kezdetén.",
-  "easegui.editor.field.alpha": "Kezdő alfa:",
+  "easegui.editor.field.alpha": "Kezdő láthatóság:",
   "easegui.editor.field.alpha.tooltip": "A láthatóság mértéke az elején (0.0 — láthatatlan, 1.0 — teljesen látható).",
   "easegui.editor.field.cascade_delay": "Lépcsőzés késleltetése (ms):",
   "easegui.editor.field.cascade_delay.tooltip": "Ennyi késleltetéssel indul az egymást követő elemek animációja.",

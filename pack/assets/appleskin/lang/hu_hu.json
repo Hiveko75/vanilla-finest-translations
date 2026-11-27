@@ -20,6 +20,6 @@
   "text.autoconfig.appleskin.option.showFoodDebugInfo.@Tooltip": "Ha igaz, a debugfelületen megjelenik az éhség, a telítettség és a kimerültség szintje",
   "text.autoconfig.appleskin.option.showVanillaAnimationsOverlay": "HUD-ikonok animálása, mint a játékban",
   "text.autoconfig.appleskin.option.showVanillaAnimationsOverlay.@Tooltip": "Ha igaz, az életerő és az éhség fedőrétege együtt remeg a Minecraft ikonanimációival",
-  "text.autoconfig.appleskin.option.maxHudOverlayFlashAlpha": "Villogó HUD-ikonok max. alfája",
-  "text.autoconfig.appleskin.option.maxHudOverlayFlashAlpha.@Tooltip": "A villogó ikonok alfaértéke a legjobban látható pontjukon (1.0 = teljesen átlátszatlan, 0.0 = teljesen átlátszó)"
+  "text.autoconfig.appleskin.option.maxHudOverlayFlashAlpha": "Villogó HUD-ikonok max. láthatósága",
+  "text.autoconfig.appleskin.option.maxHudOverlayFlashAlpha.@Tooltip": "A villogó ikonok láthatósága ott, ahol a legjobban látszanak (1.0 = teljesen látható, 0.0 = láthatatlan)"
 }
