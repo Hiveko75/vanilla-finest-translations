@@ -137,8 +137,8 @@ screen.MORNING_ATM_MULTS=Napkelte/napnyugta
 screen.NOON_ATM_MULTS=Dél
 screen.NIGHT_ATM_MULTS=Éjszaka
 screen.RAIN_ATM_MULTS=Esős idő
-screen.NETHER_ATM_MULTS=Nether dimenzió
-screen.END_ATM_MULTS=End dimenzió
+screen.NETHER_ATM_MULTS=Alvilág
+screen.END_ATM_MULTS=Az End
 
 screen.CLOUD_SETTINGS=Felhők
 screen.CLOUD_SETTINGS.comment=A felhőkkel kapcsolatos beállítások.
@@ -155,10 +155,10 @@ screen.FOG_SETTINGS.comment=A különféle ködfajtákkal kapcsolatos beállít�
 screen.SUN_MOON_SETTINGS=Nap / Hold
 screen.SUN_MOON_SETTINGS.comment=A Nappal és a Holddal kapcsolatos beállítások.
 
-screen.NETHER_SETTINGS=Nether dimenzió
-screen.NETHER_SETTINGS.comment=A Nether dimenzióval kapcsolatos beállítások.
+screen.NETHER_SETTINGS=Alvilág
+screen.NETHER_SETTINGS.comment=Az Alvilággal kapcsolatos beállítások.
 
-screen.END_SETTINGS=End dimenzió
+screen.END_SETTINGS=Az End
 screen.END_SETTINGS.comment=Az End dimenzióval kapcsolatos beállítások.
 
 screen.WEATHER_SETTINGS=Eső / időjárás
@@ -207,8 +207,8 @@ screen.MORNING_LIGHT_MULTS=Napkelte/napnyugta
 screen.NOON_LIGHT_MULTS=Dél
 screen.NIGHT_LIGHT_MULTS=Éjszaka
 screen.RAIN_LIGHT_MULTS=Esős idő
-screen.NETHER_LIGHT_MULTS=Nether dimenzió
-screen.END_LIGHT_MULTS=End dimenzió
+screen.NETHER_LIGHT_MULTS=Alvilág
+screen.END_LIGHT_MULTS=Az End
 
 screen.BLOCKLIGHT_SETTINGS=Blokkfény §e[*]§r
 screen.BLOCKLIGHT_SETTINGS.comment=Beállítások a fényforrásblokkok által kibocsátott fény állításához. §e[*]§r A vörös/zöld/kék színbeállítások a legtöbb fényre nem hatnak, ha a Fejlett színes fénykövetés be van kapcsolva.
@@ -454,7 +454,7 @@ option.CLOUD_ALT2=2. felhőréteg magassága
 option.CLOUD_ALT2.comment=Azt a világmagasságot határozza meg, ahol a második réteg felhői megjelennek. §e[*]§r Ez a beállítás csak akkor működik, ha a "Dupla Reimagined felhők" be van kapcsolva a "Reimagined" felhőstílus mellett.
 
 option.NETHER_STORM=§eNether-vihar§r
-option.NETHER_STORM.comment=Füstszerű volumetrikus effektet ad a Nether dimenzióhoz. §c[-]§r Ez az effekt ronthatja a teljesítményt.
+option.NETHER_STORM.comment=Füstszerű volumetrikus effektet ad az Alvilághoz. §c[-]§r Ez az effekt ronthatja a teljesítményt.
 
 option.NETHER_STORM_I=Nether-vihar láthatósága
 option.NETHER_STORM_I.comment=A Nether-vihar láthatóságát állítja.
@@ -1365,12 +1365,12 @@ screen.WINTER=Tél beállításai
 screen.AUTUMN=Ősz beállításai
 screen.SPRING=Tavasz beállításai
 screen.SUMMER=Nyár beállításai
-screen.NETHER_WORLD=Nether
+screen.NETHER_WORLD=Alvilág
 screen.FOG_BORDER_NETHER=Peremköd
 screen.FOG_BORDER_NETHER.comment=A peremköddel kapcsolatos beállítások.
 screen.HEAT_DISTORTION_SETTINGS=Hőremegés
 screen.HEAT_DISTORTION_SETTINGS.comment=A hőremegéssel kapcsolatos beállítások.
-screen.END_WORLD=End
+screen.END_WORLD=Az End
 screen.END_VOLUMETRIC_SETTINGS=End volumetrikái
 screen.END_AMBIENT=End környezete
 screen.FOG_BORDER_END=Peremköd

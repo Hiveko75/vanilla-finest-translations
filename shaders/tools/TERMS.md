@@ -83,7 +83,9 @@ Saturation → telítettség · Desaturation → színtelítettség csökkentés
   Borealis → sarki fény · Black hole → fekete lyuk · Gravitational lensing → gravitációs lencsehatás · Blood Moon →
   vérhold · Rainbow → szivárvány · Thunderstorm → zivatar · Weather → időjárás · Seasons → évszakok (Winter / Autumn
   / Spring / Summer → tél / ősz / tavasz / nyár)
-- Dimensions as vanilla: Overworld → Felvilág, The Nether / Nether → Nether, The End → Az End, End → End (End
+- Dimensions as vanilla: Overworld → Felvilág, The Nether / Nether → Nether, The End → Az End, End → End;
+  but a button or text that names the dimension itself says Alvilág, as Traveler's Titles (Nether Dimension →
+  Alvilág, End Dimension → Az End; Hiveko, 27 Nov); feature names and "a Netherben" keep Nether (End
   Rod → End-rúd, End Crystal → Endkristály, End Portal → Endportál as in our resource pack). Blocks, items, mobs, effects, biomes: vanilla Java Hungarian (grep
   vanilla_terms.json), e.g. Glow Lichen → Fénylő zuzmó, Froglight → Békafény, Spyglass → Távcső, Night Vision →
   Éjjellátás, Pale Garden → Fakó kert (Bedrock's name, as in our resource pack; not Java's Sápadt liget; Hiveko, 27 Nov), Deep Dark → Mélyhomály, Soul Sand Valley → Lélekhomokvölgy.

@@ -69,6 +69,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Default | Alapértelmezett (long on value buttons: "Alap" would fit better) |
 
 ## Names of things in the game
-Vanilla Java Hungarian (Felvilág, Nether, Az End, End-rúd, Fénylő zuzmó…), because these files are meant
+Vanilla Java Hungarian (Felvilág, Nether, Az End, End-rúd, Fénylő zuzmó…; a button that names the
+Nether dimension itself says Alvilág, as Traveler's Titles), because these files are meant
 for every Hungarian player. Exceptions, as in our resource pack: the Pale Garden is Fakó kert (Bedrock's
 name; Java says Sápadt liget) and the End portal is Endportál (Java: End-portál).
