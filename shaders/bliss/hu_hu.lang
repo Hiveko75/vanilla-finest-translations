@@ -228,12 +228,12 @@ screen.Ambient_light = Környezeti fény
  ###################################################### ↑↑↑ THIS SUBMENU'S DESCRIPTIONS
     
     screen.Ambient_light.comment = Az árnyékos helyek megvilágításával kapcsolatos beállítások
-    option.AO_Strength.comment = Az SSAO, a GTAO és az SSRT által létrehozott környezeti takarás erősségének beállítása. §bⓘ Mi ez?§r A környezeti takarás a sarkokban és hasonló helyeken látható apró, lágy árnyék.
+    option.AO_Strength.comment = Az SSAO, a GTAO és az SSRT által létrehozott környezeti árnyékolás erősségének beállítása. §bⓘ Mi ez?§r A környezeti árnyékolás a sarkokban és hasonló helyeken látható apró, lágy árnyék.
     option.GI_Strength.comment = Az SSRT által létrehozott globális megvilágítás erősségének beállítása. §bⓘ Mi ez?§r A globális megvilágítás itt azt a fényt jelenti, amely egy felületről visszaverődve egy másik területre jut.
     option.LONG_RANGE_SSRT.comment = A nagy hatótávú képernyőtéri sugárkövetés be- vagy kikapcsolása. Ezzel az SSRT megvilágítás SOKKAL messzebbre jut el a jelenetben onnan, ahol visszaverődik vagy árnyékot vet. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon magas
     option.SKY_CONTRIBUTION_IN_SSRT.comment = Az SSRT a teljes égboltot és a ködöt is figyelembe veszi, hogy jó minőségű megvilágítást adjon az árnyékos területeknek. Ez több zajt okozhat. §a⚠ TELJESÍTMÉNYIGÉNY:§r közepes
 
-    option.ambientOcclusionLevel.comment = A vanilla Minecraft környezeti takarása erősségének beállítása. §bⓘ Mi ez?§r Ez a környezeti takarás shaderek nélkül is megvan a Minecraftban.
+    option.ambientOcclusionLevel.comment = A vanilla Minecraft környezeti árnyékolása erősségének beállítása. §bⓘ Mi ez?§r Ez a környezeti árnyékolás shaderek nélkül is megvan a Minecraftban.
     option.ambient_brightness.comment = Az árnyékos helyek megvilágítása fényerejének beállítása
     option.MIN_LIGHT_AMOUNT.comment = Az árnyékos helyeken lehetséges legkevesebb fény beállítása.
     option.indirect_effect.comment = Különféle hatások közül választhatsz, amelyek jobb minőségűvé teszik az árnyékos helyek megvilágítását. §aTELJESÍTMÉNYIGÉNY:§r. Vanilla AO: nagyon alacsony. SSAO: alacsonytól közepesig. HQ SSAO: közepes. GTAO: közepestől magasig. SSRT: magastól nagyon magasig - a GI lassabb
@@ -337,7 +337,7 @@ screen.Resource_Pack_Support = Anyagok / Forráscsomag-támogatás
             value.PUDDLE_MODE.3 = Csak teljes nedvesség
         option.Puddle_Size = Tócsák méretszorzója
 
-    option.MATERIAL_AO = Anyagok környezeti takarása
+    option.MATERIAL_AO = Anyagok környezeti árnyékolása
     option.NORMAL_MAP_MULT = Normáltérkép szorzója
     value.NORMAL_MAP_MULT.1.0 = Alapértelmezett 1.0 §aa forráscsomagok ezt várják
     suffix.NORMAL_MAP_MULT = §c ⚠ a forráscsomagok NEM ezt várják
@@ -403,7 +403,7 @@ screen.Resource_Pack_Support = Anyagok / Forráscsomag-támogatás
     option.FAKE_DISPERSION_AMOUNT.comment = A fénytörésen belüli színszóródás mennyiségének beállítása. §bⓘ Mi ez?§r Fénytöréskor az erősen torzuló részek "kromatikus aberrációt" kapnak, ami szivárványra vagy fényprizmára hasonlít. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony
     option.REFRACTION_SMUDGE_AMOUNT.comment = A fénytörésen belüli elmaszatolás mennyiségének beállítása. §bⓘ Mi ez?§r Fénytöréskor az erősen torzuló részek elmaszatolódnak. §cKépzajt okoz a fénytörésen belül. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony
     option.RESOURCEPACK_SKY.comment =§bⓘ Mi ez?§r A forráscsomagból vagy modból származó egyéni skybox-képek támogatásának be- vagy kikapcsolása. Beállíthatod, hogy a forráscsomag teljes égboltját használja, vagy megtartsa a shader Napját és Holdját. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony
-    option.MATERIAL_AO.comment = A forráscsomag által megadott környezeti takarás használatának be- vagy kikapcsolása. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony
+    option.MATERIAL_AO.comment = A forráscsomag által megadott környezeti árnyékolás használatának be- vagy kikapcsolása. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony
     option.SNELLS_WINDOW.comment = §bⓘ Mi ez?§r Ez az a sötét, tükröződő kör, amelyet a víz alatt látsz. Egy valóságos jelenség, a "teljes visszaverődés" közelítése. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon-nagyon-nagyon kicsi.
     
  ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
@@ -1182,7 +1182,7 @@ screen.MOD_SETTINGS = Támogatott modok
         value.OVERDRAW_MAX_DISTANCE.224 = 14 chunk
         value.OVERDRAW_MAX_DISTANCE.240 = 15 chunk
         value.OVERDRAW_MAX_DISTANCE.256 = 16 chunk
-    option.DH_AMBIENT_OCCLUSION = Környezeti takarás LOD-chunkokon
+    option.DH_AMBIENT_OCCLUSION = Környezeti árnyékolás LOD-chunkokon
     option.DH_SUBSURFACE_SCATTERING = Felszín alatti szóródás LOD-chunkokon
     option.DH_SCREENSPACE_REFLECTIONS = Képernyőtéri tükröződések LOD-chunkokon
     option.DISTANT_HORIZONS_SHADOWMAP = §c(NE HASZNÁLD, HA NEM TUDOD, MI EZ)§r DH árnyéktérkép-támogatás

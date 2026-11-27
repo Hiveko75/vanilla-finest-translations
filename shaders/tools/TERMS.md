@@ -40,7 +40,7 @@ Saturation → telítettség · Desaturation → fakítás ("Darkness Desaturati
   (also god rays) · Beams → nyalábok (End Beams → End-nyalábok, Ender Beams → Ender-nyalábok, Overworld Beams →
   Felvilág-nyalábok)
 - Real-Time Shadows → valós idejű árnyékok · Shadow distance → árnyéktávolság · Entity shadows → entitások
-  árnyéka (vanilla) · Edge Shadow (SSAO) → élárnyékolás (SSAO) · Ambient occlusion → környezeti takarás
+  árnyéka (vanilla) · Edge Shadow (SSAO) → élárnyékolás (SSAO) · Ambient occlusion → környezeti árnyékolás (Hiveko, 27 Nov)
 - Reflections → tükröződések · World-Space Reflections (WSR) → világtéri tükröződések (WSR) · screen-space →
   képernyőtéri (Screenspace Colored Lighting → képernyőtéri színes megvilágítás)
 - Anti-Aliasing → élsimítás · Texture filtering → textúraszűrés · anisotropic → anizotróp · Image sharpening →

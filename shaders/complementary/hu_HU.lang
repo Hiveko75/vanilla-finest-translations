@@ -268,7 +268,7 @@ value.FXAA_DEFINE.-1=§aKI
 value.FXAA_DEFINE.1=§eBE
 
 option.SSAO_QUALI_DEFINE=Élárnyékolás (SSAO) minősége
-option.SSAO_QUALI_DEFINE.comment=A képernyőtéri környezeti takarás (SSAO) minőségét állítja, amely extra környezeti árnyékolást ad a jelenet éleihez. Minden magasabb fokozat tovább csökkenti az SSAO zajos képhibáit.
+option.SSAO_QUALI_DEFINE.comment=A képernyőtéri környezeti árnyékolás (SSAO) minőségét állítja, amely extra környezeti árnyékolást ad a jelenet éleihez. Minden magasabb fokozat tovább csökkenti az SSAO zajos képhibáit.
 value.SSAO_QUALI_DEFINE.0=§aKI
 value.SSAO_QUALI_DEFINE.2=§eKözepes
 value.SSAO_QUALI_DEFINE.3=§cMagas
@@ -307,11 +307,11 @@ value.WORLD_SPACE_PLAYER_REF.-1=KI
 value.WORLD_SPACE_PLAYER_REF.1=BE
 
 option.SSAO_I=Élárnyékolás intenzitása (SSAO)
-option.SSAO_I.comment=A képernyőtéri környezeti takarás (SSAO) erősségét határozza meg, amely extra környezeti árnyékolást ad a jelenet éleihez. §e[*]§r Ez a beállítás nem működik, ha az SSAO ki van kapcsolva a "Teljesítmény-beállítások" menüben.
+option.SSAO_I.comment=A képernyőtéri környezeti árnyékolás (SSAO) erősségét határozza meg, amely extra környezeti árnyékolást ad a jelenet éleihez. §e[*]§r Ez a beállítás nem működik, ha az SSAO ki van kapcsolva a "Teljesítmény-beállítások" menüben.
 value.SSAO_I.0=KI
 
 option.VANILLAAO_I=Élárnyékolás intenzitása (vanilla)
-option.VANILLAAO_I.comment=A Minecraft saját környezeti takarásának erősségét határozza meg, amely extra környezeti árnyékolást ad a jelenet éleihez.
+option.VANILLAAO_I.comment=A Minecraft saját környezeti árnyékolásának erősségét határozza meg, amely extra környezeti árnyékolást ad a jelenet éleihez.
 value.VANILLAAO_I.0=KI
 
 option.BORDER_FOG=Peremköd
@@ -636,7 +636,7 @@ option.PIXELATED_BLOCKLIGHT=Pixeles blokkfény
 option.PIXELATED_BLOCKLIGHT.comment=Pixelessé teszi a fényforrásblokkok által vetett fényt.
 
 option.PIXELATED_AO=Pixeles élárnyékok
-option.PIXELATED_AO.comment=Pixelessé teszi a Minecraft vanilla környezeti takarását.
+option.PIXELATED_AO.comment=Pixelessé teszi a Minecraft vanilla környezeti árnyékolását.
 
 option.PIXELATED_CLOUD_SHADOWS=Pixeles felhőárnyékok §e[*]§r
 option.PIXELATED_CLOUD_SHADOWS.comment=A felhők árnyékát a sima pixeles árnyékoknál is pixelesebbé teszi. §e[*]§r A többi pixelesítő beállítással ellentétben ez nem veszi figyelembe a "Pixelesítés mérete" beállítást. §e[*]§r A funkció csak akkor működik, ha a Felhők árnyéka be van kapcsolva a felhőbeállításokban.

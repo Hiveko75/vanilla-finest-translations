@@ -1,0 +1,31 @@
+"""Term changes Hiveko asked for after the first test; applied to every shader translation."""
+import re, sys
+RULES = [
+    (re.compile(r'(?<=[Kk]örnyezeti )takarás'), 'árnyékolás'),   # ambient occlusion (27 Nov)
+    (re.compile(r'^Takarás (erőssége|mérete)$'), r'Árnyékolás \1'),  # Mellow AO Strength / AO Scale
+]
+def fix(text):
+    for rx, rep in RULES:
+        text = rx.sub(rep, text)
+    return text
+if __name__ == '__main__':
+    import json, pathlib
+    for p in sys.argv[1:]:
+        path = pathlib.Path(p)
+        s = path.read_text(encoding='utf-8')
+        if p.endswith('.json'):
+            d = json.loads(s)
+            for ns in d:
+                for k, v in d[ns].items():
+                    d[ns][k] = fix(v)
+            new = json.dumps(d, ensure_ascii=False, indent=1)
+        else:
+            lines = s.split('\n'); out = []
+            for l in lines:
+                if '=' in l and not l.lstrip().startswith('#'):
+                    k, v = l.split('=', 1)
+                    l = k + '=' + fix(v.lstrip(' ')) if not v.startswith(' ') else k + '= ' + fix(v[1:]) if v.startswith(' ') and not v.startswith('  ') else k + '=' + fix(v)
+                out.append(l)
+            new = '\n'.join(out)
+        if new != s:
+            path.write_text(new, encoding='utf-8'); print('changed', p, sum(1 for a, b in zip(s.split('\n'), new.split('\n')) if a != b) if not p.endswith('.json') else '')

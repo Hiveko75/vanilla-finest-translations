@@ -914,7 +914,7 @@ screen.AURORA_SETTINGS = Sarki fény beállításai
     option.AURORA_G = Sarki fény – zöld
     option.AURORA_B = Sarki fény – kék
 
-option.MATERIAL_AO = Anyagok környezeti takarása
+option.MATERIAL_AO = Anyagok környezeti árnyékolása
 option.NORMAL_MAP_MULT = Normáltérkép szorzója
 value.NORMAL_MAP_MULT.1.0 = Alapértelmezett 1.0 §aa forráscsomagok ezt várják
 suffix.NORMAL_MAP_MULT = §c a forráscsomagok NEM ezt várják
@@ -1040,13 +1040,13 @@ screen.Shadows.comment = Állítsd be kedved szerint a Nap árnyékait.
         option.Max_Filter_Depth.comment = A Nap méretének beállítása. Ha a Nap nagyobb, az árnyékok már közelebb is lágyabbak ahhoz, ami veti őket.
 
 screen.Ambient_light.comment = Az árnyékos helyek megvilágításával kapcsolatos beállítások
-    option.AO_Strength.comment = Állítsd be az SSAO, a GTAO és az SSRT által létrehozott környezeti takarás erősségét. §bMi ez?§r A környezeti takarás a sarkokban és hasonló helyeken látható apró, lágy árnyék.
+    option.AO_Strength.comment = Állítsd be az SSAO, a GTAO és az SSRT által létrehozott környezeti árnyékolás erősségét. §bMi ez?§r A környezeti árnyékolás a sarkokban és hasonló helyeken látható apró, lágy árnyék.
     option.GI_Strength.comment = Állítsd be az SSRT által létrehozott globális megvilágítás erősségét. §bMi ez?§r A globális megvilágítás itt azt a fényt jelenti, amely egy felületről visszaverődve egy másik területre jut.
     option.HQ_SSGI.comment = Kapcsold be vagy ki a nagy hatótávú képernyőtéri sugárkövetést. Így az SSRT megvilágítás SOKKAL messzebbre jut el a jelenetben onnan, ahol visszaverődik vagy árnyékot vet. §aTELJESÍTMÉNYIGÉNY:§r nagyon magas
     option.Hand_Held_lights.comment = Kapcsold be vagy ki a shader által számolt, kézben tartott fényforrásokat. §aTELJESÍTMÉNYIGÉNY:§r nagyon alacsony
     option.SKY_CONTRIBUTION_IN_SSRT.comment = Az SSRT a teljes égboltot és a ködöt is figyelembe veszi, hogy jó minőségű megvilágítást adjon az árnyékos területeknek. Ez több zajt okozhat. §aTELJESÍTMÉNYIGÉNY:§r közepes
 
-    option.ambientOcclusionLevel.comment = Állítsd be a vanilla Minecraft környezeti takarásának erősségét. §bMi ez?§r Ez a környezeti takarás shaderek nélkül is megvan a Minecraftban.
+    option.ambientOcclusionLevel.comment = Állítsd be a vanilla Minecraft környezeti árnyékolásának erősségét. §bMi ez?§r Ez a környezeti árnyékolás shaderek nélkül is megvan a Minecraftban.
     option.ambient_brightness.comment = Az árnyékos helyek megvilágítása fényerejének beállítása
     option.MIN_LIGHT_AMOUNT.comment = Állítsd be, legalább mennyi fény legyen a szabadban az árnyékos helyeken.
     option.MIN_LIGHT_AMOUNT_INSIDE.comment = Állítsd be, legalább mennyi fény legyen a zárt térben lévő árnyékos helyeken.
@@ -1219,7 +1219,7 @@ screen.Post_Processing.comment = Az összes utófeldolgozási hatás beállítá
 option.RESOURCEPACK_SKY.comment =§cFIGYELEM: Nem fér össze az egyéni Hold-forgással! §r. Kapcsold be vagy ki a forráscsomag égboltjának támogatását. Állítsd be, hogy a forráscsomag teljes égboltját használja, vagy megtartsa a shader Napját és Holdját. §aTELJESÍTMÉNYIGÉNY:§r nagyon alacsony
 option.SKY_GROUND = Légköri talaj
 
-option.MATERIAL_AO.comment = Kapcsold be vagy ki a forráscsomag által megadott környezeti takarás használatát. §aTELJESÍTMÉNYIGÉNY:§r nagyon alacsony
+option.MATERIAL_AO.comment = Kapcsold be vagy ki a forráscsomag által megadott környezeti árnyékolás használatát. §aTELJESÍTMÉNYIGÉNY:§r nagyon alacsony
 option.WATER_WAVE_STRENGTH.comment = Állítsd be, milyen erősnek látsszanak a hullámok.
 option.MOONPHASE_BASED_MOONLIGHT.comment = §bMi ez?§r A Hold minden éjjel másképp világít. Ez a beállítás ahhoz igazítja a holdfény erejét, hogy a Hold mekkora része világít. Ennek a beállításnak nincs hatása, ha az "Egyéni Hold-forgás" be van kapcsolva. §aTELJESÍTMÉNYIGÉNY:§r szinte semmi
 
@@ -1272,7 +1272,7 @@ option.DH_CHUNK_FADING = Chunkok beúszása
     value.DH_CHUNK_FADING.1 = Terep
     value.DH_CHUNK_FADING.2 = Terep + árnyékok
 
-option.DH_AMBIENT_OCCLUSION = Környezeti takarás LOD-chunkokon
+option.DH_AMBIENT_OCCLUSION = Környezeti árnyékolás LOD-chunkokon
 option.DH_SUBSURFACE_SCATTERING = Felszín alatti szóródás LOD-chunkokon
 option.DH_SCREENSPACE_REFLECTIONS = Képernyőtéri tükröződések LOD-chunkokon
 
@@ -1282,7 +1282,7 @@ option.TOGGLE_VL_FOG = Volumetrikus köd be/ki
 option.TOGGLE_VL_FOG.comment = Egy nagy gomb, amellyel az összes ködöt kikapcsolhatod.
 
 screen.VOXY_SETTINGS = Voxy beállításai
-    option.VOXY_AMBIENT_OCCLUSION = Környezeti takarás LOD-chunkokon
+    option.VOXY_AMBIENT_OCCLUSION = Környezeti árnyékolás LOD-chunkokon
     option.VOXY_SSS = Felszín alatti szóródás LOD-chunkokon
     option.VOXY_REFLECTIONS = Képernyőtéri tükröződések LOD-chunkokon
 
