@@ -353,6 +353,7 @@
   "options.chat.opacity": "Szöveg láthatósága",
   "options.hideLightningFlashes": "Ég villanásainak elrejtése",
   "options.hideLightningFlashes.tooltip": "Megakadályozza, hogy az égbolt felvillanjon villámláskor vagy más környezeti hatások (például End-villanás) miatt. Maguk a villanások forrásai továbbra is láthatók maradnak.",
+  "subtitles.weather.end_flash": "End-villanás morajlik",
   "trim_pattern.minecraft.bolt": "Villám-páncéldísz",
   "item.minecraft.bolt_armor_trim_smithing_template.new": "Villám-páncéldísz",
   "trim_pattern.minecraft.coast": "Parti páncéldísz",
