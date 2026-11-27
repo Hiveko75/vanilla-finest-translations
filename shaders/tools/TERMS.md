@@ -30,7 +30,7 @@ méret (zoom: nagyítás) · Rotation → forgatás · Angle → szög · Altitu
 magasság · Width → szélesség · Thickness → vastagság · Radius → sugár · Seed → Mag (as vanilla) · Noise → zaj ·
 Swirl → örvény · Red / Green / Blue (colour channel) → vörös / zöld / kék ("Cloud Red Multiplier" → "Felhők vörös
 szorzója", "Cave Fog - Red" → "Barlangi köd – vörös") · Colour → szín · Brightness → fényerő · Contrast → kontraszt ·
-Saturation → telítettség · Desaturation → fakítás ("Darkness Desaturation" → "Fakítás sötétben").
+Saturation → telítettség · Desaturation → színtelítettség csökkentése ("Darkness Desaturation" → "Színtelítettség csökkentése sötétben"; never "fakítás"; Hiveko, 27 Nov).
 
 ## Graphics terms
 - Shader → shader (shaderek), shader pack → shadercsomag · resource pack (RP) → forráscsomag; "RP Support" →

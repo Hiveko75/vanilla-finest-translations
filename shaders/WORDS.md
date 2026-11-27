@@ -28,6 +28,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Exposure / Auto exposure | Expozíció / Autoexpozíció |
 | Color grading / Color balance | Színkorrekció / Színegyensúly |
 | Color channel / Channel mixer | Színcsatorna / Színcsatorna-keverő |
+| Desaturation | Színtelítettség csökkentése (not fakítás) |
 | Lens flare | Lencsecsillanás |
 | Motion blur / Depth of field (DoF) | Mozgási elmosódás / Mélységélesség (written out, no abbreviation) |
 | Vignette / Chromatic aberration | Vinyetta / Kromatikus aberráció |

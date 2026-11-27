@@ -523,8 +523,8 @@ option.T_SATURATION.comment=A kép általános színességét állítja.
 option.T_VIBRANCE=Halványabb színek telítettsége
 option.T_VIBRANCE.comment=Más néven "Vibrance". A kép színességét állítja, de az eleve színes képpontokra kevésbé hat.
 
-option.TM_DARK_DESATURATION=Fakítás sötétben
-option.TM_DARK_DESATURATION.comment=Azt állítja, mennyire fakulnak ki a színek a sötétebb területeken.
+option.TM_DARK_DESATURATION=Színtelítettség csökkentése sötétben
+option.TM_DARK_DESATURATION.comment=Azt állítja, mennyire csökkenjen a színek telítettsége a sötétebb területeken.
 
 option.TM_WHITE_PATH=Fehér elérhetősége
 option.TM_WHITE_PATH.comment=Azt állítja, milyen könnyen érik el a világosabb színek a fehéret.
@@ -1337,9 +1337,9 @@ screen.STARS_OVERWORLD=Csillagok
 screen.SHOOTING_STARS_SETTINGS=Hullócsillagok
 screen.STAR_COLORS_OW=Csillagok színei
 screen.RAIN_SETTINGS=Esőbeállítások
-screen.NIGHT_DESATURATION_SETTINGS=Fakítás sötétben
-screen.MOON_PHASED_DESATURATION_SETTINGS=Éjszakai fakítás holdfázis szerint
-screen.MOON_PHASED_DESATURATION_SETTINGS.comment=A fakítás mértékét az aktuális holdfázishoz igazítja.
+screen.NIGHT_DESATURATION_SETTINGS=Színtelítettség csökkentése sötétben
+screen.MOON_PHASED_DESATURATION_SETTINGS=Színtelítettség csökkentése holdfázis szerint
+screen.MOON_PHASED_DESATURATION_SETTINGS.comment=A színtelítettség csökkentésének mértékét az aktuális holdfázishoz igazítja.
 screen.NIGHT_NEBULA_SETTINGS=Éjszakai csillagköd
 screen.NIGHT_NEBULA_COLOR_SETTINGS=Színbeállítások
 screen.NEBULA_STAR_SETTINGS=Csillagköd csillagai
@@ -2292,8 +2292,8 @@ value.SEASON_TRANSITION_START.3=Évszak 75%-ánál
 value.SEASON_TRANSITION_START.4=Évszak 80%-ánál
 value.SEASON_TRANSITION_START.9=Évszak 90%-ánál
 
-option.SEASON_COLOR_DESATURATION=Színek fakítása
-option.SEASON_COLOR_DESATURATION.comment=Az évszakok beállításaihoz tartozó tél és ősz idején fakítja a környezet színeit.
+option.SEASON_COLOR_DESATURATION=Színtelítettség csökkentése
+option.SEASON_COLOR_DESATURATION.comment=Az évszakok beállításaihoz tartozó tél és ősz idején csökkenti a környezet színeinek telítettségét.
 
 option.SNOW_CONDITION=Hó feltétele
 option.SNOW_CONDITION.comment=Azt adja meg, milyen feltétel(ek) mellett jelenjen meg a hó.
@@ -2800,8 +2800,8 @@ option.SITUATIONAL_GLOWING_TRIMS.comment=A páncéldíszek csak barlangban és �
 option.DO_IPBR_LIGHTS=ACT IPBR-fények
 option.DO_IPBR_LIGHTS.comment=Ezzel a beállítással azok a blokkok is fényt bocsátanak ki, amelyek a játékban nem fényforrások, de a shader világítóvá teszi őket. (Ajánlott: Be)
 
-option.NIGHT_DESATURATION=Fakítás sötétben
-option.NIGHT_DESATURATION.comment=Sötét helyeken fakítja a környezet színeit.
+option.NIGHT_DESATURATION=Színtelítettség csökkentése sötétben
+option.NIGHT_DESATURATION.comment=Sötét helyeken csökkenti a környezet színeinek telítettségét.
 
 option.NIGHT_DESATURATION_OW=Felvilág intenzitása
 value.NIGHT_DESATURATION_OW.0=KI
@@ -2815,36 +2815,36 @@ option.NIGHT_DESATURATION_END=End intenzitása
 value.NIGHT_DESATURATION_END.0=KI
 value.NIGHT_DESATURATION_END.300=Fekete-fehér
 
-option.NIGHT_CAVE_DESATURATION=Fakítás barlangban
-option.NIGHT_CAVE_DESATURATION.comment=Barlangokban fakítja a környezet színeit.
+option.NIGHT_CAVE_DESATURATION=Színtelítettség csökkentése barlangban
+option.NIGHT_CAVE_DESATURATION.comment=Barlangokban csökkenti a környezet színeinek telítettségét.
 value.NIGHT_CAVE_DESATURATION.0=KI
 
 option.NIGHT_DESATURATION_REMOVE_NEAR_LIGHTS=Nincs fények közelében
-option.NIGHT_DESATURATION_REMOVE_NEAR_LIGHTS.comment=Fényforrások közelében megszünteti a fakítást.
+option.NIGHT_DESATURATION_REMOVE_NEAR_LIGHTS.comment=Fényforrások közelében nem csökken a színtelítettség.
 option.NIGHT_DESATURATION_REMOVE_LIGHTS_IN_HAND=Nincs kézben tartott fénnyel
-option.NIGHT_DESATURATION_REMOVE_LIGHTS_IN_HAND.comment=Megszünteti a fakítást, ha fényforrást tartasz a kezedben.
+option.NIGHT_DESATURATION_REMOVE_LIGHTS_IN_HAND.comment=Nem csökken a színtelítettség, ha fényforrást tartasz a kezedben.
 option.NIGHT_DESATURATION_REMOVE_NIGHT_VISION=Nincs éjjellátással
-option.NIGHT_DESATURATION_REMOVE_NIGHT_VISION.comment=Megszünteti a fakítást, ha éjjellátás hat rád.
+option.NIGHT_DESATURATION_REMOVE_NIGHT_VISION.comment=Nem csökken a színtelítettség, ha éjjellátás hat rád.
 option.PURKINJE_RENDER_DISTANCE_FADE=Látótávolsági halványulás
 option.PURKINJE_RENDER_DISTANCE_FADE_NETHER=Nether látótáv. halványulás
 option.PURKINJE_RENDER_DISTANCE_FADE_END=End látótáv. halványulás
-option.NO_PURKINJE_IN_SKYBOX=Nincs skybox-fakítás
+option.NO_PURKINJE_IN_SKYBOX=Skybox színtelítettsége nem csökken
 
-option.MOON_PHASE_INF_PURKINJE=Éjszakai fakítás holdfázis szerint
-option.MOON_PHASED_DESATURATION_SETTINGS.comment=A fakítás mértékét az aktuális holdfázishoz igazítja.
+option.MOON_PHASE_INF_PURKINJE=Színtelítettség csökkentése holdfázis szerint
+option.MOON_PHASED_DESATURATION_SETTINGS.comment=A színtelítettség csökkentésének mértékét az aktuális holdfázishoz igazítja.
 
 option.MOON_PHASE_FULL_PURKINJE=Telihold
-option.MOON_PHASE_FULL_PURKINJE.comment=A fakítás erőssége teliholdkor (a legvilágosabb holdfázis).
+option.MOON_PHASE_FULL_PURKINJE.comment=A színtelítettség csökkentésének erőssége teliholdkor (a legvilágosabb holdfázis).
 value.MOON_PHASE_FULL_PURKINJE.0=KI
 value.MOON_PHASE_FULL_PURKINJE.300=Fekete-fehér
 
 option.MOON_PHASE_PARTIAL_PURKINJE=Részleges hold
-option.MOON_PHASE_PARTIAL_PURKINJE.comment=A fakítás erőssége a telihold és az újhold közötti összes holdfázisban. A Minecraftban ezt a fázist látod a legtöbbször.
+option.MOON_PHASE_PARTIAL_PURKINJE.comment=A színtelítettség csökkentésének erőssége a telihold és az újhold közötti összes holdfázisban. A Minecraftban ezt a fázist látod a legtöbbször.
 value.MOON_PHASE_PARTIAL_PURKINJE.0=KI
 value.MOON_PHASE_PARTIAL_PURKINJE.300=Fekete-fehér
 
 option.MOON_PHASE_DARK_PURKINJE=Újhold
-option.MOON_PHASE_DARK_PURKINJE.comment=A fakítás erőssége újholdkor (a legsötétebb holdfázis).
+option.MOON_PHASE_DARK_PURKINJE.comment=A színtelítettség csökkentésének erőssége újholdkor (a legsötétebb holdfázis).
 value.MOON_PHASE_DARK_PURKINJE.0=KI
 value.MOON_PHASE_DARK_PURKINJE.300=Fekete-fehér
 
