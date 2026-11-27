@@ -955,11 +955,11 @@ value.SKY_EFFECT_REFLECTION_DEFINE.2=§4§l§n§oBE – teljes
 option.GENERATED_NORMALS=Generált felületi mélység
 option.GENERATED_NORMALS.comment=Automatikusan generált, domború részleteket ad a felületekhez. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia. §e[*]§r Furcsán nézhet ki néhány olyan forráscsomaggal vagy moddal, amely nem szabványos felbontású textúrákat használ.
 
-option.COATED_TEXTURES=Bevont textúrák
+option.COATED_TEXTURES=Felületi bevonat
 option.COATED_TEXTURES.comment=Automatikusan generált, poros részleteket ad a textúrákhoz. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia. §e[*]§r Furcsán nézhet ki néhány olyan forráscsomaggal vagy moddal, amely nem szabványos felbontású textúrákat használ.
 
 option.ENTITY_GN_AND_CT=GN és CT entitásokon
-option.ENTITY_GN_AND_CT.comment=Eldönti, hogy a generált felületi mélység és a bevont textúrák megjelenhetnek-e az entitásokon. §e[*]§r Ez nem kapcsolja be a GN-t vagy a CT-t az entitásokon, ha a fő GN vagy CT beállítás ki van kapcsolva.
+option.ENTITY_GN_AND_CT.comment=Eldönti, hogy a generált felületi mélység és a felületi bevonat megjelenhetnek-e az entitásokon. §e[*]§r Ez nem kapcsolja be a GN-t vagy a CT-t az entitásokon, ha a fő GN vagy CT beállítás ki van kapcsolva.
 
 option.GENERATED_NORMAL_MULT=Generált felületi mélység erőssége
 option.GENERATED_NORMAL_MULT.comment=A felületek automatikusan generált, domború részleteinek erősségét állítja.
@@ -971,7 +971,7 @@ option.GENERATED_NORMAL_ENTITY_MULT=Gen. normálok entitásokon
 option.GENERATED_NORMAL_ENTITY_MULT.comment=Az entitások automatikusan generált, domború részleteinek erősségét állítja.
 value.GENERATED_NORMAL_ENTITY_MULT.0=Alapértelmezett
 
-option.COATED_TEXTURE_MULT=Bevont textúrák erőssége
+option.COATED_TEXTURE_MULT=Felületi bevonat erőssége
 option.COATED_TEXTURE_MULT.comment=A textúrák automatikusan generált, poros részleteinek erősségét állítja.
 
 option.GLOWING_ORE_MASTER=§eVilágító ércek bekapcsolása
@@ -1974,8 +1974,8 @@ option.RANDOM_BLOCKLIGHT.comment=A világ koordinátái szerint véletlenszerűv
 option.RANDOM_BLOCKLIGHT_SIZE=Véletlen színű blokkfény mérete
 option.RANDOM_BLOCKLIGHT_SIZE.comment=A véletlen színű blokkfény színfoltjainak méretét állítja.
 
-option.COATED_TEXTURE_RES=Bevont textúrák felbontása
-option.COATED_TEXTURE_RES.comment=Azt állítja be, milyen felbontásban jelenjenek meg a zajjal bevont textúrák. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia, és a Bevont textúrák beállítást be kell kapcsolni
+option.COATED_TEXTURE_RES=Felületi bevonat felbontása
+option.COATED_TEXTURE_RES.comment=Azt állítja be, milyen felbontásban jelenjen meg a zajból készült felületi bevonat. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia, és a Felületi bevonat beállítást be kell kapcsolni
 
 option.DIRECTIONAL_LIGHTMAP_NORMALS=Fénytérkép-normálok
 option.DIRECTIONAL_LIGHTMAP_NORMALS.comment=Ezzel a beépített normáltérképek a blokkfénnyel is működnek. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia, és a Generált felületi mélység beállítást be kell kapcsolni

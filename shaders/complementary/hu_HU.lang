@@ -891,11 +891,11 @@ value.SKY_EFFECT_REFLECTION_DEFINE.2=§4§l§n§oBE – teljes
 option.GENERATED_NORMALS=Generált felületi mélység
 option.GENERATED_NORMALS.comment=Automatikusan generált, domború részleteket ad a felületekhez. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia. §e[*]§r Furcsán nézhet ki néhány olyan forráscsomaggal vagy moddal, amely nem szabványos felbontású textúrákat használ.
 
-option.COATED_TEXTURES=Bevont textúrák
+option.COATED_TEXTURES=Felületi bevonat
 option.COATED_TEXTURES.comment=Automatikusan generált, poros részleteket ad a textúrákhoz. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia. §e[*]§r Furcsán nézhet ki néhány olyan forráscsomaggal vagy moddal, amely nem szabványos felbontású textúrákat használ.
 
 option.ENTITY_GN_AND_CT=GN és CT entitásokon
-option.ENTITY_GN_AND_CT.comment=Eldönti, hogy a generált felületi mélység és a bevont textúrák megjelenhetnek-e az entitásokon. §e[*]§r Ez nem kapcsolja be a GN-t vagy a CT-t az entitásokon, ha a fő GN vagy CT beállítás ki van kapcsolva.
+option.ENTITY_GN_AND_CT.comment=Eldönti, hogy a generált felületi mélység és a felületi bevonat megjelenhetnek-e az entitásokon. §e[*]§r Ez nem kapcsolja be a GN-t vagy a CT-t az entitásokon, ha a fő GN vagy CT beállítás ki van kapcsolva.
 
 option.GENERATED_NORMAL_MULT=Generált felületi mélység erőssége
 option.GENERATED_NORMAL_MULT.comment=A felületek automatikusan generált, domború részleteinek erősségét állítja.
@@ -903,7 +903,7 @@ option.GENERATED_NORMAL_MULT.comment=A felületek automatikusan generált, dombo
 option.GENERATED_NORMAL_RES=Generált felületi mélység felbontása
 option.GENERATED_NORMAL_RES.comment=A felületek automatikusan generált, domború részleteinek felbontását/méretét állítja. §e[*]§r Vedd figyelembe, hogy a GN felbontása az egyes textúrák saját felbontásától is függ, ezért a forráscsomagok és a modok elronthatják a GN felbontását egyes blokkokon.
 
-option.COATED_TEXTURE_MULT=Bevont textúrák erőssége
+option.COATED_TEXTURE_MULT=Felületi bevonat erőssége
 option.COATED_TEXTURE_MULT.comment=A textúrák automatikusan generált, poros részleteinek erősségét állítja.
 
 option.GLOWING_ORE_MASTER=§eVilágító ércek bekapcsolása

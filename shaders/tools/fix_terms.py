@@ -77,6 +77,9 @@ RULES = [
     # generated normals = generált felületi mélység (Hiveko, 28 Nov)
     (re.compile(r'([Gg])enerált normáljai'), r'\1enerált felületi mélysége'),
     (re.compile(r'([Gg])enerált normálok'), r'\1enerált felületi mélység'),
+    # coated textures = felületi bevonat (Hiveko, 28 Nov)
+    (re.compile(r'milyen felbontásban jelenjenek meg a zajjal bevont textúrák'), 'milyen felbontásban jelenjen meg a zajból készült felületi bevonat'),
+    (re.compile(r'([Bb])evont textúrák'), lambda m: ('F' if m.group(1) == 'B' else 'f') + 'elületi bevonat'),
 ]
 def fix(text):
     for rx, rep in RULES:
