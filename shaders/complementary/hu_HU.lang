@@ -989,8 +989,8 @@ value.DIRECTIONAL_BLOCKLIGHT.3=Finom §c[-]
 value.DIRECTIONAL_BLOCKLIGHT.7=Normál §c[-]
 value.DIRECTIONAL_BLOCKLIGHT.11=Erős §c[-]
 
-option.HELD_LIGHTING_MODE=Kézben tartott fényforrások
-option.HELD_LIGHTING_MODE.comment=Lehetővé teszi, hogy a kézben tartott fényforrások megvilágítsák a környezetet.
+option.HELD_LIGHTING_MODE=Kézi fényforrások
+option.HELD_LIGHTING_MODE.comment=Lehetővé teszi, hogy a kézi fényforrások megvilágítsák a környezetet.
 value.HELD_LIGHTING_MODE.0=KI
 value.HELD_LIGHTING_MODE.1=Finom
 value.HELD_LIGHTING_MODE.2=Normál

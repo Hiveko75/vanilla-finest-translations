@@ -21,6 +21,10 @@ RULES = [
     (re.compile(r'^Sugárhatvány$'), 'Sugárerősség'),  # Beam Power (27 Nov)
     (re.compile(r'^Szivárványcsillagok$'), 'Szivárványszínű csillagok'),  # Mellow Rainbow Stars (27 Nov)
     (re.compile(r'^Szivárványfelhők$'), 'Szivárványszínű felhők'),  # EP Rainbow Clouds (27 Nov)
+    (re.compile(r'([Kk])ézben tartott fényforrás'), r'\1ézi fényforrás'),  # handheld light (27 Nov)
+    (re.compile(r'^Villanás magasságszorzója$'), 'Sugármagasság villanáskor'),  # EP End flash settings (27 Nov)
+    (re.compile(r'^Villanás hatványszorzója$'), 'Sugárerősség villanáskor'),
+    (re.compile(r'^Villanás keskenysége$'), 'Villanási sáv keskenysége'),
     # beams = sugarak (End-sugarak, Ender-sugarak, Felvilág-sugarak; 27 Nov)
     (re.compile(r'([Nn])yaláb(okat|oknak|okkal|ok|jaira|jai|hatvány|\b)'),
      lambda m: ('S' if m.group(1) == 'N' else 's') + {'okat': 'ugarakat', 'oknak': 'ugaraknak', 'okkal': 'ugarakkal',

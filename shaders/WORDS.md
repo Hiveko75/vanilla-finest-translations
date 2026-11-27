@@ -43,7 +43,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Emission | Fénykibocsátás |
 | Subsurface scattering | Felszín alatti szóródás (SSS) |
 | Blocklight / Skylight | Blokkfény / Égfény |
-| Handheld light | Kézben tartott fényforrás (you hold the source, not the light) |
+| Handheld light | Kézi fényforrás (you hold the source, not the light) |
 | Lightmap | Fénytérkép |
 | Colored lighting | Színes megvilágítás |
 | Advanced Colored Tracing | Fejlett színes fénykövetés (ACT) |

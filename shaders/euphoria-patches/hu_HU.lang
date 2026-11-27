@@ -1060,8 +1060,8 @@ value.DIRECTIONAL_BLOCKLIGHT.3=Finom §c[-]
 value.DIRECTIONAL_BLOCKLIGHT.7=Normál §c[-]
 value.DIRECTIONAL_BLOCKLIGHT.11=Erős §c[-]
 
-option.HELD_LIGHTING_MODE=Kézben tartott fényforrások
-option.HELD_LIGHTING_MODE.comment=Lehetővé teszi, hogy a kézben tartott fényforrások megvilágítsák a környezetet.
+option.HELD_LIGHTING_MODE=Kézi fényforrások
+option.HELD_LIGHTING_MODE.comment=Lehetővé teszi, hogy a kézi fényforrások megvilágítsák a környezetet.
 value.HELD_LIGHTING_MODE.0=KI
 value.HELD_LIGHTING_MODE.1=Finom
 value.HELD_LIGHTING_MODE.2=Normál
@@ -1797,11 +1797,11 @@ option.END_BEAM_POW=Sugárerősség
 option.END_BEAM_POW.comment=A sugarak hatványkitevőjét állítja. Magasabb értéknél kevésbé intenzívek, alacsonyabbnál intenzívebbek.
 option.END_BEAM_DIRECTION_BIAS=Függőleges irányeltolás
 option.END_BEAM_DIRECTION_BIAS.comment=Azt szabályozza, hogy a sugarak a közepüktől melyik irányba húzzanak inkább. -100-nál lefelé, 100-nál felfelé, 0-nál pedig tükrözve, mindkét irányba egyformán.
-option.END_BEAM_FLASH_HEIGHT_MULTIPLIER=Villanás magasságszorzója
+option.END_BEAM_FLASH_HEIGHT_MULTIPLIER=Sugármagasság villanáskor
 option.END_BEAM_FLASH_HEIGHT_MULTIPLIER.comment=Az End-sugarak magasságát állítja az End-villanások alatt.
-option.END_BEAM_FLASH_POW_MULTIPLIER=Villanás hatványszorzója
+option.END_BEAM_FLASH_POW_MULTIPLIER=Sugárerősség villanáskor
 option.END_BEAM_FLASH_POW_MULTIPLIER.comment=Az End-sugarak hatványkitevőjét állítja az End-villanások alatt.
-option.END_BEAM_FLASH_NARROWNESS=Villanás keskenysége
+option.END_BEAM_FLASH_NARROWNESS=Villanási sáv keskenysége
 option.END_BEAM_FLASH_NARROWNESS.comment=Azt állítja be, milyen keskeny az a sáv, amelyre az End-villanás hat. Magasabb értéknél a villanás kisebb, alacsonyabbnál nagyobb területre hat.
 option.END_BEAM_SPEED=Sebesség
 option.END_BEAM_SPEED.comment=Az End-sugarak sebességét állítja.
@@ -1980,7 +1980,7 @@ option.COATED_TEXTURE_RES.comment=Azt állítja be, milyen felbontásban jelenje
 option.DIRECTIONAL_LIGHTMAP_NORMALS=Fénytérkép-normálok
 option.DIRECTIONAL_LIGHTMAP_NORMALS.comment=Ezzel a beépített normáltérképek a blokkfénnyel is működnek. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia, és a Generált normálok beállítást be kell kapcsolni
 option.DIRECTIONAL_LIGHTMAP_NORMALS_BLOCK_STRENGTH_NEW=Blokkfény intenzitása
-option.DIRECTIONAL_LIGHTMAP_NORMALS_HANDHELD_STRENGTH=Kézben tartott fényforrás intenzitása
+option.DIRECTIONAL_LIGHTMAP_NORMALS_HANDHELD_STRENGTH=Kézi fényforrás intenzitása
 
 option.CAVE_FOG_R_NEW=Barlangi köd – vörös
 option.CAVE_FOG_G_NEW=Barlangi köd – zöld
@@ -2630,7 +2630,7 @@ value.GLITTER_RAIN.0=KI
 value.GLITTER_RAIN.1=BE – véletlen időben
 value.GLITTER_RAIN.2=BE – mindig
 
-option.HAND_BLOCKLIGHT_FLICKERING=Kézben tartott fényforrás vibrálása
+option.HAND_BLOCKLIGHT_FLICKERING=Kézi fényforrás vibrálása
 value.HAND_BLOCKLIGHT_FLICKERING.0=KI
 
 option.SSS_STRENGTH=Felszín alatti szóródás
@@ -3088,8 +3088,8 @@ suffix.PHOTONICS_VANILLA_LIGHT_FALLBACK=\%
 option.PHOTONICS_ENCHANTING_GLINT_STRENGTH=Varázscsillogás erőssége
 option.PHOTONICS_ENCHANTING_GLINT_STRENGTH.comment=A varázsolt tárgyak által kibocsátott fény erősségét állítja Photonics megvilágítás mellett.
 
-option.PHOTONICS_HANDHELD_MODE=Kézben tartott fényforrások módja
-option.PHOTONICS_HANDHELD_MODE.comment=Azt állítja be, hogyan jelennek meg a kézben tartott fényforrások a Photonics modban.\n\nKi - A kézben tartott fényforrásokat a Photonics egyáltalán nem jeleníti meg\nEgyetlen - A kézben tartott fényforrások közül csak az egyik vet árnyékot\nKülön - Mindkét kézben tartott fényforrás külön árnyékot vet\n\n§aMinimális hatás a teljesítményre
+option.PHOTONICS_HANDHELD_MODE=Kézi fényforrások módja
+option.PHOTONICS_HANDHELD_MODE.comment=Azt állítja be, hogyan jelennek meg a kézi fényforrások a Photonics modban.\n\nKi - A kézi fényforrásokat a Photonics egyáltalán nem jeleníti meg\nEgyetlen - A kézi fényforrások közül csak az egyik vet árnyékot\nKülön - Mindkét kézi fényforrás külön árnyékot vet\n\n§aMinimális hatás a teljesítményre
 value.PHOTONICS_HANDHELD_MODE.0=Ki
 value.PHOTONICS_HANDHELD_MODE.1=Külön
 value.PHOTONICS_HANDHELD_MODE.2=Egyetlen

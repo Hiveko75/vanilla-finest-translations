@@ -190,26 +190,26 @@ screen.Ambient_light = Környezeti fény
         option.TORCH_G = ↑ Fény színe: G
         option.TORCH_B = ↑ Fény színe: B
 
-    option.HANDHELD_LIGHTSOURCE_MODE = Kézben tartott fényforrás módja
+    option.HANDHELD_LIGHTSOURCE_MODE = Kézi fényforrás módja
         value.HANDHELD_LIGHTSOURCE_MODE.0 = §cKI
         value.HANDHELD_LIGHTSOURCE_MODE.1 = Pontfény §bⓘ világító tárgyakból§
         value.HANDHELD_LIGHTSOURCE_MODE.2 = Zseblámpa §bⓘ világító tárgyakból§
         value.HANDHELD_LIGHTSOURCE_MODE.3 = Zseblámpa §bⓘ mindig világít§r
 
-    screen.HANDHELD_LIGHTSOURCE_SETTINGS = Kézben tartott fényforrások
+    screen.HANDHELD_LIGHTSOURCE_SETTINGS = Kézi fényforrások
 
-        option.HANDHELD_LIGHTSOURCE_RANGE = Kézben tartott fényforrás hatótávja
+        option.HANDHELD_LIGHTSOURCE_RANGE = Kézi fényforrás hatótávja
             value.HANDHELD_LIGHTSOURCE_RANGE.0 = Kézben tartott tárgy fényszintje
             value.HANDHELD_LIGHTSOURCE_RANGE.1 = 1 blokk
             suffix.HANDHELD_LIGHTSOURCE_RANGE = §c§r blokk
 
-        option.HANDHELD_LIGHTSOURCE_BRIGHTNESS = Kézben tartott fényforrás fényereje
-        option.HANDHELD_LIGHTSOURCE_RANGE = Kézben tartott fényforrás hatótávja
-        option.HANDHELD_LIGHTSOURCE_SPECULAR = Kézben tartott fényforrás tükröződése
+        option.HANDHELD_LIGHTSOURCE_BRIGHTNESS = Kézi fényforrás fényereje
+        option.HANDHELD_LIGHTSOURCE_RANGE = Kézi fényforrás hatótávja
+        option.HANDHELD_LIGHTSOURCE_SPECULAR = Kézi fényforrás tükröződése
         option.HANDHELD_LIGHTSOURCE_R = ↑ Fény színe: R
         option.HANDHELD_LIGHTSOURCE_G = ↑ Fény színe: G
         option.HANDHELD_LIGHTSOURCE_B = ↑ Fény színe: B
-        option.HANDHELD_LIGHTSOURCE_SSRT_SHADOWS = Kézben tartott fényforrás árnyékai
+        option.HANDHELD_LIGHTSOURCE_SSRT_SHADOWS = Kézi fényforrás árnyékai
             value.HANDHELD_LIGHTSOURCE_SSRT_SHADOWS.0 = §cKI
             value.HANDHELD_LIGHTSOURCE_SSRT_SHADOWS.1 = BE §bⓘ belső és külső nézet§r
             value.HANDHELD_LIGHTSOURCE_SSRT_SHADOWS.2 = BE §bⓘ csak belső nézet§r
