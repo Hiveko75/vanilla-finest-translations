@@ -3,6 +3,8 @@ import re, sys
 RULES = [
     (re.compile(r'(?<=[Kk]örnyezeti )takarás'), 'árnyékolás'),   # ambient occlusion (27 Nov)
     (re.compile(r'^Takarás (erőssége|mérete)$'), r'Árnyékolás \1'),  # Mellow AO Strength / AO Scale
+    (re.compile(r'Csatornakeverő'), 'Színcsatorna-keverő'),           # colour channel mixer (27 Nov)
+    (re.compile(r'csatornakeverő'), 'színcsatorna-keverő'),
 ]
 def fix(text):
     for rx, rep in RULES:
