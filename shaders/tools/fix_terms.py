@@ -97,6 +97,8 @@ RULES = [
      lambda m: (('R' if (m.group(1) or m.group(3)) in 'BF' else 'r') + 'agyogás'
                 + {'hoz': 'hoz', 'nak': 'nak', 'tól': 'tól', '': ''}[m.group(2) if m.group(1) else m.group(4)])),
     (re.compile(r'okozta elmosódott ragyogást\.'), 'okozta elmosódott, fényudvarszerű ragyogást.'),
+    (re.compile(r'^(?:A képre alkalmazott ragyogás mértékének beállítása|Állítsd be a képre alkalmazott ragyogás mértékét)\.'),
+     'A képre alkalmazott fényudvarszerű ragyogás mértéke.'),
 ]
 def fix(text):
     for rx, rep in RULES:
