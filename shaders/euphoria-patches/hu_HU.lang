@@ -848,11 +848,17 @@ value.WB_DOF_FOCUS.-1=Fényerő §e[*]
 value.WB_DOF_FOCUS.0=Automatikus
 
 option.WB_DB_DAY_I=Táv. elmosódás – nappal
+option.WB_DB_DAY_I.comment=Távoli elmosódás – nappal
 option.WB_DB_NIGHT_I=Táv. elmosódás – éjjel és beltér
+option.WB_DB_NIGHT_I.comment=Távoli elmosódás – éjjel és beltér
 option.WB_DB_RAIN_I=Táv. elmosódás – eső és hó
+option.WB_DB_RAIN_I.comment=Távoli elmosódás – eső és hó
 option.WB_DB_WATER_I=Táv. elmosódás – víz alatt
+option.WB_DB_WATER_I.comment=Távoli elmosódás – víz alatt
 option.WB_DB_NETHER_I=Táv. elmosódás – Nether
+option.WB_DB_NETHER_I.comment=Távoli elmosódás – Nether
 option.WB_DB_END_I=Táv. elmosódás – End
+option.WB_DB_END_I.comment=Távoli elmosódás – End
 
 option.VIGNETTE_R=Vinyetta
 option.VIGNETTE_R.comment=Sötétíti a képernyő széleit.

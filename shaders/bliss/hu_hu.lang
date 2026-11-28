@@ -366,7 +366,7 @@ screen.Resource_Pack_Support = Anyagok / Forráscsomag-támogatás
     option.ROUGHNESS_TRESHOLD.comment = Beállít egy küszöböt, amelynél a környezet és a háttér tükröződései már nem látszanak. §bEz nem hat a Nap/Hold tükröződésére§r. §a⚠ TELJESÍTMÉNYIGÉNY:§r a magas küszöb javíthat a teljesítményen - az alacsony küszöb ronthat rajta
     option.SUN_SPECULAR_MULT.comment = A Nap vagy a Hold tükröződésének be- vagy kikapcsolása, illetve fényesebbé tétele. §bAkkor is látszik, ha a környezet és a háttér tükröződései is ki vannak kapcsolva§r. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony
 
-    screen.Subsurface_Scattering.comment = §bⓘ Mi ez?§r A fény átszűrődése az, amikor erős fényt teszel a kezedhez, és az kicsit átvilágít rajta. A Nap valójában ugyanezt teszi a növényekkel, a szövettel, a bőrrel és más dolgokkal.
+    screen.Subsurface_Scattering.comment = §bⓘ Mi ez?§r A fény átszűrődése az, amikor erős fényt teszel a kezedhez, és az világítani kezd. A Nap valójában ugyanezt teszi a növényekkel, a szövettel, a bőrrel és más dolgokkal.
     option.SSS_TYPE.comment = Beállítja, hogyan kerül a fény átszűrődése a világra.  §bBeépített:§r A shader dönti el, mi kapja meg. §bLabPBR SSS:§r A forráscsomag dönti el, mi kapja meg. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony
     option.MOB_SSS.comment = §bⓘ Mi ez?§r A fény átszűrődésének be- vagy kikapcsolása a mobokon. A játékosok is ide tartoznak. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony
     option.MISC_BLOCK_SSS.comment = §bⓘ Mi ez?§r A fény átszűrődésének be- vagy kikapcsolása vegyes blokkokon, amelyekhez talán nem illik. Ez főleg a fűre és a homokra vonatkozik. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony

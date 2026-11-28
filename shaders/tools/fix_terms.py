@@ -130,10 +130,12 @@ RULES = [
     (re.compile(r'automatikusan fény átszűrődését \(SSS\) alkalmaz rájuk'), 'automatikusan beállítja rajtuk a fény átszűrődését (SSS)'),
     (re.compile(r'^Fény átszűrődését ad '), 'Átszűrődő fényt ad '),
     (re.compile(r'A fény átszűrődése be- vagy kikapcsolása'), 'A fény átszűrődésének be- vagy kikapcsolása'),
-    (re.compile(r'amikor erős fényt teszel a kezedhez, és az világítani kezd'), 'amikor erős fényt teszel a kezedhez, és az kicsit átvilágít rajta'),
+    (re.compile(r'amikor erős fényt teszel a kezedhez, és az kicsit átvilágít rajta'), 'amikor erős fényt teszel a kezedhez, és az világítani kezd'),  # Hiveko 28 Nov
     # TM_WHITE_PATH "White Reachability": how easily bright colours turn white
     (re.compile(r'Fehér elérhetősége'), 'Kifehéredés mértéke'),
     (re.compile(r'milyen könnyen érik el a világosabb színek a fehéret'), 'milyen könnyen fehérednek ki a világos színek'),
+    # Distance Blur strengths: the button keeps "Táv.", the tooltip (new key) shows the full name
+    (re.compile(r'(?m)^(option\.WB_DB_(\w+)_I=Táv\. elmosódás – ([^\r\n]+?))(?=\r?$)(?!\r?\noption\.WB_DB_\2_I\.comment=)'), r'\1\noption.WB_DB_\2_I.comment=Távoli elmosódás – \3'),
 ]
 def fix(text):
     for rx, rep in RULES:
