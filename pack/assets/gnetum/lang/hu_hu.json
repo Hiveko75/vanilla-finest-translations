@@ -54,5 +54,19 @@
   "gnetum.config.element.debug_overlay": "Debugfelület (F3)",
   "gnetum.config.element.air_bar.tooltip": "A víz alatt fogyó buborékok.",
   "gnetum.config.element.info_bar.tooltip": "Az eszköztár feletti csík: a tapasztalatcsík, a lokátorcsík vagy lovaglás közben az ugráscsík.",
-  "gnetum.config.element.boss_bar.tooltip": "A főellenségek (Ender-sárkány, Sorvasztó) életerőcsíkja; a rajtaütések és a /bossbar csíkjai is ide tartoznak."
+  "gnetum.config.element.boss_bar.tooltip": "A főellenségek (Ender-sárkány, Sorvasztó) életerőcsíkja; a rajtaütések és a /bossbar csíkjai is ide tartoznak.",
+  "gnetum.config.element.xaerohud.hud": "Minitérkép",
+  "gnetum.config.element.xaerohud.hud.tooltip": "Xaero minitérképe és a hozzá tartozó kijelzések (koordináták, útpontok).",
+  "gnetum.config.element.info_bar_foreground": "Infósáv előtere",
+  "gnetum.config.element.info_bar_foreground.tooltip": "Ami az infósávra van rajzolva, például a lokátorcsík jelölői.",
+  "gnetum.config.element.flashback.hud": "Visszajátszó felület",
+  "gnetum.config.element.flashback.hud.tooltip": "A Flashback felvételkor és visszajátszáskor látható kijelzései.",
+  "gnetum.config.element.flashback.fake_screen": "Felvett képernyők",
+  "gnetum.config.element.flashback.fake_screen.tooltip": "A felvételen nyitva lévő képernyők (például a felszerelés) visszajátszás közben.",
+  "gnetum.config.element.horseman.horse_stats_tooltip": "Lovak tulajdonságai",
+  "gnetum.config.element.horseman.horse_stats_tooltip.tooltip": "A ló, szamár vagy láma sebessége, ugrásmagassága és életpontja, ha ránézel.",
+  "gnetum.config.element.jade.main": "Jade felülete",
+  "gnetum.config.element.jade.main.tooltip": "A célzott blokk vagy entitás adatai a képernyő tetején.",
+  "gnetum.config.element.pickupnotifications.notifications": "Felvett tárgyak értesítései",
+  "gnetum.config.element.pickupnotifications.notifications.tooltip": "A felvett tárgyak listája a képernyő szélén."
 }
