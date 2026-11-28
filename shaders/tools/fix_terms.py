@@ -358,6 +358,13 @@ RULES = [
     (re.compile(r'"Be"'), '"BE"'),
     (re.compile(r'((?:Ajánlott|Alapértelmezett|Alapérték): )Ki(?![^\W\d_])'), r'\1KI'),
     (re.compile(r'((?:Ajánlott|Alapértelmezett|Alapérték): )Be(?![^\W\d_])'), r'\1BE'),
+    # Specular texture: "Tükröződés (forráscsomag)" like the normal map's "Felületi egyenetlenség (forráscsomag)", Hiveko 28 Nov
+    (re.compile(r'^Spekuláris textúra$'), 'Tükröződés (forráscsomag)'),  # PBR_SPECULAR (values only reach fix())
+    (re.compile(r'A spekuláris textúra segítségével "fényessé" teszi a blokkokat\.'), 'A forráscsomag tükröződési textúrája (specular) alapján "fényessé" teszi a blokkokat.'),
+    (re.compile(r'^Spekuláris beállítások$'), 'Tükröződés beállításai'),  # screen.PBR_SPECULAR_SETTINGS
+    (re.compile(r'fejlett tükröző visszaverődések'), 'fejlett tükröződések'),
+    (re.compile(r'bármilyen tükröző visszaverődés megjelenjen'), 'bármilyen tükröződés megjelenjen'),
+    (re.compile(r'a LabPBR spekuláris textúrában tárolt'), 'a forráscsomag LabPBR anyagtextúrájában (specular) tárolt'),
 ]
 def fix(text):
     for rx, rep in RULES:

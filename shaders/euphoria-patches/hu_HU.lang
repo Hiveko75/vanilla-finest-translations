@@ -259,7 +259,7 @@ value.WATER_REFLECT_QUALITY.1=§eKrumpli
 value.WATER_REFLECT_QUALITY.2=§cKözepes
 
 option.BLOCK_REFLECT_QUALITY=Blokktükröződés minősége §e[*]§r
-option.BLOCK_REFLECT_QUALITY.comment=A tömör anyagokon megjelenő tükröződések minőségét állítja. §cMagas§r: a Nap/Hold csillanásai + fejlett tükröző visszaverődések. §eAlacsony§r: csak a Nap/Hold csillanásai. §e[*]§r Ahhoz, hogy bármilyen tükröző visszaverődés megjelenjen, a Forráscsomag-támogatás beállítás nem lehet Alap értéken.
+option.BLOCK_REFLECT_QUALITY.comment=A tömör anyagokon megjelenő tükröződések minőségét állítja. §cMagas§r: a Nap/Hold csillanásai + fejlett tükröződések. §eAlacsony§r: csak a Nap/Hold csillanásai. §e[*]§r Ahhoz, hogy bármilyen tükröződés megjelenjen, a Forráscsomag-támogatás beállítás nem lehet Alap értéken.
 value.BLOCK_REFLECT_QUALITY.0=§aKI
 value.BLOCK_REFLECT_QUALITY.1=§eAlacsony
 value.BLOCK_REFLECT_QUALITY.3=§cMagas
@@ -2925,7 +2925,7 @@ option.BETTER_LABPBR_AO=Anyag-AO támogatása
 option.BETTER_LABPBR_AO.comment=A közvetlen megvilágítást a LabPBR normáltextúrába sütött anyagszintű környezeti árnyékolás alapján sötétíti. §e[*]§r Ez a beállítás csak akkor működik, ha a "Forráscsomag-támogatás" értéke LabPBR
 
 option.BETTER_LABPBR_SSS=Fény átszűrődése (SSS)
-option.BETTER_LABPBR_SSS.comment=Az anyagokat hátulról átvilágítja a fény a LabPBR spekuláris textúrában tárolt fényátszűrődési érték alapján. Működik blokkokon, áttetsző blokkokon, entitásokon, ha az "Entitások árnyéka" be van kapcsolva, és blokkentitásokon, ha az értéke "Teljes". §e[*]§r Ez a beállítás csak akkor működik, ha a "Forráscsomag-támogatás" értéke LabPBR, és a "Valós idejű árnyékok" értéke Alacsony vagy magasabb.
+option.BETTER_LABPBR_SSS.comment=Az anyagokat hátulról átvilágítja a fény a forráscsomag LabPBR anyagtextúrájában (specular) tárolt fényátszűrődési érték alapján. Működik blokkokon, áttetsző blokkokon, entitásokon, ha az "Entitások árnyéka" be van kapcsolva, és blokkentitásokon, ha az értéke "Teljes". §e[*]§r Ez a beállítás csak akkor működik, ha a "Forráscsomag-támogatás" értéke LabPBR, és a "Valós idejű árnyékok" értéke Alacsony vagy magasabb.
 
 option.SHADOW_SATURATION=Árnyékok telítettsége
 option.SHADOW_SATURATION.comment=Az árnyékok és a fénynyalábok telítettségét állítja. §e[*]§r Ez a beállítás csak akkor működik, ha a "Valós idejű árnyékok" értéke Alacsony vagy magasabb.

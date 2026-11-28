@@ -205,7 +205,7 @@ value.WATER_REFLECT_QUALITY.1=§eKrumpli
 value.WATER_REFLECT_QUALITY.2=§cKözepes
 
 option.BLOCK_REFLECT_QUALITY=Blokktükröződés minősége §e[*]§r
-option.BLOCK_REFLECT_QUALITY.comment=A tömör anyagokon megjelenő tükröződések minőségét állítja. §cMagas§r: a Nap/Hold csillanásai + fejlett tükröző visszaverődések. §eAlacsony§r: csak a Nap/Hold csillanásai. §e[*]§r Ahhoz, hogy bármilyen tükröző visszaverődés megjelenjen, a Forráscsomag-támogatás beállítás nem lehet Alap értéken.
+option.BLOCK_REFLECT_QUALITY.comment=A tömör anyagokon megjelenő tükröződések minőségét állítja. §cMagas§r: a Nap/Hold csillanásai + fejlett tükröződések. §eAlacsony§r: csak a Nap/Hold csillanásai. §e[*]§r Ahhoz, hogy bármilyen tükröződés megjelenjen, a Forráscsomag-támogatás beállítás nem lehet Alap értéken.
 value.BLOCK_REFLECT_QUALITY.0=§aKI
 value.BLOCK_REFLECT_QUALITY.1=§eAlacsony
 value.BLOCK_REFLECT_QUALITY.3=§cMagas

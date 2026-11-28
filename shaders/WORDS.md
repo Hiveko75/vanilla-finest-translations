@@ -40,7 +40,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Normal map / Generated normals | Normáltérkép / Generált normálok |
 | Coated textures | Bevont textúrák |
 | Parallax Occlusion Mapping | Parallaxis takarásleképezés (POM) |
-| Specular | Spekuláris |
+| Specular (texture) | Tükröződés (forráscsomag) on the setting; "tükröződési textúra (specular)" in tooltips, "anyagtextúra (specular)" where it is about glow or light passing through |
 | Roughness / Porosity | Érdesség / Porozitás |
 | Emissive / Glowing | Világító |
 | Emission | Fénykibocsátás |
