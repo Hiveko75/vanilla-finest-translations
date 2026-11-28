@@ -961,13 +961,13 @@ option.EMISSIVE_ORES = Világító ércek
     value.EMISSIVE_ORES.0 = Ki
     value.EMISSIVE_ORES.1 = Be (nem írja felül a labPBR fénykibocsátást)
     value.EMISSIVE_ORES.2 = Be (felülírja a labPBR fénykibocsátást)
-option.EMISSIVE_ORES_STRENGTH = Világító ércek fényereje
+option.EMISSIVE_ORES_STRENGTH = Ércek fénykibocsátása
 
 option.EMISSIVE_TRIMS = Világító páncéldíszek
     value.EMISSIVE_TRIMS.0 = Ki
     value.EMISSIVE_TRIMS.1 = Be (nem írja felül a labPBR fénykibocsátást)
     value.EMISSIVE_TRIMS.2 = Be (felülírja a labPBR fénykibocsátást)
-option.EMISSIVE_TRIMS_STRENGTH = Világító páncéldíszek fényereje
+option.EMISSIVE_TRIMS_STRENGTH = Páncéldíszek fénykibocsátása
 
 option.PLANET_CURVATURE = Bolygógörbület §c(VOXYVAL NEM MŰKÖDIK!)
 option.CURVATURE_AMOUNT = Görbület mértéke

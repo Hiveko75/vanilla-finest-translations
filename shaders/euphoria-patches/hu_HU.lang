@@ -986,7 +986,7 @@ value.GLOWING_ORE_MASTER.0=KI
 value.GLOWING_ORE_MASTER.1=Stílus szerint
 value.GLOWING_ORE_MASTER.2=§aBE
 
-option.GLOWING_ORE_MULT=Ércragyogás erőssége
+option.GLOWING_ORE_MULT=Ércek fénykibocsátása
 option.GLOWING_ORE_MULT.comment=Meghatározza a világító ércek fénykibocsátásának erősségét.
 
 option.GLOWING_ORE_IRON=Világító vasérc
@@ -1009,7 +1009,7 @@ value.GLOWING_AMETHYST.0=KI
 value.GLOWING_AMETHYST.1=Kristály
 value.GLOWING_AMETHYST.2=Kristály és blokk
 
-option.GLOWING_LICHEN=Világító fénylő zuzmó
+option.GLOWING_LICHEN=Fénylő zuzmó fénye
 value.GLOWING_LICHEN.0=KI
 value.GLOWING_LICHEN.1=Zárt térben
 value.GLOWING_LICHEN.2=Mindig
@@ -2625,7 +2625,7 @@ value.EMISSIVE_FLOWERS_TYPE.0=Mind
 value.EMISSIVE_FLOWERS_TYPE.1=Hideg színek
 value.EMISSIVE_FLOWERS_TYPE.2=Meleg színek
 
-option.EMISSIVE_FLOWERS_STRENGTH=Ragyogás intenzitása
+option.EMISSIVE_FLOWERS_STRENGTH=Virágok fénykibocsátása
 
 option.DISTANCE_MIN_LIGHT=Barlangfény-halványulás
 option.DISTANCE_MIN_LIGHT.comment=A barlangok egyre sötétebbek lesznek, ahogy távolodnak tőled. Magasabb Barlangi megvilágítás értéknél szebbé teszi a barlangokat.

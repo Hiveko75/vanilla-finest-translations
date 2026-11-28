@@ -339,6 +339,13 @@ RULES = [
     (re.compile(r'(?m)^(option\.REDSTONE_IPBR_I=)Világítás erőssége$'), r'\1Fénykibocsátás erőssége'),
     (re.compile(r'(?m)^(option\.REDSTONE_IPBR_I\.comment=)A Redstone IntegratedPBR világításának erősségét állítja'), r'\1A redstone-blokkok világító pixeleinek erősségét állítja.'),
     (re.compile(r'(?m)^(screen\.MISC_EMISSIVE_SETTINGS=)Egyéb világító$'), r'\1Egyéb világító blokkok'),  # Hiveko 28 Nov
+    # glow names in line (Hiveko 28 Nov)
+    (re.compile(r'(?m)^(option\.GLOWING_ORE_MULT=)Ércragyogás erőssége'), r'\1Ércek fénykibocsátása'),
+    (re.compile(r'(?m)^(option\.EMISSIVE_FLOWERS_STRENGTH=)Ragyogás intenzitása'), r'\1Virágok fénykibocsátása'),
+    (re.compile(r'(?m)^(\s*option\.EMISSIVE_ORES_STRENGTH\s*=\s*)Világító ércek fényereje'), r'\1Ércek fénykibocsátása'),
+    (re.compile(r'(?m)^(\s*option\.EMISSIVE_TRIMS_STRENGTH\s*=\s*)Világító páncéldíszek fényereje'), r'\1Páncéldíszek fénykibocsátása'),
+    (re.compile(r'(?m)^(\s*option\.EMISSIVE_TYPE\s*=\s*)Mód$'), r'\1Fénykibocsátás módja'),
+    (re.compile(r'(?m)^(option\.GLOWING_LICHEN=)Világító fénylő zuzmó'), r'\1Fénylő zuzmó fénye'),
 ]
 def fix(text):
     for rx, rep in RULES:
