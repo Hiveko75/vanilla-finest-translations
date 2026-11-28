@@ -38,7 +38,7 @@
   "cloth_config.sound_physics_remastered.underwater_filter": "Víz alatti szűrő",
   "cloth_config.sound_physics_remastered.underwater_filter.description": "Ennyire szűri a hangot a mod, amikor a játékos víz alatt van. A 0.0 azt jelenti, hogy nincs szűrés, az 1.0 teljes szűrést jelent",
   "cloth_config.sound_physics_remastered.evaluate_ambient_sounds": "Környezeti hangok feldolgozása",
-  "cloth_config.sound_physics_remastered.evaluate_ambient_sounds.description": "Kapjanak-e hangfizikát az olyan környezeti hangok, mint a barlangok, a Nether vagy a víz alatti világ hangjai",
+  "cloth_config.sound_physics_remastered.evaluate_ambient_sounds.description": "Kapjanak-e hangfizikát az olyan környezeti hangok, mint a barlangok, az Alvilág vagy a víz alatti világ hangjai",
   "cloth_config.sound_physics_remastered.sound_blacklist_regex": "Hangok tiltólistája (regex)",
   "cloth_config.sound_physics_remastered.sound_blacklist_regex.description": "A mod minden lejátszott hangra alkalmazza ezt a regexet. Ha illeszkedik, a hang nem kap semmilyen hatást.",
   "cloth_config.sound_physics_remastered.environment_evaluation_ray_count": "Környezetfelmérő sugarak száma",

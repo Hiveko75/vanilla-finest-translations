@@ -472,7 +472,7 @@
   "gui.xaero_entity_category_friend": "Barát",
   "gui.xaero_entity_category_tracked": "Követett (pl. csoport/szövetségesek)",
   "gui.xaero_dimension_scaled_max_waypoint_distance": "Dimenzióarányos max. távolság",
-  "gui.xaero_box_dimension_scaled_max_waypoint_distance": "Az útpontok legnagyobb megjelenítési távolságát az aktuális dimenzió koordinátaarányával szorozza (pl. a Netherben 1/8).",
+  "gui.xaero_box_dimension_scaled_max_waypoint_distance": "Az útpontok legnagyobb megjelenítési távolságát az aktuális dimenzió koordinátaarányával szorozza (pl. az Alvilágban 1/8).",
   "gui.xaero_box_waypoints_distance2": "A helyi útpontok legnagyobb megjelenítési távolsága. A globális útpontokra nem vonatkozik. Alapértelmezés szerint a legnagyobb távolság az aktuális dimenzió koordinátaarányához igazodik. Ezt a \"Dimenzióarányos max. távolság\" beállítással kapcsolhatod ki vagy be.",
   "gui.xaero_waypoint_shared2": "%1$s megosztott egy \"%2$s\" nevű útpontot!",
   "gui.xaero_waypoint_shared_dimension2": "%1$s megosztott egy \"%2$s\" nevű útpontot innen: %3$s!",

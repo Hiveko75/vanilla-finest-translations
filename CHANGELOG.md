@@ -19,7 +19,8 @@
   Sorvasztó, Zombi falusi…), with the vanilla texts that mention them; "páncél" names, Lángpallos, Sorvadás
   and the netherite names stay as in Java. The Pale Garden is Fakó kert (Bedrock's name), to match
   Fakótölgy, also in the biome title, the camp maps and mod texts (Dungeons and Taverns, Immersive
-  Storms). Traveler's Titles calls the Nether "Alvilág".
+  Storms). The Nether as a place is "Alvilág", as in the film (advancements, game rules, Nether
+  Wastes = Alvilági pusztaság, alvilági erőd, and the mods' texts); blocks, items and the Nether-portál keep their names.
 - Opacity is "láthatóság" everywhere (74 texts, also vanilla's Háttér láthatósága and Szöveg láthatósága),
   instead of Java's long "átlátszatlanság".
 - Texts that mods write into their code, made translatable by Vanilla Finest Fixes (110 texts): Screenshot

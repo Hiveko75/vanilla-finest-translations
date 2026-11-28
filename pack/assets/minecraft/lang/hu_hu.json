@@ -447,5 +447,13 @@
   "slot.unknown": "Ismeretlen hely: '%s'",
   "tutorial.open_inventory.title": "Nyisd meg a felszereléstárad",
   "demo.help.inventory": "Használd a(z) %1$s gombot a felszereléstárad megnyitásához!",
-  "itemGroup.inventory": "Felszerelés"
+  "itemGroup.inventory": "Felszerelés",
+  "advancements.nether.explore_nether.description": "Fedezd fel az Alvilág minden biomját",
+  "advancements.nether.fast_travel.description": "Utazz 7 km felvilági távolságot az Alvilágban",
+  "advancements.nether.find_fortress.description": "Ostromolj meg egy alvilági erődöt",
+  "advancements.nether.root.title": "Alvilág",
+  "advancements.nether.uneasy_alliance.description": "Ments ki egy Ghastot az Alvilágból, hozd át épségben a Felvilágba... majd öld meg",
+  "biome.minecraft.nether_wastes": "Alvilági pusztaság",
+  "gamerule.allowEnteringNetherUsingPortals": "Alvilág engedélyezése",
+  "gamerule.allowEnteringNetherUsingPortals.description": "Azt szabályozza, hogy a játékosok beléphetnek-e az Alvilágba portálokon át"
 }
