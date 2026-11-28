@@ -113,6 +113,9 @@ RULES = [
     (re.compile(r'^(?:Égfény|Égbolt fényének) felszín alatti szóródása(?: \(SSS\))?$'), 'SSS az égbolt fényéből'),  # short enough for a button
     (re.compile(r'^Blokkfény felszín alatti szóródása(?: \(SSS\))?$'), 'SSS a blokkfényből'),
     (re.compile(r'"Felszín alatti szóródás"'), '"Felszín alatti szóródás (SSS)"'),
+    # the short SSS names keep their full name at the start of the tooltip
+    (re.compile(r'^(A leveleken, növényeken és más áttetsző anyagokon átvilágít az égbolt fénye)'), r'Égbolt fényének felszín alatti szóródása (SSS). \1'),
+    (re.compile(r'^(A leveleken, növényeken és más áttetsző anyagokon átvilágítanak a mögöttük lévő blokkfényforrások)'), r'Blokkfény felszín alatti szóródása (SSS). \1'),
 ]
 def fix(text):
     for rx, rep in RULES:
