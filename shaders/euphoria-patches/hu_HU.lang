@@ -2665,10 +2665,10 @@ option.CAVE_SMOKE.comment=Barlangban füsteffektet ad a volumetrikus blokkfényk
 
 option.WAVING_SUGAR_CANE=Hullámzó cukornád
 
-option.SUN_GLARE_AMOUNT=Napvakítás mértéke
+option.SUN_GLARE_AMOUNT=Nap fényudvarának mértéke
 value.SUN_GLARE_AMOUNT.0=KI
 
-option.MOON_GLARE_AMOUNT=Holdvakítás mértéke
+option.MOON_GLARE_AMOUNT=Hold fényudvarának mértéke
 value.MOON_GLARE_AMOUNT.0=KI
 
 option.SUN_MOON_IPBR=Nap/Hold IPBR

@@ -220,6 +220,10 @@ RULES = [
     (re.compile(r'Elhalványulás a távolban'), 'Színtelenítés a távolban'),
     (re.compile(r'(?m)^(option\.PURKINJE_RENDER_DISTANCE_FADE(?:_NETHER|_END)?)(=[^\r\n]*?)(?=\r?$)(?!\r?\n\1\.comment=)'),
      r'\1\2\n\1.comment=A távolban a fényforrások nem csökkentik a színtelenítést. Minél nagyobb az érték, annál közelebbről érvényes ez. 0: nincs hatása.'),
+    # Sun/Moon glare = fényudvar (Hiveko 28 Nov)
+    (re.compile(r'Napvakítás mértéke'), 'Nap fényudvarának mértéke'),
+    (re.compile(r'Holdvakítás mértéke'), 'Hold fényudvarának mértéke'),
+    (re.compile(r'Napvakítás – '), 'Nap fényudvara – '),
 ]
 def fix(text):
     for rx, rep in RULES:
