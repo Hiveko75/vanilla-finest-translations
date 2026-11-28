@@ -857,7 +857,7 @@ option.REDUCE_CLOSE_PARTICLES.comment=Halványítja a kamerához közeli részec
 option.SNOWY_WORLD=Havas világ
 option.SNOWY_WORLD.comment=Az egész világot hóval borítja.
 
-option.SHOW_LIGHT_LEVEL=Fényerőszintek mutatása
+option.SHOW_LIGHT_LEVEL=Fényerőszint megjelenítése
 option.SHOW_LIGHT_LEVEL.comment=A Felszíni világban: a sárga azt jelenti, hogy éjszaka teremhetnek ott szörnyek, a vörös azt, hogy bármikor. Az Alvilágban és az Endben: a sárga azt jelenti, hogy néhány szörny teremhet ott, a vörös azt, hogy az összes. §e[*]§r A pontos eredményhez kapcsold ki a Simított megvilágítást.
 value.SHOW_LIGHT_LEVEL.0=KI
 value.SHOW_LIGHT_LEVEL.1=Pókszemmel a kézben

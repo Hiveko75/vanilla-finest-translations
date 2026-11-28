@@ -294,6 +294,7 @@ RULES = [
     (re.compile(r'szemfényvesztők'), 'illuzionisták'),
     (re.compile(r'Szemfényvesztő'), 'Illuzionista'),
     (re.compile(r'szemfényvesztő'), 'illuzionista'),
+    (re.compile(r'Fényerőszintek mutatása'), 'Fényerőszint megjelenítése'),  # SHOW_LIGHT_LEVEL, Hiveko 28 Nov
 ]
 def fix(text):
     for rx, rep in RULES:
