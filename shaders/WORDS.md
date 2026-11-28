@@ -72,6 +72,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Generated Normals | Generált felületi mélység ("Water Generated Normals": Víz generált felületi mélysége) |
 | Coated Textures | Felületi bevonat |
 | Bloom | Ragyogás ("Ragyogás erőssége", "Ragyogás simasága"); the main switch "Ragyogás (Bloom)"; Bloomy Fog "Ragyogás ködben", underwater "Ragyogás víz alatt" (no fog under water) |
+| Skylight | Az égbolt fénye (never "égfény"); "Skylight Subsurface Scatter": Égbolt fényének felszín alatti szóródása |
 | Multiplier, Factor | No "szorzó": what it changes, e.g. Bloom erőssége, Nap mérete, Felhők sebessége, Felhők – vörös, Expozíció |
 | Default | Alapértelmezett (long on value buttons: "Alap" would fit better) |
 

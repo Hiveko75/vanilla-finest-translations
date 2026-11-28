@@ -929,7 +929,7 @@ option.GLOWING_COLORED_PARTICLES=Világító részecskék kényszerítése §c[-
 option.GLOWING_COLORED_PARTICLES.comment=Világítóvá tesz minden olyan részecskét, amely technikailag "színezett". §c[-]§r Ezt a beállítást nem ajánlom általános játékhoz, mert sok olyan részecske is ragyogni kezd tőle, amelynek az anyaga egyáltalán nem világíthatna.
 
 option.CAVE_LIGHTING=Barlangi megvilágítás erőssége
-option.CAVE_LIGHTING.comment=További megvilágítást ad azoknak a területeknek, ahová nem jut égfény. §e[*]§r A barlangi megvilágításra a Videobeállítások "Fényerő" csúszkája is hat. §c[-]§r Ha nagyon megváltoztatod ezt a beállítást, felborulhat a megvilágítás egyensúlya.
+option.CAVE_LIGHTING.comment=További megvilágítást ad azoknak a területeknek, ahová nem jut el az égbolt fénye. §e[*]§r A barlangi megvilágításra a Videobeállítások "Fényerő" csúszkája is hat. §c[-]§r Ha nagyon megváltoztatod ezt a beállítást, felborulhat a megvilágítás egyensúlya.
 
 option.AMBIENT_MULT=Árnyékfény erőssége
 option.AMBIENT_MULT.comment=Meghatározza, mennyi környezeti fény látszik az árnyékokban. §c[-]§r Ha nagyon megváltoztatod ezt a beállítást, felborulhat a megvilágítás egyensúlya.
@@ -1082,7 +1082,7 @@ value.WAVING_I.2.00=2.00 §c[-]
 value.WAVING_I.50.0=§cŐrült
 
 option.NO_WAVING_INDOORS=Nincs hullámzás zárt térben
-option.NO_WAVING_INDOORS.comment=Az égfény alapján megakadályozza, hogy a blokkok zárt térben mozogjanak. §c[-]§r Ha ez be van kapcsolva, az gondot okozhat néhány forráscsomaggal vagy moddal.
+option.NO_WAVING_INDOORS.comment=Az égbolt fénye alapján megakadályozza, hogy a blokkok zárt térben mozogjanak. §c[-]§r Ha ez be van kapcsolva, az gondot okozhat néhány forráscsomaggal vagy moddal.
 
 option.WAVING_I_RAIN_MULT=§eHullámzás esőben§r
 option.WAVING_I_RAIN_MULT.comment=Megszorozza a hullámzás sebességét és intenzitását esőben. §c[-]§r Túl nagy intenzitásnál a hullámzó blokkok belelóghatnak más blokkokba, majd újra kibújhatnak belőlük. §c[-]§r Ez a beállítás 100 fölé emelve ronthatja a teljesítményt.
@@ -2637,8 +2637,8 @@ option.SSS_STRENGTH=Felszín alatti szóródás
 value.SSS_STRENGTH.0=KI
 value.SSS_STRENGTH.1=BE
 
-option.SKYLIGHT_SSS=Égfény felszín alatti szóródása
-option.SKYLIGHT_SSS.comment=A leveleken, növényeken és más áttetsző anyagokon átvilágít az égfény, ezért ragyogni látszanak; ez leginkább akkor látható, ha alulról nézel fel rájuk. Mindig be van kapcsolva, ha a "Javított LabPBR" menüben a "Felszín alatti szóródás" be van kapcsolva. §e[*]§r Ez a beállítás csak akkor működik, ha a "Felszín alatti szóródás" be van kapcsolva, és csak a Felvilágban.
+option.SKYLIGHT_SSS=Égbolt fényének felszín alatti szóródása
+option.SKYLIGHT_SSS.comment=A leveleken, növényeken és más áttetsző anyagokon átvilágít az égbolt fénye, ezért ragyogni látszanak; ez leginkább akkor látható, ha alulról nézel fel rájuk. Mindig be van kapcsolva, ha a "Javított LabPBR" menüben a "Felszín alatti szóródás" be van kapcsolva. §e[*]§r Ez a beállítás csak akkor működik, ha a "Felszín alatti szóródás" be van kapcsolva, és csak a Felvilágban.
 
 option.BLOCKLIGHT_SSS=Blokkfény felszín alatti szóródása
 option.BLOCKLIGHT_SSS.comment=A leveleken, növényeken és más áttetsző anyagokon átvilágítanak a mögöttük lévő blokkfényforrások, ezért ragyogni látszanak, és enyhén a fény színét is felveszik. Mindig be van kapcsolva, ha a "Javított LabPBR" menüben a "Felszín alatti szóródás" be van kapcsolva. §e[*]§r Ez a beállítás csak akkor működik, ha a "Felszín alatti szóródás" és a "Színes megvilágítás" be van kapcsolva.
@@ -3097,7 +3097,7 @@ value.PHOTONICS_HANDHELD_MODE.2=Egyetlen
 option.PHOTONICS_AMBIENT_LIGHT_MULT=Környezeti fény erőssége
 option.PHOTONICS_AMBIENT_LIGHT_MULT.comment=Azt állítja be, mennyi alapértelmezett környezeti fény látsszon a Photonics megvilágítása mellett. §e[*]§r Ez a beállítás csak akkor működik, ha a Photonics telepítve van.
 
-option.PHOTONICS_COMBINED_GI=Égfény-GI bevonása
+option.PHOTONICS_COMBINED_GI=Égbolt fénye a GI-ben
 option.PHOTONICS_COMBINED_GI.comment=Azt adja meg, hogy a globális megvilágítás a szokásos útja helyett a ReSTIR zajszűrőjén menjen-e át. \nSokkal erősebb GI-t ad, de rontja a teljesítményt, és zajosabb\n\n§cNAGY HATÁS A TELJESÍTMÉNYRE. §b[*]§r Ajánlott legalább 5 zajszűrőmenettel használni.
 
 option.PHOTONICS_MAX_ALLOWED_DISTANCE=Engedélyezett távolság

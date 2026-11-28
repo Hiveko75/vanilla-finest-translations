@@ -30,7 +30,7 @@ option.MOONPHASE_BASED_MOONLIGHT = Holdfázis szerinti fényerő
 option.LIGHTLEAKFIX_MODE = "Fényszivárgás-javító" mód
     value.LIGHTLEAKFIX_MODE.0 = Nincs. §cA napfény átszivárog a falakon§r
     value.LIGHTLEAKFIX_MODE.1 = Réskitöltés/nagyítás. §cSzögletes árnyékok§r
-    value.LIGHTLEAKFIX_MODE.2 = Égfénytérkép szintjei. §cAlacsony szinteken nincs napfény§r
+    value.LIGHTLEAKFIX_MODE.2 = Ég fényereje szerint. §cGyenge fényben nincs napfény§r
 
 option.colortype = színezési mód
     value.colortype.1 = RGB szín (fent)
