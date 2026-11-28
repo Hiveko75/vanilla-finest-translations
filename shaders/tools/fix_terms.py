@@ -318,6 +318,13 @@ RULES = [
     (re.compile(r'IPBR\+ részecskefunkciók'), 'IPBR+ részecskék'),
     (re.compile(r'(?m)^(option\.IPBR_PARTICLE_FEATURES\.comment=)Több funkciót is bekapcsol a részecskéken, például a világító lávarészecskéket és a jobb színű vízrészecskéket\.'),
      r'\1Szebb részecskéket ad: például világítanak a lávából felcsapó részecskék, és élethűbb színűek a vízrészecskék.'),
+    # Normal map strength = Felületi egyenetlenség (Hiveko 28 Nov); EP/Complementary also have GN, so "(forráscsomag)"
+    (re.compile(r'(?m)^(option\.NORMAL_MAP_STRENGTH=)Normáltérkép erőssége$'), r'\1Felületi egyenetlenség (forráscsomag)'),
+    (re.compile(r'(?m)^(\s*option\.NORMAL_MAP_MULT\s*=\s*)Normáltérkép erőssége'), r'\1Felületi egyenetlenség'),
+    (re.compile(r'(?m)^(option\.NORMAL_MAP_STRENGTH\.comment=)A felületek domború részleteinek erősségét állítja\.'),
+     r'\1A forráscsomag normáltérképének (felületi egyenetlenség) erőssége: a textúrák domború részletei.'),
+    (re.compile(r'(?m)^(\s*option\.NORMAL_MAP_MULT)(\s*=\s*)([^\r\n]*?)(?=\r?$)(?!\r?\n\s*option\.NORMAL_MAP_MULT\.comment)'),
+     r'\1\2\3\n\1.comment\2A forráscsomag normáltérképének (felületi egyenetlenség) erőssége: a textúrák domború részletei.'),
 ]
 def fix(text):
     for rx, rep in RULES:

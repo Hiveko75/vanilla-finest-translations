@@ -953,8 +953,8 @@ option.EMISSIVE_LAPIS_BLOCK=Világító lazuritblokk
 option.GLOWING_ARMOR_TRIM=Világító páncéldísz §e[*]§r
 option.GLOWING_ARMOR_TRIM.comment=Világítóvá teszi a páncéldíszeket. §e[*]§r Ez a funkció csak Irisen működik, mert az Optifine nem tudja felismerni a páncéldíszeket.
 
-option.NORMAL_MAP_STRENGTH=Normáltérkép erőssége
-option.NORMAL_MAP_STRENGTH.comment=A felületek domború részleteinek erősségét állítja. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
+option.NORMAL_MAP_STRENGTH=Felületi egyenetlenség (forráscsomag)
+option.NORMAL_MAP_STRENGTH.comment=A forráscsomag normáltérképének (felületi egyenetlenség) erőssége: a textúrák domború részletei. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
 
 option.CUSTOM_EMISSION_INTENSITY=Egyéni fénykibocsátás intenzitása
 option.CUSTOM_EMISSION_INTENSITY.comment=A világító felületek intenzitását állítja. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
