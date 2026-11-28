@@ -81,14 +81,18 @@ RULES = [
     (re.compile(r'milyen felbontásban jelenjenek meg a zajjal bevont textúrák'), 'milyen felbontásban jelenjen meg a zajból készült felületi bevonat'),
     (re.compile(r'([Bb])evont textúrák'), lambda m: ('F' if m.group(1) == 'B' else 'f') + 'elületi bevonat'),
     # Bloom: main switch "Fényragyogás (Bloom)", everything else "ragyogás" (Hiveko, 28 Nov; replaces Fényudvar)
-    (re.compile(r'^(§e)?(?:Bloom|Fényudvar \(Bloom\))(§r)?$'), lambda m: (m.group(1) or '') + 'Fényragyogás (Bloom)' + (m.group(2) or '')),
-    (re.compile(r'"(?:Bloom|Fényudvar \(Bloom\))" beállítás'), '"Fényragyogás (Bloom)" beállítás'),
+    (re.compile(r'^(§e)?(?:Bloom|Fényudvar \(Bloom\)|Fényragyogás \(Bloom\))(§r)?$'), lambda m: (m.group(1) or '') + 'Ragyogás (Bloom)' + (m.group(2) or '')),
+    (re.compile(r'"(?:Bloom|Fényudvar \(Bloom\)|Fényragyogás \(Bloom\))" beállítás'), '"Ragyogás (Bloom)" beállítás'),
     (re.compile(r'^(?:Bloomos|Fényudvaros) köd erőssége$'), 'Ragyogás ködben'),
-    (re.compile(r'^Víz alatti (?:bloomos|fényudvaros) köd erőssége$'), 'Ragyogás víz alatti ködben'),
+    (re.compile(r'^Víz alatti (?:bloomos|fényudvaros) köd erőssége$'), 'Ragyogás víz alatt'),
     (re.compile(r'^(?:Bloomos|Fényudvaros) eső/hó erőssége$'), 'Ragyogás esőben és hóban'),
     (re.compile(r'A fényes dolgok ragyogásának, valamint az eső és a barlangi pára okozta (?:bloomnak|fényudvarnak) az intenzitását'),
      'A fényes dolgok, valamint az eső és a barlangi pára okozta ragyogás intenzitását'),
     (re.compile(r'A (?:bloom|fényudvar) az a lágy ragyogás'), 'A ragyogás az a lágy fény'),
+    (re.compile(r'^Ragyogás víz alatti ködben$'), 'Ragyogás víz alatt'),  # no fog under water
+    (re.compile(r'^(Ragyogás|Fényudvar|Bloom) simítása'), 'Ragyogás simasága'),
+    (re.compile(r'A (?:ragyogás|fényudvar|bloom) simítása a TAA'), 'A Ragyogás simasága beállítás a TAA'),
+    (re.compile(r'^(?:Ragyogás|Fényudvar|Bloom) beállításai$'), 'Ragyogás (Bloom) beállításai'),
     (re.compile(r'(?<!\()\b([Bb])loom(hoz|nak|tól|)\b|\b([Ff])ényudvar(hoz|nak|tól|)\b'),
      lambda m: (('R' if (m.group(1) or m.group(3)) in 'BF' else 'r') + 'agyogás'
                 + {'hoz': 'hoz', 'nak': 'nak', 'tól': 'tól', '': ''}[m.group(2) if m.group(1) else m.group(4)])),

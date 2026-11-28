@@ -92,4 +92,4 @@ Saturation → telítettség · Desaturation → színtelítettség csökkentés
 - Chunk → chunk · Render distance → látótávolság (vanilla) · FOV → látószög (FOV) · tick → tick
 
 Bloom
-→ ragyogás (Hiveko, 28 Nov): "Ragyogás erőssége", "Ragyogás simítása"; the main on/off switch "Fényragyogás (Bloom)"; Bloomy Fog "Ragyogás ködben" (underwater: "Ragyogás víz alatti ködben", rain/snow: "Ragyogás esőben és hóban").
+→ ragyogás (Hiveko, 28 Nov): "Ragyogás erőssége", "Ragyogás simasága" (Smoothing); the main on/off switch "Ragyogás (Bloom)", its page "Ragyogás (Bloom) beállításai"; Bloomy Fog "Ragyogás ködben", underwater "Ragyogás víz alatt" (no fog under water), rain/snow "Ragyogás esőben és hóban".
