@@ -198,6 +198,7 @@ RULES = [
     # Improved = Jobb (Hiveko 28 Nov); real fixes keep "javítás"
     (re.compile(r'Javított (időjárás-textúrák|üveg|LabPBR|tükröződések)'), r'Jobb \1'),
     (re.compile(r'az időjárás-textúrák javított kezelését'), 'az időjárás-textúrák jobb kezelését'),
+    (re.compile(r'jobb kezelését, amely jobb színeket ad'), 'jobb kezelését, amely szebb színeket ad'),
 ]
 def fix(text):
     for rx, rep in RULES:

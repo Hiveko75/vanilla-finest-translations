@@ -567,7 +567,7 @@ option.SUN_MOON_DURING_RAIN=Nap/Hold esőben §e[*]§r
 option.SUN_MOON_DURING_RAIN.comment=Azt határozza meg, hogy esőben látszik-e a Nap és a Hold. §e[*]§r Ez a beállítás az esőben látható megvilágítás egyensúlyát is megváltoztatja.
 
 option.IMPROVED_RAIN_DEFINE=Jobb időjárás-textúrák
-option.IMPROVED_RAIN_DEFINE.comment=Bekapcsolja az időjárás-textúrák jobb kezelését, amely jobb színeket ad, és kijavítja azt a Minecraft-hibát is, hogy az eső/hó nem látszik a színes vagy módosított üveg mögött.
+option.IMPROVED_RAIN_DEFINE.comment=Bekapcsolja az időjárás-textúrák jobb kezelését, amely szebb színeket ad, és kijavítja azt a Minecraft-hibát is, hogy az eső/hó nem látszik a színes vagy módosított üveg mögött.
 value.IMPROVED_RAIN_DEFINE.0=KI
 value.IMPROVED_RAIN_DEFINE.1=BE
 
