@@ -307,8 +307,10 @@ RULES = [
     # Hiveko 28 Nov: no "Generált" in the GN names (the (GN) on the switch says it); "automatikusan generált" stays
     (re.compile(r'(?m)^(option\.GENERATED_NORMAL_ENTITY_MULT=)Gen\. normálok entitásokon$'), r'\1Felületi egyenetlenség entitásokon'),
     (re.compile(r'Víz generált felületi egyenetlensége'), 'Víz felületi egyenetlensége'),
-    (re.compile(r'Generált felületi egyenetlenség'), 'Felületi egyenetlenség'),
-    (re.compile(r'generált felületi egyenetlenség'), 'felületi egyenetlenség'),
+    # only in setting names; tooltips keep "generált" (Hiveko: "in tooltips they can stay")
+    (re.compile(r'(?m)^((?:\s*)(?:option|screen)\.[A-Za-z0-9_]+\s*=\s*)Generált felületi egyenetlenség'), r'\1Felületi egyenetlenség'),
+    (re.compile(r'(?m)^(option\.GENERATED_NORMALS\.comment=)Felületi egyenetlenség \(GN,'), r'\1Generált felületi egyenetlenség (GN,'),
+    (re.compile(r'(?m)^((?:option|screen)\.[A-Za-z0-9_]+\.comment=[^\n]*?)\b([Aa]) felületi egyenetlenség \(GN\)'), r'\1\2 generált felületi egyenetlenség (GN)'),
 ]
 def fix(text):
     for rx, rep in RULES:
