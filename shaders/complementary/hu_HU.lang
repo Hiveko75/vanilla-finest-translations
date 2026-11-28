@@ -655,7 +655,7 @@ value.PIXEL_SCALE.4=8x
 value.PIXEL_SCALE.5=16x
 
 option.BLOOM_ENABLED=§eRagyogás (Bloom)§r
-option.BLOOM_ENABLED.comment=Bekapcsolja a fényes tárgyak és a páratartalom okozta elmosódott ragyogást. §c[-]§r Ez az effekt ronthatja a teljesítményt.
+option.BLOOM_ENABLED.comment=Bekapcsolja a fényes tárgyak és a páratartalom okozta elmosódott, fényudvarszerű ragyogást. §c[-]§r Ez az effekt ronthatja a teljesítményt.
 value.BLOOM_ENABLED.-1=KI
 value.BLOOM_ENABLED.1=§eBE
 

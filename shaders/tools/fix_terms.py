@@ -96,6 +96,7 @@ RULES = [
     (re.compile(r'(?<!\()\b([Bb])loom(hoz|nak|tól|)\b|\b([Ff])ényudvar(hoz|nak|tól|)\b'),
      lambda m: (('R' if (m.group(1) or m.group(3)) in 'BF' else 'r') + 'agyogás'
                 + {'hoz': 'hoz', 'nak': 'nak', 'tól': 'tól', '': ''}[m.group(2) if m.group(1) else m.group(4)])),
+    (re.compile(r'okozta elmosódott ragyogást\.'), 'okozta elmosódott, fényudvarszerű ragyogást.'),
 ]
 def fix(text):
     for rx, rep in RULES:
