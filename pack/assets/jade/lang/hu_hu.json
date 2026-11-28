@@ -230,7 +230,7 @@
   "config.jade.hide_from_tab_list_desc": "A játékoslista megjelenítésekor elrejti a felületet.",
   "config.jade.hide_from_tab_list_extra_msg": "tab,játékoslista,playerlist",
   "config.jade.hide_from_guis": "Elrejtés GUI-knál",
-  "config.jade.hide_from_guis_desc": "A legtöbb GUI megjelenésekor elrejti a felületet.",
+  "config.jade.hide_from_guis_desc": "A legtöbb képernyő (GUI) megnyitásakor elrejti a Jade felületét.",
   "config.jade.boss_bar_overlap": "Főellenségcsík átfedése",
   "config.jade.boss_bar_overlap_extra_msg": "főellenség,jelzőcsík,boss,elrejtés,letolás,le,bossbars",
   "config.jade.boss_bar_overlap_no_operation": "Nincs teendő",
