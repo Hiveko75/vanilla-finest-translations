@@ -117,6 +117,8 @@ RULES = [
     (re.compile(r'^(A leveleken, növényeken és más áttetsző anyagokon átvilágít az égbolt fénye)'), r'Égbolt fényének felszín alatti szóródása (SSS, Subsurface Scattering). \1'),
     (re.compile(r'^(A leveleken, növényeken és más áttetsző anyagokon átvilágítanak a mögöttük lévő blokkfényforrások)'), r'Blokkfény felszín alatti szóródása (SSS, Subsurface Scattering). \1'),
     (re.compile(r'^(Égbolt fényének|Blokkfény) felszín alatti szóródása \(SSS\)\. '), r'\1 felszín alatti szóródása (SSS, Subsurface Scattering). '),
+    (re.compile(r'^Blokkfény felszín alatti szóródása \(SSS, Subsurface Scattering\)\. '), 'Blokkok fényének felszín alatti szóródása (SSS, Subsurface Scattering). '),
+    (re.compile(r'^SSS a blokkfényből$'), 'SSS a blokkok fényéből'),
 ]
 def fix(text):
     for rx, rep in RULES:
