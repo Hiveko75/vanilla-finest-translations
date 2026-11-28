@@ -166,7 +166,7 @@
   "minihud.config.generic.comment.lightLevelRange": "Ekkora hatótávban (blokkban) jelenik meg a fényszint-kijelzés",
   "minihud.config.generic.comment.lightLevelRenderOffset": "A fényszint-kijelzés relatív megjelenítési eltolása.\nA blokk felületével való esetleges z-fighting (villódzás) ellen segít.\nTartomány: 0.0 - 1.0",
   "minihud.config.generic.comment.lightLevelRenderThrough": "Ha be van kapcsolva, a fényszint-kijelzés\na blokkokon át is látszik",
-  "minihud.config.generic.comment.lightLevelSkipBlockCheck": "Kihagyja-e a fényszint-kijelzés az alatta lévő blokk\nteremthetőség-ellenőrzését. Így a fedőréteg\nlapok, üveg és hasonlók tetején is megjelenik.",
+  "minihud.config.generic.comment.lightLevelSkipBlockCheck": "Kihagyja-e a fényszint-kijelzés az alatta lévő blokk\nteremthetőség-ellenőrzését. Így a kijelzés\nlapok, üveg és hasonlók tetején is megjelenik.",
   "minihud.config.generic.comment.lightLevelThresholdDim": "A §olegnagyobb§r fényszint, amely még \"félhomályosnak\" számít.\nEz egy tetszés szerint megadható köztes szint a \"sötét\" és a \"biztonságos\" között.\nA kikapcsolásához állítsd a biztonságos küszöb alá.",
   "minihud.config.generic.comment.lightLevelThresholdSafe": "Az a fényszintküszöb, amely már biztonságosnak számít",
   "minihud.config.generic.comment.lightLevelUnderWater": "Megjelenjen-e a fényszint-kijelzés víz alatt",
