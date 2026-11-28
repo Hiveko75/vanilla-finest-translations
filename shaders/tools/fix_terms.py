@@ -332,6 +332,12 @@ RULES = [
     # Hiveko 28 Nov 13:49: one word for glow
     (re.compile(r'Fénykibocsátás \(forráscsomag\)'), 'Forráscsomag fénykibocsátása'),
     (re.compile(r'IPBR\+ világítás forrása'), 'IPBR+ fénykibocsátás forrása'),
+    # Redstone page (Hiveko 28 Nov)
+    (re.compile(r'(?m)^(screen\.IPBR_REDSTONE=)Integrált redstone-PBR$'), r'\1Redstone IPBR+'),
+    (re.compile(r'(?m)^(option\.REDSTONE_IPBR=)Redstone IntegratedPBR$'), r'\1Redstone IPBR+'),
+    (re.compile(r'(?m)^(screen\.IPBR_REDSTONE\.comment=)A redstone-ra vonatkozó IntegratedPBR beállításai\.'), r'\1A redstone-blokkok IPBR+ fénykibocsátásának beállításai.'),
+    (re.compile(r'(?m)^(option\.REDSTONE_IPBR_I=)Világítás erőssége$'), r'\1Fénykibocsátás erőssége'),
+    (re.compile(r'(?m)^(option\.REDSTONE_IPBR_I\.comment=)A Redstone IntegratedPBR világításának erősségét állítja'), r'\1A redstone-blokkok világító pixeleinek erősségét állítja.'),
 ]
 def fix(text):
     for rx, rep in RULES:
