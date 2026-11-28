@@ -201,6 +201,10 @@ RULES = [
     (re.compile(r'jobb kezelését, amely jobb színeket ad'), 'jobb kezelését, amely szebb színeket ad'),
     (re.compile(r'Csillagköd holdfeltétele'), 'Csillagködök holdfázisa'),  # NEBULA_MOON_CONDITION, Hiveko 28 Nov
     (re.compile(r'Részleges holdak'), 'Növő és fogyó hold'),  # NEBULA_MOON_CONDITION value, Hiveko 28 Nov
+    # Darkness desaturation names shortened (Hiveko 28 Nov)
+    (re.compile(r'Színtelítettség csökkentése sötétben'), 'Színtelítettség sötétben'),
+    (re.compile(r'Színtelítettség csökkentése barlangban'), 'Színtelítettség barlangokban'),
+    (re.compile(r'Színtelítettség csökkentése holdfázis szerint'), 'Színtelítettség holdfázis szerint'),
 ]
 def fix(text):
     for rx, rep in RULES:

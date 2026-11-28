@@ -460,7 +460,7 @@ option.T_SATURATION.comment=A kép általános színességét állítja.
 option.T_VIBRANCE=Halványabb színek telítettsége
 option.T_VIBRANCE.comment=Más néven "Vibrance". A kép színességét állítja, de az eleve színes képpontokra kevésbé hat.
 
-option.TM_DARK_DESATURATION=Színtelítettség csökkentése sötétben
+option.TM_DARK_DESATURATION=Színtelítettség sötétben
 option.TM_DARK_DESATURATION.comment=Azt állítja be, mennyire csökkenjen a színek telítettsége a sötétebb területeken.
 
 option.TM_WHITE_PATH=Kifehéredés mértéke
