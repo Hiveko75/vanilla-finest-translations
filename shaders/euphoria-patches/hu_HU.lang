@@ -400,8 +400,8 @@ value.LIGHTSHAFT_BEHAVIOUR.3=Extrém §c[-]
 option.LIGHTSHAFT_SMOKE=§eFüstös fénynyalábok§r
 option.LIGHTSHAFT_SMOKE.comment=Volumetrikus füstöt ad a fénynyalábokhoz. §c[-]§r Ez az effekt súlyosan ronthatja a teljesítményt.
 
-option.SPECIAL_PALE_GARDEN_LIGHTSHAFTS=Fakó kert különleges fénynyalábjai
-option.SPECIAL_PALE_GARDEN_LIGHTSHAFTS.comment=Különösen látványossá teszi a fénynyalábokat a "Fakó kert" biomban.
+option.SPECIAL_PALE_GARDEN_LIGHTSHAFTS=Fakó liget különleges fénynyalábjai
+option.SPECIAL_PALE_GARDEN_LIGHTSHAFTS.comment=Különösen látványossá teszi a fénynyalábokat a "Fakó liget" biomban.
 
 option.LIGHTSHAFT_NOON_I=Fénynyalábok erőssége délben
 option.LIGHTSHAFT_SUNSET_I=Fénynyalábok erőssége napnyugtakor
@@ -922,7 +922,7 @@ option.SNOWY_WORLD=Havas világ
 option.SNOWY_WORLD.comment=Az egész világot hóval borítja.
 
 option.SHOW_LIGHT_LEVEL=Fényerőszintek mutatása
-option.SHOW_LIGHT_LEVEL.comment=A Felvilágban: a sárga azt jelenti, hogy éjszaka teremhetnek ott szörnyek, a vörös azt, hogy bármikor. Az Alvilágban és az Endben: a sárga azt jelenti, hogy néhány szörny teremhet ott, a vörös azt, hogy az összes. §e[*]§r A pontos eredményhez kapcsold ki a Simított megvilágítást.
+option.SHOW_LIGHT_LEVEL.comment=A Felszíni világban: a sárga azt jelenti, hogy éjszaka teremhetnek ott szörnyek, a vörös azt, hogy bármikor. Az Alvilágban és az Endben: a sárga azt jelenti, hogy néhány szörny teremhet ott, a vörös azt, hogy az összes. §e[*]§r A pontos eredményhez kapcsold ki a Simított megvilágítást.
 value.SHOW_LIGHT_LEVEL.0=KI
 value.SHOW_LIGHT_LEVEL.1=Pókszemmel a kézben
 value.SHOW_LIGHT_LEVEL.2=Fényforrással a kézben
@@ -1353,9 +1353,9 @@ screen.NEBULA_STAR_SETTINGS=Csillagköd csillagai
 screen.WORLD=Világ
 screen.WORLD.comment=A világgal kapcsolatos beállítások.
 screen.BLOOD_MOON_SETTINGS=Vérhold beállításai
-screen.OVERWORLD_WORLD=Felvilág
-screen.OVERWORLD_BEAM=Felvilág-sugarak
-screen.OVERWORLD_BEAM.comment=A Felvilág-sugarakkal kapcsolatos beállítások.
+screen.OVERWORLD_WORLD=Felszíni világ
+screen.OVERWORLD_BEAM=Felszíni sugarak
+screen.OVERWORLD_BEAM.comment=A Felszíni sugarakkal kapcsolatos beállítások.
 screen.FOG=Köd
 screen.FOG.comment=A köddel kapcsolatos beállítások.
 screen.FOG_CAVE=Barlangi köd
@@ -1751,18 +1751,18 @@ option.GLOWING_WART.comment=Bekapcsolja az animált, világító bibircsókblokk
 option.GLOWING_NETHER_TREES=Világító Nether-fák
 option.GLOWING_NETHER_TREES.comment=Bekapcsolja a világító karmazsin és torz tönköket.
 
-option.OVERWORLD_BEAMS=Felvilág-sugarak
-option.OVERWORLD_BEAMS.comment=Csillagködszerű sugarakat jelenít meg éjszaka a Felvilágban.
+option.OVERWORLD_BEAMS=Felszíni sugarak
+option.OVERWORLD_BEAMS.comment=Csillagködszerű sugarakat jelenít meg éjszaka a Felszíni világban.
 option.OVERWORLD_BEAMS_CONDITION=Feltétel
 option.OVERWORLD_BEAMS_CONDITION.comment=Alapból csak teliholdkor jelennek meg; ha ezt átállítod, minden éjjel láthatod őket.
 value.OVERWORLD_BEAMS_CONDITION.0=Telihold
 value.OVERWORLD_BEAMS_CONDITION.1=Minden éjjel
-option.OVERWORLD_BEAMS_INTENSITY=Felvilág-sugarak intenzitása
+option.OVERWORLD_BEAMS_INTENSITY=Felszíni sugarak intenzitása
 option.BEAMS_AMBIENT_INFLUENCE=Ködszín hatása
 option.BEAMS_AMBIENT_INFLUENCE.comment=1.00-nál a sugarak a köd színét veszik fel, 0.00-nál az általad megadott színt.
-option.OW_BEAM_R_NEW=Felvilág-sugarak – vörös
-option.OW_BEAM_G_NEW=Felvilág-sugarak – zöld
-option.OW_BEAM_B_NEW=Felvilág-sugarak – kék
+option.OW_BEAM_R_NEW=Felszíni sugarak – vörös
+option.OW_BEAM_G_NEW=Felszíni sugarak – zöld
+option.OW_BEAM_B_NEW=Felszíni sugarak – kék
 
 option.END_BEAMS=Ender-sugarak
 option.END_BEAMS.comment=Csillagködszerű sugarakat jelenít meg az Endben.
@@ -2005,7 +2005,7 @@ option.RADIOACTIVE_ATMOSPHERIC_FOG=Radioaktív légköri köd
 option.RADIOACTIVE_ATMOSPHERIC_FOG.comment=Eggyel több egészségtelen szokás, ennyi az egész. Éjszaka nagyon feltűnő.
 
 option.BORDER_FOG_DISTANCE_OVERWORLD=Peremköd távolsága
-option.BORDER_FOG_DISTANCE_OVERWORLD.comment=A peremköd távolságát állítja a Felvilágban.
+option.BORDER_FOG_DISTANCE_OVERWORLD.comment=A peremköd távolságát állítja a Felszíni világban.
 value.BORDER_FOG_DISTANCE_OVERWORLD.1=0.25
 value.BORDER_FOG_DISTANCE_OVERWORLD.2=0.40
 value.BORDER_FOG_DISTANCE_OVERWORLD.3=0.50
@@ -2017,7 +2017,7 @@ value.BORDER_FOG_DISTANCE_OVERWORLD.500=2.00
 value.BORDER_FOG_DISTANCE_OVERWORLD.1000=2.50
 
 option.BORDER_FOG_DENSITY_OVERWORLD=Peremköd sűrűsége
-option.BORDER_FOG_DENSITY_OVERWORLD.comment=A peremköd sűrűségét állítja a Felvilágban.
+option.BORDER_FOG_DENSITY_OVERWORLD.comment=A peremköd sűrűségét állítja a Felszíni világban.
 
 option.BORDER_FOG_DISTANCE_NETHER=Peremköd távolsága
 option.BORDER_FOG_DISTANCE_NETHER.comment=A peremköd távolságát állítja az Alvilágban.
@@ -2051,7 +2051,7 @@ option.BORDER_FOG_DENSITY_END.comment=A peremköd sűrűségét állítja az End
 
 option.BORDER_FOG_NETHER=Alvilág peremköde
 option.BORDER_FOG_END=End peremköde
-option.BORDER_FOG_OVERWORLD=Felvilág peremköde
+option.BORDER_FOG_OVERWORLD=Felszíni világ peremköde
 
 option.NETHER_PORTAL_VARIATION=Nether-portál stílusa
 option.NETHER_PORTAL_VARIATION.comment=Többféle Nether-portál-stílus közül választhatsz. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia
@@ -2091,7 +2091,7 @@ option.MIRROR_DIMENSION=Tükördimenzió
 option.MIRROR_DIMENSION.comment=Kitanultad a mágia művészetét, és elég bátor vagy ahhoz, hogy belépj a tükördimenzióba.
 
 option.WORLD_CURVATURE=Világ görbülete
-option.OVERWORLD_CURVATURE_SIZE=Felvilág görbületének mérete
+option.OVERWORLD_CURVATURE_SIZE=Felszíni világ görbületének mérete
 option.NETHER_CURVATURE_SIZE=Alvilág görbületének mérete
 option.END_CURVATURE_SIZE=End görbületének mérete
 
@@ -2132,7 +2132,7 @@ option.END_ROD_COLOR_PROFILE.comment=Válthatsz a Complementary alapértelmezett
 value.END_ROD_COLOR_PROFILE.0=Complementary
 value.END_ROD_COLOR_PROFILE.1=Egyéni
 value.END_ROD_COLOR_PROFILE.2=Szivárvány
-value.END_ROD_COLOR_PROFILE.3=Szivárvány – csak a Felvilágban
+value.END_ROD_COLOR_PROFILE.3=Szivárvány – csak a Felszíni világban
 option.END_ROD_R=End-rúd – vörös
 option.END_ROD_G=End-rúd – zöld
 option.END_ROD_B=End-rúd – kék
@@ -2389,7 +2389,7 @@ option.SSS_HONEYCOMB=Méhsejtblokk SSS
 option.SSS_HONEYCOMB.comment=Átszűrődő fényt ad a méhsejtblokkokhoz.
 
 option.BEDROCK_NOISE=Alapkő alatti mintázat
-option.BEDROCK_NOISE.comment=Halvány, lassan mozgó, csillagszerű mintázatot rajzol az alapkő alatti ürességbe a Felvilágban és az Alvilágban, ha lefelé nézel. Az alapkőhöz közel erősebb.
+option.BEDROCK_NOISE.comment=Halvány, lassan mozgó, csillagszerű mintázatot rajzol az alapkő alatti ürességbe a Felszíni világban és az Alvilágban, ha lefelé nézel. Az alapkőhöz közel erősebb.
 
 option.SOUL_SAND_VALLEY_OVERHAUL=Lélekhomokvölgy átdolgozása
 option.SOUL_SAND_VALLEY_OVERHAUL.comment=A Lélekhomokvölgyben kékké teszi a tűzzel kapcsolatos blokkokat, entitásokat és részecskéket.
@@ -2658,7 +2658,7 @@ value.SSS_STRENGTH.0=KI
 value.SSS_STRENGTH.1=BE
 
 option.SKYLIGHT_SSS=SSS az égbolt fényéből
-option.SKYLIGHT_SSS.comment=Égbolt fényének átszűrődése (SSS, Subsurface Scattering). A leveleken, növényeken és más áttetsző anyagokon átvilágít az égbolt fénye, ezért ragyogni látszanak; ez leginkább akkor látható, ha alulról nézel fel rájuk. Mindig be van kapcsolva, ha a "Jobb LabPBR" menüben a "Fény átszűrődése (SSS)" be van kapcsolva. §e[*]§r Ez a beállítás csak akkor működik, ha a "Fény átszűrődése (SSS)" be van kapcsolva, és csak a Felvilágban.
+option.SKYLIGHT_SSS.comment=Égbolt fényének átszűrődése (SSS, Subsurface Scattering). A leveleken, növényeken és más áttetsző anyagokon átvilágít az égbolt fénye, ezért ragyogni látszanak; ez leginkább akkor látható, ha alulról nézel fel rájuk. Mindig be van kapcsolva, ha a "Jobb LabPBR" menüben a "Fény átszűrődése (SSS)" be van kapcsolva. §e[*]§r Ez a beállítás csak akkor működik, ha a "Fény átszűrődése (SSS)" be van kapcsolva, és csak a Felszíni világban.
 
 option.BLOCKLIGHT_SSS=SSS a blokkok fényéből
 option.BLOCKLIGHT_SSS.comment=Blokkok fényének átszűrődése (SSS, Subsurface Scattering). A leveleken, növényeken és más áttetsző anyagokon átvilágítanak a mögöttük lévő blokkfényforrások, ezért ragyogni látszanak, és enyhén a fény színét is felveszik. Mindig be van kapcsolva, ha a "Jobb LabPBR" menüben a "Fény átszűrődése (SSS)" be van kapcsolva. §e[*]§r Ez a beállítás csak akkor működik, ha a "Fény átszűrődése (SSS)" és a "Színes megvilágítás" be van kapcsolva.
@@ -2823,7 +2823,7 @@ option.DO_IPBR_LIGHTS.comment=Ezzel a beállítással azok a blokkok is fényt b
 option.NIGHT_DESATURATION=Színtelenítés sötétben
 option.NIGHT_DESATURATION.comment=Sötét helyeken csökkenti a környezet színeinek telítettségét.
 
-option.NIGHT_DESATURATION_OW=Intenzitása a Felvilágban
+option.NIGHT_DESATURATION_OW=Intenzitása a Felszíni világban
 value.NIGHT_DESATURATION_OW.0=KI
 value.NIGHT_DESATURATION_OW.300=Fekete-fehér
 
@@ -3280,5 +3280,5 @@ option.MODDED_FOG_SUPPORT=Modok ködének támogatása
 option.MODDED_FOG_SUPPORT.comment=Támogatja a modok által hozzáadott ködöket; ha egy mod nem ad hozzá egyéni ködöt, akkor nem csinál semmit.
 
 option.ENTITY_SHADOW_DISTANCE=§4§lEntitások árnyéktávolsága
-option.ENTITY_SHADOW_DISTANCE.comment=Az entitások árnyéktávolságát állítja be a Felvilágban és az Endben. §c[-]§r Az alapértelmezettnél magasabb értékeknél elég nagy hatással van a teljesítményre (FPS).
+option.ENTITY_SHADOW_DISTANCE.comment=Az entitások árnyéktávolságát állítja be a Felszíni világban és az Endben. §c[-]§r Az alapértelmezettnél magasabb értékeknél elég nagy hatással van a teljesítményre (FPS).
 value.ENTITY_SHADOW_DISTANCE.0.125=Alapértelmezett (0.125)

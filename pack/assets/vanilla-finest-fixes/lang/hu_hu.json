@@ -236,7 +236,7 @@
   "vanilla-finest-fixes.debugify.mc_116379": "Ha a másik kezedben bedobott horgászbottal ütsz, a zsinór leválik a botról",
   "vanilla-finest-fixes.debugify.mc_118740": "Bármilyen jobb kattintásos művelet észrevétlenül nullázza a támadás várakozási idejét",
   "vanilla-finest-fixes.debugify.mc_119754": "Szemlélő módban is folytatódik a kitinszárnyas tűzijáték-gyorsítás",
-  "vanilla-finest-fixes.debugify.mc_121706": "A csontvázak és a szemfényvesztők oldalazás közben nem néznek fel vagy le a célpontjukra",
+  "vanilla-finest-fixes.debugify.mc_121706": "A csontvázak és az illuzionisták oldalazás közben nem néznek fel vagy le a célpontjukra",
   "vanilla-finest-fixes.debugify.mc_121903": "A parancsblokk-csillék nem mentik a végrehajtási várakozási időt az NBT-be",
   "vanilla-finest-fixes.debugify.mc_122627": "A Tab-javaslatok dobozának jobb oldaláról hiányzik a belső margó",
   "vanilla-finest-fixes.debugify.mc_123450": "Az eszközkeretek hangot adnak, amikor a bennük lévő tárgy NBT-ből töltődik be",

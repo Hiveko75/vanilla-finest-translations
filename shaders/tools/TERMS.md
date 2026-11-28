@@ -30,7 +30,7 @@ sebesség · Amount → mennyiség · Density → sűrűség · Intensity → in
 méret (zoom: nagyítás) · Rotation → forgatás · Angle → szög · Altitude → magasság (tengerszint feletti) · Height →
 magasság · Width → szélesség · Thickness → vastagság · Radius → sugár · Seed → Mag (as vanilla) · Noise → zaj ·
 Swirl → örvény · Red / Green / Blue (colour channel) → vörös / zöld / kék ("Cloud Red Multiplier" → "Felhők – vörös", "Red Multiplier" → "Vörös", "Cave Fog - Red" → "Barlangi köd – vörös") · Colour → szín · Brightness → fényerő · Contrast → kontraszt ·
-Saturation → telítettség · Desaturation → színtelenítés ("Darkness Desaturation" → "Színtelenítés sötétben", intensities "Intenzitása a Felvilágban / az Alvilágban / az Endben"; Hiveko, 28 Nov; never "fakítás"; Hiveko, 27 Nov).
+Saturation → telítettség · Desaturation → színtelenítés ("Darkness Desaturation" → "Színtelenítés sötétben", intensities "Intenzitása a Felszíni világban / az Alvilágban / az Endben"; Hiveko, 28 Nov; never "fakítás"; Hiveko, 27 Nov).
 
 ## Graphics terms
 - Tooltips that say what a setting sets: "Azt állítja be, hogy…" / "Azt állítja be, mennyi…" (never "Azt állítja, …", which means "it claims")
@@ -39,7 +39,7 @@ Saturation → telítettség · Desaturation → színtelenítés ("Darkness Des
 - Atmosphere → légkör · Atmospheric fog → légköri köd · Border fog → peremköd (the fog at the edge of the render
   distance) · Cave fog → barlangi köd · Fog → köd · Volumetric → volumetrikus · Light shafts → fénynyalábok
   (also god rays; Hiveko, 27 Nov: back from fénysugarak) · Beams → sugarak (End Beams → End-sugarak, Ender Beams → Ender-sugarak, Overworld Beams →
-  Felvilág-sugarak; Hiveko, 27 Nov)
+  Felszíni sugarak; Hiveko, 27 Nov)
 - Real-Time Shadows → valós idejű árnyékok · Shadow distance → árnyéktávolság · Entity shadows → entitások
   árnyéka (vanilla) · Edge Shadow (SSAO) → élárnyékolás (SSAO) · Ambient occlusion → környezeti árnyékolás (Hiveko, 27 Nov)
 - Reflections → tükröződések · World-Space Reflections (WSR) → térbeli tükröződések (WSR) · screen-space →
@@ -83,13 +83,13 @@ Saturation → telítettség · Desaturation → színtelenítés ("Darkness Des
   Borealis → sarki fény · Black hole → fekete lyuk · Gravitational lensing → gravitációs lencsehatás · Blood Moon →
   vérhold · Rainbow → szivárvány · Thunderstorm → zivatar · Weather → időjárás · Seasons → évszakok (Winter / Autumn
   / Spring / Summer → tél / ősz / tavasz / nyár)
-- Dimensions: Overworld → Felvilág, The End → Az End, End → End. The Nether as a place → Alvilág (az
+- Dimensions: Overworld → Felszíni világ, The End → Az End, End → End. The Nether as a place → Alvilág (az
   Alvilágban, Alvilág fényereje, Alvilág peremköde); its weather and fog → alvilági (Nether Storm → Alvilági
   vihar, alvilági füst / pára / köd); things named after it keep Nether (Nether-portál, Nether-fák, netherit;
   Hiveko, 28 Nov, the film says Alvilág too). Feature names as in our resource pack (End
   Rod → End-rúd, End Crystal → Endkristály, End Portal → Endportál as in our resource pack). Blocks, items, mobs, effects, biomes: vanilla Java Hungarian (grep
   vanilla_terms.json), e.g. Glow Lichen → Fénylő zuzmó, Froglight → Békafény, Spyglass → Távcső, Night Vision →
-  Éjjellátás, Pale Garden → Fakó kert (Bedrock's name, as in our resource pack; not Java's Sápadt liget; Hiveko, 27 Nov), Deep Dark → Mélyhomály, Soul Sand Valley → Lélekhomokvölgy.
+  Éjjellátás, Pale Garden → Fakó liget (Bedrock's name, as in our resource pack; not Java's Sápadt liget or Bedrock's Fakó kert; Hiveko, 27 Nov), Deep Dark → Mélyhomály, Soul Sand Valley → Lélekhomokvölgy.
 - Chunk → chunk · Render distance → látótávolság (vanilla) · FOV → látószög (FOV) · tick → tick
 
 Bloom

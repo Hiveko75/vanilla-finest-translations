@@ -26,7 +26,7 @@ mods that have none, so every text sits next to vanilla Minecraft's own Hungaria
    Kész, Mégse, Vissza, Igen/Nem, BE/KI (when the English is ON/OFF), Beállítások, Látótávolság, chunk (also
    "%s chunk"), Forráscsomag (resource pack), Adatcsomag (data pack), Eszköztár (hotbar; vanilla says gyorstár, Bedrock eszköztár), Célkereszt (crosshair),
    Képernyőkép (screenshot), Előrelépések (advancements), Felhők, Részecskék, Grafika, Fényerő, Látószög (FOV),
-   Teljes képernyő, Kitinszárny (elytra), Láda, Játékos, Világ, Szerver, Biom, Felvilág (Overworld), Alvilág
+   Teljes képernyő, Kitinszárny (elytra), Láda, Játékos, Világ, Szerver, Biom, Felszíni világ (Overworld), Alvilág
    (the Nether as a place: az Alvilágban; structures there are "alvilági": alvilági erőd; things named after
    it keep Nether: Nether-portál, nethertégla, netherit; Hiveko, 28 Nov), Az End (The End), Entitás, debugfelület (debug overlay). Grep vanilla when unsure.
 3. **Common words** (use these unless vanilla says otherwise): Enabled/Disabled → Bekapcsolva/Kikapcsolva (Be/Ki

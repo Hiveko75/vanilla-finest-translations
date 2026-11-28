@@ -298,7 +298,7 @@
   "screen.ambientfog.biome_list.info.title": "Információ",
   "screen.ambientfog.biome_list.info.desc": "Ezzel a menüvel gyorsan eljuthatsz egy biomba anélkül, hogy a világban kellene keresgélned.",
   "screen.ambientfog.biome_list.info.what": "Mit csinál:",
-  "screen.ambientfog.biome_list.info.what.1": "A jelenlegi világ biomjait mutatja a FELVILÁG, az ALVILÁG és az END lapon.",
+  "screen.ambientfog.biome_list.info.what.1": "A jelenlegi világ biomjait mutatja a FELSZÍNI VILÁG, az ALVILÁG és az END lapon.",
   "screen.ambientfog.biome_list.info.what.2": "Kattintásra megkeresi a legközelebbi ilyen biomot, és odateleportál.",
   "screen.ambientfog.biome_list.info.why": "Miért hasznos:",
   "screen.ambientfog.biome_list.info.why.1": "Gyorsan megnézheted a ködöt, az égboltot, a felhőket és a párát a különböző biomokban.",

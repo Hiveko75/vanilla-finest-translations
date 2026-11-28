@@ -281,6 +281,19 @@ RULES = [
     (re.compile(r'(?m)^(option\.BEDROCK_NOISE=)Alapkőzaj$'), r'\1Alapkő alatti mintázat'),
     (re.compile(r'(?m)^(option\.BEDROCK_NOISE\.comment=)Zajeffektet ad az alapkő alá az Alvilágban és a Felvilágban\.'),
      r'\1Halvány, lassan mozgó, csillagszerű mintázatot rajzol az alapkő alatti ürességbe a Felvilágban és az Alvilágban, ha lefelé nézel. Az alapkőhöz közel erősebb.'),
+    # Hiveko 28 Nov: Overworld = Felszíni világ, Pale Garden = Fakó liget, Illusioner = Illuzionista (last, so they win)
+    (re.compile(r'Felvilág-sugar'), 'Felszíni sugar'),
+    (re.compile(r'FELVILÁG'), 'FELSZÍNI VILÁG'),
+    (re.compile(r'felvilág-mappa'), 'mappa a Felszíni világhoz'),
+    (re.compile(r'Felvilági'), 'Felszíni'),
+    (re.compile(r'felvilági'), 'felszíni'),
+    (re.compile(r'Felvilág'), 'Felszíni világ'),
+    (re.compile(r'felvilág'), 'felszíni világ'),
+    (re.compile(r'Fakó kert'), 'Fakó liget'),
+    (re.compile(r'\b([Aa]) szemfényvesztő'), r'\1z szemfényvesztő'),
+    (re.compile(r'szemfényvesztők'), 'illuzionisták'),
+    (re.compile(r'Szemfényvesztő'), 'Illuzionista'),
+    (re.compile(r'szemfényvesztő'), 'illuzionista'),
 ]
 def fix(text):
     for rx, rep in RULES:

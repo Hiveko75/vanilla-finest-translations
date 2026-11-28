@@ -455,7 +455,7 @@
   "gui.xaero_infodisplay_real_time": "Valós idő",
   "gui.xaero_cave_mode_toggle_timer": "Barlangmód váltási ideje",
   "gui.xaero_box_cave_mode_toggle_timer": "A barlangmód két átváltása között kötelezően eltelő legrövidebb idő; ez megakadályozza a villódzást, amikor gyorsan váltakozva hol blokkok alatt vagy, hol nem. A legújabb világtérkép modban erre külön beállítás is van.",
-  "gui.xaero_infodisplay_overworld_coords": "Felvilági koordináták",
+  "gui.xaero_infodisplay_overworld_coords": "Felszíni koordináták",
   "gui.xaero_legible_cave_maps": "Áttekinthető barlangtérkép",
   "gui.xaero_box_legible_cave_maps": "Barlangmódban a tényleges blokkfény helyett mélységalapú megvilágítást használ, így könnyebb fejben elkülöníteni a barlang egyes szintjeit.",
   "gui.xaero_uses_worldmap_screen_value": "A beállítás értéke a világtérkép képernyőjéről származik!",

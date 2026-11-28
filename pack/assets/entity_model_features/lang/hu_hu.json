@@ -170,7 +170,7 @@
   "entity_model_features.config.variable_explanation.day_count": "A napok aktuális száma",
   "entity_model_features.config.variable_explanation.day_time": "A nap aktuális ideje tickben (0-24000)",
   "entity_model_features.config.variable_explanation.death_time": "Mióta halott az entitás. 0-tól 20-ig számol felfelé",
-  "entity_model_features.config.variable_explanation.dimension": "Az aktuális dimenzió. Felvilág: 0, Alvilág: -1, End: 1",
+  "entity_model_features.config.variable_explanation.dimension": "Az aktuális dimenzió. Felszíni világ: 0, Alvilág: -1, End: 1",
   "entity_model_features.config.variable_explanation.distance": "Az entitás távolsága a kliens játékosától blokkban\n\na distance változó a kényelem kedvéért került be, de OptiFine-nal ugyanez elérhető a következő kóddal:\n\"var.distance\": \"sqrt(pow(pos_x  -player_pos_x, 2) + pow(pos_y - player_pos_y, 2) + pow(pos_z - player_pos_z, 2))\"",
   "entity_model_features.config.variable_explanation.e": "Euler-féle szám\n2.718281.....",
   "entity_model_features.config.variable_explanation.entity_variable": "Az entitásváltozókat \"var.<name>\" (lebegőpontos) vagy \"varb.<name>\" (logikai) formában kell megadni \n\nA név bármilyen szöveg lehet, például \"var.xyz\", \"var.last_rx\" stb.\n\nA változó a megjelenített entitáshoz tartozik, alapértéke 0 vagy false.\n\nAz entitásváltozók arra jók, hogy animációs adatokat tároljanak a képkockák között.",
