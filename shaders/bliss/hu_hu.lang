@@ -383,7 +383,7 @@ screen.Resource_Pack_Support = Anyagok / Forráscsomag-támogatás
     option.EMISSIVE_TYPE.comment = Beállítja, hogyan kerül a textúrák fénykibocsátása a világra.  §bBeépített:§r A shader dönti el, mi kapja meg. §bLabPBR SSS:§r A forráscsomag dönti el, mi kapja meg. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony
     option.Emissive_Curve.comment = Ez határozza meg, milyen gyorsan éri el a világító textúra a legfényesebb pontját. Az 1.0 lineáris.
 
-    screen.POM.comment = A térbeli felületmélység (POM) beállításai, amely a forráscsomag által megadott információkat használja.
+    screen.POM.comment = A térbeli felületmélység (POM, Parallax Occlusion Mapping) beállításai, amely a forráscsomag által megadott információkat használja.
     option.POM.comment = §bⓘ Mi ez?§r A térbeli felületmélység (POM, Parallax Occlusion Mapping) 3D-s felületet próbál létrehozni ott, ahol addig nem volt, a forráscsomag egy különleges képe alapján. Lényegében csak befelé tud nyomni, ezért meredek szögből nézve képhibák látszhatnak. §a⚠ TELJESÍTMÉNYIGÉNY:§r közepestől magasig
     option.MAX_ITERATIONS.comment = A POM minőségének beállítása. Ha közelről külön rétegeket látsz, a növelése több réteget készít, így nehezebb lesz észrevenni őket. §a⚠ TELJESÍTMÉNYIGÉNY:§r magas
     option.POM_DEPTH.comment = Milyen mélyre hatolhat a POM a felületbe. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony

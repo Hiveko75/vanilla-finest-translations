@@ -182,6 +182,7 @@ RULES = [
     (re.compile(r'(?m)^(option\.POM\.comment=)3D hatást'), r'\1Térbeli felületmélység (POM, Parallax Occlusion Mapping): 3D hatást'),
     (re.compile(r'(?m)^(\s*option\.POM\.comment\s*=\s*§b(?:ⓘ )?Mi ez\?§r )Ez a hatás'), r'\1A térbeli felületmélység (POM, Parallax Occlusion Mapping)'),
     (re.compile(r'A parallaxis takarásleképezés beállításai'), 'A térbeli felületmélység (POM) beállításai'),
+    (re.compile(r'A térbeli felületmélység \(POM\) beállításai'), 'A térbeli felületmélység (POM, Parallax Occlusion Mapping) beállításai'),
     (re.compile(r'\b([Aa]) parallaxis takarásleképezést'), r'\1 POM-ot'),
     (re.compile(r'\b([Aa]) parallaxis takarásleképezés'), r'\1 POM'),
 ]
