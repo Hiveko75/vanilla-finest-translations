@@ -703,7 +703,7 @@ value.IMAGE_SHARPENING.8=8x §c[-]
 value.IMAGE_SHARPENING.9=9x §c[-]
 value.IMAGE_SHARPENING.10=10x §c[-]
 
-option.LENSFLARE_MODE=§eLencsecsillanás§r
+option.LENSFLARE_MODE=§eLencse becsillanása§r
 option.LENSFLARE_MODE.comment=A kameralencse tükröződésének effektjét adja a képhez, amikor a Nap vagy a Hold felé nézel. §c[-]§r Ez az effekt súlyosan ronthatja a teljesítményt.
 value.LENSFLARE_MODE.0=KI
 value.LENSFLARE_MODE.1=§cCsak Nap – kör
@@ -711,8 +711,8 @@ value.LENSFLARE_MODE.2=§cNap és Hold – kör
 value.LENSFLARE_MODE.3=§cCsak Nap – négyzet
 value.LENSFLARE_MODE.4=§cNap és Hold – négyzet
 
-option.LENSFLARE_I=Lencsecsillanás intenzitása
-option.LENSFLARE_I.comment=A lencsecsillanás effekt erősségét állítja.
+option.LENSFLARE_I=Becsillanás intenzitása
+option.LENSFLARE_I.comment=A lencse becsillanásának erősségét állítja.
 
 option.TAA_DEFINE=§eIdőbeli szűrés§r
 option.TAA_DEFINE.comment=Bekapcsolja az időbeli élsimítást, amely segít elsimítani a szemcsés effekteket, javítja a teljesítményt azzal, hogy csökkenti néhány nehezebb effekt mintaszámát, és megfelelő beállításokkal a recés éleket is csökkentheti. §c[-]§r: Ha kikapcsolod, romlik a teljesítmény és az effektek minősége, nagyon alacsony shaderbeállításokkal párosítva viszont növelheti is a teljesítményt.

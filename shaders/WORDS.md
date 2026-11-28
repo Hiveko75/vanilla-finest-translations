@@ -33,7 +33,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Color grading / Color balance | Színkorrekció / Színegyensúly |
 | Color channel / Channel mixer | Színcsatorna / Színcsatorna-keverő |
 | Desaturation | Színtelítettség csökkentése (not fakítás) |
-| Lens flare | Lencsecsillanás |
+| Lens flare | Lencse becsillanása (sub-settings: Becsillanás …) |
 | Motion blur / Depth of field (DoF) | Mozgási elmosódás / Mélységélesség (written out, no abbreviation) |
 | Vignette / Chromatic aberration | Vinyetta / Kromatikus aberráció |
 | Film grain | Filmszemcsézettség |

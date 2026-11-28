@@ -152,6 +152,17 @@ RULES = [
     (re.compile(r'Nether(?![\w-])'), 'Alvilág'),
     (re.compile(r'Távoli fények bokehje'), 'Távoli fények elmosása'),  # DISTANT_LIGHT_BOKEH, Hiveko 28 Nov
     (re.compile(r'(?m)^(option\.DISTANT_LIGHT_BOKEH\.comment=)(?!Távoli fények elmosása)'), r'\1Távoli fények elmosása (bokeh). '),
+    # Lens flare (Hiveko 28 Nov): main switch and page "Lencse becsillanása", the rest just "becsillanás"
+    (re.compile(r'Lencsecsillanás intenzitása'), 'Becsillanás intenzitása'),
+    (re.compile(r'Lencsecsillanás (mérete|alakja|forgatása)'), r'Becsillanás \1'),
+    (re.compile(r'Anamorf lencsecsillanás'), 'Anamorf becsillanás'),
+    (re.compile(r'anamorf lencsecsillanásokat'), 'anamorf becsillanásokat'),
+    (re.compile(r'A lencsecsillanás effekt erősségét'), 'A lencse becsillanásának erősségét'),
+    (re.compile(r'A lencsecsillanással kapcsolatos'), 'A lencse becsillanásával kapcsolatos'),
+    (re.compile(r'A lencsecsillanás teljes méretét'), 'A becsillanás teljes méretét'),
+    (re.compile(r'A lencsecsillanások alakj'), 'A becsillanások alakj'),
+    (re.compile(r'Lencsecsillanás'), 'Lencse becsillanása'),
+    (re.compile(r'lencsecsillanás'), 'lencse becsillanása'),
 ]
 def fix(text):
     for rx, rep in RULES:

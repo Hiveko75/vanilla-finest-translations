@@ -52,7 +52,7 @@ Saturation → telítettség · Desaturation → színtelítettség csökkentés
 - Colour channel → színcsatorna (Channel Mixer → Színcsatorna-keverő; Hiveko, 27 Nov)
 - Tonemap → tónusleképezés · Exposure → expozíció · Color grading → színkorrekció · Color balance →
   színegyensúly · Curve → görbe (White Curve → fehérgörbe) · Lightmap → fénytérkép · White Reachability → kifehéredés mértéke (not "fehér elérhetősége")
-- Lens flare → lencsecsillanás · Anamorphic → anamorf · Motion blur → mozgási elmosódás · Depth of field (DoF) →
+- Lens flare → lencse becsillanása (sub-settings "Becsillanás intenzitása / mérete / alakja", Anamorf becsillanás; Hiveko, 28 Nov) · Anamorphic → anamorf · Motion blur → mozgási elmosódás · Depth of field (DoF) →
   mélységélesség (written out, never "DoF" or an abbreviation; Hiveko, 27 Nov) · Focus → fókusz · Blur → elmosódás (Distance Blur, "Dis. Blur" → távoli elmosódás, short "Táv.
   elmosódás") · Vignette → vinyetta · Chromatic aberration → kromatikus aberráció · Chromatic blur → kromatikus
   elmosódás · Panini Projection → Panini-vetítés · Render scale → megjelenítési arány
