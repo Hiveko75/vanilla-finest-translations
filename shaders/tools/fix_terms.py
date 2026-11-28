@@ -365,6 +365,9 @@ RULES = [
     (re.compile(r'fejlett tükröző visszaverődések'), 'fejlett tükröződések'),
     (re.compile(r'bármilyen tükröző visszaverődés megjelenjen'), 'bármilyen tükröződés megjelenjen'),
     (re.compile(r'a LabPBR spekuláris textúrában tárolt'), 'a forráscsomag LabPBR anyagtextúrájában (specular) tárolt'),
+    # Mellow Normal Texture like EP/Complementary's normal map, Hiveko 28 Nov
+    (re.compile(r'^Normáltextúra$'), 'Felületi egyenetlenség (forráscsomag)'),  # PBR_NORMAL
+    (re.compile(r'A normáltextúra segítségével "3D-ssé" teszi a blokkokat\.'), 'A forráscsomag normáltérképe (felületi egyenetlenség) alapján "3D-ssé" teszi a blokkokat.'),
 ]
 def fix(text):
     for rx, rep in RULES:
