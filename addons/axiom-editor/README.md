@@ -7,6 +7,8 @@ and stays there; this pack only adds the editor's texts, so the two never overla
 
 It is separate so the editor can stay English for players who follow English Axiom tutorials: leave this
 pack off and only the editor is English. Put it anywhere in the list together with Hungarian Translations.
+Axiom's editor shares some texts with its Alt menu and settings (View options, world properties, key
+bindings); with Vanilla Finest Fixes (26.3) those also show in English inside the editor while this pack is off.
 
 Tool names: Kijelölés, Téglatest-kijelölés, Lasszós kijelölés, Varázskijelölés, Festő, Biomfestő,
 Színátmenet-festő, Zajfestő, Alakzat, Útvonal, Szöveg, Bélyegző, Szintemelés, Lapítás, Simítás, Érdesítés,
