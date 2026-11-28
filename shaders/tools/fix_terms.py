@@ -325,6 +325,10 @@ RULES = [
      r'\1A forráscsomag normáltérképének (felületi egyenetlenség) erőssége: a textúrák domború részletei.'),
     (re.compile(r'(?m)^(\s*option\.NORMAL_MAP_MULT)(\s*=\s*)([^\r\n]*?)(?=\r?$)(?!\r?\n\s*option\.NORMAL_MAP_MULT\.comment)'),
      r'\1\2\3\n\1.comment\2A forráscsomag normáltérképének (felületi egyenetlenség) erőssége: a textúrák domború részletei.'),
+    # Custom Emission Intensity (Hiveko 28 Nov)
+    (re.compile(r'Egyéni fénykibocsátás intenzitása'), 'Fénykibocsátás (forráscsomag)'),
+    (re.compile(r'(?m)^(option\.CUSTOM_EMISSION_INTENSITY\.comment=)A világító felületek intenzitását állítja\.'), r'\1A forráscsomag által megadott világító részek erőssége.'),
+    (re.compile(r'(?m)^(option\.EMISSION_MULTIPLIER\.comment=)A fénykibocsátást szorozza\.'), r'\1Minden világító blokk fénykibocsátását erősíti vagy gyengíti.'),
 ]
 def fix(text):
     for rx, rep in RULES:

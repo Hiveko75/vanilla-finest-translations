@@ -956,8 +956,8 @@ option.GLOWING_ARMOR_TRIM.comment=Világítóvá teszi a páncéldíszeket. §e[
 option.NORMAL_MAP_STRENGTH=Felületi egyenetlenség (forráscsomag)
 option.NORMAL_MAP_STRENGTH.comment=A forráscsomag normáltérképének (felületi egyenetlenség) erőssége: a textúrák domború részletei. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
 
-option.CUSTOM_EMISSION_INTENSITY=Egyéni fénykibocsátás intenzitása
-option.CUSTOM_EMISSION_INTENSITY.comment=A világító felületek intenzitását állítja. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
+option.CUSTOM_EMISSION_INTENSITY=Fénykibocsátás (forráscsomag)
+option.CUSTOM_EMISSION_INTENSITY.comment=A forráscsomag által megadott világító részek erőssége. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
 
 option.POM=§eTérbeli felületmélység (POM)§r
 option.POM.comment=Térbeli felületmélység (POM, Parallax Occlusion Mapping): 3D hatást kapcsol be a felületeken. §c[-]§r Ez a hatás súlyosan ronthatja a teljesítményt. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
