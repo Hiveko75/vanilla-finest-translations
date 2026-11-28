@@ -1,8 +1,8 @@
 {
   "key.category.accurateblockplacement.category": "Accurate Block Placement",
   "net.clayborn.accurateblockplacement.togglevanillaplacement": "Lerakási mód átkapcsolása",
-  "net.clayborn.accurateblockplacement.modplacementmodemessage": "§7Pontos blokklerakás: §aBekapcsolva",
-  "net.clayborn.accurateblockplacement.vanillaplacementmodemessage": "§7Pontos blokklerakás: §cKikapcsolva",
+  "net.clayborn.accurateblockplacement.modplacementmodemessage": "§7Pontos blokklerakás: §aBe",
+  "net.clayborn.accurateblockplacement.vanillaplacementmodemessage": "§7Pontos blokklerakás: §cKi",
   "net.clayborn.accurateblockplacement.togglefastbreaking": "Kitermelési mód átkapcsolása",
   "net.clayborn.accurateblockplacement.fastbreakingenabled": "§7Gyors blokktörés: §aBekapcsolva",
   "net.clayborn.accurateblockplacement.fastbreakingdisabled": "§7Gyors blokktörés: §cKikapcsolva",
