@@ -2831,10 +2831,10 @@ option.NIGHT_DESATURATION_REMOVE_LIGHTS_IN_HAND=Nincs, ha fényforrást tartasz
 option.NIGHT_DESATURATION_REMOVE_LIGHTS_IN_HAND.comment=Nem csökken a színtelítettség, ha fényforrást tartasz a kezedben.
 option.NIGHT_DESATURATION_REMOVE_NIGHT_VISION=Nincs éjjellátással
 option.NIGHT_DESATURATION_REMOVE_NIGHT_VISION.comment=Nem csökken a színtelítettség, ha éjjellátás hat rád.
-option.PURKINJE_RENDER_DISTANCE_FADE=Látótávolsági halványulás
-option.PURKINJE_RENDER_DISTANCE_FADE_NETHER=Alvilág látótáv. halványulás
-option.PURKINJE_RENDER_DISTANCE_FADE_END=End látótáv. halványulás
-option.NO_PURKINJE_IN_SKYBOX=Skybox színtelítettsége nem csökken
+option.PURKINJE_RENDER_DISTANCE_FADE=Elhalványulás a távolban
+option.PURKINJE_RENDER_DISTANCE_FADE_NETHER=Elhalványulás a távolban – Alvilág
+option.PURKINJE_RENDER_DISTANCE_FADE_END=Elhalványulás a távolban – End
+option.NO_PURKINJE_IN_SKYBOX=Nincs a skyboxon
 
 option.MOON_PHASE_INF_PURKINJE=Színtelítettség holdfázis szerint
 option.MOON_PHASED_DESATURATION_SETTINGS.comment=A színtelítettség csökkentésének mértékét az aktuális holdfázishoz igazítja.
@@ -2844,7 +2844,7 @@ option.MOON_PHASE_FULL_PURKINJE.comment=A színtelítettség csökkentésének e
 value.MOON_PHASE_FULL_PURKINJE.0=KI
 value.MOON_PHASE_FULL_PURKINJE.300=Fekete-fehér
 
-option.MOON_PHASE_PARTIAL_PURKINJE=Részleges hold
+option.MOON_PHASE_PARTIAL_PURKINJE=Növő és fogyó hold
 option.MOON_PHASE_PARTIAL_PURKINJE.comment=A színtelítettség csökkentésének erőssége a telihold és az újhold közötti összes holdfázisban. A Minecraftban ezt a fázist látod a legtöbbször.
 value.MOON_PHASE_PARTIAL_PURKINJE.0=KI
 value.MOON_PHASE_PARTIAL_PURKINJE.300=Fekete-fehér

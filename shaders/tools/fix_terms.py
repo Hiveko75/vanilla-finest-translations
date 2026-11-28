@@ -205,6 +205,11 @@ RULES = [
     (re.compile(r'Színtelítettség csökkentése sötétben'), 'Színtelítettség sötétben'),
     (re.compile(r'Színtelítettség csökkentése barlangban'), 'Színtelítettség barlangokban'),
     (re.compile(r'Színtelítettség csökkentése holdfázis szerint'), 'Színtelítettség holdfázis szerint'),
+    # Darkness desaturation page (Hiveko 28 Nov)
+    (re.compile(r'Látótávolsági halványulás'), 'Elhalványulás a távolban'),
+    (re.compile(r'(Alvilág|End) látótáv\. halványulás'), r'Elhalványulás a távolban – \1'),
+    (re.compile(r'(?m)^(option\.MOON_PHASE_PARTIAL_PURKINJE=)Részleges hold$'), r'\1Növő és fogyó hold'),
+    (re.compile(r'Skybox színtelítettsége nem csökken'), 'Nincs a skyboxon'),
 ]
 def fix(text):
     for rx, rep in RULES:
