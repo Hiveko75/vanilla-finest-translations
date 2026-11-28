@@ -2961,7 +2961,7 @@ option.NEBULA_MOON_CONDITION.comment=Azt állítja be, melyik holdfázisban jele
 value.NEBULA_MOON_CONDITION.0=Mindig
 value.NEBULA_MOON_CONDITION.1=Újhold
 value.NEBULA_MOON_CONDITION.2=Telihold
-value.NEBULA_MOON_CONDITION.3=Részleges holdak
+value.NEBULA_MOON_CONDITION.3=Növő és fogyó hold
 value.NEBULA_MOON_CONDITION.4=Véletlen
 value.NEBULA_MOON_CONDITION.5=Mindig, kivéve újholdkor
 
