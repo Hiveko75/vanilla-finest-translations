@@ -240,7 +240,7 @@ RULES = [
     # Lightmap Normals = Egyenetlenség blokkfényben (Hiveko 28 Nov)
     (re.compile(r'(?m)^((?:screen|option)\.DIRECTIONAL_LIGHTMAP_NORMALS(?:_SETTINGS)?=)Fénytérkép-normálok$'), r'\1Egyenetlenség blokkfényben'),
     (re.compile(r'(?m)^(option\.DIRECTIONAL_LIGHTMAP_NORMALS\.comment=)Ezzel a beépített normáltérképek a blokkfénnyel is működnek\.'),
-     r'\1A generált felületi egyenetlenség (GN) a blokkok fényében is látszik: a fáklyák, lámpások és a kézben tartott fényforrás felé eső oldal világosabb, a másik árnyékosabb.'),
+     r'\1A generált felületi egyenetlenség (GN) a blokkok fényében is látszik: a fáklyák, lámpások és a kézi fényforrás felé eső oldal világosabb, a másik árnyékosabb.'),
 ]
 def fix(text):
     for rx, rep in RULES:

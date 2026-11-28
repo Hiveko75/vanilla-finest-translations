@@ -1401,7 +1401,7 @@ screen.WATER=Víz
 screen.WATER.comment=A vízzel kapcsolatos beállítások.
 screen.IPBR_REDSTONE=Integrált redstone-PBR
 screen.IPBR_REDSTONE.comment=A redstone-ra vonatkozó IntegratedPBR beállításai.
-screen.DIRECTIONAL_LIGHTMAP_NORMALS_SETTINGS=Fénytérkép-normálok
+screen.DIRECTIONAL_LIGHTMAP_NORMALS_SETTINGS=Egyenetlenség blokkfényben
 screen.LAVA_SETTINGS=Láva
 screen.LAVA_SETTINGS.comment=A tűzforró lávával kapcsolatos beállítások.
 screen.END_ROD_SETTINGS=End-rúd
@@ -1983,8 +1983,8 @@ option.RANDOM_BLOCKLIGHT_SIZE.comment=A véletlen színű blokkfény színfoltja
 option.COATED_TEXTURE_RES=Felületi bevonat felbontása
 option.COATED_TEXTURE_RES.comment=Azt állítja be, milyen felbontásban jelenjen meg a zajból készült felületi bevonat. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia, és a Felületi bevonat beállítást be kell kapcsolni
 
-option.DIRECTIONAL_LIGHTMAP_NORMALS=Fénytérkép-normálok
-option.DIRECTIONAL_LIGHTMAP_NORMALS.comment=Ezzel a beépített normáltérképek a blokkfénnyel is működnek. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia, és a Generált felületi egyenetlenség beállítást be kell kapcsolni
+option.DIRECTIONAL_LIGHTMAP_NORMALS=Egyenetlenség blokkfényben
+option.DIRECTIONAL_LIGHTMAP_NORMALS.comment=A generált felületi egyenetlenség (GN) a blokkok fényében is látszik: a fáklyák, lámpások és a kézi fényforrás felé eső oldal világosabb, a másik árnyékosabb. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia, és a Generált felületi egyenetlenség beállítást be kell kapcsolni
 option.DIRECTIONAL_LIGHTMAP_NORMALS_BLOCK_STRENGTH_NEW=Blokkfény intenzitása
 option.DIRECTIONAL_LIGHTMAP_NORMALS_HANDHELD_STRENGTH=Kézi fényforrás intenzitása
 
