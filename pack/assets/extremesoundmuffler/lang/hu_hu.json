@@ -52,7 +52,7 @@
   "main_screen.btn.muffled.tooltip": "Némított hangok listája.",
   "main_screen.btn.next_sounds.tooltip": "Következő hangok",
   "main_screen.btn.previous_sounds.tooltip": "Előző hangok",
-  "main_screen.btn.recent": "Legutóbbi",
+  "main_screen.btn.recent": "Utolsó",
   "main_screen.btn.recent.tooltip": "Legutóbbi hangok listája",
   "main_screen.btn.tms.tooltip.start": "Némítás indítása",
   "main_screen.btn.tms.tooltip.stop": "Némítás leállítása",
