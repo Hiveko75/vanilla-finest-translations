@@ -338,6 +338,7 @@ RULES = [
     (re.compile(r'(?m)^(screen\.IPBR_REDSTONE\.comment=)A redstone-ra vonatkozó IntegratedPBR beállításai\.'), r'\1A redstone-blokkok IPBR+ fénykibocsátásának beállításai.'),
     (re.compile(r'(?m)^(option\.REDSTONE_IPBR_I=)Világítás erőssége$'), r'\1Fénykibocsátás erőssége'),
     (re.compile(r'(?m)^(option\.REDSTONE_IPBR_I\.comment=)A Redstone IntegratedPBR világításának erősségét állítja'), r'\1A redstone-blokkok világító pixeleinek erősségét állítja.'),
+    (re.compile(r'(?m)^(screen\.MISC_EMISSIVE_SETTINGS=)Egyéb világító$'), r'\1Egyéb világító blokkok'),  # Hiveko 28 Nov
 ]
 def fix(text):
     for rx, rep in RULES:
