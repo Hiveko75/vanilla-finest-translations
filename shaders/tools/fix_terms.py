@@ -241,6 +241,13 @@ RULES = [
     (re.compile(r'(?m)^((?:screen|option)\.DIRECTIONAL_LIGHTMAP_NORMALS(?:_SETTINGS)?=)Fénytérkép-normálok$'), r'\1Egyenetlenség blokkfényben'),
     (re.compile(r'(?m)^(option\.DIRECTIONAL_LIGHTMAP_NORMALS\.comment=)Ezzel a beépített normáltérképek a blokkfénnyel is működnek\.'),
      r'\1A generált felületi egyenetlenség (GN) a blokkok fényében is látszik: a fáklyák, lámpások és a kézi fényforrás felé eső oldal világosabb, a másik árnyékosabb.'),
+    # Lightmap Curves = Fényerőgörbék (Hiveko 28 Nov); tooltips from lib/lighting (smoothLighting, mainLighting)
+    (re.compile(r'Fénytérképgörbék'), 'Fényerőgörbék'),
+    (re.compile(r'(Felső|Alsó) fénytérképgörbe'), r'\1 fényerőgörbe'),
+    (re.compile(r'(?m)^(option\.LIGHTMAP_CURVES\.comment=)A világ fénytérképgörbéit állítja\.'), r'\1Azt állítja be, hogyan halványul a blokkok fénye a fényforrástól távolodva.'),
+    (re.compile(r'(?m)^(option\.UPPER_LIGHTMAP_CURVE\.comment=)A felső fényerőgörbe intenzitását állítja'), r'\1A fényforrás közvetlen közelének fényereje. Nagyobb értéknél erősebb, élesebb a fény a fáklya körül, kisebbnél lágyabb.'),
+    (re.compile(r'(?m)^(option\.LOWER_LIGHTMAP_CURVE\.comment=)Az alsó (?:fényerő|fénytérkép)görbe intenzitását állítja'), r'\1A fényforrástól távolabbi, halvány fény erőssége. Nagyobb értéknél messzebbre ér a fény, kisebbnél hamarabb sötétedik. 0: csak a fényforrás közvetlen környéke világos.'),
+    (re.compile(r'(?m)^(option\.UPPER_LIGHTMAP_CURVE\.comment=)A felső fénytérképgörbe intenzitását állítja'), r'\1A fényforrás közvetlen közelének fényereje. Nagyobb értéknél erősebb, élesebb a fény a fáklya körül, kisebbnél lágyabb.'),
 ]
 def fix(text):
     for rx, rep in RULES:

@@ -1388,7 +1388,7 @@ screen.BLOCKLIGHT.comment=A blokkfény színével kapcsolatos beállítások.
 screen.COLORED_LIGHT=Színes megvilágítás
 screen.SSBL_SETTINGS=Képernyőalapú színes blokkfény
 screen.ACT_SETTINGS=Fejlett színkövetés (ACT)
-screen.LIGHTMAP_CURVES_SETTINGS=Fénytérképgörbék
+screen.LIGHTMAP_CURVES_SETTINGS=Fényerőgörbék
 screen.OVERLAY_NOISE=Ráterített zaj
 screen.MOSS_NOISE_SETTINGS=Mohazaj beállításai
 screen.SAND_NOISE_SETTINGS=Homokzaj beállításai
@@ -2707,12 +2707,12 @@ option.PINKER_CHERRY_LEAVES=Rózsaszínebb cseresznyelevél
 option.DISCARD_FOLIAGE_SHADOW=Növényzet árnyéka nélkül
 option.DISCARD_FOLIAGE_SHADOW.comment=A növényzet, például a fű, a virágok, a facsemeték, a termények és a hasonló növények nem vetnek árnyékot. §c[-]§r Ez az effekt NEM javítja a teljesítményt, csak a látványt változtatja meg, sőt technikailag egy egészen picit rontja is a teljesítményt.
 
-option.LIGHTMAP_CURVES=Fénytérképgörbék
-option.LIGHTMAP_CURVES.comment=A világ fénytérképgörbéit állítja.
-option.UPPER_LIGHTMAP_CURVE=Felső fénytérképgörbe
-option.UPPER_LIGHTMAP_CURVE.comment=A felső fénytérképgörbe intenzitását állítja
-option.LOWER_LIGHTMAP_CURVE=Alsó fénytérképgörbe
-option.LOWER_LIGHTMAP_CURVE.comment=Az alsó fénytérképgörbe intenzitását állítja
+option.LIGHTMAP_CURVES=Fényerőgörbék
+option.LIGHTMAP_CURVES.comment=Azt állítja be, hogyan halványul a blokkok fénye a fényforrástól távolodva.
+option.UPPER_LIGHTMAP_CURVE=Felső fényerőgörbe
+option.UPPER_LIGHTMAP_CURVE.comment=A fényforrás közvetlen közelének fényereje. Nagyobb értéknél erősebb, élesebb a fény a fáklya körül, kisebbnél lágyabb.
+option.LOWER_LIGHTMAP_CURVE=Alsó fényerőgörbe
+option.LOWER_LIGHTMAP_CURVE.comment=A fényforrástól távolabbi, halvány fény erőssége. Nagyobb értéknél messzebbre ér a fény, kisebbnél hamarabb sötétedik. 0: csak a fényforrás közvetlen környéke világos.
 
 option.ALTERNATIVE_AMETHYST_STYLE=Alternatív ametiszt
 value.ALTERNATIVE_AMETHYST_STYLE.0=Alapértelmezett
