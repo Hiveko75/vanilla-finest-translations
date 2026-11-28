@@ -463,8 +463,8 @@ option.T_VIBRANCE.comment=Más néven "Vibrance". A kép színességét állítj
 option.TM_DARK_DESATURATION=Színtelítettség csökkentése sötétben
 option.TM_DARK_DESATURATION.comment=Azt állítja be, mennyire csökkenjen a színek telítettsége a sötétebb területeken.
 
-option.TM_WHITE_PATH=Fehér elérhetősége
-option.TM_WHITE_PATH.comment=Azt állítja be, milyen könnyen érik el a világosabb színek a fehéret.
+option.TM_WHITE_PATH=Kifehéredés mértéke
+option.TM_WHITE_PATH.comment=Azt állítja be, milyen könnyen fehérednek ki a világos színek.
 
 option.COLORGRADING=§eSzínkorrekció
 option.COLORGRADING.comment=Bekapcsolja azokat a beállításokat, amelyekkel szabadon keverheted a végső színcsatornákat.

@@ -27,6 +27,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Scatter / Dispersion | Szóródás / Színszóródás |
 | Temporal upscaling | Időbeli felskálázás |
 | Tonemap | Tónusleképezés |
+| White Reachability (TM_WHITE_PATH) | Kifehéredés mértéke |
 | Exposure / Auto exposure | Expozíció / Autoexpozíció |
 | Color grading / Color balance | Színkorrekció / Színegyensúly |
 | Color channel / Channel mixer | Színcsatorna / Színcsatorna-keverő |

@@ -50,7 +50,7 @@ Saturation → telítettség · Desaturation → színtelítettség csökkentés
   időbeli szórás (jitter = szórás; scatter = szóródás; dispersion = színszóródás; Hiveko, 27 Nov) · Sampling → mintavételezés · Samples → minták · Denoiser → zajszűrő · Accumulation frames →
   halmozott képkockák
 - Colour channel → színcsatorna (Channel Mixer → Színcsatorna-keverő; Hiveko, 27 Nov)
-- Tonemap → tónusleképezés · Exposure → expozíció · Color grading → színkorrekció · Color balance →
+- Tonemap → tónusleképezés · Exposure → expozíció · Color grading → színkorrekció · Color balance → · White Reachability → kifehéredés mértéke (not "fehér elérhetősége")
   színegyensúly · Curve → görbe (White Curve → fehérgörbe) · Lightmap → fénytérkép
 - Lens flare → lencsecsillanás · Anamorphic → anamorf · Motion blur → mozgási elmosódás · Depth of field (DoF) →
   mélységélesség (written out, never "DoF" or an abbreviation; Hiveko, 27 Nov) · Focus → fókusz · Blur → elmosódás (Distance Blur, "Dis. Blur" → távoli elmosódás, short "Táv.

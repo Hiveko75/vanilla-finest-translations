@@ -131,6 +131,9 @@ RULES = [
     (re.compile(r'^Fény átszűrődését ad '), 'Átszűrődő fényt ad '),
     (re.compile(r'A fény átszűrődése be- vagy kikapcsolása'), 'A fény átszűrődésének be- vagy kikapcsolása'),
     (re.compile(r'amikor erős fényt teszel a kezedhez, és az világítani kezd'), 'amikor erős fényt teszel a kezedhez, és az kicsit átvilágít rajta'),
+    # TM_WHITE_PATH "White Reachability": how easily bright colours turn white
+    (re.compile(r'Fehér elérhetősége'), 'Kifehéredés mértéke'),
+    (re.compile(r'milyen könnyen érik el a világosabb színek a fehéret'), 'milyen könnyen fehérednek ki a világos színek'),
 ]
 def fix(text):
     for rx, rep in RULES:
