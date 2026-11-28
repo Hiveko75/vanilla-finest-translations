@@ -195,6 +195,9 @@ RULES = [
     (re.compile(r'Lávazaj (intenzitása|mennyisége)'), r'Lávamintázat \1'),
     (re.compile(r'A Láva stílusa beállításhoz tartozó zaj láthatóságát'), 'A Láva stílusa beállításhoz tartozó mintázat láthatóságát'),
     (re.compile(r'(?m)^(option\.LAVA_NOISE_AMOUNT\.comment=)A zaj mennyiségét'), r'\1A lávamintázat mennyiségét'),
+    # Improved = Jobb (Hiveko 28 Nov); real fixes keep "javítás"
+    (re.compile(r'Javított (időjárás-textúrák|üveg|LabPBR|tükröződések)'), r'Jobb \1'),
+    (re.compile(r'az időjárás-textúrák javított kezelését'), 'az időjárás-textúrák jobb kezelését'),
 ]
 def fix(text):
     for rx, rep in RULES:

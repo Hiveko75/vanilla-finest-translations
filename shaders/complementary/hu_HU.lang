@@ -566,8 +566,8 @@ option.SUN_MOON_HORIZON.comment=Megakadályozza, hogy a Nap/Hold a horizont vona
 option.SUN_MOON_DURING_RAIN=Nap/Hold esőben §e[*]§r
 option.SUN_MOON_DURING_RAIN.comment=Azt határozza meg, hogy esőben látszik-e a Nap és a Hold. §e[*]§r Ez a beállítás az esőben látható megvilágítás egyensúlyát is megváltoztatja.
 
-option.IMPROVED_RAIN_DEFINE=Javított időjárás-textúrák
-option.IMPROVED_RAIN_DEFINE.comment=Bekapcsolja az időjárás-textúrák javított kezelését, amely jobb színeket ad, és kijavítja azt a Minecraft-hibát is, hogy az eső/hó nem látszik a színes vagy módosított üveg mögött.
+option.IMPROVED_RAIN_DEFINE=Jobb időjárás-textúrák
+option.IMPROVED_RAIN_DEFINE.comment=Bekapcsolja az időjárás-textúrák jobb kezelését, amely jobb színeket ad, és kijavítja azt a Minecraft-hibát is, hogy az eső/hó nem látszik a színes vagy módosított üveg mögött.
 value.IMPROVED_RAIN_DEFINE.0=KI
 value.IMPROVED_RAIN_DEFINE.1=BE
 
@@ -819,7 +819,7 @@ option.IPBR_COMPAT_MODE_DEFINE.comment=Az IPBR+ néhány funkcióját visszafogo
 option.IPBR_PARTICLE_FEATURES=IPBR+ részecskefunkciók
 option.IPBR_PARTICLE_FEATURES.comment=Több funkciót is bekapcsol a részecskéken, például a világító lávarészecskéket és a jobb színű vízrészecskéket.
 
-option.FANCY_GLASS=Javított üveg §c[-]§r
+option.FANCY_GLASS=Jobb üveg §c[-]§r
 option.FANCY_GLASS.comment=Javítja a sima üveget azzal, hogy egy áttetsző réteget ad hozzá. §c[-]§r Régebbi Iris-verziókon nem működik. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia.
 
 option.GREEN_SCREEN_LIME=Zöld háttér világoszöld blokkból

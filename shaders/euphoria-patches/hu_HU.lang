@@ -629,8 +629,8 @@ option.SUN_MOON_HORIZON.comment=Megakadályozza, hogy a Nap/Hold a horizont vona
 option.SUN_MOON_DURING_RAIN=Nap/Hold esőben §e[*]§r
 option.SUN_MOON_DURING_RAIN.comment=Azt határozza meg, hogy esőben látszik-e a Nap és a Hold. §e[*]§r Ez a beállítás az esőben látható megvilágítás egyensúlyát is megváltoztatja.
 
-option.IMPROVED_RAIN_DEFINE=Javított időjárás-textúrák
-option.IMPROVED_RAIN_DEFINE.comment=Bekapcsolja az időjárás-textúrák javított kezelését, amely jobb színeket ad, és kijavítja azt a Minecraft-hibát is, hogy az eső/hó nem látszik a színes vagy módosított üveg mögött.
+option.IMPROVED_RAIN_DEFINE=Jobb időjárás-textúrák
+option.IMPROVED_RAIN_DEFINE.comment=Bekapcsolja az időjárás-textúrák jobb kezelését, amely jobb színeket ad, és kijavítja azt a Minecraft-hibát is, hogy az eső/hó nem látszik a színes vagy módosított üveg mögött.
 value.IMPROVED_RAIN_DEFINE.0=KI
 value.IMPROVED_RAIN_DEFINE.1=BE
 
@@ -883,7 +883,7 @@ option.IPBR_COMPAT_MODE_DEFINE.comment=Az IPBR+ néhány funkcióját visszafogo
 option.IPBR_PARTICLE_FEATURES=IPBR+ részecskefunkciók
 option.IPBR_PARTICLE_FEATURES.comment=Több funkciót is bekapcsol a részecskéken, például a világító lávarészecskéket és a jobb színű vízrészecskéket.
 
-option.FANCY_GLASS=Javított üveg §c[-]§r
+option.FANCY_GLASS=Jobb üveg §c[-]§r
 option.FANCY_GLASS.comment=Javítja a sima üveget azzal, hogy egy áttetsző réteget ad hozzá. §c[-]§r Régebbi Iris-verziókon nem működik. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia.
 
 option.GREEN_SCREEN_LIME=Zöld háttér világoszöld blokkból
@@ -1417,7 +1417,7 @@ screen.MISC_SETTINGS.comment=Beállítások, amelyek egyik másik kategóriába 
 screen.MISC_EMISSIVE_SETTINGS=Egyéb világító
 screen.REFLECTION_SETTINGS=Tükröződések
 screen.REFLECTION_SETTINGS.comment=A tükröződésekkel kapcsolatos beállítások.
-screen.BETTER_LABPBR_SETTINGS=Javított LabPBR
+screen.BETTER_LABPBR_SETTINGS=Jobb LabPBR
 
 screen.CAMERA=Kamera
 screen.CAMERA.comment=A kamerával kapcsolatos beállítások.
@@ -2644,10 +2644,10 @@ value.SSS_STRENGTH.0=KI
 value.SSS_STRENGTH.1=BE
 
 option.SKYLIGHT_SSS=SSS az égbolt fényéből
-option.SKYLIGHT_SSS.comment=Égbolt fényének átszűrődése (SSS, Subsurface Scattering). A leveleken, növényeken és más áttetsző anyagokon átvilágít az égbolt fénye, ezért ragyogni látszanak; ez leginkább akkor látható, ha alulról nézel fel rájuk. Mindig be van kapcsolva, ha a "Javított LabPBR" menüben a "Fény átszűrődése (SSS)" be van kapcsolva. §e[*]§r Ez a beállítás csak akkor működik, ha a "Fény átszűrődése (SSS)" be van kapcsolva, és csak a Felvilágban.
+option.SKYLIGHT_SSS.comment=Égbolt fényének átszűrődése (SSS, Subsurface Scattering). A leveleken, növényeken és más áttetsző anyagokon átvilágít az égbolt fénye, ezért ragyogni látszanak; ez leginkább akkor látható, ha alulról nézel fel rájuk. Mindig be van kapcsolva, ha a "Jobb LabPBR" menüben a "Fény átszűrődése (SSS)" be van kapcsolva. §e[*]§r Ez a beállítás csak akkor működik, ha a "Fény átszűrődése (SSS)" be van kapcsolva, és csak a Felvilágban.
 
 option.BLOCKLIGHT_SSS=SSS a blokkok fényéből
-option.BLOCKLIGHT_SSS.comment=Blokkok fényének átszűrődése (SSS, Subsurface Scattering). A leveleken, növényeken és más áttetsző anyagokon átvilágítanak a mögöttük lévő blokkfényforrások, ezért ragyogni látszanak, és enyhén a fény színét is felveszik. Mindig be van kapcsolva, ha a "Javított LabPBR" menüben a "Fény átszűrődése (SSS)" be van kapcsolva. §e[*]§r Ez a beállítás csak akkor működik, ha a "Fény átszűrődése (SSS)" és a "Színes megvilágítás" be van kapcsolva.
+option.BLOCKLIGHT_SSS.comment=Blokkok fényének átszűrődése (SSS, Subsurface Scattering). A leveleken, növényeken és más áttetsző anyagokon átvilágítanak a mögöttük lévő blokkfényforrások, ezért ragyogni látszanak, és enyhén a fény színét is felveszik. Mindig be van kapcsolva, ha a "Jobb LabPBR" menüben a "Fény átszűrődése (SSS)" be van kapcsolva. §e[*]§r Ez a beállítás csak akkor működik, ha a "Fény átszűrődése (SSS)" és a "Színes megvilágítás" be van kapcsolva.
 
 option.PIXEL_WATER=Procedurális pixelvíz
 option.PIXEL_WATER.comment=Procedurálisan generált, pixeles víztextúra.
@@ -2889,10 +2889,10 @@ option.REFLECTION_RESPONSIVENESS=Tükröződések reakciója
 option.REFLECTION_RESPONSIVENESS.comment=A tükröződések gyorsabban reagálnak a mozgásra, így kevésbé húznak maguk után szellemképet. §e[*]§r Magasabb értéknél a tükröződések zajosabbak lehetnek.
 value.REFLECTION_RESPONSIVENESS.0.0=Alapértelmezett
 
-option.BETTER_LABPBR=Javított LabPBR
+option.BETTER_LABPBR=Jobb LabPBR
 option.BETTER_LABPBR.comment=Úgy változtatja meg a LabPBR anyagok megjelenését, hogy jobban megfeleljenek annak, amit a forráscsomag készítője elképzelt. §e[*]§r Ez a beállítás csak akkor működik, ha a "Forráscsomag-támogatás" értéke LabPBR
 
-option.BETTER_LABPBR_REFLECTIONS=Javított tükröződések
+option.BETTER_LABPBR_REFLECTIONS=Jobb tükröződések
 option.BETTER_LABPBR_REFRACTIONS=Fénytörés támogatása
 option.BETTER_LABPBR_REFRACTIONS.comment=Az áttetsző blokkok figyelembe veszik a LabPBR normálokat, és megtörik vagy eltorzítják azt, ami mögöttük van.
 value.BETTER_LABPBR_REFRACTIONS.0=KI
