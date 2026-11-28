@@ -100,6 +100,7 @@ RULES = [
     (re.compile(r'^(?:A képre alkalmazott ragyogás mértékének beállítása|Állítsd be a képre alkalmazott ragyogás mértékét)\.'),
      'A képre alkalmazott fényudvarszerű ragyogás mértéke.'),
     (re.compile(r'^Állítsd be a ködre alkalmazott ragyogás erősségét\.'), 'Állítsd be a köd okozta ragyogás erősségét.'),
+    (re.compile(r'^A fényes tárgyak ragyogni látszanak tőle\.'), 'A fényes tárgyak fényudvarszerűen ragyogni látszanak tőle.'),
 ]
 def fix(text):
     for rx, rep in RULES:
