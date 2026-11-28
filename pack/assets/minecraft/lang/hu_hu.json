@@ -470,5 +470,6 @@
   "biome.minecraft.plains": "Síkság",
   "biome.minecraft.snowy_plains": "Havas síkság",
   "enchantment.minecraft.wind_burst": "Széllöket",
-  "enchantment.minecraft.fire_aspect": "Tűzpenge"
+  "enchantment.minecraft.fire_aspect": "Tűzpenge",
+  "controls.resetAll": "Visszaállítás"
 }
