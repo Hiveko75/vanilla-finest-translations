@@ -2637,10 +2637,10 @@ option.SSS_STRENGTH=Felszín alatti szóródás (SSS)
 value.SSS_STRENGTH.0=KI
 value.SSS_STRENGTH.1=BE
 
-option.SKYLIGHT_SSS=Égbolt fényének felszín alatti szóródása (SSS)
+option.SKYLIGHT_SSS=SSS az égbolt fényéből
 option.SKYLIGHT_SSS.comment=A leveleken, növényeken és más áttetsző anyagokon átvilágít az égbolt fénye, ezért ragyogni látszanak; ez leginkább akkor látható, ha alulról nézel fel rájuk. Mindig be van kapcsolva, ha a "Javított LabPBR" menüben a "Felszín alatti szóródás (SSS)" be van kapcsolva. §e[*]§r Ez a beállítás csak akkor működik, ha a "Felszín alatti szóródás (SSS)" be van kapcsolva, és csak a Felvilágban.
 
-option.BLOCKLIGHT_SSS=Blokkfény felszín alatti szóródása (SSS)
+option.BLOCKLIGHT_SSS=SSS a blokkfényből
 option.BLOCKLIGHT_SSS.comment=A leveleken, növényeken és más áttetsző anyagokon átvilágítanak a mögöttük lévő blokkfényforrások, ezért ragyogni látszanak, és enyhén a fény színét is felveszik. Mindig be van kapcsolva, ha a "Javított LabPBR" menüben a "Felszín alatti szóródás (SSS)" be van kapcsolva. §e[*]§r Ez a beállítás csak akkor működik, ha a "Felszín alatti szóródás (SSS)" és a "Színes megvilágítás" be van kapcsolva.
 
 option.PIXEL_WATER=Procedurális pixelvíz

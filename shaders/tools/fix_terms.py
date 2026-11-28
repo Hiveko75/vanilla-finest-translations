@@ -104,13 +104,14 @@ RULES = [
     (re.compile(r'\b([Cc])sillámeső'), r'\1sillámló eső'),  # Glitter Rain (Hiveko, 28 Nov)
     # skylight = az égbolt fénye, never "égfény" (Hiveko, 28 Nov)
     (re.compile(r'ahová nem jut égfény'), 'ahová nem jut el az égbolt fénye'),
-    (re.compile(r'^Égfény felszín alatti szóródása$'), 'Égbolt fényének felszín alatti szóródása'),
     (re.compile(r'^Égfény-GI bevonása$'), 'Égbolt fénye a GI-ben'),
     (re.compile(r'^Égfénytérkép szintjei\. §cAlacsony szinteken nincs napfény§r'), 'Ég fényereje szerint. §cGyenge fényben nincs napfény§r'),
     (re.compile(r'\b([Aa])z égfénytől'), r'\1z égbolt fényétől'),
     (re.compile(r'\b([Aa])z égfény\b'), r'\1z égbolt fénye'),
     # the full "felszín alatti szóródás" names carry the English acronym (Hiveko, 28 Nov)
-    (re.compile(r'^(Felszín alatti szóródás|Égbolt fényének felszín alatti szóródása|Blokkfény felszín alatti szóródása)$'), r'\1 (SSS)'),
+    (re.compile(r'^Felszín alatti szóródás$'), 'Felszín alatti szóródás (SSS)'),
+    (re.compile(r'^(?:Égfény|Égbolt fényének) felszín alatti szóródása(?: \(SSS\))?$'), 'SSS az égbolt fényéből'),  # short enough for a button
+    (re.compile(r'^Blokkfény felszín alatti szóródása(?: \(SSS\))?$'), 'SSS a blokkfényből'),
     (re.compile(r'"Felszín alatti szóródás"'), '"Felszín alatti szóródás (SSS)"'),
 ]
 def fix(text):
