@@ -79,7 +79,7 @@ option.info12.comment=Az Euphoria összes beállítása alapból ki van kapcsolv
 
 option.info13=Euphoria modtámogatás
 value.info13.0=
-option.info13.comment=Az Euphoria Patches a sima Complementarynál jobban igyekszik támogatni a modok blokkjait: alapból támogat modolt blokkokat (lásd: block.properties). Felismeri a fényforrásokat, és automatikusan fénykibocsátást ad nekik. Felismeri a növényzet modelljeit, és automatikusan SSS-t alkalmaz rájuk.
+option.info13.comment=Az Euphoria Patches a sima Complementarynél jobban igyekszik támogatni a modok blokkjait: alapból támogat modolt blokkokat (lásd: block.properties). Felismeri a fényforrásokat, és automatikusan fénykibocsátást ad nekik. Felismeri a növényzet modelljeit, és automatikusan SSS-t alkalmaz rájuk.
 
 option.info14=Csatlakozz a közösséghez
 value.info14.0=

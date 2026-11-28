@@ -119,6 +119,7 @@ RULES = [
     (re.compile(r'^(Égbolt fényének|Blokkfény) felszín alatti szóródása \(SSS\)\. '), r'\1 felszín alatti szóródása (SSS, Subsurface Scattering). '),
     (re.compile(r'^Blokkfény felszín alatti szóródása \(SSS, Subsurface Scattering\)\. '), 'Blokkok fényének felszín alatti szóródása (SSS, Subsurface Scattering). '),
     (re.compile(r'^SSS a blokkfényből$'), 'SSS a blokkok fényéből'),
+    (re.compile(r'Complementarynál'), 'Complementarynél'),  # said "komplementeri": front suffixes, like Complementaryhez
 ]
 def fix(text):
     for rx, rep in RULES:
