@@ -167,6 +167,10 @@ RULES = [
     (re.compile(r'(?m)^(option\.FXAA_DEFINE=)Élsimítás \(FXAA\)'), r'\1Gyors élsimítás (FXAA)'),
     (re.compile(r'Bekapcsolja a gyors közelítő élsimítást \(FXAA\), amely lényegében egy simább képet adó effekt\.'),
      'Bekapcsolja a gyors élsimítást (FXAA, Fast Approximate Anti-Aliasing): a recés, lépcsőzetes éleket simítja ki, így simább lesz a kép.'),
+    # No "átlátszatlan" (Hiveko 28 Nov)
+    (re.compile(r'mennyire átlátszatlan a víz'), 'mennyire lehet átlátni a vízen'),
+    (re.compile(r'tükröződését és átlátszatlanságát'), 'tükröződését, és kevésbé lesz átlátszó'),
+    (re.compile(r'átlátszatlannak számítanak'), 'tömörnek számítanak'),
 ]
 def fix(text):
     for rx, rep in RULES:

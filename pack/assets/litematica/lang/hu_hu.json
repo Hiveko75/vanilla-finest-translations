@@ -326,7 +326,7 @@
   "litematica.config.hotkeys.comment.toggleSchematicBlockRendering": "A sémablokkok megjelenítésének ki-/bekapcsolása",
   "litematica.config.hotkeys.comment.toggleSchematicRendering": "A séma megjelenítésének (blokkok és fedőréteg) ki-/bekapcsolása",
   "litematica.config.hotkeys.comment.toggleSignTextPaste": "A signTextPaste beállítás átkapcsolása (az Általános kategóriában)",
-  "litematica.config.hotkeys.comment.toggleTranslucentRendering": "Váltás az áttetsző és az átlátszatlan szellemblokkok között",
+  "litematica.config.hotkeys.comment.toggleTranslucentRendering": "Váltás az áttetsző és a tömör szellemblokkok között",
   "litematica.config.hotkeys.comment.toggleVerifierOverlayRendering": "A sémaellenőrző fedőrétegének ki-/bekapcsolása",
   "litematica.config.hotkeys.comment.toolEnabledToggle": "Az \"eszköz\" tárgy funkciójának ki-/bekapcsolása",
   "litematica.config.hotkeys.comment.toolPlaceCorner1": "Ezzel a gombbal rakod le az elsődleges/első sarkot,\namíg az \"eszköz\" tárgy a kezedben van",

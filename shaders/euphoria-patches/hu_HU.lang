@@ -570,7 +570,7 @@ option.WATER_FOAM_I=Vízhab intenzitása
 option.WATER_FOAM_I.comment=A víz szélein látható hab láthatóságát határozza meg. §e[*]§r Ez a beállítás csak akkor működik, ha a Részletesség Közepes vagy magasabb.
 
 option.WATER_ALPHA_MULT=Vízláthatóság tényezője
-option.WATER_ALPHA_MULT.comment=Azt állítja be, mennyire átlátszatlan a víz. §c[-]§r A szélsőséges értékek felborítják a víz megvilágításának egyensúlyát. §e[*]§r Ez a beállítás csak akkor működik, ha a Részletesség Közepes vagy magasabb.
+option.WATER_ALPHA_MULT.comment=Azt állítja be, mennyire lehet átlátni a vízen. §c[-]§r A szélsőséges értékek felborítják a víz megvilágításának egyensúlyát. §e[*]§r Ez a beállítás csak akkor működik, ha a Részletesség Közepes vagy magasabb.
 
 option.WATER_FOG_MULT=Víz opálossága
 option.WATER_FOG_MULT.comment=Azt állítja be, milyen közelről válik opálossá a víz. Magasabb értéknél közelebbről. §c[-]§r A szélsőséges értékek felborítják a víz megvilágításának egyensúlyát.
@@ -890,14 +890,14 @@ option.GREEN_SCREEN_LIME=Zöld háttér világoszöld blokkból
 option.GREEN_SCREEN_LIME.comment=A "Világoszöld beton", a "Világoszöld gyapjú" és a "Világoszöld szőnyeg" blokkokat zöld háttérré alakítja videószerkesztéshez. 1. tipp: Kapcsold ki a "Ragyogás (Bloom)" beállítást, hogy jobban elváljon a háttér. 2. tipp: Tegyél fényforrásokat a világoszöld szőnyegek alá a megvilágításhoz. 3. tipp: A Teljesítmény-beállításokban kikapcsolhatod az Élsimítás (FXAA) beállítást, a Részletességet pedig Krumplira állíthatod; így minden szűrés kikapcsol, és pixelpontos lesz az elválasztás.
 
 option.MIRROR_TINTED_GLASS=Tükörszerű sötétített üveg
-option.MIRROR_TINTED_GLASS.comment=Növeli a sötétített üveg blokkok tükröződését és átlátszatlanságát. A legjobb eredményhez kapcsold be a Térbeli tükröződéseket. §c[-]§r A 100% tükör értéket nem ajánlom általános játékhoz, mert nagyon feltűnővé tesz sok tükröződési hibát.
+option.MIRROR_TINTED_GLASS.comment=Növeli a sötétített üveg blokkok tükröződését, és kevésbé lesz átlátszó. A legjobb eredményhez kapcsold be a Térbeli tükröződéseket. §c[-]§r A 100% tükör értéket nem ajánlom általános játékhoz, mert nagyon feltűnővé tesz sok tükröződési hibát.
 value.MIRROR_TINTED_GLASS.0=KI
 value.MIRROR_TINTED_GLASS.35=35% tükör
 value.MIRROR_TINTED_GLASS.70=70% tükör
 value.MIRROR_TINTED_GLASS.100=100% tükör §c[-]
 
 option.MORE_REFLECTIVE_DISTANT_GLASS=Jobban tükröző távoli üveg
-option.MORE_REFLECTIVE_DISTANT_GLASS.comment=Növeli a távoli üveg tükröződését és átlátszatlanságát, hogy az üvegablakos épületek szebben nézzenek ki.
+option.MORE_REFLECTIVE_DISTANT_GLASS.comment=Növeli a távoli üveg tükröződését, és kevésbé lesz átlátszó, hogy az üvegablakos épületek szebben nézzenek ki.
 
 option.HIDE_ARMOR=Páncél elrejtése §e[*]§r
 option.HIDE_ARMOR.comment=Elrejti a játékos vagy az összes entitás által viselt páncélt és kitinszárnyat. A kitinszárny csak repülés közben látszik. §e[*]§r Ez a beállítás csak Irisen működik. §e[*]§r A "Saját játékoson" lehetőség furcsán nézhet ki, ha más, páncélt viselő entitások nagyon közel kerülnek a saját játékosodhoz.
@@ -3046,7 +3046,7 @@ option.PHOTONICS_PIXELATED_SHADOWS=Pixeles árnyékok
 option.PHOTONICS_PIXELATED_SHADOWS.comment=Be- vagy kikapcsolja a pixeles árnyékokat a Photonics modban. §c[*]§r Ez a beállítás csak az Éles megvilágítási móddal működik.
 
 option.PHOTONICS_ALPHA_MODE=Átlátszósági mód
-option.PHOTONICS_ALPHA_MODE.comment=Azt adja meg, hogyan kezeli a Photonics az átlátszó blokkokat.\n\nNincs - Az átlátszó blokkok átlátszatlannak számítanak\nBlokk - Az átlátszóság blokkonként érvényesül (§aMinimális hatás a teljesítményre)§r\nVoxel - Az átlátszóság voxelenként érvényesül (§cNAGY HATÁS A TELJESÍTMÉNYRE)§r
+option.PHOTONICS_ALPHA_MODE.comment=Azt adja meg, hogyan kezeli a Photonics az átlátszó blokkokat.\n\nNincs - Az átlátszó blokkok tömörnek számítanak\nBlokk - Az átlátszóság blokkonként érvényesül (§aMinimális hatás a teljesítményre)§r\nVoxel - Az átlátszóság voxelenként érvényesül (§cNAGY HATÁS A TELJESÍTMÉNYRE)§r
 value.PHOTONICS_ALPHA_MODE.NONE=Nincs
 value.PHOTONICS_ALPHA_MODE.BLOCK=Blokk
 value.PHOTONICS_ALPHA_MODE.VOXEL=Voxel

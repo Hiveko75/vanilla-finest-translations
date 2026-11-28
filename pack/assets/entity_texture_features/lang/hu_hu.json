@@ -177,7 +177,7 @@
   "config.entity_texture_features.player_skin_editor.remove_features": "ETF-funkciók eltávolítása a kinézetből.",
   "config.entity_texture_features.player_skin_editor.title": "Játékoskinézet-funkciók eszköze",
   "config.entity_texture_features.player_skin_editor.transparency.button": "Átlátszóság: ",
-  "config.entity_texture_features.player_skin_editor.transparency.tooltip": "Engedélyezi, hogy ez a kinézet az ETF átlátszó kinézetfunkcióit használja,\nkülönben a belső réteg átlátszatlan lesz, mint a vanillában",
+  "config.entity_texture_features.player_skin_editor.transparency.tooltip": "Engedélyezi, hogy ez a kinézet az ETF átlátszó kinézetfunkcióit használja,\nkülönben a belső réteg nem lesz átlátszó, mint a vanillában",
   "config.entity_texture_features.player_skin_editor.upload_skin": "Módosított kinézet feltöltése a Minecraft-profilba",
   "config.entity_texture_features.player_skin_editor.upload_skin.fail": "Sikertelen feltöltés!",
   "config.entity_texture_features.player_skin_editor.upload_skin_v2.success": "Kinézet sikeresen feltöltve",
