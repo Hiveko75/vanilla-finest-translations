@@ -92,3 +92,7 @@
   Patches, Complementary and Mellow shader menus).
 - Colourful Containers add-on: the mods' on/off values are coloured like the game's (BE/ON green, KI/OFF red,
   Gnetum's AUTO yellow), in Hungarian and English.
+- Flashback's replay editor (314 texts) moved to its own add-on, **Hungarian Translations - Flashback Editor**,
+  like the Axiom Editor add-on; the title screen and pause menu buttons, the replay list, recording messages
+  and Flashback's settings stay in the main pack. Flashback 0.50.0: "Record First Person" (Első személyű nézet
+  felvétele) replaces "Record Hotbar".

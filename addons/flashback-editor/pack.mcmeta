@@ -1,0 +1,12 @@
+{
+  "pack": {
+    "pack_format": 34,
+    "supported_formats": [
+      34,
+      110
+    ],
+    "min_format": 34,
+    "max_format": 110,
+    "description": "§eMagyar fordítás: §fFlashback szerkesztő\n§7A Hungarian Translations mellé"
+  }
+}

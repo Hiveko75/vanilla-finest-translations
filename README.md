@@ -51,6 +51,13 @@ they stay English.
 Resource packs with their own Hungarian (Sodium Translations, Brewing Guide) are left to them; the packs that only add icons to vanilla names (Blob's Ench Icons, Enhanced Banner
 Tooltip) are not copied, because their icons need the pack's own font.
 
+## Add-on: Flashback Editor
+
+`addons/flashback-editor/` (zipped as `Hungarian Translations - Flashback Editor.zip`) has the 314 texts of
+Flashback's replay editor (timeline, keyframes, visuals, entities, export). Flashback's title screen and pause
+menu buttons, the replay list, recording messages and its settings stay in the main pack. Separate, like the
+Axiom Editor add-on, so the editor can stay English for players who follow English tutorials.
+
 ## Add-on: Axiom Editor
 
 `addons/axiom-editor/` (zipped as `Hungarian Translations - Axiom Editor.zip`) has the 817 texts of Axiom's
@@ -78,6 +85,7 @@ Containers and above Hungarian Translations, in the profiles that have Colourful
 - `tools/`: `extract_texts.py` (all mod texts of a folder of jars), `check.py` (checks a batch: every key,
   placeholders, § codes, line breaks), `build_pack.py` (puts checked batches into `pack/`), `STYLE.md`.
 - `addons/axiom-editor/`: the Axiom editor add-on (`tools/build_pack.py --into addons/axiom-editor`).
+- `addons/flashback-editor/`: the Flashback editor add-on (zipped as `Hungarian Translations - Flashback Editor.zip`).
 - `addons/colourful-containers/`: the add-on pack above, zipped as
   `Hungarian Translations - Colourful Containers.zip` (its README.md is left out of the zip).
 - `Hungarian Translations.zip` (and the add-on zip) are built only by hand: Actions → Build and release →

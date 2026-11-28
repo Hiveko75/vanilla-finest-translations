@@ -36,6 +36,10 @@ jobs:
           python3 -c "import json; json.load(open('addons/axiom-editor/pack.mcmeta', encoding='utf-8')); json.load(open('addons/axiom-editor/assets/axiom/lang/hu_hu.json', encoding='utf-8'))"
           (cd addons/axiom-editor && zip -q -r -X "../../dist/Hungarian Translations - Axiom Editor.zip" . -x '.*' -x '*/.*' -x 'README.md')
           unzip -l "dist/Hungarian Translations - Axiom Editor.zip" | tail -1
+          # add-on for Flashback's replay editor (its own pack, see addons/flashback-editor/README.md)
+          python3 -c "import json; json.load(open('addons/flashback-editor/pack.mcmeta', encoding='utf-8')); json.load(open('addons/flashback-editor/assets/flashback/lang/hu_hu.json', encoding='utf-8'))"
+          (cd addons/flashback-editor && zip -q -r -X "../../dist/Hungarian Translations - Flashback Editor.zip" . -x '.*' -x '*/.*' -x 'README.md')
+          unzip -l "dist/Hungarian Translations - Flashback Editor.zip" | tail -1
 
       # The run's Artifacts download is "Hungarian Translations.zip" and is the resource pack itself (pack.mcmeta at its root).
       - uses: actions/upload-artifact@v4
@@ -60,6 +64,14 @@ jobs:
             !addons/axiom-editor/README.md
           retention-days: 14
 
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Hungarian Translations - Flashback Editor
+          path: |
+            addons/flashback-editor/
+            !addons/flashback-editor/README.md
+          retention-days: 14
+
       - name: Release
         env:
           GH_TOKEN: ${{ github.token }}
@@ -71,5 +83,6 @@ jobs:
           fi
           gh release create "$TAG" "dist/Hungarian Translations.zip#Hungarian Translations.zip" \
             "dist/Hungarian Translations - Colourful Containers.zip#Hungarian Translations - Colourful Containers.zip" \
-            "dist/Hungarian Translations - Axiom Editor.zip#Hungarian Translations - Axiom Editor.zip" --target "$GITHUB_SHA" --title "Hungarian Translations $TAG" \
+            "dist/Hungarian Translations - Axiom Editor.zip#Hungarian Translations - Axiom Editor.zip" \
+            "dist/Hungarian Translations - Flashback Editor.zip#Hungarian Translations - Flashback Editor.zip" --target "$GITHUB_SHA" --title "Hungarian Translations $TAG" \
             --notes "See [CHANGELOG.md](CHANGELOG.md)."
