@@ -80,6 +80,11 @@ RULES = [
     # coated textures = felületi bevonat (Hiveko, 28 Nov)
     (re.compile(r'milyen felbontásban jelenjenek meg a zajjal bevont textúrák'), 'milyen felbontásban jelenjen meg a zajból készült felületi bevonat'),
     (re.compile(r'([Bb])evont textúrák'), lambda m: ('F' if m.group(1) == 'B' else 'f') + 'elületi bevonat'),
+    # Bloom = Fényudvar; the main switch keeps the English in brackets (Hiveko, 28 Nov)
+    (re.compile(r'^(§e)?Bloom(§r)?$'), lambda m: (m.group(1) or '') + 'Fényudvar (Bloom)' + (m.group(2) or '')),
+    (re.compile(r'"Bloom" beállítás'), '"Fényudvar (Bloom)" beállítás'),
+    (re.compile(r'(?<!\()\b([Bb])loom(os|hoz|nak|tól|)\b'),
+     lambda m: ('F' if m.group(1) == 'B' else 'f') + 'ényudvar' + m.group(2)),
 ]
 def fix(text):
     for rx, rep in RULES:
