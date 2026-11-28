@@ -506,11 +506,11 @@ option.WATER_REFRACTION_INTENSITY.comment=A víz fénytörésének és a víz al
 option.WATER_FOAM_I=Hab intenzitása
 option.WATER_FOAM_I.comment=A víz szélein látható hab láthatóságát határozza meg. §e[*]§r Ez a beállítás csak akkor működik, ha a Részletesség Közepes vagy magasabb.
 
-option.WATER_ALPHA_MULT=Vízláthatóság tényezője
-option.WATER_ALPHA_MULT.comment=Azt állítja be, mennyire lehet átlátni a vízen. §c[-]§r A szélsőséges értékek felborítják a víz megvilágításának egyensúlyát. §e[*]§r Ez a beállítás csak akkor működik, ha a Részletesség Közepes vagy magasabb.
+option.WATER_ALPHA_MULT=Vízfelszín áttetszősége
+option.WATER_ALPHA_MULT.comment=Azt állítja be, mennyire látszik át a vízfelszínen a meder. Csak a felszínre hat, víz alatt nem. §c[-]§r A szélsőséges értékek felborítják a víz megvilágításának egyensúlyát. §e[*]§r Ez a beállítás csak akkor működik, ha a Részletesség Közepes vagy magasabb.
 
 option.WATER_FOG_MULT=Víz opálossága
-option.WATER_FOG_MULT.comment=Azt állítja be, milyen közelről válik opálossá a víz. Magasabb értéknél közelebbről. §c[-]§r A szélsőséges értékek felborítják a víz megvilágításának egyensúlyát.
+option.WATER_FOG_MULT.comment=Azt állítja be, milyen gyorsan válik opálossá a víz a mélységgel, kívülről nézve és víz alatt is. Magasabb értéknél közelebbről. §c[-]§r A szélsőséges értékek felborítják a víz megvilágításának egyensúlyát.
 
 option.WATERCOLOR_R=Vízfelszín – vörös
 option.WATERCOLOR_G=Vízfelszín – zöld
@@ -523,7 +523,7 @@ value.WATERCOLOR_MODE.2=Biomfüggő
 value.WATERCOLOR_MODE.0=Állandó
 
 option.BRIGHT_CAVE_WATER=Világosabb sekély/barlangi víz
-option.BRIGHT_CAVE_WATER.comment=Világosabbá teszi a sekély vizet és a zárt térben lévő vizet, hogy a barlangokban jobban lehessen látni, és több színrészletet ad az óceánok sekély részeinek. §e[*]§r Technikai okokból ez az effekt nem működik, ha a Vízláthatóság tényezője 199-nél magasabb.
+option.BRIGHT_CAVE_WATER.comment=Világosabbá teszi a sekély vizet és a zárt térben lévő vizet, hogy a barlangokban jobban lehessen látni, és több színrészletet ad az óceánok sekély részeinek. §e[*]§r Technikai okokból ez az effekt nem működik, ha a Vízfelszín áttetszősége 199-nél magasabb.
 
 option.UNDERWATERCOLOR_R=Víz alatt – vörös
 option.UNDERWATERCOLOR_G=Víz alatt – zöld

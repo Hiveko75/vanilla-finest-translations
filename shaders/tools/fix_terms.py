@@ -298,6 +298,12 @@ RULES = [
     (re.compile(r'Hullámzó víz normáljai'), 'Vízfelszín hullámai'),  # WATER_WAVE_SETTINGS, Hiveko 28 Nov
     (re.compile(r'Vízhab intenzitása'), 'Hab intenzitása'),  # Hiveko 28 Nov
     (re.compile(r'Vízfénytörés intenzitása'), 'Fénytörés intenzitása'),
+    # Water Opacity Factor / Water Fog Factor (Hiveko 28 Nov; what they do: lib/materials/.../water.glsl, fog/waterFog.glsl)
+    (re.compile(r'Vízláthatóság tényezője'), 'Vízfelszín áttetszősége'),
+    (re.compile(r'(?m)^(option\.WATER_ALPHA_MULT\.comment=)Azt állítja be, mennyire lehet átlátni a vízen\.'),
+     r'\1Azt állítja be, mennyire látszik át a vízfelszínen a meder. Csak a felszínre hat, víz alatt nem.'),
+    (re.compile(r'(?m)^(option\.WATER_FOG_MULT\.comment=)Azt állítja be, milyen közelről válik opálossá a víz\. Magasabb értéknél közelebbről\.'),
+     r'\1Azt állítja be, milyen gyorsan válik opálossá a víz a mélységgel, kívülről nézve és víz alatt is. Magasabb értéknél közelebbről.'),
 ]
 def fix(text):
     for rx, rep in RULES:
