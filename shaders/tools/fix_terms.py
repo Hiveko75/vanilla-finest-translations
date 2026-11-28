@@ -130,6 +130,7 @@ RULES = [
     (re.compile(r'automatikusan fény átszűrődését \(SSS\) alkalmaz rájuk'), 'automatikusan beállítja rajtuk a fény átszűrődését (SSS)'),
     (re.compile(r'^Fény átszűrődését ad '), 'Átszűrődő fényt ad '),
     (re.compile(r'A fény átszűrődése be- vagy kikapcsolása'), 'A fény átszűrődésének be- vagy kikapcsolása'),
+    (re.compile(r'amikor erős fényt teszel a kezedhez, és az világítani kezd'), 'amikor erős fényt teszel a kezedhez, és az kicsit átvilágít rajta'),
 ]
 def fix(text):
     for rx, rep in RULES:
