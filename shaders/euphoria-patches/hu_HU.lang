@@ -3094,8 +3094,8 @@ option.PHOTONICS_VANILLA_LIGHT_FALLBACK=Vanilla fény tartalékként
 option.PHOTONICS_VANILLA_LIGHT_FALLBACK.comment=Azt adja meg, hány százaléknyi vanilla megvilágítás maradjon tartalékként a Photonics mellett, hogy ne legyenek sötét területek ott, ahol a Photonics megvilágítása nem töltött be.
 suffix.PHOTONICS_VANILLA_LIGHT_FALLBACK=\%
 
-option.PHOTONICS_ENCHANTING_GLINT_STRENGTH=Varázscsillogás erőssége
-option.PHOTONICS_ENCHANTING_GLINT_STRENGTH.comment=A varázsolt tárgyak által kibocsátott fény erősségét állítja Photonics megvilágítás mellett.
+option.PHOTONICS_ENCHANTING_GLINT_STRENGTH=Megbűvölt tárgyak fénye
+option.PHOTONICS_ENCHANTING_GLINT_STRENGTH.comment=A megbűvölt tárgyak által kibocsátott fény erősségét állítja Photonics megvilágítás mellett.
 
 option.PHOTONICS_HANDHELD_MODE=Kézi fényforrások módja
 option.PHOTONICS_HANDHELD_MODE.comment=Azt állítja be, hogyan jelennek meg a kézi fényforrások a Photonics modban.\n\nKi - A kézi fényforrásokat a Photonics egyáltalán nem jeleníti meg\nEgyetlen - A kézi fényforrások közül csak az egyik vet árnyékot\nKülön - Mindkét kézi fényforrás külön árnyékot vet\n\n§aMinimális hatás a teljesítményre

@@ -224,6 +224,9 @@ RULES = [
     (re.compile(r'Napvakítás mértéke'), 'Nap fényudvarának mértéke'),
     (re.compile(r'Holdvakítás mértéke'), 'Hold fényudvarának mértéke'),
     (re.compile(r'Napvakítás – '), 'Nap fényudvara – '),
+    # Enchanting glint (Photonics) in vanilla words (Hiveko 28 Nov)
+    (re.compile(r'Varázscsillogás erőssége'), 'Megbűvölt tárgyak fénye'),
+    (re.compile(r'A varázsolt tárgyak által kibocsátott'), 'A megbűvölt tárgyak által kibocsátott'),
 ]
 def fix(text):
     for rx, rep in RULES:
