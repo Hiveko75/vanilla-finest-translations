@@ -99,7 +99,7 @@ screen.Misc_Settings = Egyéb beállítások
 screen.EXPERIMENTAL_STUFF = Kísérleti dolgok
     value.MAX_COLORS_PER_CHANNEL.0 = Korlátlan
 
-screen.DEBUG_STUFF = §cDebug beállítása§r
+screen.DEBUG_STUFF = §cHibakeresési beállítások§r
 screen.LEGACY_STUFF = Régi beállítások
 screen.Mod_support = Támogatott modok beállításai
 

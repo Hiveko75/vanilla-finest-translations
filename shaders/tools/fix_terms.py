@@ -377,6 +377,9 @@ RULES = [
     # Mellow PCF_STRENGTH like FXAA/POM/ACT: meaning on the button, abbreviation explained in the tooltip, Hiveko 28 Nov
     (re.compile(r'^PCF erőssége$'), 'Árnyékok lágysága (PCF)'),
     (re.compile(r'^Mennyire mossa el az árnyékokat a PCF árnyékszűrő\.$'), 'Mennyire mossa el az árnyékok szélét a PCF árnyékszűrő (ha az Árnyékszűrő értéke PCF). PCF: Percentage-Closer Filtering.'),
+    # "Debug" as a heading is "Hibakeresés", as in the mods' menus (Jade, malilib, EMF, Touch'n Motion…), Hiveko 28 Nov
+    (re.compile(r'^Debug$'), 'Hibakeresés'),
+    (re.compile(r'^(§c)?Debug beállítása(§r)?$'), r'\1Hibakeresési beállítások\2'),
 ]
 def fix(text):
     for rx, rep in RULES:
