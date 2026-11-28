@@ -191,6 +191,10 @@ RULES = [
     (re.compile(r'(?m)^(option\.GENERATED_NORMALS\.comment=)Automatikusan'), r'\1Generált felületi egyenetlenség (GN, Generated Normals): automatikusan'),
     (re.compile(r'(?m)^(option\.COATED_TEXTURES\.comment=)Automatikusan'), r'\1Felületi bevonat (CT, Coated Textures): automatikusan'),
     (re.compile(r'a generált felületi egyenetlenség és a felületi bevonat megjelenhetnek'), 'a generált felületi egyenetlenség (GN) és a felületi bevonat (CT) megjelenhetnek'),
+    # Lava noise = Lávamintázat (Hiveko 28 Nov)
+    (re.compile(r'Lávazaj (intenzitása|mennyisége)'), r'Lávamintázat \1'),
+    (re.compile(r'A Láva stílusa beállításhoz tartozó zaj láthatóságát'), 'A Láva stílusa beállításhoz tartozó mintázat láthatóságát'),
+    (re.compile(r'(?m)^(option\.LAVA_NOISE_AMOUNT\.comment=)A zaj mennyiségét'), r'\1A lávamintázat mennyiségét'),
 ]
 def fix(text):
     for rx, rep in RULES:

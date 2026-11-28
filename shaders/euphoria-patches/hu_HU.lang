@@ -2111,11 +2111,11 @@ option.WAVIER_LAVA.comment=Az Alvilágban még erősebbé teszi a Hullámzó lá
 
 option.LAVA_EMISSION=Láva fénykibocsátása
 
-option.LAVA_NOISE_INTENSITY=Lávazaj intenzitása
-option.LAVA_NOISE_INTENSITY.comment=A Láva stílusa beállításhoz tartozó zaj láthatóságát állítja.
+option.LAVA_NOISE_INTENSITY=Lávamintázat intenzitása
+option.LAVA_NOISE_INTENSITY.comment=A Láva stílusa beállításhoz tartozó mintázat láthatóságát állítja.
 
-option.LAVA_NOISE_AMOUNT=Lávazaj mennyisége
-option.LAVA_NOISE_AMOUNT.comment=A zaj mennyiségét állítja.
+option.LAVA_NOISE_AMOUNT=Lávamintázat mennyisége
+option.LAVA_NOISE_AMOUNT.comment=A lávamintázat mennyiségét állítja.
 
 option.LAVA_EDGE_EFFECT=Láva széleffektje
 option.LAVA_EDGE_EFFECT.comment=Szegélyt ad a lávának ott, ahol más blokkokhoz ér. §e[*]§r Ez a funkció csak akkor működik, ha a Teljesítmény-beállítások menüben be van kapcsolva a Fejlett színkövetés.
