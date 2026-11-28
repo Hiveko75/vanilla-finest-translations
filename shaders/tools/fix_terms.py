@@ -199,6 +199,7 @@ RULES = [
     (re.compile(r'Javított (időjárás-textúrák|üveg|LabPBR|tükröződések)'), r'Jobb \1'),
     (re.compile(r'az időjárás-textúrák javított kezelését'), 'az időjárás-textúrák jobb kezelését'),
     (re.compile(r'jobb kezelését, amely jobb színeket ad'), 'jobb kezelését, amely szebb színeket ad'),
+    (re.compile(r'Csillagköd holdfeltétele'), 'Csillagködök holdfázisa'),  # NEBULA_MOON_CONDITION, Hiveko 28 Nov
 ]
 def fix(text):
     for rx, rep in RULES:

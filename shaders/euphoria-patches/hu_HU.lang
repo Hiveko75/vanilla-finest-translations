@@ -2956,7 +2956,7 @@ option.NEBULA_STAR_SIZE.comment=A csillagködökben lévő csillagok méretét �
 option.NEBULA_STAR_AMOUNT=Ködcsillagok mennyisége
 option.NEBULA_STAR_AMOUNT.comment=A csillagködökben lévő csillagok mennyiségét állítja.
 
-option.NEBULA_MOON_CONDITION=Csillagköd holdfeltétele
+option.NEBULA_MOON_CONDITION=Csillagködök holdfázisa
 option.NEBULA_MOON_CONDITION.comment=Azt állítja be, melyik holdfázisban jelennek meg a csillagködök.
 value.NEBULA_MOON_CONDITION.0=Mindig
 value.NEBULA_MOON_CONDITION.1=Újhold
