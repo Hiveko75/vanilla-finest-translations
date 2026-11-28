@@ -80,11 +80,18 @@ RULES = [
     # coated textures = felületi bevonat (Hiveko, 28 Nov)
     (re.compile(r'milyen felbontásban jelenjenek meg a zajjal bevont textúrák'), 'milyen felbontásban jelenjen meg a zajból készült felületi bevonat'),
     (re.compile(r'([Bb])evont textúrák'), lambda m: ('F' if m.group(1) == 'B' else 'f') + 'elületi bevonat'),
-    # Bloom = Fényudvar; the main switch keeps the English in brackets (Hiveko, 28 Nov)
-    (re.compile(r'^(§e)?Bloom(§r)?$'), lambda m: (m.group(1) or '') + 'Fényudvar (Bloom)' + (m.group(2) or '')),
-    (re.compile(r'"Bloom" beállítás'), '"Fényudvar (Bloom)" beállítás'),
-    (re.compile(r'(?<!\()\b([Bb])loom(os|hoz|nak|tól|)\b'),
-     lambda m: ('F' if m.group(1) == 'B' else 'f') + 'ényudvar' + m.group(2)),
+    # Bloom: main switch "Fényragyogás (Bloom)", everything else "ragyogás" (Hiveko, 28 Nov; replaces Fényudvar)
+    (re.compile(r'^(§e)?(?:Bloom|Fényudvar \(Bloom\))(§r)?$'), lambda m: (m.group(1) or '') + 'Fényragyogás (Bloom)' + (m.group(2) or '')),
+    (re.compile(r'"(?:Bloom|Fényudvar \(Bloom\))" beállítás'), '"Fényragyogás (Bloom)" beállítás'),
+    (re.compile(r'^(?:Bloomos|Fényudvaros) köd erőssége$'), 'Ragyogás ködben'),
+    (re.compile(r'^Víz alatti (?:bloomos|fényudvaros) köd erőssége$'), 'Ragyogás víz alatti ködben'),
+    (re.compile(r'^(?:Bloomos|Fényudvaros) eső/hó erőssége$'), 'Ragyogás esőben és hóban'),
+    (re.compile(r'A fényes dolgok ragyogásának, valamint az eső és a barlangi pára okozta (?:bloomnak|fényudvarnak) az intenzitását'),
+     'A fényes dolgok, valamint az eső és a barlangi pára okozta ragyogás intenzitását'),
+    (re.compile(r'A (?:bloom|fényudvar) az a lágy ragyogás'), 'A ragyogás az a lágy fény'),
+    (re.compile(r'(?<!\()\b([Bb])loom(hoz|nak|tól|)\b|\b([Ff])ényudvar(hoz|nak|tól|)\b'),
+     lambda m: (('R' if (m.group(1) or m.group(3)) in 'BF' else 'r') + 'agyogás'
+                + {'hoz': 'hoz', 'nak': 'nak', 'tól': 'tól', '': ''}[m.group(2) if m.group(1) else m.group(4)])),
 ]
 def fix(text):
     for rx, rep in RULES:

@@ -654,13 +654,13 @@ value.PIXEL_SCALE.3=4x
 value.PIXEL_SCALE.4=8x
 value.PIXEL_SCALE.5=16x
 
-option.BLOOM_ENABLED=§eFényudvar (Bloom)§r
+option.BLOOM_ENABLED=§eFényragyogás (Bloom)§r
 option.BLOOM_ENABLED.comment=Bekapcsolja a fényes tárgyak és a páratartalom okozta elmosódott ragyogást. §c[-]§r Ez az effekt ronthatja a teljesítményt.
 value.BLOOM_ENABLED.-1=KI
 value.BLOOM_ENABLED.1=§eBE
 
-option.BLOOM_STRENGTH=Fényudvar erőssége
-option.BLOOM_STRENGTH.comment=A fényes dolgok ragyogásának, valamint az eső és a barlangi pára okozta fényudvarnak az intenzitását határozza meg. §c[-]§r Túl sok fényudvartól a kép a szándékoltnál elmosódottabb és világosabb lesz, különösen párás körülmények között.
+option.BLOOM_STRENGTH=Ragyogás erőssége
+option.BLOOM_STRENGTH.comment=A fényes dolgok, valamint az eső és a barlangi pára okozta ragyogás intenzitását határozza meg. §c[-]§r Túl sok ragyogástól a kép a szándékoltnál elmosódottabb és világosabb lesz, különösen párás körülmények között.
 value.BLOOM_STRENGTH.0.027=15%
 value.BLOOM_STRENGTH.0.036=20%
 value.BLOOM_STRENGTH.0.045=25%
@@ -686,8 +686,8 @@ value.BLOOM_STRENGTH.0.28=150% §c[-]
 value.BLOOM_STRENGTH.0.32=180% §c[-]
 value.BLOOM_STRENGTH.10.00=§cŐrült
 
-option.BLOOM_SMOOTHING=Fényudvar simítása §e[*]§r
-option.BLOOM_SMOOTHING.comment=Időben elsimítja a fényudvar változásait, hogy csökkenjen a vibrálás. §e[*]§r A fényudvar simítása a TAA-hoz hasonló, csíkot húzó képhibákat okozhat.
+option.BLOOM_SMOOTHING=Ragyogás simítása §e[*]§r
+option.BLOOM_SMOOTHING.comment=Időben elsimítja a ragyogás változásait, hogy csökkenjen a vibrálás. §e[*]§r A ragyogás simítása a TAA-hoz hasonló, csíkot húzó képhibákat okozhat.
 
 option.IMAGE_SHARPENING=Képélesítés
 option.IMAGE_SHARPENING.comment=Egy szűrővel élesebbé teszi a képet. §c[-]§r A túl erős élesítés képhibákat okozhat, például recés éleket, vibrálást, zajt és enyhe fényerőváltozást.
@@ -817,7 +817,7 @@ option.FANCY_GLASS=Javított üveg §c[-]§r
 option.FANCY_GLASS.comment=Javítja a sima üveget azzal, hogy egy áttetsző réteget ad hozzá. §c[-]§r Régebbi Iris-verziókon nem működik. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia.
 
 option.GREEN_SCREEN_LIME=Zöld háttér világoszöld blokkból
-option.GREEN_SCREEN_LIME.comment=A "Világoszöld beton", a "Világoszöld gyapjú" és a "Világoszöld szőnyeg" blokkokat zöld háttérré alakítja videószerkesztéshez. 1. tipp: Kapcsold ki a "Fényudvar (Bloom)" beállítást, hogy jobban elváljon a háttér. 2. tipp: Tegyél fényforrásokat a világoszöld szőnyegek alá a megvilágításhoz. 3. tipp: A Teljesítmény-beállításokban kikapcsolhatod az Élsimítás (FXAA) beállítást, a Részletességet pedig Krumplira állíthatod; így minden szűrés kikapcsol, és pixelpontos lesz az elválasztás.
+option.GREEN_SCREEN_LIME.comment=A "Világoszöld beton", a "Világoszöld gyapjú" és a "Világoszöld szőnyeg" blokkokat zöld háttérré alakítja videószerkesztéshez. 1. tipp: Kapcsold ki a "Fényragyogás (Bloom)" beállítást, hogy jobban elváljon a háttér. 2. tipp: Tegyél fényforrásokat a világoszöld szőnyegek alá a megvilágításhoz. 3. tipp: A Teljesítmény-beállításokban kikapcsolhatod az Élsimítás (FXAA) beállítást, a Részletességet pedig Krumplira állíthatod; így minden szűrés kikapcsol, és pixelpontos lesz az elválasztás.
 
 option.MIRROR_TINTED_GLASS=Tükörszerű sötétített üveg
 option.MIRROR_TINTED_GLASS.comment=Növeli a sötétített üveg blokkok tükröződését és átlátszatlanságát. A legjobb eredményhez kapcsold be a Térbeli tükröződéseket. §c[-]§r A 100% tükör értéket nem ajánlom általános játékhoz, mert nagyon feltűnővé tesz sok tükröződési hibát.

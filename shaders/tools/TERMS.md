@@ -26,7 +26,7 @@ Settings → Népszerű beállítások · Miscellaneous / Other → Egyéb · Se
 ("Felhők beállítása", "Csillagok beállítása"; never one word like "Felhőbeállítások"; Hiveko, 27 Nov; vanilla's "Videobeállítások" and EP's "Teljesítmény-beállítások" stay) · Condition → Feltétel · Preset → Előbeállítás · Mode →
 mód · Style → stílus · Quality → minőség · Resolution → felbontás · Distance → távolság · Size → méret · Speed →
 sebesség · Amount → mennyiség · Density → sűrűség · Intensity → intenzitás · Strength → erősség · Multiplier / Mult
-→ never "szorzó" in a setting name; say what changes (Hiveko, 27 Nov): "Bloom Multiplier" → "Fényudvar erőssége", "Sun Size Factor" → "Nap mérete", "Cloud Speed Multiplier" → "Felhők sebessége", "Light Shaft Noon Multiplier" → "Fénynyalábok erőssége délben", "Exposure Multiplier" → "Expozíció", "Lighting Color Multipliers" (menu) → "Megvilágítás színei" · Opacity → láthatóság · Transparency → átlátszóság · Influence → hatás · Offset → eltolás · Scale →
+→ never "szorzó" in a setting name; say what changes (Hiveko, 27 Nov): "Bloom Multiplier" → "Ragyogás erőssége", "Sun Size Factor" → "Nap mérete", "Cloud Speed Multiplier" → "Felhők sebessége", "Light Shaft Noon Multiplier" → "Fénynyalábok erőssége délben", "Exposure Multiplier" → "Expozíció", "Lighting Color Multipliers" (menu) → "Megvilágítás színei" · Opacity → láthatóság · Transparency → átlátszóság · Influence → hatás · Offset → eltolás · Scale →
 méret (zoom: nagyítás) · Rotation → forgatás · Angle → szög · Altitude → magasság (tengerszint feletti) · Height →
 magasság · Width → szélesség · Thickness → vastagság · Radius → sugár · Seed → Mag (as vanilla) · Noise → zaj ·
 Swirl → örvény · Red / Green / Blue (colour channel) → vörös / zöld / kék ("Cloud Red Multiplier" → "Felhők – vörös", "Red Multiplier" → "Vörös", "Cave Fog - Red" → "Barlangi köd – vörös") · Colour → szín · Brightness → fényerő · Contrast → kontraszt ·
@@ -92,4 +92,4 @@ Saturation → telítettség · Desaturation → színtelítettség csökkentés
 - Chunk → chunk · Render distance → látótávolság (vanilla) · FOV → látószög (FOV) · tick → tick
 
 Bloom
-→ Fényudvar (Hiveko, 28 Nov); the main on/off switch "Fényudvar (Bloom)", Bloomy Fog "Fényudvaros köd", in tooltips "a fényudvar".
+→ ragyogás (Hiveko, 28 Nov): "Ragyogás erőssége", "Ragyogás simítása"; the main on/off switch "Fényragyogás (Bloom)"; Bloomy Fog "Ragyogás ködben" (underwater: "Ragyogás víz alatti ködben", rain/snow: "Ragyogás esőben és hóban").
