@@ -90,3 +90,5 @@
   Xaero Plus, Voxy, Reacharound, Accurate Block Placement, Smooth Scroll, ModernFix, Custom Block Highlight,
   Leawind's Third Person, MiniHUD's "alapértelmezés", Vanilla Finest Fixes and in the Eclipse, Euphoria
   Patches, Complementary and Mellow shader menus).
+- Colourful Containers add-on: the mods' on/off values are coloured like the game's (BE/ON green, KI/OFF red,
+  Gnetum's AUTO yellow), in Hungarian and English.

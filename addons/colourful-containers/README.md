@@ -9,6 +9,9 @@ add-on has its texts in Hungarian (143), with the same colours:
 - the same container titles hidden as the pack's default (they are part of its textures); the brewing stand
   title is left out, because Brewing Guide draws its picture there;
 - its Respackopts settings screen in Hungarian.
+- the mods' own on/off values in the same colours, in Hungarian and in English (all English variants of
+  the pack): BE/ON green, KI/OFF red, Gnetum's AUTO yellow (Sodium, Iris, Jade, Voxy, Xaero, Atmospherics,
+  Presence Footsteps, the masa mods' messages, Vanilla Finest Fixes and others).
 
 It is separate from the main pack on purpose: its texts hide container titles and paint titles white, which
 is only right while Colourful Containers is on. Put it **directly above Darkmode Colourful Containers and
