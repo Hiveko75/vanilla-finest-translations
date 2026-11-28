@@ -34,7 +34,7 @@
   "smoothscroll.config.misc": "Egyéb",
   "smoothscroll.config.misc.enable_mask_debug": "Maszk hibakeresése",
   "smoothscroll.config.format": "Formátum",
-  "smoothscroll.config.value.off": "Ki",
+  "smoothscroll.config.value.off": "KI",
   "smoothscroll.config.value.no_scrolling": "Nincs görgetés",
   "smoothscroll.config.value.auto": "Auto",
   "smoothscroll.config.tooltip.custom_cursor_update": "Kapcsold ki, ha gondot okoz a kurzor mozgatása a nyílbillentyűkkel",

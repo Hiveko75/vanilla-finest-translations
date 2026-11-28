@@ -43,6 +43,6 @@
   "reacharound.keybinding.category": "Reacharound",
   "reacharound.keybinding.toggle": "Reacharound ki-/bekapcsolása",
   "reacharound.message": "Reacharound: %s",
-  "reacharound.message.on": "Be",
-  "reacharound.message.off": "Ki"
+  "reacharound.message.on": "BE",
+  "reacharound.message.off": "KI"
 }

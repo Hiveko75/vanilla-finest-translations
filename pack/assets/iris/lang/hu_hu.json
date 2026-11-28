@@ -65,6 +65,6 @@
   "options.iris.gui.show": "GUI megjelenítése",
   "pack.iris.configure.title": "Beállítás",
   "pack.iris.list.label": "+ Húzd ide a shadercsomagokat a hozzáadáshoz",
-  "label.iris.true": "Be",
-  "label.iris.false": "Ki"
+  "label.iris.true": "BE",
+  "label.iris.false": "KI"
 }

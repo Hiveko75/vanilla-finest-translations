@@ -573,7 +573,7 @@ value.IMPROVED_RAIN_DEFINE.1=BE
 
 option.NIGHT_STAR_AMOUNT=Csillagok mennyisége
 option.NIGHT_STAR_AMOUNT.comment=Az éjszakai égbolt csillagainak mennyiségét határozza meg.
-value.NIGHT_STAR_AMOUNT.0=Ki
+value.NIGHT_STAR_AMOUNT.0=KI
 value.NIGHT_STAR_AMOUNT.1=Alacsony
 value.NIGHT_STAR_AMOUNT.2=Közepes
 value.NIGHT_STAR_AMOUNT.3=Magas

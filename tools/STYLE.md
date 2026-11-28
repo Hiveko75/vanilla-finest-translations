@@ -23,13 +23,14 @@ mods that have none, so every text sits next to vanilla Minecraft's own Hungaria
 1. **Register: informal "te"**, as vanilla: "Biztos, hogy törölni akarod ezt a világot?", "Kattints", "Nyomd meg".
    Never "Ön". Friendly, plain, not stiff; no slang.
 2. **Vanilla words first.** Blocks, items, mobs, effects, biomes, dimensions and UI words use vanilla's Hungarian:
-   Kész, Mégse, Vissza, Igen/Nem, BE/KI (when the English is ON/OFF), Beállítások, Látótávolság, chunk (also
+   Kész, Mégse, Vissza, Igen/Nem, BE/KI (every on/off value, also when the English is On/Off or on/off, as in
+   vanilla's options.on/off; verbs in sentences stay lowercase: "kapcsold ki"; Hiveko, 28 Nov), Beállítások, Látótávolság, chunk (also
    "%s chunk"), Forráscsomag (resource pack), Adatcsomag (data pack), Eszköztár (hotbar; vanilla says gyorstár, Bedrock eszköztár), Célkereszt (crosshair),
    Képernyőkép (screenshot), Előrelépések (advancements), Felhők, Részecskék, Grafika, Fényerő, Látószög (FOV),
    Teljes képernyő, Kitinszárny (elytra), Láda, Játékos, Világ, Szerver, Biom, Felszíni világ (Overworld), Alvilág
    (the Nether as a place: az Alvilágban; structures there are "alvilági": alvilági erőd; things named after
    it keep Nether: Nether-portál, nethertégla, netherit; Hiveko, 28 Nov), Az End (The End), Entitás, debugfelület (debug overlay). Grep vanilla when unsure.
-3. **Common words** (use these unless vanilla says otherwise): Enabled/Disabled → Bekapcsolva/Kikapcsolva (Be/Ki
+3. **Common words** (use these unless vanilla says otherwise): Enabled/Disabled → Bekapcsolva/Kikapcsolva (BE/KI
    in tight space); True/False → Igaz/Hamis; Default → Alapértelmezett; Reset → Visszaállítás; General → Általános;
    Advanced → Speciális; Performance → Teljesítmény; Quality → Minőség; Color/Colour → Szín; Opacity →
    Láthatóság (also for vanilla's own two options, which say Átlátszatlanság, and for a mod's "Alpha" or
@@ -45,7 +46,7 @@ mods that have none, so every text sits next to vanilla Minecraft's own Hungaria
    (`/waypoint`, `@p`), file and folder names, URLs, ids like `minecraft:stone`, keyboard keys ("C", "F3", Shift,
    Ctrl). Translate a descriptive name only when it is plainly a description (e.g. a setting called "Fast Leaves").
 5. **Sentence case.** Only the first word and proper names start with a capital: "Útpont szerkesztése", not
-   "Útpont Szerkesztése". Keep ALL CAPS only where the English is all caps (ON/OFF → BE/KI).
+   "Útpont Szerkesztése". Keep ALL CAPS only where the English is all caps, and for on/off values (BE/KI).
 6. **Placeholders and codes stay exactly as they are**: `%s`, `%d`, `%.1f`, `%1$s`, `%%`, `{0}`, `{}`, `§a`…`§r`,
    `\n`, `<b>`/`</>`. You may reorder arguments for Hungarian word order with positional forms (`%2$s … %1$s`);
    then use positional forms for every argument in that text. A placeholder's value is unknown, so never glue a

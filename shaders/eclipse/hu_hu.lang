@@ -84,7 +84,7 @@ screen.CUSTOM_MOON_SETTINGS = Egyéni Hold beállítása
     screen.CUSTOM_MOON_ROTATION_DISCLAIMER3 = §c-35° és -45° esetén játékbeli évente egy fogyatkozás garantált!§r
     option.MOON_TIME_OFFSET = Hold időeltolása (tick)
     option.CUSTOM_SHADOWS_QUALITY = Egyéni árnyékok kiszűrése
-        value.CUSTOM_SHADOWS_QUALITY.0 = Ki
+        value.CUSTOM_SHADOWS_QUALITY.0 = KI
         value.CUSTOM_SHADOWS_QUALITY.1 = Gyors
         value.CUSTOM_SHADOWS_QUALITY.2 = Szép
         option.CUSTOM_SHADOWS_QUALITY.comment = Megadja, hogyan szűrje ki a shader a nem látható árnyékokat (culling) az egyéni fénypozícióknál (Hold, villám, End). Emiatt olyan árnyékok is eltűnhetnek, amelyeknek nem kellene
@@ -152,9 +152,9 @@ screen.Direct_Light = Közvetlen fény
     screen.Shadows = Árnyékok
         option.TRANSLUCENT_COLORED_SHADOWS = Színes árnyékok
         option.SCREENSPACE_CONTACT_SHADOWS = Képernyőalapú árnyékok
-            value.SCREENSPACE_CONTACT_SHADOWS.0 = Ki
+            value.SCREENSPACE_CONTACT_SHADOWS.0 = KI
             value.SCREENSPACE_CONTACT_SHADOWS.1 = Árnyéktávolságon kívül
-            value.SCREENSPACE_CONTACT_SHADOWS.2 = Be
+            value.SCREENSPACE_CONTACT_SHADOWS.2 = BE
         option.RENDER_ENTITY_SHADOWS = Entitások árnyéka
         option.RENDER_PLAYER_SHADOWS = Játékos árnyéka
         option.shadowMapResolution = Árnyékfelbontás
@@ -209,9 +209,9 @@ screen.Direct_Light = Közvetlen fény
             value.entityShadowDistanceMul.1.00 = Árnyéktávolság 100%-a
 
         option.LIGHTNING_SHADOWS = Villámok árnyéka
-            value.LIGHTNING_SHADOWS.0 = Ki
+            value.LIGHTNING_SHADOWS.0 = KI
             value.LIGHTNING_SHADOWS.1 = Csak éjszaka
-            value.LIGHTNING_SHADOWS.2 = Be
+            value.LIGHTNING_SHADOWS.2 = BE
         
         option.LIGHTNING_SHADOWS.comment = A villámok is árnyékot vetnek. Amíg villámlik, ez váltja fel a Hold és/vagy a Nap árnyékait. §cEGYÉNI HOLD-FORGÁS KELL§r
 
@@ -246,9 +246,9 @@ screen.Direct_Light = Közvetlen fény
         option.LPV_COLORED_CANDLES = Színes gyertyák
         option.LPV_NOSHADOW_HACK = Iris <= 1.7.0 javítás
         option.LPV_VL_FOG_ILLUMINATION = Floodfill-fényterjedés a ködben
-            value.LPV_VL_FOG_ILLUMINATION.0 = Ki
+            value.LPV_VL_FOG_ILLUMINATION.0 = KI
             value.LPV_VL_FOG_ILLUMINATION.1 = Csak beltéren
-            value.LPV_VL_FOG_ILLUMINATION.2 = Be
+            value.LPV_VL_FOG_ILLUMINATION.2 = BE
         option.LPV_VL_FOG_ILLUMINATION_BRIGHTNESS = Ködbeli fényterjedés fényereje
             suffix.LPV_VL_FOG_ILLUMINATION_BRIGHTNESS=%
         option.LPV_VL_FOG_ILLUMINATION_HANDHELD_WATER = Kézi fényforrás fénye opálos vízben
@@ -408,7 +408,7 @@ screen.Clouds = Felhők beállítása
         option.CloudLayer1_distance = Távolság
 
         option.CUMULONIMBUS = Zivatarfelhők
-            value.CUMULONIMBUS.0 = Ki
+            value.CUMULONIMBUS.0 = KI
             value.CUMULONIMBUS.1 = Zivatar alatt/után
             value.CUMULONIMBUS.2 = Mindig be
         option.CUMULONIMBUS_FADE_TIME = Elhalványulás ideje
@@ -674,7 +674,7 @@ screen.World = Világ
         option.WATER_WAVE_SPEED = Hullámsebesség
         option.WATER_INTERACTION = Játékos hatása a vízre
             option.WATER_INTERACTION.comment = Add meg, hogyan hasson a játékos a vízre. §aEgyszerű§r: kis hullámhatás, amikor a kamera a vízbe merül vagy kijön belőle. §aHullámszimuláció§r: a játékos mozgása (csónakban is) hullámokat kelt a vízen.
-            value.WATER_INTERACTION.0 = Ki
+            value.WATER_INTERACTION.0 = KI
             value.WATER_INTERACTION.1 = Egyszerű
             value.WATER_INTERACTION.2 = Hullámszimuláció
         option.WATER_SIM_SCALE = Hullámszimuláció felbontása
@@ -887,7 +887,7 @@ screen.Porosity = Porozitás / Tócsák
 
 screen.Rainbow_Settings = Szivárvány beállításai
     option.RAINBOW = Szivárvány
-        value.RAINBOW.0 = Ki
+        value.RAINBOW.0 = KI
         value.RAINBOW.1 = Eső után
         value.RAINBOW.2 = Mindig be
     option.RAINBOW_BRIGHTNESS = Szivárvány fényereje
@@ -903,7 +903,7 @@ option.RAIN_MODE = Eső módja
 
 screen.AURORA_SETTINGS = Sarki fény beállításai
     option.AURORA_LOCATION = Sarki fény
-        value.AURORA_LOCATION.0 = Ki
+        value.AURORA_LOCATION.0 = KI
         value.AURORA_LOCATION.1 = Csak havas biomban
         value.AURORA_LOCATION.2 = Mindig be
     option.AURORA_MOON = Sarki fény csak horizont alatti Holdnál
@@ -921,7 +921,7 @@ value.NORMAL_MAP_MULT.1.0 = Alapértelmezett 1.0 §aa forráscsomagok ezt várj�
 suffix.NORMAL_MAP_MULT = §c a forráscsomagok NEM ezt várják
 
 option.DOF_QUALITY=Mélységélesség
-    value.DOF_QUALITY.-1=Ki
+    value.DOF_QUALITY.-1=KI
     value.DOF_QUALITY.0=Hatszögletű
     value.DOF_QUALITY.1=Alacsony
     value.DOF_QUALITY.2=Közepes
@@ -958,15 +958,15 @@ option.AEROCHROME_PINKNESS.comment = Magasabb = rózsaszín. Alacsonyabb = vör�
 option.AEROCHROME_WOOL_ENABLED.comment = Technikailag a gyapjúból készült dolgokra is hatnia kellene, de az sok építményt elrontana. Kapcsold be, ha technikailag pontosabb eredményt szeretnél.
 
 option.EMISSIVE_ORES = Világító ércek
-    value.EMISSIVE_ORES.0 = Ki
-    value.EMISSIVE_ORES.1 = Be (nem írja felül a labPBR fénykibocsátást)
-    value.EMISSIVE_ORES.2 = Be (felülírja a labPBR fénykibocsátást)
+    value.EMISSIVE_ORES.0 = KI
+    value.EMISSIVE_ORES.1 = BE (nem írja felül a labPBR fénykibocsátást)
+    value.EMISSIVE_ORES.2 = BE (felülírja a labPBR fénykibocsátást)
 option.EMISSIVE_ORES_STRENGTH = Ércek fénykibocsátása
 
 option.EMISSIVE_TRIMS = Világító páncéldíszek
-    value.EMISSIVE_TRIMS.0 = Ki
-    value.EMISSIVE_TRIMS.1 = Be (nem írja felül a labPBR fénykibocsátást)
-    value.EMISSIVE_TRIMS.2 = Be (felülírja a labPBR fénykibocsátást)
+    value.EMISSIVE_TRIMS.0 = KI
+    value.EMISSIVE_TRIMS.1 = BE (nem írja felül a labPBR fénykibocsátást)
+    value.EMISSIVE_TRIMS.2 = BE (felülírja a labPBR fénykibocsátást)
 option.EMISSIVE_TRIMS_STRENGTH = Páncéldíszek fénykibocsátása
 
 option.PLANET_CURVATURE = Bolygógörbület §c(VOXYVAL NEM MŰKÖDIK!)
@@ -975,7 +975,7 @@ option.CURVATURE_AMOUNT = Görbület mértéke
 option.SHADER_END_PORTAL = Shader Endportál-hatása §c(1.21.11 és régebbi!)
 
 option.VANILLA_CHUNK_FADING = Chunkok beúszása §c(Iris 1.10.3+)
-value.VANILLA_CHUNK_FADING.0 = Ki
+value.VANILLA_CHUNK_FADING.0 = KI
 value.VANILLA_CHUNK_FADING.1 = Beúszás
 value.VANILLA_CHUNK_FADING.2 = Beúszás + becsúszás
 
@@ -985,7 +985,7 @@ option.FISHEYE_STRENGTH = Halszemhatás erőssége
 screen.selection_box_outline = Kijelölőkeret körvonala
 option.SELECT_BOX = Kijelölőkeret
 option.RAINBOW_SELECT_BOX = Szivárványos kijelölőkeret
-    value.RAINBOW_SELECT_BOX.0 = Ki
+    value.RAINBOW_SELECT_BOX.0 = KI
     value.RAINBOW_SELECT_BOX.1 = Álló
     value.RAINBOW_SELECT_BOX.2 = Animált
 
@@ -1158,7 +1158,7 @@ screen.World.comment = A világban történő különféle dolgok beállításai
         option.Puddle_Reflection_Sharpness = Tócsák tükröződésének élessége
         option.Puddle_Reflection_Sharpness.comment = A tócsák elmosódottságát szabályozza. Az 1.0 tükörszerűt jelent
         option.ShaderSnow = Shader hóhatása
-            value.ShaderSnow.0 = Ki
+            value.ShaderSnow.0 = KI
             value.ShaderSnow.1 = Havazáskor
             value.ShaderSnow.2 = Havas biomban
             value.ShaderSnow.3 = Mindig be
@@ -1269,7 +1269,7 @@ option.OVERDRAW_MAX_DISTANCE = Túlrajzolás megelőzésének max. távolsága
     value.OVERDRAW_MAX_DISTANCE.240 = 15 chunk
     value.OVERDRAW_MAX_DISTANCE.256 = 16 chunk
 option.DH_CHUNK_FADING = Chunkok beúszása
-    value.DH_CHUNK_FADING.0 = Ki
+    value.DH_CHUNK_FADING.0 = KI
     value.DH_CHUNK_FADING.1 = Terep
     value.DH_CHUNK_FADING.2 = Terep + árnyékok
 

@@ -13,7 +13,7 @@
   "sodium.options.brightness.tooltip": "A világ legkisebb fényerejét szabályozza. Ha növeled, a sötétebb részek világosabbnak látszanak. A már jól megvilágított részek fényerejére nincs hatással.",
   "sodium.options.gui_scale.tooltip": "A kezelőfelület legnagyobb méretarányát állítja be. Az „Auto” értéknél mindig a lehető legnagyobb méretarány lesz érvényben.",
   "sodium.options.fullscreen_mode.name": "Teljes képernyő",
-  "sodium.options.fullscreen_mode.off": "Ki",
+  "sodium.options.fullscreen_mode.off": "KI",
   "sodium.options.fullscreen_mode.exclusive": "Kizárólagos",
   "sodium.options.fullscreen_mode.borderless": "Keret nélküli",
   "sodium.options.fullscreen_mode.tooltip": "A kizárólagos teljes képernyő csökkentheti a késleltetést, de előfordulhat, hogy egyes beviteli módszerek nem működnek vele, és lassabb lesz a játékból való kiváltás. A keret nélküli teljes képernyő jelentősen ronthatja a teljesítményt.",

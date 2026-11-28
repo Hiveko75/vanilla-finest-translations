@@ -636,7 +636,7 @@ value.IMPROVED_RAIN_DEFINE.1=BE
 
 option.NIGHT_STAR_AMOUNT=Csillagok mennyisége
 option.NIGHT_STAR_AMOUNT.comment=Az éjszakai égbolt csillagainak mennyiségét határozza meg.
-value.NIGHT_STAR_AMOUNT.0=Ki
+value.NIGHT_STAR_AMOUNT.0=KI
 value.NIGHT_STAR_AMOUNT.1=Alacsony
 value.NIGHT_STAR_AMOUNT.2=Közepes
 value.NIGHT_STAR_AMOUNT.3=Magas
@@ -2377,8 +2377,8 @@ value.NETHER_NOISE.1=BE
 option.MCBL_MAIN_DEFINE=Képernyőalapú színes megvilágítás
 option.MCBL_MAIN_DEFINE.comment=Bekapcsolja a képernyőalapú színes megvilágítást, amely csak az Euphoria Patchesben érhető el. Állítsd Be + ACT értékre, ha a képernyőalapú rendszert a Fejlett színkövetés mellett szeretnéd használni. Az ACT-vel ellentétben ez OptiFine-nal és Macen is működik. §e[*]§rCsak 1.16.5-ös és újabb verzión vagy Angelicával működik.
 value.MCBL_MAIN_DEFINE.0=KI
-value.MCBL_MAIN_DEFINE.1=Be
-value.MCBL_MAIN_DEFINE.2=Be + ACT
+value.MCBL_MAIN_DEFINE.1=BE
+value.MCBL_MAIN_DEFINE.2=BE + ACT
 
 option.MCBL_INFLUENCE=Többszínű blokkfény hatása
 option.MCBL_INFLUENCE.comment=Azt szabályozza, mennyire hat a többszínű blokkfény a blokkfény alapértelmezett színére.
@@ -2486,7 +2486,7 @@ option.PALETTE6G=6. szín – zöld
 option.PALETTE6B=6. szín – kék
 option.USE_TEXTURE_PALETTE=Textúrapaletta
 option.USE_TEXTURE_PALETTE.comment=A beállításokban megadott paletta helyett a palettes mappában lévő paletta PNG-képét használja.
-value.USE_TEXTURE_PALETTE.0=Ki
+value.USE_TEXTURE_PALETTE.0=KI
 
 option.SCREEN_DITHERING=Dithering
 option.SCREEN_DITHERING.comment=Ditheringet ad a képernyőhöz, hogy több színt utánozzon, mint amennyit a paletta megenged.
@@ -2818,7 +2818,7 @@ option.SITUATIONAL_GLOWING_TRIMS=Helyzetfüggő világító díszek
 option.SITUATIONAL_GLOWING_TRIMS.comment=A páncéldíszek csak barlangban és éjjel világítanak. §e[*]§r Ehhez be kell kapcsolni a Világító páncéldísz beállítást.
 
 option.DO_IPBR_LIGHTS=ACT IPBR-fények
-option.DO_IPBR_LIGHTS.comment=Ezzel a beállítással azok a blokkok is fényt bocsátanak ki, amelyek a játékban nem fényforrások, de a shader világítóvá teszi őket. (Ajánlott: Be)
+option.DO_IPBR_LIGHTS.comment=Ezzel a beállítással azok a blokkok is fényt bocsátanak ki, amelyek a játékban nem fényforrások, de a shader világítóvá teszi őket. (Ajánlott: BE)
 
 option.NIGHT_DESATURATION=Színtelenítés sötétben
 option.NIGHT_DESATURATION.comment=Sötét helyeken csökkenti a környezet színeinek telítettségét.
@@ -3098,7 +3098,7 @@ option.PHOTONICS_RESTIR_ACCUMULATION_FRAMES.comment=A ReSTIR által halmozott k�
 
 option.PHOTONICS_RESTIR_DENOISER_PASSES=Zajszűrő menetei
 option.PHOTONICS_RESTIR_DENOISER_PASSES.comment=A ReSTIR zajszűrője által használt menetek száma\n\n§cNAGY HATÁS A TELJESÍTMÉNYRE
-value.PHOTONICS_RESTIR_DENOISER_PASSES.0=Ki
+value.PHOTONICS_RESTIR_DENOISER_PASSES.0=KI
 
 option.PHOTONICS_RESTIR_FLICKER_FIRE=ReSTIR vibráló tűz
 option.PHOTONICS_RESTIR_FLICKER_FIRE.comment=A tűz fényforrásai vibrálnak. §c[*]§r Ez a beállítás csak a ReSTIR megvilágítási móddal működik.
@@ -3113,7 +3113,7 @@ option.PHOTONICS_ENCHANTING_GLINT_STRENGTH.comment=A megbűvölt tárgyak által
 
 option.PHOTONICS_HANDHELD_MODE=Kézi fényforrások módja
 option.PHOTONICS_HANDHELD_MODE.comment=Azt állítja be, hogyan jelennek meg a kézi fényforrások a Photonics modban.\n\nKi - A kézi fényforrásokat a Photonics egyáltalán nem jeleníti meg\nEgyetlen - A kézi fényforrások közül csak az egyik vet árnyékot\nKülön - Mindkét kézi fényforrás külön árnyékot vet\n\n§aMinimális hatás a teljesítményre
-value.PHOTONICS_HANDHELD_MODE.0=Ki
+value.PHOTONICS_HANDHELD_MODE.0=KI
 value.PHOTONICS_HANDHELD_MODE.1=Külön
 value.PHOTONICS_HANDHELD_MODE.2=Egyetlen
 
@@ -3158,7 +3158,7 @@ value.PHOTONICS_MAX_ALLOWED_DISTANCE.100=Látótávolság
 option.CUSTOM_SKY_SUPPORT_SLIDER=Egyéni skybox támogatása
 option.CUSTOM_SKY_SUPPORT_SLIDER.comment=Támogatja az egyéni égboltokat, a modokból származókat is, például a Stellar View-ét. A csúszka az egyéni égbolt keverési arányát állítja; csak akkor változtasd meg, ha hibát látsz.
 value.CUSTOM_SKY_SUPPORT_SLIDER.0=KI
-value.CUSTOM_SKY_SUPPORT_SLIDER.10=Be
+value.CUSTOM_SKY_SUPPORT_SLIDER.10=BE
 
 option.CUSTOM_SKY_MOD_SUPPORT=Égboltmod-támogatás
 option.CUSTOM_SKY_MOD_SUPPORT.comment=Támogatja az égboltot átalakító modokat, például a Caelumot vagy az Astrocraftot. Előfordulhat, hogy elront ezt-azt, mert nem sok moddal teszteltük.
@@ -3228,7 +3228,7 @@ value.BLACK_HOLE_SHAPE.1=Négyzet
 
 option.BLACK_HOLE_PIXELATION=Fekete lyuk pixelesítése
 option.BLACK_HOLE_PIXELATION.comment=Pixelessé teszi a fekete lyukat; az érték a pixelek méretét állítja.
-value.BLACK_HOLE_PIXELATION.0=Ki
+value.BLACK_HOLE_PIXELATION.0=KI
 
 option.BLACK_HOLE_SIZE=Fekete lyuk mérete
 option.BLACK_HOLE_SIZE.comment=A fekete lyuk méretét állítja

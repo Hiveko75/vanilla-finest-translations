@@ -86,3 +86,7 @@
 - Head Browser 3.0.0: the new texts (Cloth Config settings screen, search, close, progress bar, head
   info texture, skin download errors), "Mojang API nem érhető el" instead of "a hálózat nem érhető el";
   the texts of the owo-lib versions are removed.
+- On/off values are BE/KI everywhere, as in Minecraft's own Hungarian (were Be/Ki in Iris, Jade, Sodium,
+  Xaero Plus, Voxy, Reacharound, Accurate Block Placement, Smooth Scroll, ModernFix, Custom Block Highlight,
+  Leawind's Third Person, MiniHUD's "alapértelmezés", Vanilla Finest Fixes and in the Eclipse, Euphoria
+  Patches, Complementary and Mellow shader menus).

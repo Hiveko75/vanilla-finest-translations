@@ -348,6 +348,16 @@ RULES = [
     (re.compile(r'(?m)^(option\.GLOWING_LICHEN=)Világító fénylő zuzmó'), r'\1Fénylő zuzmó fénye'),
     (re.compile(r'Világító részecskék kényszerítése'), 'Színes részecskék világítanak'),  # GLOWING_COLORED_PARTICLES, Hiveko 28 Nov
     (re.compile(r'sok olyan részecske is ragyogni kezd tőle'), 'sok olyan részecske is világítani kezd tőle'),
+    # On/off values in capitals like Minecraft's own Hungarian (BE/KI), Hiveko 28 Nov
+    (re.compile(r'^(\s*(?:§.)?)Ki(?=\s*$|\s*[(+§–])'), r'\1KI'),
+    (re.compile(r'^(\s*(?:§.)?)Be(?=\s*$|\s*[(+§–])'), r'\1BE'),
+    # not values: "Be- vagy kikapcsolja", "Ki száraz biomokban" (undo the first version of the rules above)
+    (re.compile(r'^BE- vagy '), 'Be- vagy '),
+    (re.compile(r'^KI száraz biomokban'), 'Ki száraz biomokban'),
+    (re.compile(r'"Ki"'), '"KI"'),
+    (re.compile(r'"Be"'), '"BE"'),
+    (re.compile(r'((?:Ajánlott|Alapértelmezett|Alapérték): )Ki(?![^\W\d_])'), r'\1KI'),
+    (re.compile(r'((?:Ajánlott|Alapértelmezett|Alapérték): )Be(?![^\W\d_])'), r'\1BE'),
 ]
 def fix(text):
     for rx, rep in RULES:
