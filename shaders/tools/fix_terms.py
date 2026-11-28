@@ -374,6 +374,9 @@ RULES = [
     (re.compile(r'^Fénytérkép erőssége$'), 'Blokkfény erőssége'),  # LM_FALLOFF_CURVE
     (re.compile(r'^Fénytérkép – (vörös|zöld|kék)$'), r'Blokkfény – \1'),  # LM_RED/GREEN/BLUE
     (re.compile(r'^Eső dőlésének erőssége$'), 'Eső dőlésszöge'),  # Mellow RAIN_TILT_STRENGTH, Hiveko 28 Nov
+    # Mellow PCF_STRENGTH like FXAA/POM/ACT: meaning on the button, abbreviation explained in the tooltip, Hiveko 28 Nov
+    (re.compile(r'^PCF erőssége$'), 'Árnyékok lágysága (PCF)'),
+    (re.compile(r'^Mennyire mossa el az árnyékokat a PCF árnyékszűrő\.$'), 'Mennyire mossa el az árnyékok szélét a PCF árnyékszűrő (ha az Árnyékszűrő értéke PCF). PCF: Percentage-Closer Filtering.'),
 ]
 def fix(text):
     for rx, rep in RULES:
