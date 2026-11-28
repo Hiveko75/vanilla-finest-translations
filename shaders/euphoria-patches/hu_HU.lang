@@ -2831,9 +2831,12 @@ option.NIGHT_DESATURATION_REMOVE_LIGHTS_IN_HAND=Nincs, ha fényforrást tartasz
 option.NIGHT_DESATURATION_REMOVE_LIGHTS_IN_HAND.comment=Nem csökken a színtelítettség, ha fényforrást tartasz a kezedben.
 option.NIGHT_DESATURATION_REMOVE_NIGHT_VISION=Nincs éjjellátással
 option.NIGHT_DESATURATION_REMOVE_NIGHT_VISION.comment=Nem csökken a színtelítettség, ha éjjellátás hat rád.
-option.PURKINJE_RENDER_DISTANCE_FADE=Elhalványulás a távolban
-option.PURKINJE_RENDER_DISTANCE_FADE_NETHER=Elhalványulás a távolban – Alvilág
-option.PURKINJE_RENDER_DISTANCE_FADE_END=Elhalványulás a távolban – End
+option.PURKINJE_RENDER_DISTANCE_FADE=Színtelenítés a távolban
+option.PURKINJE_RENDER_DISTANCE_FADE.comment=A távolban a fényforrások nem csökkentik a színtelenítést. Minél nagyobb az érték, annál közelebbről érvényes ez. 0: nincs hatása.
+option.PURKINJE_RENDER_DISTANCE_FADE_NETHER=Színtelenítés a távolban – Alvilág
+option.PURKINJE_RENDER_DISTANCE_FADE_NETHER.comment=A távolban a fényforrások nem csökkentik a színtelenítést. Minél nagyobb az érték, annál közelebbről érvényes ez. 0: nincs hatása.
+option.PURKINJE_RENDER_DISTANCE_FADE_END=Színtelenítés a távolban – End
+option.PURKINJE_RENDER_DISTANCE_FADE_END.comment=A távolban a fényforrások nem csökkentik a színtelenítést. Minél nagyobb az érték, annál közelebbről érvényes ez. 0: nincs hatása.
 option.NO_PURKINJE_IN_SKYBOX=Nincs a skyboxon
 
 option.MOON_PHASE_INF_PURKINJE=Színtelenítés holdfázis szerint
