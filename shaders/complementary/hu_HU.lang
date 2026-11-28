@@ -283,8 +283,8 @@ value.ANISOTROPIC_FILTER.4=§e4x
 value.ANISOTROPIC_FILTER.8=§e8x
 value.ANISOTROPIC_FILTER.16=§4§l16x
 
-option.COLORED_LIGHTING=Fejlett színkövetés §e[*]§r
-option.COLORED_LIGHTING.comment=Voxelizálással és elárasztásos (floodfill) megvilágítással színt ad a blokkfénynek, emellett néhány új fényt is bevezet. §e[*]§r Ez a funkció csak Irisen és a támogatott platformokon működik. §e[*]§r Ez a beállítás kikapcsol, ha a "Valós idejű árnyékok" KI értéken áll. §a[+]§r A Fejlett színkövetés rendszere néhány további funkciót is elérhetővé tesz, amelyeket egyenként be- és kikapcsolhatsz az "Egyéb" -> "ACT-exkluzív funkciók" menüben. §c[-]§r Ennél az effektnél a magas chunkértékek a vártnál sokkal jobban hatnak a teljesítményre, minden lépés több mint kétszer annyi teljesítménybe kerülhet, mint az előző fokozat. §c[-]§r A színes megvilágításnál előfordulhat, hogy a fény színe átszivárog a nem teljes blokkoknál vagy a modok blokkjainál.
+option.COLORED_LIGHTING=Fejlett színkövetés (ACT) §e[*]§r
+option.COLORED_LIGHTING.comment=Fejlett színkövetés (ACT, Advanced Color Tracing): voxelizálással és elárasztásos (floodfill) megvilágítással színt ad a blokkfénynek, emellett néhány új fényt is bevezet. §e[*]§r Ez a funkció csak Irisen és a támogatott platformokon működik. §e[*]§r Ez a beállítás kikapcsol, ha a "Valós idejű árnyékok" KI értéken áll. §a[+]§r A Fejlett színkövetés rendszere néhány további funkciót is elérhetővé tesz, amelyeket egyenként be- és kikapcsolhatsz az "Egyéb" -> "ACT-exkluzív funkciók" menüben. §c[-]§r Ennél az effektnél a magas chunkértékek a vártnál sokkal jobban hatnak a teljesítményre, minden lépés több mint kétszer annyi teljesítménybe kerülhet, mint az előző fokozat. §c[-]§r A színes megvilágításnál előfordulhat, hogy a fény színe átszivárog a nem teljes blokkoknál vagy a modok blokkjainál.
 value.COLORED_LIGHTING.0=§aKI
 value.COLORED_LIGHTING.128=§c4 chunk
 value.COLORED_LIGHTING.192=§c6 chunk

@@ -231,6 +231,12 @@ RULES = [
     (re.compile(r'(?m)^(option\.END_CRYSTAL_VORTEX=)Endkristály-örvény$'), r'\1Endkristály-sugarak'),
     (re.compile(r'az Endkristály-örvényeken'), 'az Endkristály-sugarakon'),
     (re.compile(r'Láva széleffektje'), 'Láva széle'),  # LAVA_EDGE_EFFECT, Hiveko 28 Nov
+    # ACT (Hiveko 28 Nov): name shows (ACT), tooltip spells out Advanced Color Tracing
+    (re.compile(r'(?m)^(option\.COLORED_LIGHTING=Fejlett színkövetés)( §e\[\*\]§r)$'), r'\1 (ACT)\2'),
+    (re.compile(r'(?m)^(screen\.ACT_SETTINGS=Fejlett színkövetés)$'), r'\1 (ACT)'),
+    (re.compile(r'(?m)^(option\.COLORED_LIGHTING\.comment=)(?!Fejlett színkövetés)'), r'\1Fejlett színkövetés (ACT, Advanced Color Tracing): '),
+    (re.compile(r'(Advanced Color Tracing\): )A Complementary Shaders funkciója\. Voxelizálással'), r'\1a Complementary Shaders funkciója. Voxelizálással'),
+    (re.compile(r'(Advanced Color Tracing\): )Voxelizálással'), r'\1voxelizálással'),
 ]
 def fix(text):
     for rx, rep in RULES:
