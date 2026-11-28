@@ -185,6 +185,12 @@ RULES = [
     (re.compile(r'A térbeli felületmélység \(POM\) beállításai'), 'A térbeli felületmélység (POM, Parallax Occlusion Mapping) beállításai'),
     (re.compile(r'\b([Aa]) parallaxis takarásleképezést'), r'\1 POM-ot'),
     (re.compile(r'\b([Aa]) parallaxis takarásleképezés'), r'\1 POM'),
+    # GN / CT on the top buttons and in their tooltips (Hiveko 28 Nov)
+    (re.compile(r'(?m)^(option\.GENERATED_NORMALS=Generált felületi egyenetlenség)$'), r'\1 (GN)'),
+    (re.compile(r'(?m)^(option\.COATED_TEXTURES=Felületi bevonat)$'), r'\1 (CT)'),
+    (re.compile(r'(?m)^(option\.GENERATED_NORMALS\.comment=)Automatikusan'), r'\1Generált felületi egyenetlenség (GN, Generated Normals): automatikusan'),
+    (re.compile(r'(?m)^(option\.COATED_TEXTURES\.comment=)Automatikusan'), r'\1Felületi bevonat (CT, Coated Textures): automatikusan'),
+    (re.compile(r'a generált felületi egyenetlenség és a felületi bevonat megjelenhetnek'), 'a generált felületi egyenetlenség (GN) és a felületi bevonat (CT) megjelenhetnek'),
 ]
 def fix(text):
     for rx, rep in RULES:

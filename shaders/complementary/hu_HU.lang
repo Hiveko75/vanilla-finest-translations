@@ -894,14 +894,14 @@ value.SKY_EFFECT_REFLECTION_DEFINE.0=§aKI
 value.SKY_EFFECT_REFLECTION_DEFINE.1=§cBE – víz
 value.SKY_EFFECT_REFLECTION_DEFINE.2=§4§l§n§oBE – teljes
 
-option.GENERATED_NORMALS=Generált felületi egyenetlenség
-option.GENERATED_NORMALS.comment=Automatikusan generált, domború részleteket ad a felületekhez. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia. §e[*]§r Furcsán nézhet ki néhány olyan forráscsomaggal vagy moddal, amely nem szabványos felbontású textúrákat használ.
+option.GENERATED_NORMALS=Generált felületi egyenetlenség (GN)
+option.GENERATED_NORMALS.comment=Generált felületi egyenetlenség (GN, Generated Normals): automatikusan generált, domború részleteket ad a felületekhez. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia. §e[*]§r Furcsán nézhet ki néhány olyan forráscsomaggal vagy moddal, amely nem szabványos felbontású textúrákat használ.
 
-option.COATED_TEXTURES=Felületi bevonat
-option.COATED_TEXTURES.comment=Automatikusan generált, poros részleteket ad a textúrákhoz. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia. §e[*]§r Furcsán nézhet ki néhány olyan forráscsomaggal vagy moddal, amely nem szabványos felbontású textúrákat használ.
+option.COATED_TEXTURES=Felületi bevonat (CT)
+option.COATED_TEXTURES.comment=Felületi bevonat (CT, Coated Textures): automatikusan generált, poros részleteket ad a textúrákhoz. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia. §e[*]§r Furcsán nézhet ki néhány olyan forráscsomaggal vagy moddal, amely nem szabványos felbontású textúrákat használ.
 
 option.ENTITY_GN_AND_CT=GN és CT entitásokon
-option.ENTITY_GN_AND_CT.comment=Eldönti, hogy a generált felületi egyenetlenség és a felületi bevonat megjelenhetnek-e az entitásokon. §e[*]§r Ez nem kapcsolja be a GN-t vagy a CT-t az entitásokon, ha a fő GN vagy CT beállítás ki van kapcsolva.
+option.ENTITY_GN_AND_CT.comment=Eldönti, hogy a generált felületi egyenetlenség (GN) és a felületi bevonat (CT) megjelenhetnek-e az entitásokon. §e[*]§r Ez nem kapcsolja be a GN-t vagy a CT-t az entitásokon, ha a fő GN vagy CT beállítás ki van kapcsolva.
 
 option.GENERATED_NORMAL_MULT=Generált felületi egyenetlenség erőssége
 option.GENERATED_NORMAL_MULT.comment=A felületek automatikusan generált, domború részleteinek erősségét állítja.
