@@ -258,7 +258,7 @@
   "vanilla-finest-fixes.debugify.mc_165381": "A blokktörés késleltethető, ha törés közben eldobod az eszközt",
   "vanilla-finest-fixes.debugify.mc_168573": "A pajzs eltörése után a játékos nem tudja befejezni egyes tárgyak használatát a másik kezében",
   "vanilla-finest-fixes.debugify.mc_170462": "A bájitalok leírásában a Rossz ómen pozitív hatásnak számít",
-  "vanilla-finest-fixes.debugify.mc_176559": "Újraindul a blokktörés, amikor a Javítás varázslatú csákányt megjavítja a tapasztalat / a Javítás újra lelassítja a blokktörést",
+  "vanilla-finest-fixes.debugify.mc_176559": "Újraindul a blokktörés, amikor az Önjavítás varázslatú csákányt megjavítja a tapasztalat / az Önjavítás újra lelassítja a blokktörést",
   "vanilla-finest-fixes.debugify.mc_176806": "Az izzókő használatának pontozási feltétele nem növeli a pontszámot, amikor újraéledési pontot töltesz",
   "vanilla-finest-fixes.debugify.mc_177381": "A játék rosszul számolja a távolságot, ha 46340 blokknál messzebbről keresel meg egy építményt",
   "vanilla-finest-fixes.debugify.mc_179072": "A creeperek nem hatástalanodnak, ha túlélő módból kreatív vagy szemlélő módba váltasz",
