@@ -373,6 +373,7 @@ RULES = [
     (re.compile(r'^Fénytérkép vibrálása$'), 'Blokkfény vibrálása'),  # LM_FLICKER
     (re.compile(r'^Fénytérkép erőssége$'), 'Blokkfény erőssége'),  # LM_FALLOFF_CURVE
     (re.compile(r'^Fénytérkép – (vörös|zöld|kék)$'), r'Blokkfény – \1'),  # LM_RED/GREEN/BLUE
+    (re.compile(r'^Eső dőlésének erőssége$'), 'Eső dőlésszöge'),  # Mellow RAIN_TILT_STRENGTH, Hiveko 28 Nov
 ]
 def fix(text):
     for rx, rep in RULES:
