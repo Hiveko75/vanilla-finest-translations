@@ -2388,8 +2388,8 @@ option.SSS_SNOW_ICE.comment=Átszűrődő fényt ad a hó- és jégblokkokhoz.
 option.SSS_HONEYCOMB=Méhsejtblokk SSS
 option.SSS_HONEYCOMB.comment=Átszűrődő fényt ad a méhsejtblokkokhoz.
 
-option.BEDROCK_NOISE=Alapkőzaj
-option.BEDROCK_NOISE.comment=Zajeffektet ad az alapkő alá az Alvilágban és a Felvilágban.
+option.BEDROCK_NOISE=Alapkő alatti mintázat
+option.BEDROCK_NOISE.comment=Halvány, lassan mozgó, csillagszerű mintázatot rajzol az alapkő alatti ürességbe a Felvilágban és az Alvilágban, ha lefelé nézel. Az alapkőhöz közel erősebb.
 
 option.SOUL_SAND_VALLEY_OVERHAUL=Lélekhomokvölgy átdolgozása
 option.SOUL_SAND_VALLEY_OVERHAUL.comment=A Lélekhomokvölgyben kékké teszi a tűzzel kapcsolatos blokkokat, entitásokat és részecskéket.

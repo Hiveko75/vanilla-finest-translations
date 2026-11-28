@@ -277,6 +277,10 @@ RULES = [
     (re.compile(r'(?m)^(option\.SAND_TRANSPARENCY)(=[^\r\n]*?)(?=\r?$)(?!\r?\noption\.SAND_TRANSPARENCY\.comment=)'), r'\1\2\n\1.comment=Mennyire látszik át alatta a blokk eredeti textúrája.'),
     (re.compile(r'(?m)^(option\.SAND_IN_CAVES)(=[^\r\n]*?)(?=\r?$)(?!\r?\noption\.SAND_IN_CAVES\.comment=)'), r'\1\2\n\1.comment=Kikapcsolva a homok csak ott jelenik meg, ahová besüt az ég, és a fényforrások közelében eltűnik.'),
     (re.compile(r'(?m)^(option\.SAND_CONDITION=)[^\r\n]*'), r'\1Homok helye'),
+    # Bedrock Noise: a faint moving starry pattern in the void under bedrock (lib/atmospherics/bedrockNoise.glsl), Hiveko 28 Nov
+    (re.compile(r'(?m)^(option\.BEDROCK_NOISE=)Alapkőzaj$'), r'\1Alapkő alatti mintázat'),
+    (re.compile(r'(?m)^(option\.BEDROCK_NOISE\.comment=)Zajeffektet ad az alapkő alá az Alvilágban és a Felvilágban\.'),
+     r'\1Halvány, lassan mozgó, csillagszerű mintázatot rajzol az alapkő alatti ürességbe a Felvilágban és az Alvilágban, ha lefelé nézel. Az alapkőhöz közel erősebb.'),
 ]
 def fix(text):
     for rx, rep in RULES:
