@@ -295,6 +295,7 @@ RULES = [
     (re.compile(r'Szemfényvesztő'), 'Illuzionista'),
     (re.compile(r'szemfényvesztő'), 'illuzionista'),
     (re.compile(r'Fényerőszintek mutatása'), 'Fényerőszint megjelenítése'),  # SHOW_LIGHT_LEVEL, Hiveko 28 Nov
+    (re.compile(r'Hullámzó víz normáljai'), 'Vízfelszín hullámai'),  # WATER_WAVE_SETTINGS, Hiveko 28 Nov
 ]
 def fix(text):
     for rx, rep in RULES:
