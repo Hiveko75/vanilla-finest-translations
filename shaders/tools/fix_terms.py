@@ -346,6 +346,8 @@ RULES = [
     (re.compile(r'(?m)^(\s*option\.EMISSIVE_TRIMS_STRENGTH\s*=\s*)Világító páncéldíszek fényereje'), r'\1Páncéldíszek fénykibocsátása'),
     (re.compile(r'(?m)^(\s*option\.EMISSIVE_TYPE\s*=\s*)Mód$'), r'\1Fénykibocsátás módja'),
     (re.compile(r'(?m)^(option\.GLOWING_LICHEN=)Világító fénylő zuzmó'), r'\1Fénylő zuzmó fénye'),
+    (re.compile(r'Világító részecskék kényszerítése'), 'Színes részecskék világítanak'),  # GLOWING_COLORED_PARTICLES, Hiveko 28 Nov
+    (re.compile(r'sok olyan részecske is ragyogni kezd tőle'), 'sok olyan részecske is világítani kezd tőle'),
 ]
 def fix(text):
     for rx, rep in RULES:
