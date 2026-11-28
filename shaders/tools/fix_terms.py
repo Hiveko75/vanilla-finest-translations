@@ -368,6 +368,7 @@ RULES = [
     # Mellow Normal Texture like EP/Complementary's normal map, Hiveko 28 Nov
     (re.compile(r'^Normáltextúra$'), 'Felületi egyenetlenség (forráscsomag)'),  # PBR_NORMAL
     (re.compile(r'A normáltextúra segítségével "3D-ssé" teszi a blokkokat\.'), 'A forráscsomag normáltérképe (felületi egyenetlenség) alapján "3D-ssé" teszi a blokkokat.'),
+    (re.compile(r'^Voxelezés távolsága$'), 'Színes fények távolsága'),  # Mellow VOXEL_DISTANCE, Hiveko 28 Nov
 ]
 def fix(text):
     for rx, rep in RULES:
