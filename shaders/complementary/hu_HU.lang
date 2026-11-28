@@ -752,7 +752,7 @@ value.FXAA_TAA_INTERACTION.8=80
 value.FXAA_TAA_INTERACTION.10=100
 
 option.DISTANT_LIGHT_BOKEH=Távoli fények elmosása
-option.DISTANT_LIGHT_BOKEH.comment=A távoli fényforrásokat szórt fényűvé teszi azzal, hogy a távolban egyetlen pixelnyi elmosódást alkalmaz. §a[+]§r Ez a hatás jól jár az IntegratedPBR+ használatával (nem kötelező), mert az a távoli fényforrásokat szebbre igazítja.
+option.DISTANT_LIGHT_BOKEH.comment=Távoli fények elmosása (bokeh). A távoli fényforrásokat szórt fényűvé teszi azzal, hogy a távolban egyetlen pixelnyi elmosódást alkalmaz. §a[+]§r Ez a hatás jól jár az IntegratedPBR+ használatával (nem kötelező), mert az a távoli fényforrásokat szebbre igazítja.
 
 option.MOTION_BLUR_EFFECT=§eMozgási elmosódás§r
 option.MOTION_BLUR_EFFECT.comment=Elmossa a képet, amikor a kamera mozog. §c[-]§r Ez a hatás ronthatja a teljesítményt.

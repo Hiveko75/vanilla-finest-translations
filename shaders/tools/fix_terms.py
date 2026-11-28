@@ -151,6 +151,7 @@ RULES = [
     (re.compile(r'Netherhez'), 'Alvilághoz'),
     (re.compile(r'Nether(?![\w-])'), 'Alvilág'),
     (re.compile(r'Távoli fények bokehje'), 'Távoli fények elmosása'),  # DISTANT_LIGHT_BOKEH, Hiveko 28 Nov
+    (re.compile(r'(?m)^(option\.DISTANT_LIGHT_BOKEH\.comment=)(?!Távoli fények elmosása)'), r'\1Távoli fények elmosása (bokeh). '),
 ]
 def fix(text):
     for rx, rep in RULES:
