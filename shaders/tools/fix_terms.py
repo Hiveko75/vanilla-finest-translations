@@ -311,6 +311,13 @@ RULES = [
     (re.compile(r'(?m)^((?:\s*)(?:option|screen)\.[A-Za-z0-9_]+\s*=\s*)Generált felületi egyenetlenség'), r'\1Felületi egyenetlenség'),
     (re.compile(r'(?m)^(option\.GENERATED_NORMALS\.comment=)Felületi egyenetlenség \(GN,'), r'\1Generált felületi egyenetlenség (GN,'),
     (re.compile(r'(?m)^((?:option|screen)\.[A-Za-z0-9_]+\.comment=[^\n]*?)\b([Aa]) felületi egyenetlenség \(GN\)'), r'\1\2 generált felületi egyenetlenség (GN)'),
+    # IPBR+ emission and particles (Hiveko 28 Nov), clearer tooltips
+    (re.compile(r'IPBR\+ fénykibocsátási mód'), 'IPBR+ világítás forrása'),
+    (re.compile(r'(?m)^(option\.IPBR_EMISSIVE_MODE\.comment=)Meghatározza, hogyan kezelje az IntegratedPBR\+ a világító felületeket\.[^\n]*?(§c\[-\]§r)'),
+     r'\1Azt dönti el, mi szabja meg a blokkok világító részeit (fáklyák, ércek, láva…). Csak IPBR+: a shader beépített anyagai. labPBR > IPBR+ és seuspbr > IPBR+: ha egy forráscsomag saját anyagtextúrát (specular) ad egy blokkhoz, annak világító részei felülírják az IPBR+ világítását. \2'),
+    (re.compile(r'IPBR\+ részecskefunkciók'), 'IPBR+ részecskék'),
+    (re.compile(r'(?m)^(option\.IPBR_PARTICLE_FEATURES\.comment=)Több funkciót is bekapcsol a részecskéken, például a világító lávarészecskéket és a jobb színű vízrészecskéket\.'),
+     r'\1Szebb részecskéket ad: például világítanak a lávából felcsapó részecskék, és élethűbb színűek a vízrészecskék.'),
 ]
 def fix(text):
     for rx, rep in RULES:
