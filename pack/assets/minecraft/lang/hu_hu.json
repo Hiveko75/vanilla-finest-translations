@@ -207,7 +207,7 @@
   "item.minecraft.pale_oak_boat": "Fakótölgy csónak",
   "item.minecraft.pale_oak_chest_boat": "Fakótölgy csónak ládával",
   "item.minecraft.parched_spawn_egg": "Tikkadt idézőtojás",
-  "item.minecraft.plains_village_map": "Mezőfalu térképe",
+  "item.minecraft.plains_village_map": "Síkvidéki falu térképe",
   "item.minecraft.plenty_pottery_sherd": "Sok cseréptöredék",
   "item.minecraft.popped_chorus_fruit": "Kipukkadt refréngyümölcs",
   "item.minecraft.powder_snow_bucket": "Porhóvödör",
@@ -276,7 +276,7 @@
   "entity.minecraft.pale_oak_boat": "Fakótölgy csónak",
   "entity.minecraft.pale_oak_chest_boat": "Fakótölgy csónak ládával",
   "filled_map.village_desert": "Sivatagi falu térképe",
-  "filled_map.village_plains": "Mezőfalu térképe",
+  "filled_map.village_plains": "Síkvidéki falu térképe",
   "filled_map.village_savanna": "Szavannai falu térképe",
   "filled_map.village_snowy": "Havas falu térképe",
   "filled_map.village_taiga": "Tajgai falu térképe",
@@ -468,5 +468,6 @@
   "subtitles.entity.illusioner.mirror_move": "Illuzionista képmást vált",
   "subtitles.entity.illusioner.prepare_blindness": "Illuzionista vakítani készül",
   "subtitles.entity.illusioner.prepare_mirror": "Illuzionista képmásokat vet",
-  "biome.minecraft.plains": "Síkság"
+  "biome.minecraft.plains": "Síkság",
+  "biome.minecraft.snowy_plains": "Havas síkság"
 }
