@@ -21,7 +21,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Edge Shadow (SSAO) | Élárnyékolás (SSAO) |
 | Ambient occlusion | Környezeti árnyékolás |
 | Reflections / World-space / Screen-space | Tükröződések / Térbeli / Képernyőalapú |
-| Anti-aliasing | Élsimítás |
+| Anti-aliasing | Élsimítás (FXAA switch: Gyors élsimítás (FXAA)) |
 | Texture filtering / Sharpening | Textúraszűrés / Élesítés (Képélesítés) |
 | Temporal filtering / smoothing / jitter | Időbeli szűrés / simítás / szórás (jitter = szórás everywhere) |
 | Scatter / Dispersion | Szóródás / Színszóródás |

@@ -319,8 +319,8 @@ value.CLOUD_QUALITY.1=§aAlacsony
 value.CLOUD_QUALITY.2=§eKözepes
 value.CLOUD_QUALITY.3=§cMagas
 
-option.FXAA_DEFINE=Élsimítás (FXAA)
-option.FXAA_DEFINE.comment=Bekapcsolja a gyors közelítő élsimítást (FXAA), amely lényegében egy simább képet adó effekt.
+option.FXAA_DEFINE=Gyors élsimítás (FXAA)
+option.FXAA_DEFINE.comment=Bekapcsolja a gyors élsimítást (FXAA, Fast Approximate Anti-Aliasing): a recés, lépcsőzetes éleket simítja ki, így simább lesz a kép.
 value.FXAA_DEFINE.-1=§aKI
 value.FXAA_DEFINE.1=§eBE
 

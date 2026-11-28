@@ -45,7 +45,7 @@ Saturation → telítettség · Desaturation → színtelítettség csökkentés
 - Reflections → tükröződések · World-Space Reflections (WSR) → térbeli tükröződések (WSR) · screen-space →
   képernyőalapú (Screenspace Colored Lighting → képernyőalapú színes megvilágítás; screen space works from the
   picture on screen, world space from the 3D world; Hiveko, 27 Nov)
-- Anti-Aliasing → élsimítás · Texture filtering → textúraszűrés · anisotropic → anizotróp · Image sharpening →
+- Anti-Aliasing → élsimítás (FXAA switch "Gyors élsimítás (FXAA)", tooltip spells out Fast Approximate Anti-Aliasing; Hiveko, 28 Nov) · Texture filtering → textúraszűrés · anisotropic → anizotróp · Image sharpening →
   képélesítés · Temporal filtering → időbeli szűrés · Temporal smoothing → időbeli simítás · Temporal jitter →
   időbeli szórás (jitter = szórás; scatter = szóródás; dispersion = színszóródás; Hiveko, 27 Nov) · Sampling → mintavételezés · Samples → minták · Denoiser → zajszűrő · Accumulation frames →
   halmozott képkockák

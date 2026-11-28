@@ -163,6 +163,10 @@ RULES = [
     (re.compile(r'A lencsecsillanások alakj'), 'A becsillanások alakj'),
     (re.compile(r'Lencsecsillanás'), 'Lencse becsillanása'),
     (re.compile(r'lencsecsillanás'), 'lencse becsillanása'),
+    # FXAA (Hiveko 28 Nov)
+    (re.compile(r'(?m)^(option\.FXAA_DEFINE=)Élsimítás \(FXAA\)'), r'\1Gyors élsimítás (FXAA)'),
+    (re.compile(r'Bekapcsolja a gyors közelítő élsimítást \(FXAA\), amely lényegében egy simább képet adó effekt\.'),
+     'Bekapcsolja a gyors élsimítást (FXAA, Fast Approximate Anti-Aliasing): a recés, lépcsőzetes éleket simítja ki, így simább lesz a kép.'),
 ]
 def fix(text):
     for rx, rep in RULES:
