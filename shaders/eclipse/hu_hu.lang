@@ -867,7 +867,7 @@ screen.POM = Parallaxis takarásleképezés / POM
     option.Adaptive_Step_length = Dinamikus minőség
     option.Horrible_slope_normals = Borzalmas lejtőnormálok
 
-screen.Subsurface_Scattering = Felszín alatti szóródás
+screen.Subsurface_Scattering = Felszín alatti szóródás (SSS)
     option.LabSSS_Curve = LabSSS görbéje
     option.MISC_BLOCK_SSS = SSS vegyes blokkokra
     option.MOB_SSS = SSS mobokra

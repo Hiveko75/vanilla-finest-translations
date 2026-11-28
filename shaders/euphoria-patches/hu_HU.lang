@@ -1402,7 +1402,7 @@ screen.END_ROD_SETTINGS=End-rúd
 screen.END_ROD_SETTINGS.comment=Az End-rudakkal kapcsolatos beállítások.
 screen.FOLIAGE_SETTINGS=Növényzet
 screen.FOLIAGE_SETTINGS.comment=A növényzettel kapcsolatos beállítások.
-screen.SSS_SETTINGS=Felszín alatti szóródás
+screen.SSS_SETTINGS=Felszín alatti szóródás (SSS)
 screen.SSS_SETTINGS.comment=A felszín alatti szóródással kapcsolatos beállítások; ez az, amikor a fény átsüt a leveleken, a növényeken és más áttetsző anyagokon.
 screen.PORTAL_SETTINGS=Portálok beállítása
 screen.PORTAL_SETTINGS.comment=A portálokkal kapcsolatos beállítások.
@@ -2633,15 +2633,15 @@ value.GLITTER_RAIN.2=BE – mindig
 option.HAND_BLOCKLIGHT_FLICKERING=Kézi fényforrás vibrálása
 value.HAND_BLOCKLIGHT_FLICKERING.0=KI
 
-option.SSS_STRENGTH=Felszín alatti szóródás
+option.SSS_STRENGTH=Felszín alatti szóródás (SSS)
 value.SSS_STRENGTH.0=KI
 value.SSS_STRENGTH.1=BE
 
-option.SKYLIGHT_SSS=Égbolt fényének felszín alatti szóródása
-option.SKYLIGHT_SSS.comment=A leveleken, növényeken és más áttetsző anyagokon átvilágít az égbolt fénye, ezért ragyogni látszanak; ez leginkább akkor látható, ha alulról nézel fel rájuk. Mindig be van kapcsolva, ha a "Javított LabPBR" menüben a "Felszín alatti szóródás" be van kapcsolva. §e[*]§r Ez a beállítás csak akkor működik, ha a "Felszín alatti szóródás" be van kapcsolva, és csak a Felvilágban.
+option.SKYLIGHT_SSS=Égbolt fényének felszín alatti szóródása (SSS)
+option.SKYLIGHT_SSS.comment=A leveleken, növényeken és más áttetsző anyagokon átvilágít az égbolt fénye, ezért ragyogni látszanak; ez leginkább akkor látható, ha alulról nézel fel rájuk. Mindig be van kapcsolva, ha a "Javított LabPBR" menüben a "Felszín alatti szóródás (SSS)" be van kapcsolva. §e[*]§r Ez a beállítás csak akkor működik, ha a "Felszín alatti szóródás (SSS)" be van kapcsolva, és csak a Felvilágban.
 
-option.BLOCKLIGHT_SSS=Blokkfény felszín alatti szóródása
-option.BLOCKLIGHT_SSS.comment=A leveleken, növényeken és más áttetsző anyagokon átvilágítanak a mögöttük lévő blokkfényforrások, ezért ragyogni látszanak, és enyhén a fény színét is felveszik. Mindig be van kapcsolva, ha a "Javított LabPBR" menüben a "Felszín alatti szóródás" be van kapcsolva. §e[*]§r Ez a beállítás csak akkor működik, ha a "Felszín alatti szóródás" és a "Színes megvilágítás" be van kapcsolva.
+option.BLOCKLIGHT_SSS=Blokkfény felszín alatti szóródása (SSS)
+option.BLOCKLIGHT_SSS.comment=A leveleken, növényeken és más áttetsző anyagokon átvilágítanak a mögöttük lévő blokkfényforrások, ezért ragyogni látszanak, és enyhén a fény színét is felveszik. Mindig be van kapcsolva, ha a "Javított LabPBR" menüben a "Felszín alatti szóródás (SSS)" be van kapcsolva. §e[*]§r Ez a beállítás csak akkor működik, ha a "Felszín alatti szóródás (SSS)" és a "Színes megvilágítás" be van kapcsolva.
 
 option.PIXEL_WATER=Procedurális pixelvíz
 option.PIXEL_WATER.comment=Procedurálisan generált, pixeles víztextúra.
@@ -2901,7 +2901,7 @@ option.BETTER_LABPBR_POM_PUDDLES.comment=Az eső megtölti a POM-ot használó b
 option.BETTER_LABPBR_AO=Anyag-AO támogatása
 option.BETTER_LABPBR_AO.comment=A közvetlen megvilágítást a LabPBR normáltextúrába sütött anyagszintű környezeti árnyékolás alapján sötétíti. §e[*]§r Ez a beállítás csak akkor működik, ha a "Forráscsomag-támogatás" értéke LabPBR
 
-option.BETTER_LABPBR_SSS=Felszín alatti szóródás
+option.BETTER_LABPBR_SSS=Felszín alatti szóródás (SSS)
 option.BETTER_LABPBR_SSS.comment=Az anyagokat hátulról átvilágítja a fény a LabPBR spekuláris textúrában tárolt felszín alatti szóródási érték alapján. Működik blokkokon, áttetsző blokkokon, entitásokon, ha az "Entitások árnyéka" be van kapcsolva, és blokkentitásokon, ha az értéke "Teljes". §e[*]§r Ez a beállítás csak akkor működik, ha a "Forráscsomag-támogatás" értéke LabPBR, és a "Valós idejű árnyékok" értéke Alacsony vagy magasabb.
 
 option.SHADOW_SATURATION=Árnyékok telítettsége

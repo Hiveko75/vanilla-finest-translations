@@ -286,7 +286,7 @@ screen.Resource_Pack_Support = Anyagok / Forráscsomag-támogatás
             value.EMISSIVE_TYPE.2 = Beépített + LabPBR fénykibocsátás
             value.EMISSIVE_TYPE.3 = Csak LabPBR fénykibocsátás
 
-    screen.Subsurface_Scattering = Felszín alatti szóródás
+    screen.Subsurface_Scattering = Felszín alatti szóródás (SSS)
         option.SSS_TYPE = Felszín alatti szóródás módja
             value.SSS_TYPE.0 = §cKI§r
             value.SSS_TYPE.1 = Csak beépített

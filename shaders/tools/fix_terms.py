@@ -109,6 +109,9 @@ RULES = [
     (re.compile(r'^Égfénytérkép szintjei\. §cAlacsony szinteken nincs napfény§r'), 'Ég fényereje szerint. §cGyenge fényben nincs napfény§r'),
     (re.compile(r'\b([Aa])z égfénytől'), r'\1z égbolt fényétől'),
     (re.compile(r'\b([Aa])z égfény\b'), r'\1z égbolt fénye'),
+    # the full "felszín alatti szóródás" names carry the English acronym (Hiveko, 28 Nov)
+    (re.compile(r'^(Felszín alatti szóródás|Égbolt fényének felszín alatti szóródása|Blokkfény felszín alatti szóródása)$'), r'\1 (SSS)'),
+    (re.compile(r'"Felszín alatti szóródás"'), '"Felszín alatti szóródás (SSS)"'),
 ]
 def fix(text):
     for rx, rep in RULES:
