@@ -348,13 +348,13 @@ screen.Fog = Köd beállítása
         option.CaveFogColor_G = Köd G
         option.CaveFogColor_B = Köd B
 
-    screen.END_AND_NETHER_FOG = Nether/End köde
+    screen.END_AND_NETHER_FOG = Alvilág/End köde
         option.END_STORM_DENSTIY = End-vihar sűrűsége
         option.END_LIGHTNING = End-villámok a ködben
         option.END_HAZE_DENSTIY = End-pára sűrűsége
-        option.NETHER_PLUME_DENSITY = Nether-füst sűrűsége
-        option.NETHER_CEILING_SMOKE_DENSITY = Nether mennyezeti füstjének sűrűsége
-        option.NETHER_HAZE_DENSITY = Nether-pára sűrűsége
+        option.NETHER_PLUME_DENSITY = Alvilági füst sűrűsége
+        option.NETHER_CEILING_SMOKE_DENSITY = Alvilág mennyezeti füstjének sűrűsége
+        option.NETHER_HAZE_DENSITY = Alvilági pára sűrűsége
         
         screen.FOG_LIGHTING_COLORS = Ködszínek
             option.VORTEX_LIGHT_COL_R = End fő szigetének köde/fénye – vörös
@@ -1062,7 +1062,7 @@ screen.Ambient_light.comment = Az árnyékos helyek megvilágításával kapcsol
     option.LPV_ENTITY_LIGHTS.comment = Az entitások is hozzájárulhatnak a színes megvilágításhoz.
     option.LPV_REDSTONE_LIGHTS.comment = A redstone-blokkok is hozzájárulhatnak a színes megvilágításhoz.
     option.LPV_COLORED_CANDLES.comment = A színes gyertyák a színüknek megfelelő színes fényt adnak.
-    option.LPV_NOSHADOW_HACK.comment = Javítás az Iris 1.7.0 és régebbi verzióihoz! Ezzel a floodfill a Netherben és az Enden is működik, de kikapcsolja az entitások és az eldobott tárgyak fényeit.
+    option.LPV_NOSHADOW_HACK.comment = Javítás az Iris 1.7.0 és régebbi verzióihoz! Ezzel a floodfill az Alvilágban és az Enden is működik, de kikapcsolja az entitások és az eldobott tárgyak fényeit.
     option.LPV_VL_FOG_ILLUMINATION.comment = A színes megvilágítás a körülötte lévő levegőt is megvilágítja. A szabadban bekapcsolva kevés ködmintával furcsán nézhet ki.
     option.LPV_VL_FOG_ILLUMINATION_BRIGHTNESS.comment = A megvilágított köd fényerejének beállítása.
     
@@ -1224,7 +1224,7 @@ option.WATER_WAVE_STRENGTH.comment = Állítsd be, milyen erősnek látsszanak a
 option.MOONPHASE_BASED_MOONLIGHT.comment = §bMi ez?§r A Hold minden éjjel másképp világít. Ez a beállítás ahhoz igazítja a holdfény erejét, hogy a Hold mekkora része világít. Ennek a beállításnak nincs hatása, ha az "Egyéni Hold-forgás" be van kapcsolva. §aTELJESÍTMÉNYIGÉNY:§r szinte semmi
 
 option.END_STORM_DENSTIY.comment =  §bMi ez?§r Ez a sötét, felhős köd az Endben. Állítsd be az End-vihar sűrűségét.
-option.NETHER_PLUME_DENSITY.comment =  §bMi ez?§r Ezek a sűrű, világító füstoszlopok a Netherben. Állítsd be a Nether-füst sűrűségét.
+option.NETHER_PLUME_DENSITY.comment =  §bMi ez?§r Ezek a sűrű, világító füstoszlopok az Alvilágban. Állítsd be az alvilági füst sűrűségét.
 
 option.CloudLayer0.comment          = Kapcsold be vagy ki a kis felhők rétegét. §aTELJESÍTMÉNYIGÉNY:§r közepes
 option.CloudLayer0_coverage.comment = Állítsd be, hogy ezek a felhők az égbolt mekkora részét takarják.

@@ -248,7 +248,7 @@ screen.Ambient_light = Környezeti fény
     option.LPV_ENTITY_LIGHTS.comment = Az entitások is hozzájárulhatnak a színes megvilágításhoz.
     option.LPV_REDSTONE_LIGHTS.comment = A redstone-blokkok is hozzájárulhatnak a színes megvilágításhoz.
     option.LPV_COLORED_CANDLES.comment = A színes gyertyák a színüknek megfelelő színes fényt adnak.
-    option.LPV_NOSHADOW_HACK.comment = Javítás az Iris 1.7.0 és régebbi verzióihoz! Ezzel a floodfill a Netherben és az Enden is működik, de kikapcsolja az entitások és az eldobott tárgyak fényeit.
+    option.LPV_NOSHADOW_HACK.comment = Javítás az Iris 1.7.0 és régebbi verzióihoz! Ezzel a floodfill az Alvilágban és az Enden is működik, de kikapcsolja az entitások és az eldobott tárgyak fényeit.
     option.LPV_VL_FOG_ILLUMINATION.comment = A színes megvilágítás a körülötte lévő levegőt is megvilágítja.
     option.LPV_VL_FOG_ILLUMINATION_BRIGHTNESS.comment = A megvilágított köd fényerejének beállítása.
 
@@ -665,9 +665,9 @@ screen.VOLUMETRICS = Volumetrikus hatások
         option.CaveFogColor_G = Köd G
         option.CaveFogColor_B = Köd B
 
-    screen.END_AND_NETHER_FOG = Nether/End köde
+    screen.END_AND_NETHER_FOG = Alvilág/End köde
         option.END_STORM_DENSTIY = End-vihar sűrűsége
-        option.NETHER_PLUME_DENSITY = Nether-füst sűrűsége
+        option.NETHER_PLUME_DENSITY = Alvilági füst sűrűsége
 
     option.SMALL_CUMULUS_LABEL = Kis gomolyfelhők rétege
     option.LARGE_CUMULUS_LABEL = Nagy gomolyfelhők rétege
@@ -722,7 +722,7 @@ screen.VOLUMETRICS = Volumetrikus hatások
     option.CaveFogFallOff.comment = Állítsd be, milyen gyorsan érje el a köd színátmenete a legvilágosabb részét.
 
     option.END_STORM_DENSTIY.comment =  §bⓘ Mi ez?§r Ez a sötét, felhős köd az Endben. Állítsd be az End-vihar sűrűségét.
-    option.NETHER_PLUME_DENSITY.comment =  §bⓘ Mi ez?§r Ezek a sűrű, világító füstoszlopok a Netherben. Állítsd be a Nether-füst sűrűségét.
+    option.NETHER_PLUME_DENSITY.comment =  §bⓘ Mi ez?§r Ezek a sűrű, világító füstoszlopok az Alvilágban. Állítsd be az alvilági füst sűrűségét.
    
  ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
 screen.ATMOSPHERICS = Légköri hatások

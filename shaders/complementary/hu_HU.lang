@@ -252,7 +252,7 @@ value.ENTITY_SHADOW.1=§cSima entitások
 value.ENTITY_SHADOW.2=§4§k-§r§4§l§n§oTeljes§r§4§k- §r§c[-]
 
 option.DETAIL_QUALITY=Részletesség
-option.DETAIL_QUALITY.comment=Több apróságot állít, amelyek hatnak a teljesítményre. Ezek minőségét állítja: a víz anyaga, TAA, megvilágítási finomítások, éjszakai csillagköd, Nether-vihar, az égi effektek tükröződése, az esőtócsák pontossága, hullámzó és lengő effektek, mozgási elmosódás, tükröződésjavítások, textúraszűrés az áttetsző felületeken
+option.DETAIL_QUALITY.comment=Több apróságot állít, amelyek hatnak a teljesítményre. Ezek minőségét állítja: a víz anyaga, TAA, megvilágítási finomítások, éjszakai csillagköd, alvilági vihar, az égi effektek tükröződése, az esőtócsák pontossága, hullámzó és lengő effektek, mozgási elmosódás, tükröződésjavítások, textúraszűrés az áttetsző felületeken
 value.DETAIL_QUALITY.0=§aKrumpli
 value.DETAIL_QUALITY.2=§eKözepes
 value.DETAIL_QUALITY.3=§cMagas
@@ -399,20 +399,20 @@ option.DOUBLE_REIM_CLOUDS.comment=Bekapcsol egy második Reimagined felhőréteg
 option.CLOUD_ALT2=2. felhőréteg magassága
 option.CLOUD_ALT2.comment=Azt a világmagasságot határozza meg, ahol a második réteg felhői megjelennek. §e[*]§r Ez a beállítás csak akkor működik, ha a "Dupla Reimagined felhők" be van kapcsolva a "Reimagined" felhőstílus mellett.
 
-option.NETHER_STORM=§eNether-vihar§r
+option.NETHER_STORM=§eAlvilági vihar§r
 option.NETHER_STORM.comment=Füstszerű volumetrikus hatást ad az Alvilághoz. §c[-]§r Ez az effekt ronthatja a teljesítményt.
 
-option.NETHER_STORM_I=Nether-vihar láthatósága
-option.NETHER_STORM_I.comment=A Nether-vihar láthatóságát állítja.
+option.NETHER_STORM_I=Alvilági vihar láthatósága
+option.NETHER_STORM_I.comment=Az alvilági vihar láthatóságát állítja.
 
-option.NETHER_STORM_LOWER_ALT=Nether-vihar alsó határa
-option.NETHER_STORM_LOWER_ALT.comment=A Nether-vihar alsó kezdőpontját határozza meg. A Nether-vihar e magasság alatt nem jelenik meg, és közvetlenül e magasság fölött a legfényesebb.
+option.NETHER_STORM_LOWER_ALT=Alvilági vihar alsó határa
+option.NETHER_STORM_LOWER_ALT.comment=Az alvilági vihar alsó kezdőpontját határozza meg. Az alvilági vihar e magasság alatt nem jelenik meg, és közvetlenül e magasság fölött a legfényesebb.
 
-option.NETHER_STORM_HEIGHT=Nether-vihar magassága
-option.NETHER_STORM_HEIGHT.comment=Azt határozza meg, milyen magasra nyúlik a Nether-vihar. Ha csökkented ezt az értéket, a Nether-vihar a "Nether-vihar alsó határa" közelében gyűlik össze.
+option.NETHER_STORM_HEIGHT=Alvilági vihar magassága
+option.NETHER_STORM_HEIGHT.comment=Azt határozza meg, milyen magasra nyúlik az alvilági vihar. Ha csökkented ezt az értéket, az alvilági vihar az "Alvilági vihar alsó határa" közelében gyűlik össze.
 
-option.NETHER_VIEW_LIMIT=§eNether látáskorlátja§r
-option.NETHER_VIEW_LIMIT.comment=Azt a legnagyobb távolságot határozza meg, ameddig a köd engedi ellátni a Netherben. §c[-]§r Ennek a beállításnak a növelése ronthatja a teljesítményt, ha a "Nether-vihar" be van kapcsolva.
+option.NETHER_VIEW_LIMIT=§eAlvilág látáskorlátja§r
+option.NETHER_VIEW_LIMIT.comment=Azt a legnagyobb távolságot határozza meg, ameddig a köd engedi ellátni az Alvilágban. §c[-]§r Ennek a beállításnak a növelése ronthatja a teljesítményt, ha az "Alvilági vihar" be van kapcsolva.
 value.NETHER_VIEW_LIMIT.96.0=6 chunk
 value.NETHER_VIEW_LIMIT.112.0=7 chunk
 value.NETHER_VIEW_LIMIT.128.0=8 chunk
@@ -428,7 +428,7 @@ value.NETHER_VIEW_LIMIT.1024.0=64 chunk §c[-]
 value.NETHER_VIEW_LIMIT.99999.0=Korlátlan §c[-]
 
 option.NETHER_COLOR_MODE=Színmód
-option.NETHER_COLOR_MODE.comment=Azt határozza meg, hogyan kezeli a shader a környezet színeit a Netherben. Állandó: a színek nem változnak a biomok között. Biomfüggő: a színek a biomtól függően változnak. Biomfüggő (módosított): biomfüggő, de a színeket újra kiegyensúlyoztam, hogy jobban illjenek a Complementary alapértelmezett látványvilágához.
+option.NETHER_COLOR_MODE.comment=Azt határozza meg, hogyan kezeli a shader a környezet színeit az Alvilágban. Állandó: a színek nem változnak a biomok között. Biomfüggő: a színek a biomtól függően változnak. Biomfüggő (módosított): biomfüggő, de a színeket újra kiegyensúlyoztam, hogy jobban illjenek a Complementary alapértelmezett látványvilágához.
 value.NETHER_COLOR_MODE.3=Biomfüggő (módosított)
 value.NETHER_COLOR_MODE.2=Biomfüggő
 value.NETHER_COLOR_MODE.0=Állandó
@@ -791,8 +791,8 @@ option.WB_DB_RAIN_I=Táv. elmosódás – eső és hó
 option.WB_DB_RAIN_I.comment=Távoli elmosódás – eső és hó
 option.WB_DB_WATER_I=Táv. elmosódás – víz alatt
 option.WB_DB_WATER_I.comment=Távoli elmosódás – víz alatt
-option.WB_DB_NETHER_I=Táv. elmosódás – Nether
-option.WB_DB_NETHER_I.comment=Távoli elmosódás – Nether
+option.WB_DB_NETHER_I=Táv. elmosódás – Alvilág
+option.WB_DB_NETHER_I.comment=Távoli elmosódás – Alvilág
 option.WB_DB_END_I=Táv. elmosódás – End
 option.WB_DB_END_I.comment=Távoli elmosódás – End
 
@@ -858,7 +858,7 @@ option.SNOWY_WORLD=Havas világ
 option.SNOWY_WORLD.comment=Az egész világot hóval borítja.
 
 option.SHOW_LIGHT_LEVEL=Fényerőszintek mutatása
-option.SHOW_LIGHT_LEVEL.comment=A Felvilágban: a sárga azt jelenti, hogy éjszaka teremhetnek ott szörnyek, a vörös azt, hogy bármikor. A Netherben és az Endben: a sárga azt jelenti, hogy néhány szörny teremhet ott, a vörös azt, hogy az összes. §e[*]§r A pontos eredményhez kapcsold ki a Simított megvilágítást.
+option.SHOW_LIGHT_LEVEL.comment=A Felvilágban: a sárga azt jelenti, hogy éjszaka teremhetnek ott szörnyek, a vörös azt, hogy bármikor. Az Alvilágban és az Endben: a sárga azt jelenti, hogy néhány szörny teremhet ott, a vörös azt, hogy az összes. §e[*]§r A pontos eredményhez kapcsold ki a Simított megvilágítást.
 value.SHOW_LIGHT_LEVEL.0=KI
 value.SHOW_LIGHT_LEVEL.1=Pókszemmel a kézben
 value.SHOW_LIGHT_LEVEL.2=Fényforrással a kézben

@@ -136,6 +136,20 @@ RULES = [
     (re.compile(r'milyen könnyen érik el a világosabb színek a fehéret'), 'milyen könnyen fehérednek ki a világos színek'),
     # Distance Blur strengths: the button keeps "Táv.", the tooltip (new key) shows the full name
     (re.compile(r'(?m)^(option\.WB_DB_(\w+)_I=Táv\. elmosódás – ([^\r\n]+?))(?=\r?$)(?!\r?\noption\.WB_DB_\2_I\.comment=)'), r'\1\noption.WB_DB_\2_I.comment=Távoli elmosódás – \3'),
+    # Hiveko 28 Nov: the dimension is "Alvilág" (as in the film); things named after it stay "Nether"
+    # (Nether-portál, Nether-fák, netherit...). Weather/fog of the place is "alvilági".
+    (re.compile(r'\b([Aa]) ("?)Nether-(vihar|füst|pára|köd)'), r'\1z \2alvilági \3'),
+    (re.compile(r'az "alvilági vihar'), 'az "Alvilági vihar'),
+    (re.compile(r', Nether-vihar'), ', alvilági vihar'),
+    (re.compile(r'WindLink Nether-köd'), 'WindLink alvilági köd'),
+    (re.compile(r'Nether-(vihar|füst|pára|köd)'), r'Alvilági \1'),
+    (re.compile(r'Nether-égbolt zaja'), 'Alvilág egének zaja'),
+    (re.compile(r'\b([Aa]) Nether(?![\w-])'), r'\1z Alvilág'),
+    (re.compile(r'\b([Aa]) Netherben'), r'\1z Alvilágban'),
+    (re.compile(r'\b([Aa]) Netherhez'), r'\1z Alvilághoz'),
+    (re.compile(r'Netherben'), 'Alvilágban'),
+    (re.compile(r'Netherhez'), 'Alvilághoz'),
+    (re.compile(r'Nether(?![\w-])'), 'Alvilág'),
 ]
 def fix(text):
     for rx, rep in RULES:

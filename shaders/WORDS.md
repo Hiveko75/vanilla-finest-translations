@@ -78,7 +78,8 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Default | Alapértelmezett (long on value buttons: "Alap" would fit better) |
 
 ## Names of things in the game
-Vanilla Java Hungarian (Felvilág, Nether, Az End, End-rúd, Fénylő zuzmó…; a button that names the
-Nether dimension itself says Alvilág, as Traveler's Titles), because these files are meant
-for every Hungarian player. Exceptions, as in our resource pack: the Pale Garden is Fakó kert (Bedrock's
+Vanilla Java Hungarian (Felvilág, Az End, End-rúd, Fénylő zuzmó…), because these files are meant
+for every Hungarian player. The Nether: the dimension as a place is Alvilág (az Alvilágban, Alvilág
+fényereje), its weather and fog are "alvilági" (Alvilági vihar, alvilági füst), and things named after it
+keep Nether (Nether-portál, Nether-fák, netherit). Hiveko, 28 Nov. Exceptions, as in our resource pack: the Pale Garden is Fakó kert (Bedrock's
 name; Java says Sápadt liget) and the End portal is Endportál (Java: End-portál).

@@ -306,7 +306,7 @@ value.ENTITY_SHADOW.1=§cSima entitások
 value.ENTITY_SHADOW.2=§4§k-§r§4§l§n§oTeljes§r§4§k- §r§c[-]
 
 option.DETAIL_QUALITY=Részletesség
-option.DETAIL_QUALITY.comment=Több apróságot állít, amelyek hatnak a teljesítményre. Ezek minőségét állítja: a víz anyaga, TAA, megvilágítási finomítások, éjszakai csillagköd, Nether-vihar, az égi effektek tükröződése, az esőtócsák pontossága, hullámzó és lengő effektek, mozgási elmosódás, tükröződésjavítások, textúraszűrés az áttetsző felületeken
+option.DETAIL_QUALITY.comment=Több apróságot állít, amelyek hatnak a teljesítményre. Ezek minőségét állítja: a víz anyaga, TAA, megvilágítási finomítások, éjszakai csillagköd, alvilági vihar, az égi effektek tükröződése, az esőtócsák pontossága, hullámzó és lengő effektek, mozgási elmosódás, tükröződésjavítások, textúraszűrés az áttetsző felületeken
 value.DETAIL_QUALITY.0=§aKrumpli
 value.DETAIL_QUALITY.2=§eKözepes
 value.DETAIL_QUALITY.3=§cMagas
@@ -453,20 +453,20 @@ option.DOUBLE_REIM_CLOUDS.comment=Bekapcsol egy második Reimagined felhőréteg
 option.CLOUD_ALT2=2. felhőréteg magassága
 option.CLOUD_ALT2.comment=Azt a világmagasságot határozza meg, ahol a második réteg felhői megjelennek. §e[*]§r Ez a beállítás csak akkor működik, ha a "Dupla Reimagined felhők" be van kapcsolva a "Reimagined" felhőstílus mellett.
 
-option.NETHER_STORM=§eNether-vihar§r
+option.NETHER_STORM=§eAlvilági vihar§r
 option.NETHER_STORM.comment=Füstszerű volumetrikus hatást ad az Alvilághoz. §c[-]§r Ez az effekt ronthatja a teljesítményt.
 
-option.NETHER_STORM_I=Nether-vihar láthatósága
-option.NETHER_STORM_I.comment=A Nether-vihar láthatóságát állítja.
+option.NETHER_STORM_I=Alvilági vihar láthatósága
+option.NETHER_STORM_I.comment=Az alvilági vihar láthatóságát állítja.
 
-option.NETHER_STORM_LOWER_ALT=Nether-vihar alsó határa
-option.NETHER_STORM_LOWER_ALT.comment=A Nether-vihar alsó kezdőpontját határozza meg. A Nether-vihar e magasság alatt nem jelenik meg, és közvetlenül e magasság fölött a legfényesebb.
+option.NETHER_STORM_LOWER_ALT=Alvilági vihar alsó határa
+option.NETHER_STORM_LOWER_ALT.comment=Az alvilági vihar alsó kezdőpontját határozza meg. Az alvilági vihar e magasság alatt nem jelenik meg, és közvetlenül e magasság fölött a legfényesebb.
 
-option.NETHER_STORM_HEIGHT=Nether-vihar magassága
-option.NETHER_STORM_HEIGHT.comment=Azt határozza meg, milyen magasra nyúlik a Nether-vihar. Ha csökkented ezt az értéket, a Nether-vihar a "Nether-vihar alsó határa" közelében gyűlik össze.
+option.NETHER_STORM_HEIGHT=Alvilági vihar magassága
+option.NETHER_STORM_HEIGHT.comment=Azt határozza meg, milyen magasra nyúlik az alvilági vihar. Ha csökkented ezt az értéket, az alvilági vihar az "Alvilági vihar alsó határa" közelében gyűlik össze.
 
-option.NETHER_VIEW_LIMIT=§eNether látáskorlátja§r
-option.NETHER_VIEW_LIMIT.comment=Azt a legnagyobb távolságot határozza meg, ameddig a köd engedi ellátni a Netherben. §c[-]§r Ennek a beállításnak a növelése ronthatja a teljesítményt, ha a "Nether-vihar" be van kapcsolva.
+option.NETHER_VIEW_LIMIT=§eAlvilág látáskorlátja§r
+option.NETHER_VIEW_LIMIT.comment=Azt a legnagyobb távolságot határozza meg, ameddig a köd engedi ellátni az Alvilágban. §c[-]§r Ennek a beállításnak a növelése ronthatja a teljesítményt, ha az "Alvilági vihar" be van kapcsolva.
 value.NETHER_VIEW_LIMIT.96.0=6 chunk
 value.NETHER_VIEW_LIMIT.112.0=7 chunk
 value.NETHER_VIEW_LIMIT.128.0=8 chunk
@@ -482,7 +482,7 @@ value.NETHER_VIEW_LIMIT.1024.0=64 chunk §c[-]
 value.NETHER_VIEW_LIMIT.99999.0=Korlátlan §c[-]
 
 option.NETHER_COLOR_MODE=Színmód
-option.NETHER_COLOR_MODE.comment=Azt határozza meg, hogyan kezeli a shader a környezet színeit a Netherben. Állandó: a színek nem változnak a biomok között. Biomfüggő: a színek a biomtól függően változnak. Biomfüggő (módosított): biomfüggő, de a színeket újra kiegyensúlyoztam, hogy jobban illjenek a Complementary alapértelmezett látványvilágához.
+option.NETHER_COLOR_MODE.comment=Azt határozza meg, hogyan kezeli a shader a környezet színeit az Alvilágban. Állandó: a színek nem változnak a biomok között. Biomfüggő: a színek a biomtól függően változnak. Biomfüggő (módosított): biomfüggő, de a színeket újra kiegyensúlyoztam, hogy jobban illjenek a Complementary alapértelmezett látványvilágához.
 value.NETHER_COLOR_MODE.3=Biomfüggő (módosított)
 value.NETHER_COLOR_MODE.2=Biomfüggő
 value.NETHER_COLOR_MODE.0=Állandó
@@ -855,8 +855,8 @@ option.WB_DB_RAIN_I=Táv. elmosódás – eső és hó
 option.WB_DB_RAIN_I.comment=Távoli elmosódás – eső és hó
 option.WB_DB_WATER_I=Táv. elmosódás – víz alatt
 option.WB_DB_WATER_I.comment=Távoli elmosódás – víz alatt
-option.WB_DB_NETHER_I=Táv. elmosódás – Nether
-option.WB_DB_NETHER_I.comment=Távoli elmosódás – Nether
+option.WB_DB_NETHER_I=Táv. elmosódás – Alvilág
+option.WB_DB_NETHER_I.comment=Távoli elmosódás – Alvilág
 option.WB_DB_END_I=Táv. elmosódás – End
 option.WB_DB_END_I.comment=Távoli elmosódás – End
 
@@ -922,7 +922,7 @@ option.SNOWY_WORLD=Havas világ
 option.SNOWY_WORLD.comment=Az egész világot hóval borítja.
 
 option.SHOW_LIGHT_LEVEL=Fényerőszintek mutatása
-option.SHOW_LIGHT_LEVEL.comment=A Felvilágban: a sárga azt jelenti, hogy éjszaka teremhetnek ott szörnyek, a vörös azt, hogy bármikor. A Netherben és az Endben: a sárga azt jelenti, hogy néhány szörny teremhet ott, a vörös azt, hogy az összes. §e[*]§r A pontos eredményhez kapcsold ki a Simított megvilágítást.
+option.SHOW_LIGHT_LEVEL.comment=A Felvilágban: a sárga azt jelenti, hogy éjszaka teremhetnek ott szörnyek, a vörös azt, hogy bármikor. Az Alvilágban és az Endben: a sárga azt jelenti, hogy néhány szörny teremhet ott, a vörös azt, hogy az összes. §e[*]§r A pontos eredményhez kapcsold ki a Simított megvilágítást.
 value.SHOW_LIGHT_LEVEL.0=KI
 value.SHOW_LIGHT_LEVEL.1=Pókszemmel a kézben
 value.SHOW_LIGHT_LEVEL.2=Fényforrással a kézben
@@ -2019,7 +2019,7 @@ option.BORDER_FOG_DENSITY_OVERWORLD=Peremköd sűrűsége
 option.BORDER_FOG_DENSITY_OVERWORLD.comment=A peremköd sűrűségét állítja a Felvilágban.
 
 option.BORDER_FOG_DISTANCE_NETHER=Peremköd távolsága
-option.BORDER_FOG_DISTANCE_NETHER.comment=A peremköd távolságát állítja a Netherben.
+option.BORDER_FOG_DISTANCE_NETHER.comment=A peremköd távolságát állítja az Alvilágban.
 value.BORDER_FOG_DISTANCE_NETHER.1=0.25
 value.BORDER_FOG_DISTANCE_NETHER.2=0.40
 value.BORDER_FOG_DISTANCE_NETHER.3=0.50
@@ -2031,7 +2031,7 @@ value.BORDER_FOG_DISTANCE_NETHER.500=2.00
 value.BORDER_FOG_DISTANCE_NETHER.1000=2.50
 
 option.BORDER_FOG_DENSITY_NETHER=Peremköd sűrűsége
-option.BORDER_FOG_DENSITY_NETHER.comment=A peremköd sűrűségét állítja a Netherben.
+option.BORDER_FOG_DENSITY_NETHER.comment=A peremköd sűrűségét állítja az Alvilágban.
 
 option.BORDER_FOG_DISTANCE_END=Peremköd távolsága
 option.BORDER_FOG_DISTANCE_END.comment=A peremköd távolságát állítja az Endben.
@@ -2048,7 +2048,7 @@ value.BORDER_FOG_DISTANCE_END.1000=2.50
 option.BORDER_FOG_DENSITY_END=Peremköd sűrűsége
 option.BORDER_FOG_DENSITY_END.comment=A peremköd sűrűségét állítja az Endben.
 
-option.BORDER_FOG_NETHER=Nether peremköde
+option.BORDER_FOG_NETHER=Alvilág peremköde
 option.BORDER_FOG_END=End peremköde
 option.BORDER_FOG_OVERWORLD=Felvilág peremköde
 
@@ -2059,7 +2059,7 @@ value.NETHER_PORTAL_VARIATION.1=Complementary
 value.NETHER_PORTAL_VARIATION.2=Lila űr
 
 option.BIOME_COLORED_NETHER_PORTALS=Kaméleon Nether-portálok
-option.BIOME_COLORED_NETHER_PORTALS.comment=A Netherben lévő Nether-portálok színe attól függ, hogy éppen melyik biomban vagy.
+option.BIOME_COLORED_NETHER_PORTALS.comment=Az Alvilágban lévő Nether-portálok színe attól függ, hogy éppen melyik biomban vagy.
 
 option.NETHER_PORTAL_NOISE=Nether-portál zaja
 option.NETHER_PORTAL_NOISE.comment=Zajt ad a Nether-portál textúrájához, amitől mozgalmasabbnak látszik.
@@ -2091,7 +2091,7 @@ option.MIRROR_DIMENSION.comment=Kitanultad a mágia művészetét, és elég bá
 
 option.WORLD_CURVATURE=Világ görbülete
 option.OVERWORLD_CURVATURE_SIZE=Felvilág görbületének mérete
-option.NETHER_CURVATURE_SIZE=Nether görbületének mérete
+option.NETHER_CURVATURE_SIZE=Alvilág görbületének mérete
 option.END_CURVATURE_SIZE=End görbületének mérete
 
 option.LAVA_VARIATION=Láva stílusa
@@ -2107,7 +2107,7 @@ option.LAVA_TEMPERATURE=Láva hőmérséklete
 option.LAVA_TEMPERATURE.comment=A láva hőmérsékletét állítja: vörösebbé vagy fehérebbé teheted.
 
 option.WAVIER_LAVA=Hullámzóbb láva
-option.WAVIER_LAVA.comment=A Netherben még erősebbé teszi a Hullámzó lávatextúra beállítás hatását.
+option.WAVIER_LAVA.comment=Az Alvilágban még erősebbé teszi a Hullámzó lávatextúra beállítás hatását.
 
 option.LAVA_EMISSION=Láva fénykibocsátása
 
@@ -2123,8 +2123,8 @@ value.LAVA_EDGE_EFFECT.0=KI
 value.LAVA_EDGE_EFFECT.1=BE – világos
 value.LAVA_EDGE_EFFECT.2=BE – sötét
 
-option.NETHER_BRIGHTNESS=Nether fényereje
-option.NETHER_BRIGHTNESS.comment=A Nether környezeti fényerejét állítja.
+option.NETHER_BRIGHTNESS=Alvilág fényereje
+option.NETHER_BRIGHTNESS.comment=Az Alvilág környezeti fényerejét állítja.
 
 option.END_ROD_COLOR_PROFILE=End-rúd profilja
 option.END_ROD_COLOR_PROFILE.comment=Válthatsz a Complementary alapértelmezett End-rúd-színei és a saját, egyéni színeid között. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia
@@ -2368,8 +2368,8 @@ option.END_AMBIENT_I=Környezeti szín – intenzitás
 option.ATLAS_ROTATION=Atlasz forgatása
 option.ATLAS_ROTATION.comment=:).
 
-option.NETHER_NOISE=Nether-égbolt zaja
-option.NETHER_NOISE.comment=Érdekesebbé teszi a Nether égboltját a Nether teteje felett.
+option.NETHER_NOISE=Alvilág egének zaja
+option.NETHER_NOISE.comment=Érdekesebbé teszi az Alvilág égboltját az Alvilág teteje felett.
 value.NETHER_NOISE.0=KI
 value.NETHER_NOISE.1=BE
 
@@ -2388,7 +2388,7 @@ option.SSS_HONEYCOMB=Méhsejtblokk SSS
 option.SSS_HONEYCOMB.comment=Átszűrődő fényt ad a méhsejtblokkokhoz.
 
 option.BEDROCK_NOISE=Alapkőzaj
-option.BEDROCK_NOISE.comment=Zajeffektet ad az alapkő alá a Netherben és a Felvilágban.
+option.BEDROCK_NOISE.comment=Zajeffektet ad az alapkő alá az Alvilágban és a Felvilágban.
 
 option.SOUL_SAND_VALLEY_OVERHAUL=Lélekhomokvölgy átdolgozása
 option.SOUL_SAND_VALLEY_OVERHAUL.comment=A Lélekhomokvölgyben kékké teszi a tűzzel kapcsolatos blokkokat, entitásokat és részecskéket.
@@ -2813,7 +2813,7 @@ option.NIGHT_DESATURATION_OW=Felvilág intenzitása
 value.NIGHT_DESATURATION_OW.0=KI
 value.NIGHT_DESATURATION_OW.300=Fekete-fehér
 
-option.NIGHT_DESATURATION_NETHER=Nether intenzitása
+option.NIGHT_DESATURATION_NETHER=Alvilág intenzitása
 value.NIGHT_DESATURATION_NETHER.0=KI
 value.NIGHT_DESATURATION_NETHER.300=Fekete-fehér
 
@@ -2832,7 +2832,7 @@ option.NIGHT_DESATURATION_REMOVE_LIGHTS_IN_HAND.comment=Nem csökken a színtel�
 option.NIGHT_DESATURATION_REMOVE_NIGHT_VISION=Nincs éjjellátással
 option.NIGHT_DESATURATION_REMOVE_NIGHT_VISION.comment=Nem csökken a színtelítettség, ha éjjellátás hat rád.
 option.PURKINJE_RENDER_DISTANCE_FADE=Látótávolsági halványulás
-option.PURKINJE_RENDER_DISTANCE_FADE_NETHER=Nether látótáv. halványulás
+option.PURKINJE_RENDER_DISTANCE_FADE_NETHER=Alvilág látótáv. halványulás
 option.PURKINJE_RENDER_DISTANCE_FADE_END=End látótáv. halványulás
 option.NO_PURKINJE_IN_SKYBOX=Skybox színtelítettsége nem csökken
 
@@ -2977,7 +2977,7 @@ option.END_CENTER_LIGHTING_AFFECT_BLOCKLIGHT=Hat a blokkfényre
 option.END_CENTER_LIGHTING_AFFECT_BLOCKLIGHT.comment=Az Endben a blokkfény színét a középpont megvilágításának színéhez igazítja.
 
 option.NETHER_HEAT_DISTORTION=Hőremegés
-option.NETHER_HEAT_DISTORTION.comment=Hőremegést ad a Netherhez.
+option.NETHER_HEAT_DISTORTION.comment=Hőremegést ad az Alvilághoz.
 value.NETHER_HEAT_DISTORTION.0=KI
 option.NETHER_HEAT_DISTORTION_SPEED=Sebesség
 option.NETHER_HEAT_DISTORTION_SPEED.comment=A hőremegés sebességét állítja.
@@ -3182,10 +3182,10 @@ option.MCWIND_LILY_PAD.comment=A tavirózsák a WindLink mod által megadott sz�
 option.MCWIND_PENDANTS=WindLink lámpások és láncok
 option.MCWIND_PENDANTS.comment=A lámpások és a láncok ingaként lengenek a WindLink mod által megadott szélirány és szélerősség szerint. §e[*]§r Ez a beállítás csak akkor működik, ha a WindLink telepítve van.
 
-option.MCWIND_NETHER_FOG=WindLink Nether-köd
+option.MCWIND_NETHER_FOG=WindLink alvilági köd
 value.MCWIND_NETHER_FOG.0=KI
 value.MCWIND_NETHER_FOG.1=BE
-option.MCWIND_NETHER_FOG.comment=A Nether viharát és páráját a rögzített irányú mozgás helyett a WindLink szélmezője hajtja. §e[*]§r Ez a beállítás csak akkor működik, ha a WindLink telepítve van.
+option.MCWIND_NETHER_FOG.comment=Az Alvilág viharát és páráját a rögzített irányú mozgás helyett a WindLink szélmezője hajtja. §e[*]§r Ez a beállítás csak akkor működik, ha a WindLink telepítve van.
 
 option.PIXELATED_SHADOWS_MODE=Pixeles árnyékok módja
 option.PIXELATED_SHADOWS_MODE.comment=Azt állítja be, hogyan jelennek meg a pixeles árnyékok. Az Automatikus az alapértelmezett, és a legtöbb esetben a legjobb; a kézi felbontásokat csak akkor használd, ha a használt forráscsomagok textúrafelbontása eltér egymástól. §e[*]§r Ehhez a beállításhoz be kell kapcsolni a pixeles árnyékokat
