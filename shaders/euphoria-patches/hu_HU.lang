@@ -2624,7 +2624,7 @@ value.FROGLIGHT_SATURATION.3=3x
 option.RENKO_CUT=Renko's Cut of EP
 option.RENKO_CUT.comment=Tisztességes küzdelemben kiérdemelve a Complisseumban
 
-option.GLITTER_RAIN=Csillámeső
+option.GLITTER_RAIN=Csillámló eső
 option.GLITTER_RAIN.comment=Szórd meg csillámmal az esőcseppeket, és ragyogd végig a napot
 value.GLITTER_RAIN.0=KI
 value.GLITTER_RAIN.1=BE – véletlen időben

@@ -101,6 +101,7 @@ RULES = [
      'A képre alkalmazott fényudvarszerű ragyogás mértéke.'),
     (re.compile(r'^Állítsd be a ködre alkalmazott ragyogás erősségét\.'), 'Állítsd be a köd okozta ragyogás erősségét.'),
     (re.compile(r'^A fényes tárgyak ragyogni látszanak tőle\.'), 'A fényes tárgyak fényudvarszerűen ragyogni látszanak tőle.'),
+    (re.compile(r'\b([Cc])sillámeső'), r'\1sillámló eső'),  # Glitter Rain (Hiveko, 28 Nov)
 ]
 def fix(text):
     for rx, rep in RULES:
