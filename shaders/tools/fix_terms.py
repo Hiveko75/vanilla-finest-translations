@@ -230,6 +230,7 @@ RULES = [
     # End Crystal Vortex = Endkristály-sugarak (Hiveko 28 Nov)
     (re.compile(r'(?m)^(option\.END_CRYSTAL_VORTEX=)Endkristály-örvény$'), r'\1Endkristály-sugarak'),
     (re.compile(r'az Endkristály-örvényeken'), 'az Endkristály-sugarakon'),
+    (re.compile(r'Láva széleffektje'), 'Láva széle'),  # LAVA_EDGE_EFFECT, Hiveko 28 Nov
 ]
 def fix(text):
     for rx, rep in RULES:

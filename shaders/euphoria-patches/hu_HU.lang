@@ -2117,7 +2117,7 @@ option.LAVA_NOISE_INTENSITY.comment=A Láva stílusa beállításhoz tartozó mi
 option.LAVA_NOISE_AMOUNT=Lávamintázat mennyisége
 option.LAVA_NOISE_AMOUNT.comment=A lávamintázat mennyiségét állítja.
 
-option.LAVA_EDGE_EFFECT=Láva széleffektje
+option.LAVA_EDGE_EFFECT=Láva széle
 option.LAVA_EDGE_EFFECT.comment=Szegélyt ad a lávának ott, ahol más blokkokhoz ér. §e[*]§r Ez a funkció csak akkor működik, ha a Teljesítmény-beállítások menüben be van kapcsolva a Fejlett színkövetés.
 value.LAVA_EDGE_EFFECT.0=KI
 value.LAVA_EDGE_EFFECT.1=BE – világos
