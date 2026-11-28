@@ -563,10 +563,10 @@ value.WATER_REFRACTION_DEFINE.-1=§aRészletesség szerint
 value.WATER_REFRACTION_DEFINE.0=§aKI
 value.WATER_REFRACTION_DEFINE.1=§cBE
 
-option.WATER_REFRACTION_INTENSITY=Vízfénytörés intenzitása §e[*]§r
+option.WATER_REFRACTION_INTENSITY=Fénytörés intenzitása §e[*]§r
 option.WATER_REFRACTION_INTENSITY.comment=A víz fénytörésének és a víz alatti torzításnak az intenzitását állítja. §e[*]§r Ez a beállítás csak akkor működik teljesen, ha a Részletesség "Magas", különben csak a finom víz alatti torzításra hat.
 
-option.WATER_FOAM_I=Vízhab intenzitása
+option.WATER_FOAM_I=Hab intenzitása
 option.WATER_FOAM_I.comment=A víz szélein látható hab láthatóságát határozza meg. §e[*]§r Ez a beállítás csak akkor működik, ha a Részletesség Közepes vagy magasabb.
 
 option.WATER_ALPHA_MULT=Vízláthatóság tényezője
