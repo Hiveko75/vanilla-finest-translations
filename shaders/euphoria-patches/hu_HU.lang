@@ -1765,7 +1765,7 @@ option.OW_BEAM_B_NEW=Felvilág-sugarak – kék
 
 option.END_BEAMS=Ender-sugarak
 option.END_BEAMS.comment=Csillagködszerű sugarakat jelenít meg az Endben.
-option.END_CRYSTAL_VORTEX=Endkristály-örvény
+option.END_CRYSTAL_VORTEX=Endkristály-sugarak
 option.END_CRYSTAL_VORTEX.comment=Energiasugarakat jelenít meg, amelyek az Endben az Endkristályokból törnek felfelé. §4[***]§r Bekapcsolja ezt: §cEntitások árnyéka§r. §e[*]§r Csak Irisszel működik. §e[*]§r MacOS-en nem működik. A Complementary beállításaiban lévő Árnyéktávolság határozza meg, milyen messziről látszanak az örvények.
 value.END_CRYSTAL_VORTEX.0=KI
 value.END_CRYSTAL_VORTEX.1=Örvény
@@ -1778,7 +1778,7 @@ value.DRAGON_DEATH_EFFECT.1=Volumetrikus hatás
 value.DRAGON_DEATH_EFFECT.2=Volumetrikus + eredeti sugarak
 
 option.END_CRYSTAL_VOXEL_PIXEL=Voxelpixelesítés
-option.END_CRYSTAL_VOXEL_PIXEL.comment=Bekapcsolja a voxelpixelesítést az Endkristály-örvényeken és a sárkányhalál-effekten.
+option.END_CRYSTAL_VOXEL_PIXEL.comment=Bekapcsolja a voxelpixelesítést az Endkristály-sugarakon és a sárkányhalál-effekten.
 value.END_CRYSTAL_VOXEL_PIXEL.0=KI
 
 option.E_BEAMS_AMBIENT_INFLUENCE=Környezeti szín hatása

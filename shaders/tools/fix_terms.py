@@ -227,6 +227,9 @@ RULES = [
     # Enchanting glint (Photonics) in vanilla words (Hiveko 28 Nov)
     (re.compile(r'Varázscsillogás erőssége'), 'Megbűvölt tárgyak fénye'),
     (re.compile(r'A varázsolt tárgyak által kibocsátott'), 'A megbűvölt tárgyak által kibocsátott'),
+    # End Crystal Vortex = Endkristály-sugarak (Hiveko 28 Nov)
+    (re.compile(r'(?m)^(option\.END_CRYSTAL_VORTEX=)Endkristály-örvény$'), r'\1Endkristály-sugarak'),
+    (re.compile(r'az Endkristály-örvényeken'), 'az Endkristály-sugarakon'),
 ]
 def fix(text):
     for rx, rep in RULES:
