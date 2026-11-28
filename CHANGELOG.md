@@ -83,3 +83,6 @@
   Hungarian with its colours (white creative tab titles, coloured ON/OFF, difficulty and graphics values,
   hidden container titles as in its default, its settings screen). Goes directly above Colourful Containers
   and above Hungarian Translations.
+- Head Browser 3.0.0: the new texts (Cloth Config settings screen, search, close, progress bar, head
+  info texture, skin download errors), "Mojang API nem érhető el" instead of "a hálózat nem érhető el";
+  the texts of the owo-lib versions are removed.
