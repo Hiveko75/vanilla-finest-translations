@@ -8,4 +8,6 @@ Translations pack and stays there; this pack only adds the editor's texts, so th
 
 It is separate so the editor can stay English for players who follow English Flashback tutorials: leave this
 pack off and only the editor is English. Put it anywhere in the list together with Hungarian Translations.
+The editor also uses 28 texts of Flashback's settings and replay list (movement, export and advanced options);
+with Vanilla Finest Fixes (26.3) those show in English inside the editor while this pack is off.
 In the Vanilla Finest packs it is included but switched off: turn it on in the resource pack list.
