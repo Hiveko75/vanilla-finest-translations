@@ -304,6 +304,11 @@ RULES = [
      r'\1Azt állítja be, mennyire látszik át a vízfelszínen a meder. Csak a felszínre hat, víz alatt nem.'),
     (re.compile(r'(?m)^(option\.WATER_FOG_MULT\.comment=)Azt állítja be, milyen közelről válik opálossá a víz\. Magasabb értéknél közelebbről\.'),
      r'\1Azt állítja be, milyen gyorsan válik opálossá a víz a mélységgel, kívülről nézve és víz alatt is. Magasabb értéknél közelebbről.'),
+    # Hiveko 28 Nov: no "Generált" in the GN names (the (GN) on the switch says it); "automatikusan generált" stays
+    (re.compile(r'(?m)^(option\.GENERATED_NORMAL_ENTITY_MULT=)Gen\. normálok entitásokon$'), r'\1Felületi egyenetlenség entitásokon'),
+    (re.compile(r'Víz generált felületi egyenetlensége'), 'Víz felületi egyenetlensége'),
+    (re.compile(r'Generált felületi egyenetlenség'), 'Felületi egyenetlenség'),
+    (re.compile(r'generált felületi egyenetlenség'), 'felületi egyenetlenség'),
 ]
 def fix(text):
     for rx, rep in RULES:

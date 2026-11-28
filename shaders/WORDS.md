@@ -71,7 +71,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Potato (profile) | Krumpli |
 | Opacity | Láthatóság (as in our other translations) |
 | Caustics | Víz alatti fényjáték (not "kausztika"; Blocklight Caustics: Blokkfény fényjátéka) |
-| Generated Normals | Generált felületi egyenetlenség ("Water Generated Normals": Víz generált felületi egyenetlensége) |
+| Generated Normals | Felületi egyenetlenség (GN) (no "Generált"; "Water Generated Normals": Víz felületi egyenetlensége) |
 | Parallax Occlusion Mapping (POM) | Térbeli felületmélység (POM); sub-settings "POM …" |
 | Coated Textures | Felületi bevonat |
 | Bloom | Ragyogás ("Ragyogás erőssége", "Ragyogás simasága"); the main switch "Ragyogás (Bloom)"; Bloomy Fog "Ragyogás ködben", underwater "Ragyogás víz alatt" (no fog under water) |
