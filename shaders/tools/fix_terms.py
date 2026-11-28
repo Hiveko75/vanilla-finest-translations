@@ -329,6 +329,9 @@ RULES = [
     (re.compile(r'Egyéni fénykibocsátás intenzitása'), 'Fénykibocsátás (forráscsomag)'),
     (re.compile(r'(?m)^(option\.CUSTOM_EMISSION_INTENSITY\.comment=)A világító felületek intenzitását állítja\.'), r'\1A forráscsomag által megadott világító részek erőssége.'),
     (re.compile(r'(?m)^(option\.EMISSION_MULTIPLIER\.comment=)A fénykibocsátást szorozza\.'), r'\1Minden világító blokk fénykibocsátását erősíti vagy gyengíti.'),
+    # Hiveko 28 Nov 13:49: one word for glow
+    (re.compile(r'Fénykibocsátás \(forráscsomag\)'), 'Forráscsomag fénykibocsátása'),
+    (re.compile(r'IPBR\+ világítás forrása'), 'IPBR+ fénykibocsátás forrása'),
 ]
 def fix(text):
     for rx, rep in RULES:

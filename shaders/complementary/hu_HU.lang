@@ -807,7 +807,7 @@ value.CHROMA_ABERRATION.6=6 §c[-]
 value.CHROMA_ABERRATION.7=7 §c[-]
 value.CHROMA_ABERRATION.8=8 §c[-]
 
-option.IPBR_EMISSIVE_MODE=IPBR+ világítás forrása
+option.IPBR_EMISSIVE_MODE=IPBR+ fénykibocsátás forrása
 option.IPBR_EMISSIVE_MODE.comment=Azt dönti el, mi szabja meg a blokkok világító részeit (fáklyák, ércek, láva…). Csak IPBR+: a shader beépített anyagai. labPBR > IPBR+ és seuspbr > IPBR+: ha egy forráscsomag saját anyagtextúrát (specular) ad egy blokkhoz, annak világító részei felülírják az IPBR+ világítását. §c[-]§r Nem ajánlott ezt a beállítást megváltoztatni, hacsak nem tudod, mit csinálsz.
 value.IPBR_EMISSIVE_MODE.1=Csak IPBR+
 value.IPBR_EMISSIVE_MODE.3=labPBR > IPBR+
@@ -956,7 +956,7 @@ option.GLOWING_ARMOR_TRIM.comment=Világítóvá teszi a páncéldíszeket. §e[
 option.NORMAL_MAP_STRENGTH=Felületi egyenetlenség (forráscsomag)
 option.NORMAL_MAP_STRENGTH.comment=A forráscsomag normáltérképének (felületi egyenetlenség) erőssége: a textúrák domború részletei. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
 
-option.CUSTOM_EMISSION_INTENSITY=Fénykibocsátás (forráscsomag)
+option.CUSTOM_EMISSION_INTENSITY=Forráscsomag fénykibocsátása
 option.CUSTOM_EMISSION_INTENSITY.comment=A forráscsomag által megadott világító részek erőssége. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
 
 option.POM=§eTérbeli felületmélység (POM)§r
