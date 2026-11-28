@@ -455,5 +455,6 @@
   "advancements.nether.uneasy_alliance.description": "Ments ki egy Ghastot az Alvilágból, hozd át épségben a Felvilágba... majd öld meg",
   "biome.minecraft.nether_wastes": "Alvilági pusztaság",
   "gamerule.allowEnteringNetherUsingPortals": "Alvilág engedélyezése",
-  "gamerule.allowEnteringNetherUsingPortals.description": "Azt szabályozza, hogy a játékosok beléphetnek-e az Alvilágba portálokon át"
+  "gamerule.allowEnteringNetherUsingPortals.description": "Azt szabályozza, hogy a játékosok beléphetnek-e az Alvilágba portálokon át",
+  "createWorld.customize.buffet.title": "Egybiomos világ testreszabása"
 }
