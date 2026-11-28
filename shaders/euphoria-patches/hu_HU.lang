@@ -958,19 +958,19 @@ value.SKY_EFFECT_REFLECTION_DEFINE.0=§aKI
 value.SKY_EFFECT_REFLECTION_DEFINE.1=§cBE – víz
 value.SKY_EFFECT_REFLECTION_DEFINE.2=§4§l§n§oBE – teljes
 
-option.GENERATED_NORMALS=Generált felületi mélység
+option.GENERATED_NORMALS=Generált felületi egyenetlenség
 option.GENERATED_NORMALS.comment=Automatikusan generált, domború részleteket ad a felületekhez. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia. §e[*]§r Furcsán nézhet ki néhány olyan forráscsomaggal vagy moddal, amely nem szabványos felbontású textúrákat használ.
 
 option.COATED_TEXTURES=Felületi bevonat
 option.COATED_TEXTURES.comment=Automatikusan generált, poros részleteket ad a textúrákhoz. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia. §e[*]§r Furcsán nézhet ki néhány olyan forráscsomaggal vagy moddal, amely nem szabványos felbontású textúrákat használ.
 
 option.ENTITY_GN_AND_CT=GN és CT entitásokon
-option.ENTITY_GN_AND_CT.comment=Eldönti, hogy a generált felületi mélység és a felületi bevonat megjelenhetnek-e az entitásokon. §e[*]§r Ez nem kapcsolja be a GN-t vagy a CT-t az entitásokon, ha a fő GN vagy CT beállítás ki van kapcsolva.
+option.ENTITY_GN_AND_CT.comment=Eldönti, hogy a generált felületi egyenetlenség és a felületi bevonat megjelenhetnek-e az entitásokon. §e[*]§r Ez nem kapcsolja be a GN-t vagy a CT-t az entitásokon, ha a fő GN vagy CT beállítás ki van kapcsolva.
 
-option.GENERATED_NORMAL_MULT=Generált felületi mélység erőssége
+option.GENERATED_NORMAL_MULT=Generált felületi egyenetlenség erőssége
 option.GENERATED_NORMAL_MULT.comment=A felületek automatikusan generált, domború részleteinek erősségét állítja.
 
-option.GENERATED_NORMAL_RES=Generált felületi mélység felbontása
+option.GENERATED_NORMAL_RES=Generált felületi egyenetlenség felbontása
 option.GENERATED_NORMAL_RES.comment=A felületek automatikusan generált, domború részleteinek felbontását/méretét állítja. §e[*]§r Vedd figyelembe, hogy a GN felbontása az egyes textúrák saját felbontásától is függ, ezért a forráscsomagok és a modok elronthatják a GN felbontását egyes blokkokon.
 
 option.GENERATED_NORMAL_ENTITY_MULT=Gen. normálok entitásokon
@@ -1027,16 +1027,16 @@ option.NORMAL_MAP_STRENGTH.comment=A felületek domború részleteinek erősség
 option.CUSTOM_EMISSION_INTENSITY=Egyéni fénykibocsátás intenzitása
 option.CUSTOM_EMISSION_INTENSITY.comment=A világító felületek intenzitását állítja. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
 
-option.POM=§eParallaxis takarásleképezés§r
-option.POM.comment=3D hatást kapcsol be a felületeken. §c[-]§r Ez a hatás súlyosan ronthatja a teljesítményt. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
+option.POM=§eTérbeli felületmélység (POM)§r
+option.POM.comment=Térbeli felületmélység (POM, Parallax Occlusion Mapping): 3D hatást kapcsol be a felületeken. §c[-]§r Ez a hatás súlyosan ronthatja a teljesítményt. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
 value.POM.false=KI
 value.POM.true=BE §c[-]
 
 option.POM_DEPTH=POM mélysége
-option.POM_DEPTH.comment=A parallaxis takarásleképezés mélységét állítja. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
+option.POM_DEPTH.comment=A POM mélységét állítja. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
 
 option.POM_QUALITY=§ePOM minősége§r
-option.POM_QUALITY.comment=A parallaxis takarásleképezés élességét/pontosságát állítja. §c[-]§r A 200-nál magasabb értékek súlyosan ronthatják a teljesítményt. §e[*]§r A 100-nál alacsonyabb értékek a "POM megvilágítási módja" beállítást "Sima" értékre kényszerítik. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
+option.POM_QUALITY.comment=A POM élességét/pontosságát állítja. §c[-]§r A 200-nál magasabb értékek súlyosan ronthatják a teljesítményt. §e[*]§r A 100-nál alacsonyabb értékek a "POM megvilágítási módja" beállítást "Sima" értékre kényszerítik. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
 value.POM_QUALITY.16=16 §e[*]
 value.POM_QUALITY.32=32 §e[*]
 value.POM_QUALITY.64=64 §e[*]
@@ -1044,7 +1044,7 @@ value.POM_QUALITY.256=256 §c[-]
 value.POM_QUALITY.512=512 §c[-]
 
 option.POM_DISTANCE=§ePOM távolsága§r
-option.POM_DISTANCE.comment=Azt állítja be, milyen messzire számolja a játék a parallaxis takarásleképezést. §e[*]§r Ajánlott ezt az értéket 50 alatt tartani, mert így egy kicsit javul a teljesítmény. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
+option.POM_DISTANCE.comment=Azt állítja be, milyen messzire számolja a játék a POM-ot. §e[*]§r Ajánlott ezt az értéket 50 alatt tartani, mert így egy kicsit javul a teljesítmény. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
 value.POM_DISTANCE.64=64 §e[*]
 value.POM_DISTANCE.128=128 §e[*]
 value.POM_DISTANCE.256=256 §e[*]
@@ -1973,7 +1973,7 @@ option.FRESNEL_MULTIPLIER.comment=Azt állítja be, milyen erősen tükröződik
 option.SHADER_WATER=Shadervíz
 option.SHADER_WATER.comment=Ezzel be- vagy kikapcsolhatod a shadervizet.
 
-option.WATER_GENERATED_NORMALS=Víz generált felületi mélysége
+option.WATER_GENERATED_NORMALS=Víz generált felületi egyenetlensége
 
 option.RANDOM_BLOCKLIGHT=Véletlen színű blokkfény
 option.RANDOM_BLOCKLIGHT.comment=A világ koordinátái szerint véletlenszerűvé teszi a blokkfény színét; ez csak egy móka kedvéért készült beállítás.
@@ -1984,7 +1984,7 @@ option.COATED_TEXTURE_RES=Felületi bevonat felbontása
 option.COATED_TEXTURE_RES.comment=Azt állítja be, milyen felbontásban jelenjen meg a zajból készült felületi bevonat. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia, és a Felületi bevonat beállítást be kell kapcsolni
 
 option.DIRECTIONAL_LIGHTMAP_NORMALS=Fénytérkép-normálok
-option.DIRECTIONAL_LIGHTMAP_NORMALS.comment=Ezzel a beépített normáltérképek a blokkfénnyel is működnek. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia, és a Generált felületi mélység beállítást be kell kapcsolni
+option.DIRECTIONAL_LIGHTMAP_NORMALS.comment=Ezzel a beépített normáltérképek a blokkfénnyel is működnek. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia, és a Generált felületi egyenetlenség beállítást be kell kapcsolni
 option.DIRECTIONAL_LIGHTMAP_NORMALS_BLOCK_STRENGTH_NEW=Blokkfény intenzitása
 option.DIRECTIONAL_LIGHTMAP_NORMALS_HANDHELD_STRENGTH=Kézi fényforrás intenzitása
 
@@ -2902,7 +2902,7 @@ option.BETTER_LABPBR_POROSITY=Porozitás támogatása
 option.BETTER_LABPBR_POROSITY.comment=Az esőnek kitett LabPBR anyagok a porozitásuk szerint sötétednek el, és nedves, tükröző fényt kapnak. §e[*]§r Ez a beállítás csak akkor működik, ha a "Forráscsomag-támogatás" értéke LabPBR
 
 option.BETTER_LABPBR_POM_PUDDLES=POM-esőtócsák
-option.BETTER_LABPBR_POM_PUDDLES.comment=Az eső megtölti a POM-ot használó blokkok mélyedéseit §e[*]§r Ez a beállítás csak akkor működik, ha a "Forráscsomag-támogatás" értéke LabPBR, és a "Parallaxis takarásleképezés" be van kapcsolva.
+option.BETTER_LABPBR_POM_PUDDLES.comment=Az eső megtölti a POM-ot használó blokkok mélyedéseit §e[*]§r Ez a beállítás csak akkor működik, ha a "Forráscsomag-támogatás" értéke LabPBR, és a "Térbeli felületmélység (POM)" be van kapcsolva.
 
 option.BETTER_LABPBR_AO=Anyag-AO támogatása
 option.BETTER_LABPBR_AO.comment=A közvetlen megvilágítást a LabPBR normáltextúrába sütött anyagszintű környezeti árnyékolás alapján sötétíti. §e[*]§r Ez a beállítás csak akkor működik, ha a "Forráscsomag-támogatás" értéke LabPBR

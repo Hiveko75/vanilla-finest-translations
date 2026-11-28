@@ -171,6 +171,19 @@ RULES = [
     (re.compile(r'mennyire átlátszatlan a víz'), 'mennyire lehet átlátni a vízen'),
     (re.compile(r'tükröződését és átlátszatlanságát'), 'tükröződését, és kevésbé lesz átlátszó'),
     (re.compile(r'átlátszatlannak számítanak'), 'tömörnek számítanak'),
+    # Hiveko 28 Nov: Generated Normals = Generált felületi egyenetlenség; POM = Térbeli felületmélység (POM)
+    (re.compile(r'([Gg]enerált felületi )mélység'), r'\1egyenetlenség'),
+    (re.compile(r'Parallaxis takarásleképezés / POM'), 'Térbeli felületmélység (POM)'),
+    (re.compile(r'(?m)^(\s*option\.POM\s*=\s*(?:§e)?)Parallaxis takarásleképezés'), r'\1Térbeli felületmélység (POM)'),
+    (re.compile(r'"Parallaxis takarásleképezés"'), '"Térbeli felületmélység (POM)"'),
+    (re.compile(r'(?m)^(option\.PBR_POM=)POM$'), r'\1Térbeli felületmélység (POM)'),
+    (re.compile(r'Parallaxis (lépései|max\. mélysége|árnyékolása)'), r'POM \1'),
+    (re.compile(r'Bekapcsolja a parallaxis takarásleképezést \(POM\)'), 'Bekapcsolja a térbeli felületmélységet (POM, Parallax Occlusion Mapping)'),
+    (re.compile(r'(?m)^(option\.POM\.comment=)3D hatást'), r'\1Térbeli felületmélység (POM, Parallax Occlusion Mapping): 3D hatást'),
+    (re.compile(r'(?m)^(\s*option\.POM\.comment\s*=\s*§b(?:ⓘ )?Mi ez\?§r )Ez a hatás'), r'\1A térbeli felületmélység (POM, Parallax Occlusion Mapping)'),
+    (re.compile(r'A parallaxis takarásleképezés beállításai'), 'A térbeli felületmélység (POM) beállításai'),
+    (re.compile(r'\b([Aa]) parallaxis takarásleképezést'), r'\1 POM-ot'),
+    (re.compile(r'\b([Aa]) parallaxis takarásleképezés'), r'\1 POM'),
 ]
 def fix(text):
     for rx, rep in RULES:

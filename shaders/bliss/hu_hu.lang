@@ -312,8 +312,8 @@ screen.Resource_Pack_Support = Anyagok / Forráscsomag-támogatás
         option.SCREENSPACE_DIRECT_SSS_BLENDING = Képernyőalapú árnyék SSS keverése §bⓘ Csak az árnyéktérképen belül
 
 
-    screen.POM = Parallaxis takarásleképezés / POM
-        option.POM = Parallaxis takarásleképezés / POM
+    screen.POM = Térbeli felületmélység (POM)
+        option.POM = Térbeli felületmélység (POM)
         option.MAX_ITERATIONS = Minőség
             suffix.MAX_ITERATIONS = §r lépés
         option.POM_DEPTH = Mélység
@@ -383,13 +383,13 @@ screen.Resource_Pack_Support = Anyagok / Forráscsomag-támogatás
     option.EMISSIVE_TYPE.comment = Beállítja, hogyan kerül a textúrák fénykibocsátása a világra.  §bBeépített:§r A shader dönti el, mi kapja meg. §bLabPBR SSS:§r A forráscsomag dönti el, mi kapja meg. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony
     option.Emissive_Curve.comment = Ez határozza meg, milyen gyorsan éri el a világító textúra a legfényesebb pontját. Az 1.0 lineáris.
 
-    screen.POM.comment = A parallaxis takarásleképezés beállításai, amely a forráscsomag által megadott információkat használja.
-    option.POM.comment = §bⓘ Mi ez?§r Ez a hatás 3D-s felületet próbál létrehozni ott, ahol addig nem volt, a forráscsomag egy különleges képe alapján. Lényegében csak befelé tud nyomni, ezért meredek szögből nézve képhibák látszhatnak. §a⚠ TELJESÍTMÉNYIGÉNY:§r közepestől magasig
-    option.MAX_ITERATIONS.comment = A parallaxis takarásleképezés minőségének beállítása. Ha közelről külön rétegeket látsz, a növelése több réteget készít, így nehezebb lesz észrevenni őket. §a⚠ TELJESÍTMÉNYIGÉNY:§r magas
-    option.POM_DEPTH.comment = Milyen mélyre hatolhat a parallaxis takarásleképezés a felületbe. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony
-    option.MAX_DIST.comment = A kamerától mért legnagyobb távolság, ameddig a parallaxis takarásleképezés megjelenik. §a⚠ TELJESÍTMÉNYIGÉNY:§r magas
+    screen.POM.comment = A térbeli felületmélység (POM) beállításai, amely a forráscsomag által megadott információkat használja.
+    option.POM.comment = §bⓘ Mi ez?§r A térbeli felületmélység (POM, Parallax Occlusion Mapping) 3D-s felületet próbál létrehozni ott, ahol addig nem volt, a forráscsomag egy különleges képe alapján. Lényegében csak befelé tud nyomni, ezért meredek szögből nézve képhibák látszhatnak. §a⚠ TELJESÍTMÉNYIGÉNY:§r közepestől magasig
+    option.MAX_ITERATIONS.comment = A POM minőségének beállítása. Ha közelről külön rétegeket látsz, a növelése több réteget készít, így nehezebb lesz észrevenni őket. §a⚠ TELJESÍTMÉNYIGÉNY:§r magas
+    option.POM_DEPTH.comment = Milyen mélyre hatolhat a POM a felületbe. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony
+    option.MAX_DIST.comment = A kamerától mért legnagyobb távolság, ameddig a POM megjelenik. §a⚠ TELJESÍTMÉNYIGÉNY:§r magas
     option.Adaptive_Step_length.comment = Javítja a látványt anélkül, hogy a tényleges minőséget növelni kellene. Képhibákat okoz, ha nagyon közelről nézed, vagy ha a magasságtérkép nagyon mozgalmas, élesen változó magasságokkal. 
-    option.Horrible_slope_normals.comment = Ez egy gyengén sikerült megoldás, amely felületet ad a parallaxis takarásleképezés oldalainak. Nem ajánlom. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsony
+    option.Horrible_slope_normals.comment = Ez egy gyengén sikerült megoldás, amely felületet ad a POM oldalainak. Nem ajánlom. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsony
     
     option.DEPTH_WRITE_POM.comment = §bⓘ Mi ez?§r Mivel a POM eredménye bekerül a mélységpufferekbe, minden megvilágítási hatás, amely a mélységpuffert használja, helyesen működik együtt a POM-mal. §a⚠ TELJESÍTMÉNYIGÉNY:§r közepes
     option.POM_OFFSET_SHADOW_BIAS.comment = §bⓘ Mi ez?§r Ha a "Mélységíró POM" be van kapcsolva, az árnyéktérkép nem tudja, hogy a POM megváltoztatja a felület mélységét, ezért egy láthatatlan felület csúnya árnyékot vet a POM mélyebb részeire. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony

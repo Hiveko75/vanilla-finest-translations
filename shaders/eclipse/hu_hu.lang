@@ -859,8 +859,8 @@ screen.Resource_Pack_Support = Anyagok / Forráscsomag-támogatás
             value.EMISSIVE_TYPE_SETTING.4 = Automatikus
 
 
-screen.POM = Parallaxis takarásleképezés / POM
-    option.POM = Parallaxis takarásleképezés
+screen.POM = Térbeli felületmélység (POM)
+    option.POM = Térbeli felületmélység (POM)
     option.MAX_ITERATIONS = Minőség
     option.POM_DEPTH = Mélység
     option.MAX_DIST = Legnagyobb távolság
@@ -1096,13 +1096,13 @@ screen.Emissives.comment = §bMi ez?§r A fénykibocsátás egyszerűen az, hogy
     option.EMISSIVE_TYPE_SETTING.comment = Állítsd be, hogyan kerüljön a textúrák fénykibocsátása a világra.  §bBeépített:§r A shader dönti el, mi kapja meg. §bLabSSS:§r A forráscsomag dönti el, mi kapja meg. §aTELJESÍTMÉNYIGÉNY:§r nagyon alacsony
     option.Emissive_Curve.comment = Ez határozza meg, milyen gyorsan éri el a világító textúra a legfényesebb pontját. Az 1.0 lineáris.
 
-screen.POM.comment = A parallaxis takarásleképezés beállításai, amely a forráscsomag által megadott információkat használja.
-    option.POM.comment = §bMi ez?§r Ez a hatás 3D-s felületet próbál létrehozni ott, ahol addig nem volt, a forráscsomag egy különleges képe alapján. Lényegében csak befelé tud nyomni, ezért meredek szögből nézve képhibák látszhatnak. §aTELJESÍTMÉNYIGÉNY:§r közepestől magasig
-    option.MAX_ITERATIONS.comment = Állítsd be a parallaxis takarásleképezés minőségét. Ha közelről külön rétegeket látsz, a növelése több réteget készít, így nehezebb lesz észrevenni őket. §aTELJESÍTMÉNYIGÉNY:§r magas
-    option.POM_DEPTH.comment = Milyen mélyre hatolhat a parallaxis takarásleképezés a felületbe. §aTELJESÍTMÉNYIGÉNY:§r nagyon alacsony
-    option.MAX_DIST.comment = A kamerától mért legnagyobb távolság, ameddig a parallaxis takarásleképezés megjelenik. §aTELJESÍTMÉNYIGÉNY:§r magas
+screen.POM.comment = A térbeli felületmélység (POM) beállításai, amely a forráscsomag által megadott információkat használja.
+    option.POM.comment = §bMi ez?§r A térbeli felületmélység (POM, Parallax Occlusion Mapping) 3D-s felületet próbál létrehozni ott, ahol addig nem volt, a forráscsomag egy különleges képe alapján. Lényegében csak befelé tud nyomni, ezért meredek szögből nézve képhibák látszhatnak. §aTELJESÍTMÉNYIGÉNY:§r közepestől magasig
+    option.MAX_ITERATIONS.comment = Állítsd be a POM minőségét. Ha közelről külön rétegeket látsz, a növelése több réteget készít, így nehezebb lesz észrevenni őket. §aTELJESÍTMÉNYIGÉNY:§r magas
+    option.POM_DEPTH.comment = Milyen mélyre hatolhat a POM a felületbe. §aTELJESÍTMÉNYIGÉNY:§r nagyon alacsony
+    option.MAX_DIST.comment = A kamerától mért legnagyobb távolság, ameddig a POM megjelenik. §aTELJESÍTMÉNYIGÉNY:§r magas
     option.Adaptive_Step_length.comment = Javítja a látványt anélkül, hogy a tényleges minőséget növelni kellene. Képhibákat okoz, ha nagyon közelről nézed, vagy ha a magasságtérkép nagyon mozgalmas, élesen változó magasságokkal. 
-    option.Horrible_slope_normals.comment = Ez egy gyengén sikerült megoldás, amely felületet ad a parallaxis takarásleképezés oldalainak. Nem ajánlom. §aTELJESÍTMÉNYIGÉNY:§r alacsony
+    option.Horrible_slope_normals.comment = Ez egy gyengén sikerült megoldás, amely felületet ad a POM oldalainak. Nem ajánlom. §aTELJESÍTMÉNYIGÉNY:§r alacsony
     
 screen.Porosity.comment = A nedvességgel és a tócsákkal kapcsolatos beállítások
     option.Porosity.comment = §bMi ez?§r A porozitás azt írja le, mennyire lyukacsos egy anyag, vagyis lényegében mennyi vizet tud magában tartani. Például a szivacs nagyon porózus: a víz megmarad benne, és ettől sötétebb lesz. §aTELJESÍTMÉNYIGÉNY:§r alacsony

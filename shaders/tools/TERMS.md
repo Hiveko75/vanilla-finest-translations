@@ -57,7 +57,7 @@ Saturation → telítettség · Desaturation → színtelítettség csökkentés
   elmosódás") · Vignette → vinyetta · Chromatic aberration → kromatikus aberráció · Chromatic blur → kromatikus
   elmosódás · Panini Projection → Panini-vetítés · Render scale → megjelenítési arány
 - Materials → anyagok · Normal map → normáltérkép · Generated normals → generált normálok · Coated textures →
-  bevont textúrák · Parallax Occlusion Mapping → parallaxis takarásleképezés (POM) · Roughness → érdesség ·
+  bevont textúrák · Parallax Occlusion Mapping → térbeli felületmélység (POM), sub-settings "POM …"; Generated Normals → generált felületi egyenetlenség (Hiveko, 28 Nov) · Roughness → érdesség ·
   Porosity → porozitás · Mirrorness → tükrösség
 - Emissive → világító (Emissive Flowers → világító virágok) · Emission → fénykibocsátás · Glowing → világító
   (Glowing Ores → világító ércek) · Glow → ragyogás
