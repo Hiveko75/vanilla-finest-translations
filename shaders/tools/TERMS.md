@@ -61,7 +61,7 @@ Saturation → telítettség · Desaturation → színtelítettség csökkentés
   Porosity → porozitás · Mirrorness → tükrösség
 - Emissive → világító (Emissive Flowers → világító virágok) · Emission → fénykibocsátás · Glowing → világító
   (Glowing Ores → világító ércek) · Glow → ragyogás
-- Subsurface scattering (SSS) → felszín alatti szóródás (SSS)
+- Subsurface scattering (SSS) → a fény átszűrődése; names "Fény átszűrődése (SSS)" (Hiveko, 28 Nov; was felszín alatti szóródás)
 - Lighting → megvilágítás · Light → fény · Light level → fényerő, fényerőszint (Show Light Levels → Fényerőszintek mutatása, held item's light level
   → tárgy fényereje; never "fényszint"; Hiveko, 27 Nov) · Blocklight → blokkfény · Skylight → égfény · Handheld (light) → kézi
   fényforrás (you hold the source: never "kézi fény" or "kézben tartott fény"; "kézben tartott fényforrás"

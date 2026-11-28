@@ -109,10 +109,8 @@ RULES = [
     (re.compile(r'\b([Aa])z égfénytől'), r'\1z égbolt fényétől'),
     (re.compile(r'\b([Aa])z égfény\b'), r'\1z égbolt fénye'),
     # the full "felszín alatti szóródás" names carry the English acronym (Hiveko, 28 Nov)
-    (re.compile(r'^Felszín alatti szóródás$'), 'Felszín alatti szóródás (SSS)'),
     (re.compile(r'^(?:Égfény|Égbolt fényének) felszín alatti szóródása(?: \(SSS\))?$'), 'SSS az égbolt fényéből'),  # short enough for a button
     (re.compile(r'^Blokkfény felszín alatti szóródása(?: \(SSS\))?$'), 'SSS a blokkfényből'),
-    (re.compile(r'"Felszín alatti szóródás"'), '"Felszín alatti szóródás (SSS)"'),
     # the short SSS names keep their full name at the start of the tooltip
     (re.compile(r'^(A leveleken, növényeken és más áttetsző anyagokon átvilágít az égbolt fénye)'), r'Égbolt fényének felszín alatti szóródása (SSS, Subsurface Scattering). \1'),
     (re.compile(r'^(A leveleken, növényeken és más áttetsző anyagokon átvilágítanak a mögöttük lévő blokkfényforrások)'), r'Blokkfény felszín alatti szóródása (SSS, Subsurface Scattering). \1'),
@@ -120,6 +118,18 @@ RULES = [
     (re.compile(r'^Blokkfény felszín alatti szóródása \(SSS, Subsurface Scattering\)\. '), 'Blokkok fényének felszín alatti szóródása (SSS, Subsurface Scattering). '),
     (re.compile(r'^SSS a blokkfényből$'), 'SSS a blokkok fényéből'),
     (re.compile(r'Complementarynál'), 'Complementarynél'),  # said "komplementeri": front suffixes, like Complementaryhez
+    # subsurface scattering = a fény átszűrődése; names "Fény átszűrődése (SSS)" (Hiveko, 28 Nov)
+    (re.compile(r'(fényének) felszín alatti szóródása'), r'\1 átszűrődése'),
+    (re.compile(r'származó felszín alatti szóródás\b'), 'származó fényátszűrődés'),
+    (re.compile(r'felszín alatti szóródási'), 'fényátszűrődési'),
+    (re.compile(r'^Felszín alatti szóródás módja$'), 'Fény átszűrődésének módja'),
+    (re.compile(r'^Felszín alatti szóródás$'), 'Fény átszűrődése (SSS)'),
+    (re.compile(r'"Felszín alatti szóródás"'), '"Fény átszűrődése (SSS)"'),
+    (re.compile(r'([Ff])elszín alatti szóródás(t|ban|hoz|sal|)\b'),
+     lambda m: m.group(1) + 'ény átszűrődés' + {'': 'e', 't': 'ét', 'ban': 'ében', 'hoz': 'éhez', 'sal': 'ével'}[m.group(2)]),
+    (re.compile(r'automatikusan fény átszűrődését \(SSS\) alkalmaz rájuk'), 'automatikusan beállítja rajtuk a fény átszűrődését (SSS)'),
+    (re.compile(r'^Fény átszűrődését ad '), 'Átszűrődő fényt ad '),
+    (re.compile(r'A fény átszűrődése be- vagy kikapcsolása'), 'A fény átszűrődésének be- vagy kikapcsolása'),
 ]
 def fix(text):
     for rx, rep in RULES:

@@ -42,7 +42,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Roughness / Porosity | Érdesség / Porozitás |
 | Emissive / Glowing | Világító |
 | Emission | Fénykibocsátás |
-| Subsurface scattering | Felszín alatti szóródás (SSS) |
+| Subsurface scattering | Fény átszűrődése (SSS); in sentences "a fény átszűrődése", "átszűrődő fény" |
 | Blocklight / Skylight | Blokkfény / Égfény |
 | Light level | Fényerő / fényerőszint ("Fényerőszintek mutatása", "Tárgy fényereje szerint"; not fényszint) |
 | Handheld light | Kézi fényforrás (you hold the source, not the light) |
@@ -72,7 +72,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Generated Normals | Generált felületi mélység ("Water Generated Normals": Víz generált felületi mélysége) |
 | Coated Textures | Felületi bevonat |
 | Bloom | Ragyogás ("Ragyogás erőssége", "Ragyogás simasága"); the main switch "Ragyogás (Bloom)"; Bloomy Fog "Ragyogás ködben", underwater "Ragyogás víz alatt" (no fog under water) |
-| Skylight | Az égbolt fénye (never "égfény"); "Skylight Subsurface Scatter": SSS az égbolt fényéből, "Blocklight Subsurface Scatter": SSS a blokkok fényéből; the full term is "Felszín alatti szóródás (SSS)" |
+| Skylight | Az égbolt fénye (never "égfény"); "Skylight Subsurface Scatter": SSS az égbolt fényéből, "Blocklight Subsurface Scatter": SSS a blokkok fényéből; the term is "Fény átszűrődése (SSS)" (Subsurface Scattering; not "felszín alatti szóródás") |
 | Multiplier, Factor | No "szorzó": what it changes, e.g. Bloom erőssége, Nap mérete, Felhők sebessége, Felhők – vörös, Expozíció |
 | Default | Alapértelmezett (long on value buttons: "Alap" would fit better) |
 
