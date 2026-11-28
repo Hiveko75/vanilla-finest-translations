@@ -10,7 +10,7 @@ Sodium, OptiFine, Voxy, Distant Horizons, Photonics, WindLink, Modrinth, Patreon
 SpacEagle17, Capt Tatsu and every other person's name; IntegratedPBR+, IPBR+, labPBR, seuspbr, PBR, SSAO, FXAA,
 TAA, POM, SSS, ACT, WSR, GI, GN, CT, SO, RGB, HDR, FPS, ReSTIR, Catmull-Rom; tonemap names (ACES, ACES
 Red Modified, AgX, Burgess, Lottes, Uncharted 2 - Filmic, Reinhard2, Filmic, Gran Turismo, Uchimura, Complementary
-Default, BSL/Complementary); Bloom (kept: Hungarian gamers say "bloom"), bokeh, skybox (buttons only; in tooltips "égbolt", or "egyéni
+Default, BSL/Complementary); bokeh, skybox (buttons only; in tooltips "égbolt", or "egyéni
 égbolt" for a resource pack's or mod's sky; Hiveko, 27 Nov), voxel, Dithering;
 "Bad Apple", "Deltarune", "Emin B O A T", "Renko's Cut of EP" (titles/jokes); X.Y.Z; URLs.
 
@@ -26,7 +26,7 @@ Settings → Népszerű beállítások · Miscellaneous / Other → Egyéb · Se
 ("Felhők beállítása", "Csillagok beállítása"; never one word like "Felhőbeállítások"; Hiveko, 27 Nov; vanilla's "Videobeállítások" and EP's "Teljesítmény-beállítások" stay) · Condition → Feltétel · Preset → Előbeállítás · Mode →
 mód · Style → stílus · Quality → minőség · Resolution → felbontás · Distance → távolság · Size → méret · Speed →
 sebesség · Amount → mennyiség · Density → sűrűség · Intensity → intenzitás · Strength → erősség · Multiplier / Mult
-→ never "szorzó" in a setting name; say what changes (Hiveko, 27 Nov): "Bloom Multiplier" → "Bloom erőssége", "Sun Size Factor" → "Nap mérete", "Cloud Speed Multiplier" → "Felhők sebessége", "Light Shaft Noon Multiplier" → "Fénynyalábok erőssége délben", "Exposure Multiplier" → "Expozíció", "Lighting Color Multipliers" (menu) → "Megvilágítás színei" · Opacity → láthatóság · Transparency → átlátszóság · Influence → hatás · Offset → eltolás · Scale →
+→ never "szorzó" in a setting name; say what changes (Hiveko, 27 Nov): "Bloom Multiplier" → "Fényudvar erőssége", "Sun Size Factor" → "Nap mérete", "Cloud Speed Multiplier" → "Felhők sebessége", "Light Shaft Noon Multiplier" → "Fénynyalábok erőssége délben", "Exposure Multiplier" → "Expozíció", "Lighting Color Multipliers" (menu) → "Megvilágítás színei" · Opacity → láthatóság · Transparency → átlátszóság · Influence → hatás · Offset → eltolás · Scale →
 méret (zoom: nagyítás) · Rotation → forgatás · Angle → szög · Altitude → magasság (tengerszint feletti) · Height →
 magasság · Width → szélesség · Thickness → vastagság · Radius → sugár · Seed → Mag (as vanilla) · Noise → zaj ·
 Swirl → örvény · Red / Green / Blue (colour channel) → vörös / zöld / kék ("Cloud Red Multiplier" → "Felhők – vörös", "Red Multiplier" → "Vörös", "Cave Fog - Red" → "Barlangi köd – vörös") · Colour → szín · Brightness → fényerő · Contrast → kontraszt ·
@@ -90,3 +90,6 @@ Saturation → telítettség · Desaturation → színtelítettség csökkentés
   vanilla_terms.json), e.g. Glow Lichen → Fénylő zuzmó, Froglight → Békafény, Spyglass → Távcső, Night Vision →
   Éjjellátás, Pale Garden → Fakó kert (Bedrock's name, as in our resource pack; not Java's Sápadt liget; Hiveko, 27 Nov), Deep Dark → Mélyhomály, Soul Sand Valley → Lélekhomokvölgy.
 - Chunk → chunk · Render distance → látótávolság (vanilla) · FOV → látószög (FOV) · tick → tick
+
+Bloom
+→ Fényudvar (Hiveko, 28 Nov); the main on/off switch "Fényudvar (Bloom)", Bloomy Fog "Fényudvaros köd", in tooltips "a fényudvar".
