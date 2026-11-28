@@ -369,6 +369,10 @@ RULES = [
     (re.compile(r'^Normáltextúra$'), 'Felületi egyenetlenség (forráscsomag)'),  # PBR_NORMAL
     (re.compile(r'A normáltextúra segítségével "3D-ssé" teszi a blokkokat\.'), 'A forráscsomag normáltérképe (felületi egyenetlenség) alapján "3D-ssé" teszi a blokkokat.'),
     (re.compile(r'^Voxelezés távolsága$'), 'Színes fények távolsága'),  # Mellow VOXEL_DISTANCE, Hiveko 28 Nov
+    # Mellow lightmap = block light (as Complementary/EP "Blokkfény vibrálása"), Hiveko 28 Nov; Fast Lightmap (debug page) stays
+    (re.compile(r'^Fénytérkép vibrálása$'), 'Blokkfény vibrálása'),  # LM_FLICKER
+    (re.compile(r'^Fénytérkép erőssége$'), 'Blokkfény erőssége'),  # LM_FALLOFF_CURVE
+    (re.compile(r'^Fénytérkép – (vörös|zöld|kék)$'), r'Blokkfény – \1'),  # LM_RED/GREEN/BLUE
 ]
 def fix(text):
     for rx, rep in RULES:
