@@ -523,7 +523,7 @@ option.T_SATURATION.comment=A kép általános színességét állítja.
 option.T_VIBRANCE=Halványabb színek telítettsége
 option.T_VIBRANCE.comment=Más néven "Vibrance". A kép színességét állítja, de az eleve színes képpontokra kevésbé hat.
 
-option.TM_DARK_DESATURATION=Színtelítettség sötétben
+option.TM_DARK_DESATURATION=Színtelenítés sötétben
 option.TM_DARK_DESATURATION.comment=Azt állítja be, mennyire csökkenjen a színek telítettsége a sötétebb területeken.
 
 option.TM_WHITE_PATH=Kifehéredés mértéke
@@ -1343,9 +1343,9 @@ screen.STARS_OVERWORLD=Csillagok
 screen.SHOOTING_STARS_SETTINGS=Hullócsillagok
 screen.STAR_COLORS_OW=Csillagok színei
 screen.RAIN_SETTINGS=Eső beállítása
-screen.NIGHT_DESATURATION_SETTINGS=Színtelítettség sötétben
-screen.MOON_PHASED_DESATURATION_SETTINGS=Színtelítettség holdfázis szerint
-screen.MOON_PHASED_DESATURATION_SETTINGS.comment=A színtelítettség csökkentésének mértékét az aktuális holdfázishoz igazítja.
+screen.NIGHT_DESATURATION_SETTINGS=Színtelenítés sötétben
+screen.MOON_PHASED_DESATURATION_SETTINGS=Színtelenítés holdfázis szerint
+screen.MOON_PHASED_DESATURATION_SETTINGS.comment=A színtelenítés mértékét az aktuális holdfázishoz igazítja.
 screen.NIGHT_NEBULA_SETTINGS=Éjszakai csillagköd
 screen.NIGHT_NEBULA_COLOR_SETTINGS=Színek beállítása
 screen.NEBULA_STAR_SETTINGS=Csillagköd csillagai
@@ -2806,22 +2806,22 @@ option.SITUATIONAL_GLOWING_TRIMS.comment=A páncéldíszek csak barlangban és �
 option.DO_IPBR_LIGHTS=ACT IPBR-fények
 option.DO_IPBR_LIGHTS.comment=Ezzel a beállítással azok a blokkok is fényt bocsátanak ki, amelyek a játékban nem fényforrások, de a shader világítóvá teszi őket. (Ajánlott: Be)
 
-option.NIGHT_DESATURATION=Színtelítettség sötétben
+option.NIGHT_DESATURATION=Színtelenítés sötétben
 option.NIGHT_DESATURATION.comment=Sötét helyeken csökkenti a környezet színeinek telítettségét.
 
-option.NIGHT_DESATURATION_OW=Felvilág intenzitása
+option.NIGHT_DESATURATION_OW=Intenzitása a Felvilágban
 value.NIGHT_DESATURATION_OW.0=KI
 value.NIGHT_DESATURATION_OW.300=Fekete-fehér
 
-option.NIGHT_DESATURATION_NETHER=Alvilág intenzitása
+option.NIGHT_DESATURATION_NETHER=Intenzitása az Alvilágban
 value.NIGHT_DESATURATION_NETHER.0=KI
 value.NIGHT_DESATURATION_NETHER.300=Fekete-fehér
 
-option.NIGHT_DESATURATION_END=End intenzitása
+option.NIGHT_DESATURATION_END=Intenzitása az Endben
 value.NIGHT_DESATURATION_END.0=KI
 value.NIGHT_DESATURATION_END.300=Fekete-fehér
 
-option.NIGHT_CAVE_DESATURATION=Színtelítettség barlangokban
+option.NIGHT_CAVE_DESATURATION=Színtelenítés barlangokban
 option.NIGHT_CAVE_DESATURATION.comment=Barlangokban csökkenti a környezet színeinek telítettségét.
 value.NIGHT_CAVE_DESATURATION.0=KI
 
@@ -2836,21 +2836,21 @@ option.PURKINJE_RENDER_DISTANCE_FADE_NETHER=Elhalványulás a távolban – Alvi
 option.PURKINJE_RENDER_DISTANCE_FADE_END=Elhalványulás a távolban – End
 option.NO_PURKINJE_IN_SKYBOX=Nincs a skyboxon
 
-option.MOON_PHASE_INF_PURKINJE=Színtelítettség holdfázis szerint
-option.MOON_PHASED_DESATURATION_SETTINGS.comment=A színtelítettség csökkentésének mértékét az aktuális holdfázishoz igazítja.
+option.MOON_PHASE_INF_PURKINJE=Színtelenítés holdfázis szerint
+option.MOON_PHASED_DESATURATION_SETTINGS.comment=A színtelenítés mértékét az aktuális holdfázishoz igazítja.
 
 option.MOON_PHASE_FULL_PURKINJE=Telihold
-option.MOON_PHASE_FULL_PURKINJE.comment=A színtelítettség csökkentésének erőssége teliholdkor (a legvilágosabb holdfázis).
+option.MOON_PHASE_FULL_PURKINJE.comment=A színtelenítés erőssége teliholdkor (a legvilágosabb holdfázis).
 value.MOON_PHASE_FULL_PURKINJE.0=KI
 value.MOON_PHASE_FULL_PURKINJE.300=Fekete-fehér
 
 option.MOON_PHASE_PARTIAL_PURKINJE=Növő és fogyó hold
-option.MOON_PHASE_PARTIAL_PURKINJE.comment=A színtelítettség csökkentésének erőssége a telihold és az újhold közötti összes holdfázisban. A Minecraftban ezt a fázist látod a legtöbbször.
+option.MOON_PHASE_PARTIAL_PURKINJE.comment=A színtelenítés erőssége a telihold és az újhold közötti összes holdfázisban. A Minecraftban ezt a fázist látod a legtöbbször.
 value.MOON_PHASE_PARTIAL_PURKINJE.0=KI
 value.MOON_PHASE_PARTIAL_PURKINJE.300=Fekete-fehér
 
 option.MOON_PHASE_DARK_PURKINJE=Újhold
-option.MOON_PHASE_DARK_PURKINJE.comment=A színtelítettség csökkentésének erőssége újholdkor (a legsötétebb holdfázis).
+option.MOON_PHASE_DARK_PURKINJE.comment=A színtelenítés erőssége újholdkor (a legsötétebb holdfázis).
 value.MOON_PHASE_DARK_PURKINJE.0=KI
 value.MOON_PHASE_DARK_PURKINJE.300=Fekete-fehér
 

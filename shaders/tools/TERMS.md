@@ -30,7 +30,7 @@ sebesség · Amount → mennyiség · Density → sűrűség · Intensity → in
 méret (zoom: nagyítás) · Rotation → forgatás · Angle → szög · Altitude → magasság (tengerszint feletti) · Height →
 magasság · Width → szélesség · Thickness → vastagság · Radius → sugár · Seed → Mag (as vanilla) · Noise → zaj ·
 Swirl → örvény · Red / Green / Blue (colour channel) → vörös / zöld / kék ("Cloud Red Multiplier" → "Felhők – vörös", "Red Multiplier" → "Vörös", "Cave Fog - Red" → "Barlangi köd – vörös") · Colour → szín · Brightness → fényerő · Contrast → kontraszt ·
-Saturation → telítettség · Desaturation → színtelítettség csökkentése ("Darkness Desaturation" → "Színtelítettség csökkentése sötétben"; never "fakítás"; Hiveko, 27 Nov).
+Saturation → telítettség · Desaturation → színtelenítés ("Darkness Desaturation" → "Színtelenítés sötétben", intensities "Intenzitása a Felvilágban / az Alvilágban / az Endben"; Hiveko, 28 Nov; never "fakítás"; Hiveko, 27 Nov).
 
 ## Graphics terms
 - Tooltips that say what a setting sets: "Azt állítja be, hogy…" / "Azt állítja be, mennyi…" (never "Azt állítja, …", which means "it claims")

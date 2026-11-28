@@ -210,6 +210,12 @@ RULES = [
     (re.compile(r'(Alvilág|End) látótáv\. halványulás'), r'Elhalványulás a távolban – \1'),
     (re.compile(r'(?m)^(option\.MOON_PHASE_PARTIAL_PURKINJE=)Részleges hold$'), r'\1Növő és fogyó hold'),
     (re.compile(r'Skybox színtelítettsége nem csökken'), 'Nincs a skyboxon'),
+    # Darkness desaturation = Színtelenítés (Hiveko 28 Nov: "színtelítettség" reads the wrong way round)
+    (re.compile(r'Színtelítettség (sötétben|barlangokban|holdfázis szerint)'), r'Színtelenítés \1'),
+    (re.compile(r'[Aa] színtelítettség csökkentésének (mértékét|erőssége)'), lambda m: ('A' if m.group(0)[0]=='A' else 'a')+' színtelenítés '+m.group(1)),
+    (re.compile(r'(?m)^(option\.NIGHT_DESATURATION_OW=)Felvilág intenzitása$'), r'\1Intenzitása a Felvilágban'),
+    (re.compile(r'(?m)^(option\.NIGHT_DESATURATION_NETHER=)Alvilág intenzitása$'), r'\1Intenzitása az Alvilágban'),
+    (re.compile(r'(?m)^(option\.NIGHT_DESATURATION_END=)End intenzitása$'), r'\1Intenzitása az Endben'),
 ]
 def fix(text):
     for rx, rep in RULES:
