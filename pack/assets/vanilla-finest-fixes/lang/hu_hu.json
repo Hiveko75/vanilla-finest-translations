@@ -695,5 +695,7 @@
   "vanilla-finest-fixes.puzzleslib_config.reachbehind.passes_entity_clicks_through.tip1": "Azok a felakasztott entitások, amelyek átengedik a kattintást arra a blokkra, amelyhez rögzítve vannak.",
   "vanilla-finest-fixes.puzzleslib_config.reachbehind.passes_clicks_through.tip2": "Csak akkor számít, ha olyan többjátékos szerveren játszol, amelyen nincs fent ez a mod. Minden más esetben a megfelelő címkét állítsd be.",
   "vanilla-finest-fixes.puzzleslib_config.default_true": "Alapérték: be",
-  "vanilla-finest-fixes.puzzleslib_config.default_false": "Alapérték: ki"
+  "vanilla-finest-fixes.puzzleslib_config.default_false": "Alapérték: ki",
+  "vanilla-finest-fixes.multikeybindings.hidden": "Rejtett",
+  "vanilla-finest-fixes.multikeybindings.visible": "Látható"
 }
