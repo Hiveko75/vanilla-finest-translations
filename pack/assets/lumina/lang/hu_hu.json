@@ -22,10 +22,10 @@
   "lumina.options.group.animation": "Animáció",
   "lumina.options.global_default": "Alap fényerő",
   "lumina.options.global_default.tooltip": "Az az alap fényerőszint, amely akkor érvényes, ha a teljes fényerő ki van kapcsolva, és a dimenzióhoz nincs külön érték megadva",
-  "lumina.options.global_fullbright": "Teljes fényerő szintje",
+  "lumina.options.global_fullbright": "Max fényerő",
   "lumina.options.global_fullbright.tooltip": "Az a fényerőszint, amely akkor érvényes, ha a teljes fényerő be van kapcsolva, és a dimenzióhoz nincs külön érték megadva",
   "lumina.options.dim_default": "Alap fényerő",
   "lumina.options.dim_default.tooltip": "Felülírja a globális alap fényerőt ebben a dimenzióban. A 'Globális' értéknél a globális beállítás érvényes",
-  "lumina.options.dim_fullbright": "Teljes fényerő szintje",
+  "lumina.options.dim_fullbright": "Max fényerő",
   "lumina.options.dim_fullbright.tooltip": "Felülírja a globális teljes fényerőt ebben a dimenzióban. A 'Globális' értéknél a globális beállítás érvényes"
 }
