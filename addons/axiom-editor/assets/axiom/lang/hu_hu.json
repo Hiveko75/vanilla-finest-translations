@@ -391,7 +391,7 @@
   "axiom.window.autoshade.palette_no_glazed_terracotta": "Mázas kerámia nélkül",
   "axiom.window.autoshade.palette_no_ores": "Ércek nélkül",
   "axiom.window.autoshade.palette_no_tile_entities": "Blokkentitások nélkül",
-  "axiom.window.autoshade.palette_opaque": "Átlátszatlan",
+  "axiom.window.autoshade.palette_opaque": "Nem átlátszó",
   "axiom.window.autoshade.palette_options": "Paletta beállításai",
   "axiom.window.autoshade.palette_same_texture": "Azonos textúra",
   "axiom.window.autoshade.palette_solid": "Szilárd",

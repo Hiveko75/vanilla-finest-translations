@@ -49,7 +49,7 @@
   "debugify.fix_explanation.mc-162253": "Megszüntet egy kliensoldali fényfrissítést chunkba lépéskor.",
   "debugify.fix_explanation.mc-165381": "Megszakítja a blokk törését, amikor a kliens eldob egy tárgyat.",
   "debugify.fix_explanation.mc-176559": "Nem veszi figyelembe a tárgy élettartamát, amikor a tárgy változása alapján eldönti, hogy újra kell-e kezdeni a blokk törését.",
-  "debugify.fix_explanation.mc-197260": "A páncélállvány megjelenítőjének átadott fényszintet felülírja a következők legnagyobbikával: a páncélállvány alatti blokk, a páncélállvány alja, a páncélállvány teteje és a páncélállvány fölötti blokk.",
+  "debugify.fix_explanation.mc-197260": "A páncélállvány megjelenítőjének átadott fényerőszintet felülírja a következők legnagyobbikával: a páncélállvány alatti blokk, a páncélállvány alja, a páncélállvány teteje és a páncélállvány fölötti blokk.",
   "debugify.fix_explanation.mc-237493": "A telemetria menüjébe felvesz egy lehetőséget a telemetria teljes kikapcsolására. A telemetriát úgy kapcsolja ki, hogy minden kimenő telemetriaeseményt üres eseményre cserél, amelyet a játék nem küld el.",
   "debugify.fix_explanation.mc-231097": "Tárgy eldobásakor a kliens „tárgy használatának befejezése” csomagot küld, ha a játékos éppen használ egy tárgyat.",
   "debugify.fix_effect.mc-231097": "Emiatt a nagyon szigorú csalásgátlók, például az Anti-Gaming-Chair, „érvénytelen csomagsorrendet” jelezhetnek, ami kitiltással járhat.",

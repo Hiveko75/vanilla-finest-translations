@@ -508,7 +508,7 @@
   "litematica.config.visuals.comment.renderEnableTranslucentResorting": "Bekapcsolja az áttetsző rendezést\na sémablokkok áttetsző rétegén",
   "litematica.config.visuals.comment.renderErrorMarkerConnections": "Összekötő vonalakat rajzol az ellenőrző egymást követő kiemelődobozainak sarkai közé.\nEz eredetileg megjelenítési hiba volt, de néhány játékosnak megtetszett,\nés kérték, hogy maradjon, ezért ez a beállítás \"visszahozza\"",
   "litematica.config.visuals.comment.renderErrorMarkerSides": "Ha be van kapcsolva, a sémaellenőrző hibajelölőinek\n(áttetsző) oldalai is megjelennek, nem csak a körvonaluk",
-  "litematica.config.visuals.comment.renderFakeLightingLevel": "A hamis megvilágítás rögzített fényszintje.\nÁltalában érdemes 15-ön hagyni, de\nígy kézzel is állíthatod az építmény fényerejét.\nCsak akkor működik, ha a \"renderAOModernEnable\" be van kapcsolva.",
+  "litematica.config.visuals.comment.renderFakeLightingLevel": "A hamis megvilágítás rögzített fényerőszintje.\nÁltalában érdemes 15-ön hagyni, de\nígy kézzel is állíthatod az építmény fényerejét.\nCsak akkor működik, ha a \"renderAOModernEnable\" be van kapcsolva.",
   "litematica.config.visuals.comment.renderPlacementBoxSides": "Ha be van kapcsolva, az elhelyezett sémák alrégiódobozainak\noldallapjai is megjelennek",
   "litematica.config.visuals.comment.renderPlacementEnclosingBox": "Ha be van kapcsolva, a séma (elhelyezés) összes alrégióját\negy befoglaló doboz veszi körül",
   "litematica.config.visuals.comment.renderPlacementEnclosingBoxSides": "Ha be van kapcsolva, a séma-elhelyezés körüli\nbefoglaló doboz oldallapjai is megjelennek",

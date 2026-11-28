@@ -12,7 +12,7 @@
   "gui.xaero_terrain_depth": "Terepmélység",
   "gui.xaero_terrain_slopes": "Tereplejtők",
   "gui.xaero_footsteps": "Lábnyomok",
-  "gui.xaero_light_levels": "Fényszintek",
+  "gui.xaero_light_levels": "Fényerőszintek",
   "gui.xaero_requires_reload": "Csak a világ újratöltése után lép érvénybe! Alacsonyabb ",
   "gui.xaero_flowers": "Virágok betöltése",
   "gui.xaero_texture_compression": "Textúratömörítés",

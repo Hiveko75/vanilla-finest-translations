@@ -96,3 +96,7 @@
   like the Axiom Editor add-on; the title screen and pause menu buttons, the replay list, recording messages
   and Flashback's settings stay in the main pack. Flashback 0.50.0: "Record First Person" (Első személyű nézet
   felvétele) replaces "Record Hotbar".
+- Consistency pass: "fényerőszint" also in Xaero's maps, Inline Tooltips, LambDynamicLights, Litematica, ETF and
+  Debugify (was "fényszint"); Axiom editor "Nem átlátszó"; Sound Muffler's button click sounds "– kikapcsolás /
+  – bekapcsolás". Mellow: Tükröződés (forráscsomag), Felületi egyenetlenség (forráscsomag), Színes fények
+  távolsága, Blokkfény (vibrálás, erősség, szín), Eső dőlésszöge, Árnyékok lágysága (PCF).

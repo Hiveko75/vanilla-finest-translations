@@ -36,7 +36,7 @@
   "lambdynlights.option.debug.display_behavior_bounding_box.tooltip": "Megmutatja a világban a dinamikus fényviselkedések határolódobozát.",
   "lambdynlights.option.debug.display_dynamic_lighting_chunk_rebuild": "Fények miatti chunkújraépítések megjelenítése",
   "lambdynlights.option.debug.display_dynamic_lighting_chunk_rebuild.tooltip": "Megmutatja a világban az összes chunkújraépítést, amelyet a dinamikus megvilágítás frissülése okoz.",
-  "lambdynlights.option.debug.light_level_radius": "Dinamikus fényszint megjelenítési sugara",
+  "lambdynlights.option.debug.light_level_radius": "Dinamikus fényerőszint megjelenítési sugara",
   "lambdynlights.option.light_sources.beam": "Jelzőfénysugarak",
   "lambdynlights.option.light_sources.beam.tooltip": "Bekapcsolja a Jelzőfények és az End-kapuk sugarainak dinamikus megvilágítását. Ezek ritkán frissülnek.",
   "lambdynlights.option.light_sources.block_entities": "Blokkentitások",
