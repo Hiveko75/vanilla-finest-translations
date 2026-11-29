@@ -32,20 +32,17 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Exposure / Auto exposure | Expozíció / Autoexpozíció |
 | Color grading / Color balance | Színkorrekció / Színegyensúly |
 | Color channel / Channel mixer | Színcsatorna / Színcsatorna-keverő |
-| Desaturation | Színtelenítés (Darkness Desaturation: Színtelenítés sötétben; not fakítás, not "színtelítettség", which reads the wrong way round) |
+| Desaturation | Színtelenítés (Darkness Desaturation: Színtelenítés sötétben, Desaturation During Rain: Színtelenítés esőben; in tooltips "nincs színtelenítés"; not fakítás, not "színtelítettség csökkentése", which reads the wrong way round) |
 | Lens flare | Lencse becsillanása (sub-settings: Becsillanás …) |
 | Motion blur / Depth of field (DoF) | Mozgási elmosódás / Mélységélesség (written out, no abbreviation) |
 | Vignette / Chromatic aberration | Vinyetta / Kromatikus aberráció |
 | Film grain | Filmszemcsézettség |
-| Normal map / Generated normals | Normáltérkép / Generált normálok |
-| Coated textures | Bevont textúrák |
-| Parallax Occlusion Mapping | Parallaxis takarásleképezés (POM) |
 | Specular (texture) | Tükröződés (forráscsomag) on the setting; "tükröződési textúra (specular)" in tooltips, "anyagtextúra (specular)" where it is about glow or light passing through |
 | Roughness / Porosity | Érdesség / Porozitás |
 | Emissive / Glowing | Világító |
 | Emission | Fénykibocsátás |
 | Subsurface scattering | Fény átszűrődése (SSS); in sentences "a fény átszűrődése", "átszűrődő fény" |
-| Blocklight / Skylight | Blokkfény / Égfény |
+| Blocklight | Blokkfény |
 | Light level | Fényerő / fényerőszint ("Fényerőszintek mutatása", "Tárgy fényereje szerint"; not fényszint) |
 | Handheld light | Kézi fényforrás (you hold the source, not the light) |
 | Lightmap | Fénytérkép |
@@ -54,7 +51,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Global illumination | Globális megvilágítás (GI) |
 | Flickering | Vibrálás |
 | Waving blocks / leaves / grass / water | Hullámzó blokkok / levelek / fű / víz (waving is always hullámzó) |
-| Water caustics / Refraction / Foam | Vízkausztika / Fénytörés / Hab |
+| Refraction / Foam | Fénytörés / Hab |
 | Water fog / Underwater fog | Víz opálossága / Víz alatti opálosság (not köd; Bliss minimum brightness: Minimális víz alatti fényerő) |
 | Puddles | Tócsák |
 | Aurora borealis / Nebula / Shooting stars | Sarki fény / Csillagköd / Hullócsillagok |
@@ -69,7 +66,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Set by Style / Set by DQ | Stílus szerint / Részletesség szerint |
 | Performance impact / cost | Teljesítményigény |
 | Potato (profile) | Krumpli |
-| Opacity | Láthatóság (as in our other translations) |
+| Opacity | Láthatóság (as in our other translations; Water Opacity: Víz / Vízfelszín láthatósága, not "áttetszősége", which is the opposite) |
 | Caustics | Víz alatti fényjáték (not "kausztika"; Blocklight Caustics: Blokkfény fényjátéka) |
 | Generated Normals | Felületi egyenetlenség (GN) (no "Generált"; "Water Generated Normals": Víz felületi egyenetlensége) |
 | Parallax Occlusion Mapping (POM) | Térbeli felületmélység (POM); sub-settings "POM …" |
@@ -78,6 +75,15 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Skylight | Az égbolt fénye (never "égfény"); "Skylight Subsurface Scatter": SSS az égbolt fényéből, "Blocklight Subsurface Scatter": SSS a blokkok fényéből; the term is "Fény átszűrődése (SSS)" (Subsurface Scattering; not "felszín alatti szóródás") |
 | Multiplier, Factor | No "szorzó": what it changes, e.g. Bloom erőssége, Nap mérete, Felhők sebessége, Felhők – vörös, Expozíció |
 | Default | Alapértelmezett (long on value buttons: "Alap" would fit better) |
+| Auto / AUTO (value) | Automatikus |
+| Wave Strength / Size / Speed (water) | Hullámerősség / Hullámméret / Hullámsebesség; waving plants: Hullámzás erőssége / mérete / sebessége |
+| Noise (a pattern on a surface: snow, moss, sand, lava) | Mintázat ("Mintázat intenzitása"); image noise stays "zaj" |
+| Intensity / Strength | intenzitása / erőssége (as the English has it) |
+| Nebula Star … | Csillagköd csillagainak … (not "Ködcsillagok"); Nebula Coverage: Csillagköd kiterjedése |
+| Coverage | Borítottság (clouds); Kiterjedés (puddles, nebula) |
+| Pixel | pixel (not "képpont") |
+| Only at night | Csak éjszaka |
+| Performance impact (tooltips) | "… teljesítményigény" (Közepes teljesítményigény, NAGY TELJESÍTMÉNYIGÉNY), never "hatás a teljesítményre" |
 
 ## Names of things in the game
 Vanilla Java Hungarian (Felszíni világ, Az End, End-rúd, Fénylő zuzmó…), because these files are meant
@@ -85,3 +91,9 @@ for every Hungarian player. The Nether: the dimension as a place is Alvilág (az
 fényereje), its weather and fog are "alvilági" (Alvilági vihar, alvilági füst), and things named after it
 keep Nether (Nether-portál, Nether-fák, netherit). Hiveko, 28 Nov. Exceptions, as in our resource pack: the Pale Garden is Fakó liget (Bedrock's
 name; Java says Sápadt liget) and the End portal is Endportál (Java: End-portál).
+
+## Tooltip sentences
+Bliss and Eclipse say "Configure…" and "Toggle…": always "Állítsd be…" and "Kapcsold be vagy ki…" (not "… beállítása",
+"… be- vagy kikapcsolása" or "Beállítja…"). Where both shaders have the same English sentence, they have the same
+Hungarian one. Complementary and Euphoria Patches say "Adjusts…", "Changes…", "Determines…": "Azt állítja be…".
+The texts changed in the consistency pass of 29 Nov are in tools/consistency_29nov.json (shader → key → text).

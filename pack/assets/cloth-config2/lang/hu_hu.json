@@ -4,7 +4,7 @@
   "text.cloth-config.apply": "Alkalmazás",
   "text.cloth-config.quit_config": "A változtatások nincsenek mentve",
   "text.cloth-config.quit_config_sure": "Biztosan kilépsz a beállítások szerkesztéséből? A változtatások nem lesznek mentve!",
-  "text.cloth-config.cancel_discard": "Változtatások elvetése",
+  "text.cloth-config.cancel_discard": "Módosítások elvetése",
   "text.cloth-config.quit_discard": "Kilépés mentés nélkül",
   "text.cloth-config.config": "Beállítások",
   "text.cloth-config.multi_error": "Több probléma!",

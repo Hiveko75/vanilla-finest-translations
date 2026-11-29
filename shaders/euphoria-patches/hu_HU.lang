@@ -521,7 +521,7 @@ option.T_SATURATION=Telítettség
 option.T_SATURATION.comment=A kép általános színességét állítja.
 
 option.T_VIBRANCE=Halványabb színek telítettsége
-option.T_VIBRANCE.comment=Más néven "Vibrance". A kép színességét állítja, de az eleve színes képpontokra kevésbé hat.
+option.T_VIBRANCE.comment=Más néven "Vibrance". A kép színességét állítja, de az eleve színes pixelekre kevésbé hat.
 
 option.TM_DARK_DESATURATION=Színtelenítés sötétben
 option.TM_DARK_DESATURATION.comment=Azt állítja be, mennyire csökkenjen a színek telítettsége a sötétebb területeken.
@@ -569,8 +569,8 @@ option.WATER_REFRACTION_INTENSITY.comment=A víz fénytörésének és a víz al
 option.WATER_FOAM_I=Hab intenzitása
 option.WATER_FOAM_I.comment=A víz szélein látható hab láthatóságát határozza meg. §e[*]§r Ez a beállítás csak akkor működik, ha a Részletesség Közepes vagy magasabb.
 
-option.WATER_ALPHA_MULT=Vízfelszín áttetszősége
-option.WATER_ALPHA_MULT.comment=Azt állítja be, mennyire látszik át a vízfelszínen a meder. Csak a felszínre hat, víz alatt nem. §c[-]§r A szélsőséges értékek felborítják a víz megvilágításának egyensúlyát. §e[*]§r Ez a beállítás csak akkor működik, ha a Részletesség Közepes vagy magasabb.
+option.WATER_ALPHA_MULT=Vízfelszín láthatósága
+option.WATER_ALPHA_MULT.comment=Azt állítja be, mennyire látszik a vízfelszín: nagyobb értéknél kevésbé látszik át rajta a meder. Csak a felszínre hat, víz alatt nem. §c[-]§r A szélsőséges értékek felborítják a víz megvilágításának egyensúlyát. §e[*]§r Ez a beállítás csak akkor működik, ha a Részletesség Közepes vagy magasabb.
 
 option.WATER_FOG_MULT=Víz opálossága
 option.WATER_FOG_MULT.comment=Azt állítja be, milyen gyorsan válik opálossá a víz a mélységgel, kívülről nézve és víz alatt is. Magasabb értéknél közelebbről. §c[-]§r A szélsőséges értékek felborítják a víz megvilágításának egyensúlyát.
@@ -1228,10 +1228,10 @@ option.COLORED_DYNAMIC_LIGHTING=§eSzínes dinamikus megvilágítás [*]§r
 option.COLORED_DYNAMIC_LIGHTING.comment=Lehetővé teszi, hogy a dinamikus fényforrások, például a földre dobott fáklyák, színes fényt vessenek. §e[*]§r Ez a funkció csak akkor működik, ha a "Fejlett színkövetés" és (a sima entitásokhoz) az "Entitások árnyéka" be van kapcsolva a Teljesítmény-beállításokban. §c[-]§r Ez a hatás ronthatja a teljesítményt.
 
 option.LIGHT_COLOR_MULTS=§eMegvilágítás színei
-option.LIGHT_COLOR_MULTS.comment=Lehetővé teszi a minden felületen látható megvilágítási színek testreszabását.
+option.LIGHT_COLOR_MULTS.comment=Lehetővé teszi a megvilágítás színeinek testreszabását; ezek minden felületen látszanak.
 
 option.ATM_COLOR_MULTS=§eLégkör színei
-option.ATM_COLOR_MULTS.comment=Lehetővé teszi a légkör színeinek testreszabását, amelyek főleg az égbolton és a ködben látszanak.
+option.ATM_COLOR_MULTS.comment=Lehetővé teszi a légkör színeinek testreszabását; ezek főleg az égbolton és a ködben látszanak.
 
 option.LIGHT_MORNING_R=Megvilágítás – vörös
 option.LIGHT_MORNING_G=Megvilágítás – zöld
@@ -1861,7 +1861,7 @@ option.END_NEBULA_RESOLUTION=Csillagköd felbontása
 option.END_NEBULA_RESOLUTION.comment=Azt szabályozza, hány cellára legyen felbontva a csillagköd, ami pixeles külsőt ad neki. Alacsonyabb felbontásnál jól látható a torzulás, mert egy gömböt lehetetlen négyzetekkel tökéletesen lefedni.
 value.END_NEBULA_RESOLUTION.0=Sima
 
-option.END_NEBULA_COVERAGE=Csillagköd lefedettsége
+option.END_NEBULA_COVERAGE=Csillagköd kiterjedése
 option.END_NEBULA_COVERAGE.comment=Azt szabályozza, hogy a csillagköd zajmintája az égbolt mekkora részét fedje le. Magasabb értéknél vékonyabb, foszlányosabb alakzatok jönnek létre.
 
 option.END_NEBULA_GRAININESS=Csillagköd szemcséssége
@@ -1886,7 +1886,7 @@ value.END_NEBULA_HEMISPHERE.-1=Csak az alsó félteke
 
 option.END_NEBULA_COLOR_2_INTENSITY=Második szín intenzitása
 
-option.END_NEBULA_STAR_BRIGHTNESS=Ködcsillagok fényereje
+option.END_NEBULA_STAR_BRIGHTNESS=Csillagköd csillagainak fényereje
 option.END_NEBULA_STAR_BRIGHTNESS.comment=Az End csillagködében lévő csillagok fényerejét állítja.
 value.END_NEBULA_STAR_BRIGHTNESS.0=KI
 
@@ -2080,7 +2080,7 @@ option.END_PORTAL_BEAM.comment=Fénysugarakat ad az Endportál szélei köré, h
 option.SILHOUETTE=Sziluett
 option.SILHOUETTE.comment=Bekapcsolva feketévé teszi a Napnak háttal álló blokkokat; képernyőképekhez hasznos.
 value.SILHOUETTE.0=KI
-value.SILHOUETTE.1=Csak éjjel
+value.SILHOUETTE.1=Csak éjszaka
 value.SILHOUETTE.2=Mindig be
 option.SILHOUETTE_BRIGHTNESS=Sziluett fényereje
 
@@ -2299,7 +2299,7 @@ value.SEASON_TRANSITION_START.3=Évszak 75%-ánál
 value.SEASON_TRANSITION_START.4=Évszak 80%-ánál
 value.SEASON_TRANSITION_START.9=Évszak 90%-ánál
 
-option.SEASON_COLOR_DESATURATION=Színtelítettség csökkentése
+option.SEASON_COLOR_DESATURATION=Színtelenítés
 option.SEASON_COLOR_DESATURATION.comment=Az évszakok beállításaihoz tartozó tél és ősz idején csökkenti a környezet színeinek telítettségét.
 
 option.SNOW_CONDITION=Hó feltétele
@@ -2308,8 +2308,8 @@ value.SNOW_CONDITION.0=Havas biom és eső
 value.SNOW_CONDITION.1=Havas biom
 value.SNOW_CONDITION.2=Mindenhol
 
-option.SNOW_NOISE_INTENSITY=Zaj intenzitása
-option.SNOW_NOISE_INTENSITY.comment=Azt állítja be, milyen erős a hó zaja.
+option.SNOW_NOISE_INTENSITY=Mintázat intenzitása
+option.SNOW_NOISE_INTENSITY.comment=Azt állítja be, milyen erős a hó mintázata.
 
 option.SNOW_NOISE_REMOVE_INTENSITY=Hó ritkításának mértéke
 
@@ -2569,7 +2569,7 @@ option.LET_THERE_BE_COLORS=LEGYENEK SZÍNEK
 option.MOSS_NOISE=Moharéteg
 option.MOSS_NOISE.comment=Foltokban zöld, pixeles mohát terít a blokkok tetejére a közeledben. Alapból csak buja barlangokban (lásd: Moha helye).
 option.MOSS_SIZE=Pixelméret
-option.MOSS_NOISE_INTENSITY=Mintázat erőssége
+option.MOSS_NOISE_INTENSITY=Mintázat intenzitása
 option.MOSS_NOISE_INTENSITY.comment=A réteg színének pixeles tarkasága.
 option.MOSS_NOISE_REMOVE_INTENSITY=Ritkítás
 option.MOSS_NOISE_REMOVE_INTENSITY.comment=Nagyobb értéknél több a csupasz folt, kevesebb helyen van moha.
@@ -2591,7 +2591,7 @@ value.SAND_CONDITION.0=Csak homokos biomokban
 value.SAND_CONDITION.1=Minden meleg biomban
 value.SAND_CONDITION.2=Mindenhol
 option.SAND_SIZE=Pixelméret
-option.SAND_NOISE_INTENSITY=Mintázat erőssége
+option.SAND_NOISE_INTENSITY=Mintázat intenzitása
 option.SAND_NOISE_INTENSITY.comment=A réteg színének pixeles tarkasága.
 option.SAND_NOISE_REMOVE_INTENSITY=Ritkítás
 option.SAND_NOISE_REMOVE_INTENSITY.comment=Nagyobb értéknél több a csupasz folt, kevesebb helyen van homok.
@@ -2840,11 +2840,11 @@ option.NIGHT_CAVE_DESATURATION.comment=Barlangokban csökkenti a környezet szí
 value.NIGHT_CAVE_DESATURATION.0=KI
 
 option.NIGHT_DESATURATION_REMOVE_NEAR_LIGHTS=Nincs fények közelében
-option.NIGHT_DESATURATION_REMOVE_NEAR_LIGHTS.comment=Fényforrások közelében nem csökken a színtelítettség.
+option.NIGHT_DESATURATION_REMOVE_NEAR_LIGHTS.comment=Fényforrások közelében nincs színtelenítés.
 option.NIGHT_DESATURATION_REMOVE_LIGHTS_IN_HAND=Nincs, ha fényforrást tartasz
-option.NIGHT_DESATURATION_REMOVE_LIGHTS_IN_HAND.comment=Nem csökken a színtelítettség, ha fényforrást tartasz a kezedben.
+option.NIGHT_DESATURATION_REMOVE_LIGHTS_IN_HAND.comment=Nincs színtelenítés, ha fényforrást tartasz a kezedben.
 option.NIGHT_DESATURATION_REMOVE_NIGHT_VISION=Nincs éjjellátással
-option.NIGHT_DESATURATION_REMOVE_NIGHT_VISION.comment=Nem csökken a színtelítettség, ha éjjellátás hat rád.
+option.NIGHT_DESATURATION_REMOVE_NIGHT_VISION.comment=Nincs színtelenítés, ha éjjellátás hat rád.
 option.PURKINJE_RENDER_DISTANCE_FADE=Színtelenítés a távolban
 option.PURKINJE_RENDER_DISTANCE_FADE.comment=A távolban a fényforrások nem csökkentik a színtelenítést. Minél nagyobb az érték, annál közelebbről érvényes ez. 0: nincs hatása.
 option.PURKINJE_RENDER_DISTANCE_FADE_NETHER=Színtelenítés a távolban – Alvilág
@@ -2964,13 +2964,13 @@ option.NEBULA_SATURATION=Telítettség
 option.NEBULA_ONLY_STARS=Csak csillagok
 option.NEBULA_ONLY_STARS.comment=Eltávolítja a csillagködök színes részét, és csak a bennük lévő csillagokat mutatja.
 
-option.NEBULA_STAR_BRIGHTNESS=Ködcsillagok fényereje
+option.NEBULA_STAR_BRIGHTNESS=Csillagköd csillagainak fényereje
 option.NEBULA_STAR_BRIGHTNESS.comment=A csillagködökben lévő csillagok fényerejét állítja.
 
-option.NEBULA_STAR_SIZE=Ködcsillagok mérete
+option.NEBULA_STAR_SIZE=Csillagköd csillagainak mérete
 option.NEBULA_STAR_SIZE.comment=A csillagködökben lévő csillagok méretét állítja
 
-option.NEBULA_STAR_AMOUNT=Ködcsillagok mennyisége
+option.NEBULA_STAR_AMOUNT=Csillagköd csillagainak mennyisége
 option.NEBULA_STAR_AMOUNT.comment=A csillagködökben lévő csillagok mennyiségét állítja.
 
 option.NEBULA_MOON_CONDITION=Csillagködök holdfázisa
@@ -3053,7 +3053,7 @@ suffix.BLOOD_MOON=\ Minecraft-éjszakánként
 option.EMISSIVE_BLOOD_MOON_FLOWERS=Világító vérholdvirágok
 option.EMISSIVE_BLOOD_MOON_FLOWERS.comment=Vérhold idején világítanak a vörös virágok. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell lennie.
 
-option.PHOTONICS_LIGHTING_MODE=Megvilágítási mód
+option.PHOTONICS_LIGHTING_MODE=Megvilágítás módja
 option.PHOTONICS_LIGHTING_MODE.comment=A Photonics megvilágítási algoritmusát változtatja meg.\n\nÉles - Éles megvilágítási algoritmus zaj nélkül, de korlátozott számú fénnyel (Max. mintaszám)\nReSTIR - ReSTIR-t használ a megvilágításhoz, korlátlan (Max. fényszám) számú fényt támogat, de egyes helyeken zajos lehet. §e[*]§r Ez a beállítás csak akkor működik, ha a Photonics telepítve van.
 value.PHOTONICS_LIGHTING_MODE.0=KI
 value.PHOTONICS_LIGHTING_MODE.1=Éles
@@ -3063,7 +3063,7 @@ option.PHOTONICS_PIXELATED_SHADOWS=Pixeles árnyékok
 option.PHOTONICS_PIXELATED_SHADOWS.comment=Be- vagy kikapcsolja a pixeles árnyékokat a Photonics modban. §c[*]§r Ez a beállítás csak az Éles megvilágítási móddal működik.
 
 option.PHOTONICS_ALPHA_MODE=Átlátszósági mód
-option.PHOTONICS_ALPHA_MODE.comment=Azt adja meg, hogyan kezeli a Photonics az átlátszó blokkokat.\n\nNincs - Az átlátszó blokkok tömörnek számítanak\nBlokk - Az átlátszóság blokkonként érvényesül (§aMinimális hatás a teljesítményre)§r\nVoxel - Az átlátszóság voxelenként érvényesül (§cNAGY HATÁS A TELJESÍTMÉNYRE)§r
+option.PHOTONICS_ALPHA_MODE.comment=Azt adja meg, hogyan kezeli a Photonics az átlátszó blokkokat.\n\nNincs - Az átlátszó blokkok tömörnek számítanak\nBlokk - Az átlátszóság blokkonként érvényesül (§aMinimális hatás a teljesítményre)§r\nVoxel - Az átlátszóság voxelenként érvényesül (§cNAGY TELJESÍTMÉNYIGÉNY)§r
 value.PHOTONICS_ALPHA_MODE.NONE=Nincs
 value.PHOTONICS_ALPHA_MODE.BLOCK=Blokk
 value.PHOTONICS_ALPHA_MODE.VOXEL=Voxel
@@ -3076,20 +3076,20 @@ option.PHOTONICS_INDIRECT_INTENSITY.comment=A közvetett megvilágítás intenzi
 value.PHOTONICS_INDIRECT_INTENSITY.0=KI
 
 option.PHOTONICS_MAX_LIGHTS=Max. fényszám
-option.PHOTONICS_MAX_LIGHTS.comment=A betölthető, követett fények legnagyobb száma\n\n§6Közepes hatás a teljesítményre.§r\n\nKI értéken a Photonics blokkfénye helyett a vanilla blokkfény látszik.
+option.PHOTONICS_MAX_LIGHTS.comment=A betölthető, követett fények legnagyobb száma\n\n§6Közepes teljesítményigény.§r\n\nKI értéken a Photonics blokkfénye helyett a vanilla blokkfény látszik.
 value.PHOTONICS_MAX_LIGHTS.0=KI
 
 option.PHOTONICS_MAX_SAMPLES=Max. mintaszám
-option.PHOTONICS_MAX_SAMPLES.comment=Azt adja meg, hány közeli fény világíthat meg egy tárgyat\n\n§cNAGY HATÁS A TELJESÍTMÉNYRE
+option.PHOTONICS_MAX_SAMPLES.comment=Azt adja meg, hány közeli fény világíthat meg egy tárgyat\n\n§cNAGY TELJESÍTMÉNYIGÉNY
 
 option.PHOTONICS_RESTIR_INITIAL_SAMPLES=ReSTIR kezdeti minták
-option.PHOTONICS_RESTIR_INITIAL_SAMPLES.comment=Azt adja meg, hány fényt vegyen figyelembe először a ReSTIR \n\n§6Közepes hatás a teljesítményre
+option.PHOTONICS_RESTIR_INITIAL_SAMPLES.comment=Azt adja meg, hány fényt vegyen figyelembe először a ReSTIR \n\n§6Közepes teljesítményigény
 
 option.PHOTONICS_RESTIR_SOFT_SHADOWS=ReSTIR lágy árnyékok
-option.PHOTONICS_RESTIR_SOFT_SHADOWS.comment=Azt adja meg, hogy a ReSTIR lágy árnyékokat használjon-e \n\n§aKis hatás a teljesítményre
+option.PHOTONICS_RESTIR_SOFT_SHADOWS.comment=Azt adja meg, hogy a ReSTIR lágy árnyékokat használjon-e \n\n§aKis teljesítményigény
 
 option.PHOTONICS_RESTIR_SPATIAL_REUSE_SAMPLES=ReSTIR térbeli újrahaszn. mintái
-option.PHOTONICS_RESTIR_SPATIAL_REUSE_SAMPLES.comment=Azt adja meg, hány mintát használ a ReSTIR a térbeli újrahasznosításhoz \n\n§6Közepes hatás a teljesítményre
+option.PHOTONICS_RESTIR_SPATIAL_REUSE_SAMPLES.comment=Azt adja meg, hány mintát használ a ReSTIR a térbeli újrahasznosításhoz \n\n§6Közepes teljesítményigény
 
 option.PHOTONICS_RESTIR_SPATIAL_REUSE_RADIUS=ReSTIR térbeli újrahaszn. sugara
 
@@ -3097,7 +3097,7 @@ option.PHOTONICS_RESTIR_ACCUMULATION_FRAMES=ReSTIR halmozott képkockák
 option.PHOTONICS_RESTIR_ACCUMULATION_FRAMES.comment=A ReSTIR által halmozott képkockák legnagyobb száma. Alacsonyabb értéknél a megvilágítás gyorsabban reagál, de zajosabb lesz. \n\nNincs hatása a teljesítményre
 
 option.PHOTONICS_RESTIR_DENOISER_PASSES=Zajszűrő menetei
-option.PHOTONICS_RESTIR_DENOISER_PASSES.comment=A ReSTIR zajszűrője által használt menetek száma\n\n§cNAGY HATÁS A TELJESÍTMÉNYRE
+option.PHOTONICS_RESTIR_DENOISER_PASSES.comment=A ReSTIR zajszűrője által használt menetek száma\n\n§cNAGY TELJESÍTMÉNYIGÉNY
 value.PHOTONICS_RESTIR_DENOISER_PASSES.0=KI
 
 option.PHOTONICS_RESTIR_FLICKER_FIRE=ReSTIR vibráló tűz
@@ -3111,7 +3111,7 @@ suffix.PHOTONICS_VANILLA_LIGHT_FALLBACK=\%
 option.PHOTONICS_ENCHANTING_GLINT_STRENGTH=Megbűvölt tárgyak fénye
 option.PHOTONICS_ENCHANTING_GLINT_STRENGTH.comment=A megbűvölt tárgyak által kibocsátott fény erősségét állítja Photonics megvilágítás mellett.
 
-option.PHOTONICS_HANDHELD_MODE=Kézi fényforrások módja
+option.PHOTONICS_HANDHELD_MODE=Kézi fényforrás módja
 option.PHOTONICS_HANDHELD_MODE.comment=Azt állítja be, hogyan jelennek meg a kézi fényforrások a Photonics modban.\n\nKi - A kézi fényforrásokat a Photonics egyáltalán nem jeleníti meg\nEgyetlen - A kézi fényforrások közül csak az egyik vet árnyékot\nKülön - Mindkét kézi fényforrás külön árnyékot vet\n\n§aMinimális hatás a teljesítményre
 value.PHOTONICS_HANDHELD_MODE.0=KI
 value.PHOTONICS_HANDHELD_MODE.1=Külön
@@ -3121,7 +3121,7 @@ option.PHOTONICS_AMBIENT_LIGHT_MULT=Környezeti fény erőssége
 option.PHOTONICS_AMBIENT_LIGHT_MULT.comment=Azt állítja be, mennyi alapértelmezett környezeti fény látsszon a Photonics megvilágítása mellett. §e[*]§r Ez a beállítás csak akkor működik, ha a Photonics telepítve van.
 
 option.PHOTONICS_COMBINED_GI=Égbolt fénye a GI-ben
-option.PHOTONICS_COMBINED_GI.comment=Azt adja meg, hogy a globális megvilágítás a szokásos útja helyett a ReSTIR zajszűrőjén menjen-e át. \nSokkal erősebb GI-t ad, de rontja a teljesítményt, és zajosabb\n\n§cNAGY HATÁS A TELJESÍTMÉNYRE. §b[*]§r Ajánlott legalább 5 zajszűrőmenettel használni.
+option.PHOTONICS_COMBINED_GI.comment=Azt adja meg, hogy a globális megvilágítás a szokásos útja helyett a ReSTIR zajszűrőjén menjen-e át. \nSokkal erősebb GI-t ad, de rontja a teljesítményt, és zajosabb\n\n§cNAGY TELJESÍTMÉNYIGÉNY. §b[*]§r Ajánlott legalább 5 zajszűrőmenettel használni.
 
 option.PHOTONICS_MAX_ALLOWED_DISTANCE=Engedélyezett távolság
 option.PHOTONICS_MAX_ALLOWED_DISTANCE.comment=A legnagyobb távolság, ameddig a Photonics megvilágítása érvényesül a tárgyakon. Ezen túl a vanilla megvilágítás látszik. Ez azt a hibát előzi meg, hogy a távoli fényforrások semmit sem világítanak meg. §e[*]§r Ahhoz, hogy a beállítás magasabb értékei jól működjenek, lehet, hogy növelned kell a Max. fényszám értékét.

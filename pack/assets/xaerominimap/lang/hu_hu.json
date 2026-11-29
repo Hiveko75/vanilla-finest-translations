@@ -147,7 +147,7 @@
   "gui.xaero_box_ignore_heightmaps": "Egyes szerverek egyéni értékeket írnak a világ magasságtérképeibe, ami hibásan kirajzolt térképet eredményezhet. Néha erősen modolt egyjátékos világokban is előfordul. Ez a beállítás megoldja az ilyen hibákat, némi teljesítmény árán. Csak akkor használd, ha muszáj. Átkapcsolás után lépj be újra a világba! Világonként/szerverenként tárolódik, nem része a konfigurációs profilnak.",
   "gui.xaero_error_loading_properties": "Hiba a szerver minitérkép-tulajdonságainak betöltésekor. Próbáld újra.",
   "gui.xaero_light_block": "Blokk",
-  "gui.xaero_light_sky": "Ég",
+  "gui.xaero_light_sky": "Égbolt",
   "gui.xaero_light_both": "Mind",
   "gui.xaero_light_all": "Mind",
   "gui.xaero_light_both2": "Mindkettő",

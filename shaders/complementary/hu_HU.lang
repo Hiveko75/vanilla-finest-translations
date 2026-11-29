@@ -458,7 +458,7 @@ option.T_SATURATION=Telítettség
 option.T_SATURATION.comment=A kép általános színességét állítja.
 
 option.T_VIBRANCE=Halványabb színek telítettsége
-option.T_VIBRANCE.comment=Más néven "Vibrance". A kép színességét állítja, de az eleve színes képpontokra kevésbé hat.
+option.T_VIBRANCE.comment=Más néven "Vibrance". A kép színességét állítja, de az eleve színes pixelekre kevésbé hat.
 
 option.TM_DARK_DESATURATION=Színtelenítés sötétben
 option.TM_DARK_DESATURATION.comment=Azt állítja be, mennyire csökkenjen a színek telítettsége a sötétebb területeken.
@@ -506,8 +506,8 @@ option.WATER_REFRACTION_INTENSITY.comment=A víz fénytörésének és a víz al
 option.WATER_FOAM_I=Hab intenzitása
 option.WATER_FOAM_I.comment=A víz szélein látható hab láthatóságát határozza meg. §e[*]§r Ez a beállítás csak akkor működik, ha a Részletesség Közepes vagy magasabb.
 
-option.WATER_ALPHA_MULT=Vízfelszín áttetszősége
-option.WATER_ALPHA_MULT.comment=Azt állítja be, mennyire látszik át a vízfelszínen a meder. Csak a felszínre hat, víz alatt nem. §c[-]§r A szélsőséges értékek felborítják a víz megvilágításának egyensúlyát. §e[*]§r Ez a beállítás csak akkor működik, ha a Részletesség Közepes vagy magasabb.
+option.WATER_ALPHA_MULT=Vízfelszín láthatósága
+option.WATER_ALPHA_MULT.comment=Azt állítja be, mennyire látszik a vízfelszín: nagyobb értéknél kevésbé látszik át rajta a meder. Csak a felszínre hat, víz alatt nem. §c[-]§r A szélsőséges értékek felborítják a víz megvilágításának egyensúlyát. §e[*]§r Ez a beállítás csak akkor működik, ha a Részletesség Közepes vagy magasabb.
 
 option.WATER_FOG_MULT=Víz opálossága
 option.WATER_FOG_MULT.comment=Azt állítja be, milyen gyorsan válik opálossá a víz a mélységgel, kívülről nézve és víz alatt is. Magasabb értéknél közelebbről. §c[-]§r A szélsőséges értékek felborítják a víz megvilágításának egyensúlyát.
@@ -1160,10 +1160,10 @@ option.COLORED_DYNAMIC_LIGHTING=§eSzínes dinamikus megvilágítás [*]§r
 option.COLORED_DYNAMIC_LIGHTING.comment=Lehetővé teszi, hogy a dinamikus fényforrások, például a földre dobott fáklyák, színes fényt vessenek. §e[*]§r Ez a funkció csak akkor működik, ha a "Fejlett színkövetés" és (a sima entitásokhoz) az "Entitások árnyéka" be van kapcsolva a Teljesítmény-beállításokban. §c[-]§r Ez a hatás ronthatja a teljesítményt.
 
 option.LIGHT_COLOR_MULTS=§eMegvilágítás színei
-option.LIGHT_COLOR_MULTS.comment=Lehetővé teszi a minden felületen látható megvilágítási színek testreszabását.
+option.LIGHT_COLOR_MULTS.comment=Lehetővé teszi a megvilágítás színeinek testreszabását; ezek minden felületen látszanak.
 
 option.ATM_COLOR_MULTS=§eLégkör színei
-option.ATM_COLOR_MULTS.comment=Lehetővé teszi a légkör színeinek testreszabását, amelyek főleg az égbolton és a ködben látszanak.
+option.ATM_COLOR_MULTS.comment=Lehetővé teszi a légkör színeinek testreszabását; ezek főleg az égbolton és a ködben látszanak.
 
 option.LIGHT_MORNING_R=Megvilágítás – vörös
 option.LIGHT_MORNING_G=Megvilágítás – zöld

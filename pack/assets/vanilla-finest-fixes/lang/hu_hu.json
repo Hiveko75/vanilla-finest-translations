@@ -324,7 +324,7 @@
   "vanilla-finest-fixes.mousetweaks.wheel_search_order": "Görgős áthelyezés keresési sorrendje",
   "vanilla-finest-fixes.mousetweaks.scroll_direction": "Görgetés iránya",
   "vanilla-finest-fixes.mousetweaks.scroll_scaling": "Görgetési lépték",
-  "vanilla-finest-fixes.mousetweaks.debug_mode": "Hibakeresési mód",
+  "vanilla-finest-fixes.mousetweaks.debug_mode": "Hibakereső mód",
   "vanilla-finest-fixes.mousetweaks.scroll_scaling.multiple": "Több görgetés, több tárgy",
   "vanilla-finest-fixes.mousetweaks.scroll_scaling.one": "Mindig egy tárgy (macOS-kompatibilitás)",
   "vanilla-finest-fixes.mousetweaks.scroll_direction.down_push": "Le: átrak, fel: visszahoz",
