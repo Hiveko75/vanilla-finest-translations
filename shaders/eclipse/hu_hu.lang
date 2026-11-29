@@ -46,14 +46,14 @@ option.colortype = színezési mód
         suffix.Sun_temp = K
         option.Moon_temp = Hold hőmérséklete
         suffix.Moon_temp = K
-screen.MoonOptions = Hold beállításai
+screen.MoonOptions = Hold
     option.SMOOTH_MOON_ROTATION = Hold sima mozgása
-screen.SunOptions = Nap beállításai
+screen.SunOptions = Nap
     option.SMOOTH_SUN_ROTATION = Nap sima mozgása
-screen.Smoothing_Settings = Simítás beállításai
+screen.Smoothing_Settings = Simítás
 screen.SMOOTHING_DISCLAIMER = §c HA A NAP HOSSZÁT MÓDOSÍTÓ MODOT HASZNÁLSZ: ÁLLÍTSD EZEKET A MOD ÉRTÉKEIRE
 screen.SMOOTHING_DISCLAIMER2 = §c KÜLÖNBEN NE VÁLTOZTASD MEG ŐKET 
-screen.CUSTOM_MOON_SETTINGS = Egyéni Hold beállítása
+screen.CUSTOM_MOON_SETTINGS = Egyéni Hold
     option.REALMOON = Valósághű Hold-textúra
     option.MOON_NORMALS = Valósághű Hold-normálok §c(egyéni Hold-forgás kell!)§r
     option.CUSTOM_MOON_ROTATION = Egyéni Hold-forgás
@@ -101,7 +101,7 @@ screen.EXPERIMENTAL_STUFF = Kísérleti dolgok
 
 screen.DEBUG_STUFF = §cHibakeresési beállítások§r
 screen.LEGACY_STUFF = Régi beállítások
-screen.Mod_support = Támogatott modok beállításai
+screen.Mod_support = Támogatott modok
 
 option.RESOURCEPACK_SKY = Forráscsomag égboltja – §cFIGYELEM:§r olvasd el a leírást!
     value.RESOURCEPACK_SKY.0 = Nincs használva
@@ -219,7 +219,7 @@ screen.Direct_Light = Közvetlen fény
 	option.Sun_temp = Nap hőmérséklete
 	option.Moon_temp = Hold hőmérséklete
 
-    screen.Filtering = Árnyékszűrés beállításai
+    screen.Filtering = Árnyékszűrés
 	option.BASIC_SHADOW_FILTER = Alap árnyékszűrő
         option.SHADOW_FILTER_SAMPLE_COUNT = Alap árnyékszűrő mintái
         option.Min_Shadow_Filter_Radius = Árnyékszűrő legkisebb sugara
@@ -291,7 +291,7 @@ screen.Ambient_light = Környezeti fény
 	option.HANDHELD_LIGHT_RANGE = Kézi fényforrás hatótávja
     option.GTAO_SLICES = GTAO minősége
 
-    screen.SSRT_SETTINGS = SSRT beállításai
+    screen.SSRT_SETTINGS = SSRT
 
     screen.Ambient_Colors =  Környezeti fény színe
         option.AmbientLight_R = Vörös mennyisége
@@ -318,7 +318,7 @@ screen.Ambient_light = Környezeti fény
         option.TORCH_B = Kék mennyisége
         
 
-screen.Fog = Köd beállítása
+screen.Fog = Köd
     option.VL_RENDER_SCALE = Volumetrikus felbontás aránya
     option.VL_SAMPLES = Ködminták
     option.FOG_START_HEIGHT = Köd kezdőmagassága
@@ -364,7 +364,7 @@ screen.Fog = Köd beállítása
             option.END_LIGHTNING_COL_G = End-villám – zöld
             option.END_LIGHTNING_COL_B = End-villám – kék
 
-screen.Clouds = Felhők beállítása
+screen.Clouds = Felhők
     option.VOLUMETRIC_CLOUDS = Volumetrikus felhők
     option.HQ_CLOUD_UPSAMPLE = Pontosabb felskálázás
     option.HQ_CLOUD_UPSAMPLE.comment = Csökkenti a fényszivárgást az élek körül. §aTELJESÍTMÉNYIGÉNY:§r alacsony
@@ -589,7 +589,7 @@ option.CHOOSE_RANDOM_WEATHER_PROFILE = Véletlen időjárásprofil
         option.DAY9_cfog_density = Foltos köd sűrűsége
         
 
-screen.Climate = Éghajlat beállítása
+screen.Climate = Éghajlat
     option.Seasons = Évszakok színei
     option.Season_Length = Évszak hossza (napban)
 	option.Start_Season = Kezdő évszak
@@ -664,7 +664,7 @@ screen.Climate = Éghajlat beállítása
 
 screen.World = Világ
     screen.Sky_coefficients = Égbolt együtthatói
-    screen.Water = Víz beállítása
+    screen.Water = Víz
         option.FAKE_REFRACTION_EFFECT = Fénytörés vízben/üvegben
         option.FAKE_DISPERSION_EFFECT = Színszóródás vízben
         option.REFRACTION_SMUDGE = Fénytörés elkenése
@@ -737,7 +737,7 @@ screen.World = Világ
            value.REFRACTION_SMUDGE_AMOUNT.7 = 1.75x
            value.REFRACTION_SMUDGE_AMOUNT.8 = 2.00x
 
-        screen.Water_fog_color = Víz opálosságának beállítása
+        screen.Water_fog_color = Víz opálossága
             option.Dirt_Scatter_R = Szóródás – vörös (kosz)
             option.Dirt_Scatter_G = Szóródás – zöld (kosz)
             option.Dirt_Scatter_B = Szóródás – kék (kosz)
@@ -759,13 +759,13 @@ screen.Post_Processing = Utófeldolgozás
         option.EXPOSURE_DARKENING = Sötétítés erőssége
         option.EXPOSURE_BRIGHTENING = Világosítás erőssége
     screen.DepthOfField = Mélységélesség beállításai
-    screen.Purkinje_effect = Purkinje-effektus beállításai
+    screen.Purkinje_effect = Purkinje-effektus
     option.FILM_GRAIN = Filmszemcsézettség
     option.SHARPENING = Élesítés mértéke
         suffix.SHARPENING = %
         value.SHARPENING.0 = KI
     option.BLOOM_STRENGTH = Ragyogás erőssége
-    screen.TAA_OPTIONS = Élsimítás beállításai
+    screen.TAA_OPTIONS = Élsimítás
         option.SCREENSHOT_MODE = Képernyőkép mód
         option.TAA = TAA
         option.RESPONSIVE_TAA = Gyors reagálású TAA §a(IDŐBELI FELSKÁLÁZÁSNÁL KAPCSOLD KI)
@@ -800,7 +800,7 @@ screen.Post_Processing = Utófeldolgozás
             value.CROSSTALK.0.0 = 0.0 (semleges)
         option.WHITE_BALANCE = Fehéregyensúly
             value.WHITE_BALANCE.6500 = 6500 (semleges)
-    screen.Camera_Settings = Kamera beállítása
+    screen.Camera_Settings = Kamera
         option.CAMERA_GRIDLINES = Kamera rácsvonalai
     option.MOTION_BLUR = Mozgási elmosódás
     option.MOTION_BLUR_STRENGTH = Mozgási elmosódás
@@ -808,7 +808,7 @@ screen.Post_Processing = Utófeldolgozás
     option.CHROMATIC_ABERRATION_STRENGTH = Kromatikus aberráció mértéke
     option.VIGNETTE = Vinyetta
     option.VIGNETTE_STRENGTH = Vinyetta mértéke
-    screen.FLASHLIGHT_SETTING = Zseblámpa beállításai
+    screen.FLASHLIGHT_SETTING = Zseblámpa
 
     screen.GAMEPLAY_EFFECTS = Játék közbeni képernyőhatások
     option.MOTION_AMOUNT = Mozgás mértéke minden játék közbeni hatásban
@@ -1282,12 +1282,12 @@ option.DISTANT_HORIZONS_SHADOWMAP.comment =  §cEZ A BEÁLLÍTÁS TÖNKRETESZI A
 option.TOGGLE_VL_FOG = Volumetrikus köd be/ki
 option.TOGGLE_VL_FOG.comment = Egy nagy gomb, amellyel az összes ködöt kikapcsolhatod.
 
-screen.VOXY_SETTINGS = Voxy beállításai
+screen.VOXY_SETTINGS = Voxy
     option.VOXY_AMBIENT_OCCLUSION = Környezeti árnyékolás LOD-chunkokon
     option.VOXY_SSS = Fény átszűrődése LOD-chunkokon
     option.VOXY_REFLECTIONS = Képernyőalapú tükröződések LOD-chunkokon
 
-screen.PHOTONICS_SETTINGS = Photonics beállításai
+screen.PHOTONICS_SETTINGS = Photonics
     option.PHOTONICS_ACTIVE = Photonics bekapcsolása
     option.ENABLE_PHOTONICS_HANDHELD = Photonics: kézi fényforrások
     option.ENABLE_PHOTONICS_GI = Photonics globális megvilágítás

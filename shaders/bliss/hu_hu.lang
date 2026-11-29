@@ -107,7 +107,7 @@ screen.Direct_Light = Közvetlen fény
         value.ENTITY_SHADOW_AMOUNT.14 = Árnyéktávolság 90%-e §bⓘ csak mobokra§r
         value.ENTITY_SHADOW_AMOUNT.15 = Árnyéktávolság 100%-a §bⓘ csak mobokra§r
 
-    screen.Filtering = Árnyékszűrés beállításai
+    screen.Filtering = Árnyékszűrés
         option.SHADOW_FILTER_SAMPLE_COUNT = Alap árnyékszűrő mintái
         option.Min_Shadow_Filter_Radius = Árnyékszűrő legkisebb sugara
         option.Variable_Penumbra_Shadows = Változó félárnyékú árnyékok
@@ -419,7 +419,7 @@ screen.Post_Processing = Utófeldolgozás
         option.EXPOSURE_DARKENING = Sötétítés erőssége
         option.EXPOSURE_BRIGHTENING = Világosítás erőssége
     screen.DepthOfField = Mélységélesség beállításai
-    screen.Purkinje_effect = Purkinje-effektus beállításai
+    screen.Purkinje_effect = Purkinje-effektus
         option.PURKINJE_AMOUNT = Purkinje-effektus keverési mértéke
         value.PURKINJE_AMOUNT.0 = §cKI
         suffix.PURKINJE_AMOUNT =%
@@ -427,7 +427,7 @@ screen.Post_Processing = Utófeldolgozás
         value.SHARPENING_AMOUNT.0 = §cKI
         suffix.SHARPENING_AMOUNT =%
     option.BLOOM_STRENGTH = Ragyogás erőssége
-    screen.TAA_OPTIONS = Élsimítás beállításai
+    screen.TAA_OPTIONS = Élsimítás
         option.SCREENSHOT_MODE = Képernyőkép mód §bⓘ Rejtsd el a HUD-ot/GUI-t hozzá§r
         option.TAA_MODE = TAA mód
         value.TAA_MODE.0 = §cKI
@@ -464,7 +464,7 @@ screen.Post_Processing = Utófeldolgozás
         suffix.FILM_GRAIN_AMOUNT =%
         value.FILM_GRAIN_AMOUNT.0 = §cKI
 
-    screen.FLASHLIGHT_SETTING = Zseblámpa beállításai
+    screen.FLASHLIGHT_SETTING = Zseblámpa
     screen.GAMEPLAY_EFFECTS = Játék közbeni képernyőhatások
     option.MOTION_AMOUNT = Mozgás mértéke minden játék közbeni hatásban
     option.WATER_ON_CAMERA_EFFECT_AMOUNT = Vízbe lépés/kilépés hatásának mértéke
@@ -564,7 +564,7 @@ screen.Color_Processing = Színfeldolgozás
     option.WHITE_BALANCE.comment = §bⓘ Mi ez?§r Azt szabályozza, mennyire látszik melegnek vagy hidegnek a kép - a kékeket és a vöröseket egyensúlyozza.
     
  ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
-screen.Camera_Settings = Kamera beállítása
+screen.Camera_Settings = Kamera
 
     option.CAMERA_GRIDLINES = Kamera rácsvonalai
 
@@ -977,7 +977,7 @@ screen.ATMOSPHERICS = Légköri hatások
     option.CloudLayer2_height.comment   = Állítsd be, milyen magasan szálljanak ezek a felhők. §cNEM LEHETNEK ALACSONYABBAN A NAGY FELHŐKNÉL§r
 
  ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
-screen.Climate = Éghajlat beállítása
+screen.Climate = Éghajlat
     
     option.Seasons = Évszakok színei
     option.Season_Length = Évszak hossza (napban)
@@ -1063,7 +1063,7 @@ screen.Climate = Éghajlat beállítása
     option.DARKFOREST_ENV.comment = Kapcsold be vagy ki a környezetet csak ennél a biomtípusnál. A többi biom környezete akkor is aktív marad, ha ez ki van kapcsolva.
     
  ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
-screen.Water = Víz beállítása
+screen.Water = Víz
 
     option.WATER_WAVE_STRENGTH = Hullámok teljes erőssége
     option.WATER_WAVE_SPEED = Hullámanimáció sebessége

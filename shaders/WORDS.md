@@ -61,7 +61,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Pixelated / Posterization / Halftone / Scanline | Pixeles / Poszterizálás / Féltónus / Képsorok |
 | Letterbox | Fekete sávok |
 | Heat distortion / Shockwave | Hőremegés / Lökéshullám |
-| X Settings (menu button) | X beállítása ("Felhők beállítása", not "Felhőbeállítások") |
+| X Settings (menu button) | Just the name: "Felhők", "Köd", "Élsimítás" (Hiveko, 29 Nov). Only when a setting in the same shader has the same name (the switch the menu belongs to): "X beállításai" ("Peremköd beállításai", "Sarki fény beállításai"). Never one word like "Felhőbeállítások"; "Teljesítmény-beállítások", "Egyéb beállítások" stay |
 | Preset | Előbeállítás |
 | Set by Style / Set by DQ | Stílus szerint / Részletesség szerint |
 | Performance impact / cost | Teljesítményigény |

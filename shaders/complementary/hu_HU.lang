@@ -91,8 +91,8 @@ screen.CLOUD_SETTINGS.comment=A felhőkkel kapcsolatos beállítások.
 screen.CLOUD_COLOR_SETTINGS=Felhők színe
 screen.CLOUD_COLOR_SETTINGS.comment=Beállítások a felhők színének megváltoztatásához.
 
-screen.CLOUD_UNBOUND_SETTINGS=Unbound felhők beállítása
-screen.CLOUD_REIMAGINED_SETTINGS=Reimagined felhők beállítása
+screen.CLOUD_UNBOUND_SETTINGS=Unbound felhők beállításai
+screen.CLOUD_REIMAGINED_SETTINGS=Reimagined felhők beállításai
 
 screen.FOG_SETTINGS=Köd
 screen.FOG_SETTINGS.comment=A különféle ködfajtákkal kapcsolatos beállítások.
