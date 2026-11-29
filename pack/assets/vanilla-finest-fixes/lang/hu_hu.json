@@ -129,7 +129,7 @@
   "vanilla-finest-fixes.macos_input_fixes.use_p3_color_space.tip": "Bekapcsolva sRGB helyett a P3 színteret használja a megjelenítés.\nEz visszavonja a Minecraft 26.2-től az új Vulkan-megjelenítőben\nbevezetett javítást, amelytől a színek kevésbé élénkek.\nA játék újraindítása után lép életbe.\nAlapértelmezett: KI",
   "vanilla-finest-fixes.macos_input_fixes.reverse_hotbar_scrolling": "Fordított eszköztárgörgetés",
   "vanilla-finest-fixes.macos_input_fixes.reverse_hotbar_scrolling.tip": "Bekapcsolva megfordítja az eszköztár görgetésének irányát.\nAlapértelmezett: KI",
-  "vanilla-finest-fixes.macos_input_fixes.lock_scroll_while_attacking": "Görgetés zárolása támadás/használat közben",
+  "vanilla-finest-fixes.macos_input_fixes.lock_scroll_while_attacking": "Görgetés zárolása támadás alatt",
   "vanilla-finest-fixes.macos_input_fixes.lock_scroll_while_attacking.tip": "Nem görget, amíg a Támadás/Rombolás billentyűt nyomva tartod játék közben (nincs nyitva képernyő).\nMagic Mouse-on vagy érintőpadon hasznos, ahol bányászás közben egy kis ujjmozdulat\nvéletlenül görget, és átvált az eszköztár kijelölt tárgyára.\nAlapértelmezett: KI\nKI: a görgetés mindig működik.\nBE: a Támadás/Rombolás billentyű nyomva tartása közben nincs görgetés.",
   "vanilla-finest-fixes.macos_input_fixes.reverse_scrolling": "Fordított görgetés",
   "vanilla-finest-fixes.macos_input_fixes.reverse_scrolling.tip": "Bekapcsolva minden görgetés irányát megfordítja.\nAlapértelmezett: KI",
