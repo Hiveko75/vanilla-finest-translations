@@ -432,7 +432,7 @@
   "option.NIGHT_NEBULAE.comment": "Galaxisszerű csillagködöket ad az éjszakai égbolthoz. A csillagködök algoritmikusan jönnek létre, és minden éjjel máshogy néznek ki. §c[-]§r Ez az effekt ronthatja a teljesítményt. §e[*]§r Az angol névben a \"Nebulae\" nem elírás, hanem a Nebula (csillagköd) többes száma =D",
   "option.END_NEBULA.comment": "Algoritmikusan generált csillagködöt ad az End égboltjához, amely a galaxis stílusú Éjszakai csillagködökhöz hasonlít. Az intenzitását is ezzel állíthatod. §c[-]§r Ez az effekt ronthatja a teljesítményt.",
   "option.PIXEL_WATER": "Pixeles vízfelület",
-  "option.PIXEL_WATER.comment": "A shader saját, algoritmikusan generált pixeles textúrát rajzol a játéké helyett.",
+  "option.PIXEL_WATER.comment": "A shader saját, algoritmikusan generált pixeles vízfelületet rajzol a játéké helyett.",
   "option.PIXELATED_WATER_REFLECTIONS": "Pixeles tükröződések a vízen",
   "option.DARKER_DEPTH_OCEANS": "Mélyben sötétedő óceán",
   "option.PIXELATED_WATER_REFLECTIONS.comment": "Pixelessé teszi a vízen tükröződő képet."
