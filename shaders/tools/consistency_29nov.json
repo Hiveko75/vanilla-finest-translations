@@ -278,7 +278,8 @@
   "option.END_BEAM_FLASH_HEIGHT_MULTIPLIER": "Sugárhossz villanáskor",
   "option.END_BEAM_FLASH_HEIGHT_MULTIPLIER.comment": "Az End-sugarak hosszát állítja az End-villanások alatt.",
   "option.SPECIAL_PALE_GARDEN_LIGHTSHAFTS": "Fakó liget fénynyalábjai",
-  "option.LIGHTSHAFT_SMOKE": "§eGomolygó fénynyalábok§r"
+  "option.LIGHTSHAFT_SMOKE": "§eGomolygó fénynyalábok§r",
+  "option.CAVE_SMOKE": "Gomolygó barlangi köd"
  },
  "mellow": {
   "option.BLOOM_CURVE.comment": "Azt szabályozza, mennyire járulnak hozzá a ragyogáshoz a halvány pixelek a fényesekhez képest",
