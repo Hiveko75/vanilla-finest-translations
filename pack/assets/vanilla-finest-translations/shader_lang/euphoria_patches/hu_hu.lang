@@ -252,7 +252,7 @@ value.RP_MODE.2=§eseuspbr (csomag kell)
 value.RP_MODE.3=§elabPBR (csomag kell)
 
 option.WATER_REFLECT_QUALITY=Víztükröződés minősége
-option.WATER_REFLECT_QUALITY.comment=Az áttetsző felületeken megjelenő tükröződések minőségét állítja. §cKözepes§r: képernyőalapú, sugárkövetéses tükröződések a vízen és az áttetsző felületeken. §eKrumpli§r: a víz és az áttetsző felületek tükröződését egy gyorsabb módszerrel váltja ki, ami bizonyos helyzetekben hibásan nézhet ki. §aKI§r: nincs tükröződés.
+option.WATER_REFLECT_QUALITY.comment=Az áttetsző felületeken megjelenő tükröződések minőségét állítja. §cKözepes§r: képalapú, sugárkövetéses tükröződések a vízen és az áttetsző felületeken. §eKrumpli§r: a víz és az áttetsző felületek tükröződését egy gyorsabb módszerrel váltja ki, ami bizonyos helyzetekben hibásan nézhet ki. §aKI§r: nincs tükröződés.
 value.WATER_REFLECT_QUALITY.-1=§aKI
 value.WATER_REFLECT_QUALITY.0=§aCsak égbolt
 value.WATER_REFLECT_QUALITY.1=§eKrumpli
@@ -325,7 +325,7 @@ value.FXAA_DEFINE.-1=§aKI
 value.FXAA_DEFINE.1=§eBE
 
 option.SSAO_QUALI_DEFINE=Élárnyékolás (SSAO) minősége
-option.SSAO_QUALI_DEFINE.comment=A képernyőalapú környezeti árnyékolás (SSAO) minőségét állítja, amely extra környezeti árnyékolást ad a jelenet éleihez. Minden magasabb fokozat tovább csökkenti az SSAO zajos képhibáit.
+option.SSAO_QUALI_DEFINE.comment=A képalapú környezeti árnyékolás (SSAO) minőségét állítja, amely extra környezeti árnyékolást ad a jelenet éleihez. Minden magasabb fokozat tovább csökkenti az SSAO zajos képhibáit.
 value.SSAO_QUALI_DEFINE.0=§aKI
 value.SSAO_QUALI_DEFINE.2=§eKözepes
 value.SSAO_QUALI_DEFINE.3=§cMagas
@@ -354,7 +354,7 @@ value.WORLD_SPACE_REFLECTIONS.-1=§aKI
 value.WORLD_SPACE_REFLECTIONS.1=§4§l§n§oBE
 
 option.WORLD_SPACE_REF_MODE=WSR mód §e[*]§r
-option.WORLD_SPACE_REF_MODE.comment=A térbeli tükröződések működési módját határozza meg. §e[*]§r A "Csak WSR" mód arra jó, hogy megszüntesse a képernyőalapú tükröződések összes képhibáját, mert csak a térbeli tükröződéseket mutatja, a "WSR + SSR" mód viszont összességében részletesebb tükröződést ad, mert a képernyőalapú tükröződések a képernyőn látható minden részlethez hozzáférnek, és nem korlátozódnak a blokkokra vagy egy adott távolságra.
+option.WORLD_SPACE_REF_MODE.comment=A térbeli tükröződések működési módját határozza meg. §e[*]§r A "Csak WSR" mód arra jó, hogy megszüntesse a képalapú tükröződések összes képhibáját, mert csak a térbeli tükröződéseket mutatja, a "WSR + SSR" mód viszont összességében részletesebb tükröződést ad, mert a képalapú tükröződések a képernyőn látható minden részlethez hozzáférnek, és nem korlátozódnak a blokkokra vagy egy adott távolságra.
 value.WORLD_SPACE_REF_MODE.1=Csak WSR
 value.WORLD_SPACE_REF_MODE.2=WSR + SSR
 
@@ -364,7 +364,7 @@ value.WORLD_SPACE_PLAYER_REF.-1=KI
 value.WORLD_SPACE_PLAYER_REF.1=BE
 
 option.SSAO_I=Élárnyékolás intenzitása (SSAO)
-option.SSAO_I.comment=A képernyőalapú környezeti árnyékolás (SSAO) erősségét határozza meg, amely extra környezeti árnyékolást ad a jelenet éleihez. §e[*]§r Ez a beállítás nem működik, ha az SSAO ki van kapcsolva a "Teljesítmény-beállítások" menüben.
+option.SSAO_I.comment=A képalapú környezeti árnyékolás (SSAO) erősségét határozza meg, amely extra környezeti árnyékolást ad a jelenet éleihez. §e[*]§r Ez a beállítás nem működik, ha az SSAO ki van kapcsolva a "Teljesítmény-beállítások" menüben.
 value.SSAO_I.0=KI
 
 option.VANILLAAO_I=Élárnyékolás intenzitása (vanilla)
@@ -1386,7 +1386,7 @@ screen.LIGHT_SETTINGS=Fények
 screen.BLOCKLIGHT=Blokkfény
 screen.BLOCKLIGHT.comment=A blokkfény színével kapcsolatos beállítások.
 screen.COLORED_LIGHT=Színes megvilágítás
-screen.SSBL_SETTINGS=Képernyőalapú színes blokkfény
+screen.SSBL_SETTINGS=Képalapú színes blokkfény
 screen.ACT_SETTINGS=Fejlett színkövetés (ACT)
 screen.LIGHTMAP_CURVES_SETTINGS=Fényerőgörbék
 screen.OVERLAY_NOISE=Moha- és homokréteg
@@ -2374,8 +2374,8 @@ option.NETHER_NOISE.comment=Érdekesebbé teszi az Alvilág égboltját az Alvil
 value.NETHER_NOISE.0=KI
 value.NETHER_NOISE.1=BE
 
-option.MCBL_MAIN_DEFINE=Képernyőalapú színes megvilágítás
-option.MCBL_MAIN_DEFINE.comment=Bekapcsolja a képernyőalapú színes megvilágítást, amely csak az Euphoria Patchesben érhető el. Állítsd Be + ACT értékre, ha a képernyőalapú rendszert a Fejlett színkövetés mellett szeretnéd használni. Az ACT-vel ellentétben ez OptiFine-nal és Macen is működik. §e[*]§rCsak 1.16.5-ös és újabb verzión vagy Angelicával működik.
+option.MCBL_MAIN_DEFINE=Képalapú színes megvilágítás
+option.MCBL_MAIN_DEFINE.comment=Bekapcsolja a képalapú színes megvilágítást, amely csak az Euphoria Patchesben érhető el. Állítsd Be + ACT értékre, ha a képalapú rendszert a Fejlett színkövetés mellett szeretnéd használni. Az ACT-vel ellentétben ez OptiFine-nal és Macen is működik. §e[*]§rCsak 1.16.5-ös és újabb verzión vagy Angelicával működik.
 value.MCBL_MAIN_DEFINE.0=KI
 value.MCBL_MAIN_DEFINE.1=BE
 value.MCBL_MAIN_DEFINE.2=BE + ACT
@@ -3169,7 +3169,7 @@ option.SAVE_SKYBOX_DATA_OVERRIDE=Skybox-adatok mentése
 option.SAVE_SKYBOX_DATA_OVERRIDE.comment=Engedi, hogy a shadercsomag pufferbe mentse az egyéni égboltot. Ez magától megtörténik, ha égboltot módosító mod van telepítve, de néha hibát okozhat olyan modokkal, amelyek szintén módosítják az égboltot, ezért ezzel a beállítással kikapcsolhatod.
 
 option.DISTANT_HORIZONS_SSAO=Élárnyékolás (SSAO)
-option.DISTANT_HORIZONS_SSAO.comment=Bekapcsolja az SSAO-t (Screen Space Ambient Occlusion, képernyőalapú környezeti árnyékolás) a Distant Horizons chunkjain. §e[*]§r Ez a beállítás csak akkor működik, ha a Distant Horizons telepítve van. §e[*]§r Ehhez a Teljesítmény-beállítások menüben az Élárnyékolás (SSAO) minősége nem lehet KI értéken.
+option.DISTANT_HORIZONS_SSAO.comment=Bekapcsolja az SSAO-t (Screen Space Ambient Occlusion, képalapú környezeti árnyékolás) a Distant Horizons chunkjain. §e[*]§r Ez a beállítás csak akkor működik, ha a Distant Horizons telepítve van. §e[*]§r Ehhez a Teljesítmény-beállítások menüben az Élárnyékolás (SSAO) minősége nem lehet KI értéken.
 
 option.DH_BLENDING=Distant Horizons-átmenet
 option.DH_BLENDING.comment=Sima átmenetet teremt a Distant Horizons chunkjai és a normál chunkok között. §e[*]§r Ez a beállítás csak akkor működik, ha a Distant Horizons telepítve van.

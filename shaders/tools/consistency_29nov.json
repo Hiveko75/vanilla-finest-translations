@@ -8,7 +8,7 @@
   "option.DEFERRED_BACKGROUND_REFLECTION.comment": " Kapcsold be vagy ki az égbolt, a felhők és a köd terepen látható tükröződéseit. §bⓘ Mi ez?§r Olyan dolgok tükröződései, mint az égbolt, a felhők és a köd. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsony",
   "option.DEFERRED_ROUGH_REFLECTION.comment": " Kapcsold be vagy ki a terepen látható érdes tükröződéseket. §bⓘ Mi ez?§r Azt mutatja, mennyire \"terül szét\" a tükröződés attól függően, mennyire \"sima\" a felület: a nagyon egyenetlen felületek erősen szétszórják a tükröződést, a simák pedig tükörnek látszanak. §a⚠ TELJESÍTMÉNYIGÉNY:§r közepes",
   "option.DEFERRED_SPECULAR.comment": " Kapcsold be vagy ki a részletes tükröződéseket minden tömör tárgyon. §bⓘ Mi ez?§r A \"tömör\" mindent jelent, amin nem látsz át, például: kő, fa, fű, levelek",
-  "option.DEFERRED_SSR_QUALITY.comment": " Állítsd be a körülötted lévő világ terepen látható tükröződéseinek minőségét. §bⓘ Mi ez?§r Állítsd be, hány mintát vegyen az SSR (képernyőalapú tükröződés) a világ tükörképének elkészítéséhez. A §b\"tükrözött nézet mód\"§r szó szerint az a kép, amit látsz, csak minden felületen tükrözve - RENDKÍVÜL gyenge minőség. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsonytól nagyon magasig",
+  "option.DEFERRED_SSR_QUALITY.comment": "Állítsd be a körülötted lévő világ terepen látható tükröződéseinek minőségét. §bⓘ Mi ez?§r Állítsd be, hány mintát vegyen az SSR (képalapú tükröződés) a világ tükörképének elkészítéséhez. A §b\"tükrözött nézet mód\"§r szó szerint az a kép, amit látsz, csak minden felületen tükrözve - RENDKÍVÜL gyenge minőség. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsonytól nagyon magasig",
   "option.DIRECT_SSS_ABSORBANCE_AMOUNT.comment": " §bⓘ Mi ez?§r Állítsd be, mennyire legyen színes a megvilágítás, ahogy a fény mélyebbre hatol a blokkba. §a⚠ TELJESÍTMÉNYIGÉNY:§r semmi",
   "option.DIRECT_SSS_BRIGHTNESS.comment": " §bⓘ Mi ez?§r Állítsd be a Nap/Hold fényéből származó fényátszűrődés fényerejét.",
   "option.DIRECT_SSS_DENSITY_MULT.comment": " §bⓘ Mi ez?§r Állítsd be, milyen mélyre hatolhat a fény a blokkokba, amikor szóródik bennük. §a⚠ TELJESÍTMÉNYIGÉNY:§r semmi",
@@ -20,10 +20,10 @@
   "option.FORWARD_BACKGROUND_REFLECTION.comment": " Kapcsold be vagy ki az égbolt, a felhők és a köd vízen, üvegen és más áttetsző dolgokon látható tükröződéseit. §bⓘ Mi ez?§r Olyan dolgok tükröződései, mint az égbolt, a felhők és a köd. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsony",
   "option.FORWARD_ROUGH_REFLECTION.comment": " Kapcsold be vagy ki a vízen, üvegen és más áttetsző dolgokon látható érdes tükröződéseket. §bⓘ Mi ez?§r Azt mutatja, mennyire \"terül szét\" a tükröződés attól függően, mennyire \"sima\" a felület: a nagyon egyenetlen felületek erősen szétszórják a tükröződést, a simák pedig tükörnek látszanak. §a⚠ TELJESÍTMÉNYIGÉNY:§r közepes",
   "option.FORWARD_SPECULAR.comment": " Kapcsold be vagy ki a részletes tükröződéseket minden áttetsző tárgyon. §bⓘ Mi ez?§r Az \"áttetsző\" azt jelenti, amin átlátsz, például: üveg, víz, jég, nyálka",
-  "option.FORWARD_SSR_QUALITY.comment": " Állítsd be a körülötted lévő világ vízen, üvegen és más áttetsző dolgokon látható tükröződéseinek minőségét. §bⓘ Mi ez?§r Állítsd be, hány mintát vegyen az SSR (képernyőalapú tükröződés) a világ tükörképének elkészítéséhez. A §b\"tükrözött nézet mód\"§r szó szerint az a kép, amit látsz, csak minden felületen tükrözve - RENDKÍVÜL gyenge minőség. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsonytól nagyon magasig",
+  "option.FORWARD_SSR_QUALITY.comment": "Állítsd be a körülötted lévő világ vízen, üvegen és más áttetsző dolgokon látható tükröződéseinek minőségét. §bⓘ Mi ez?§r Állítsd be, hány mintát vegyen az SSR (képalapú tükröződés) a világ tükörképének elkészítéséhez. A §b\"tükrözött nézet mód\"§r szó szerint az a kép, amit látsz, csak minden felületen tükrözve - RENDKÍVÜL gyenge minőség. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsonytól nagyon magasig",
   "option.GI_Strength.comment": " Állítsd be az SSRT által létrehozott globális megvilágítás erősségét. §bⓘ Mi ez?§r A globális megvilágítás itt azt a fényt jelenti, amely egy felületről visszaverődve egy másik területre jut.",
   "option.INDIRECT_SSS_ABSORBANCE_AMOUNT.comment": " §bⓘ Mi ez?§r Állítsd be, mennyire legyen színes a megvilágítás, ahogy a fény mélyebbre hatol a blokkba. §a⚠ TELJESÍTMÉNYIGÉNY:§r semmi",
-  "option.LONG_RANGE_SSRT.comment": " Kapcsold be vagy ki a nagy hatótávú képernyőalapú sugárkövetést. Ezzel az SSRT megvilágítás SOKKAL messzebbre jut el a jelenetben onnan, ahol visszaverődik vagy árnyékot vet. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon magas",
+  "option.LONG_RANGE_SSRT.comment": "Kapcsold be vagy ki a nagy hatótávú képalapú sugárkövetést. Ezzel az SSRT megvilágítás SOKKAL messzebbre jut el a jelenetben onnan, ahol visszaverődik vagy árnyékot vet. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon magas",
   "option.LOW_HEALTH_EFFECT_START.comment": " §bⓘ Mi ez?§r Ez a lüktető vörös színhatás, amely alacsony életerőnél jelenik meg. Állítsd be, mekkora életerő alatt kapcsoljon be ez a képernyőhatás. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon-nagyon alacsony",
   "option.LPV_NORMAL_STRENGTH.comment": " Állítsd be, mennyire hassanak a felületi normálok a megvilágítás irányára.",
   "option.LPV_SATURATION.comment": " Állítsd be, mennyire erős legyen a színes megvilágítás színe.",
@@ -43,7 +43,7 @@
   "option.RESOURCEPACK_SKY.comment": "§bⓘ Mi ez?§r Kapcsold be vagy ki a forráscsomagból vagy modból származó egyéni égboltképek támogatását. Beállíthatod, hogy a forráscsomag teljes égboltját használja, vagy megtartsa a shader Napját és Holdját. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony",
   "option.SCALE_FACTOR.comment": " Állítsd be, hogy a felbontásod mekkora részéről skálázzon fel - §a0.50x alatt nem ajánlott, az csak a móka kedvéért engedélyezett!§r",
   "option.SCREENSHOT_MODE.comment": " §aEZ SEMMILYEN MÓDON NEM VÁLTOZTAT A GRAFIKA MINŐSÉGÉN§r. Kapcsold be vagy ki a képkockák halmozását, hogy kevés zajú képet kapj. §bⓘ Mi ez?§r A korábbi képkockákat rárakja a következőre, így olyan, mint egy hosszú expozíciós fénykép.",
-  "option.SCREENSPACE_DIRECT_SSS_BLENDING.comment": " §bⓘ Mi ez?§r Állítsd be, mennyire keveredhetnek a képernyőalapú árnyékok az árnyéktérképpel az SSS-en belül. §a⚠ TELJESÍTMÉNYIGÉNY:§r semmi",
+  "option.SCREENSPACE_DIRECT_SSS_BLENDING.comment": "§bⓘ Mi ez?§r Állítsd be, mennyire keveredhetnek a képalapú árnyékok az árnyéktérképpel az SSS-en belül. §a⚠ TELJESÍTMÉNYIGÉNY:§r semmi",
   "option.SSS_TYPE.comment": " Állítsd be, hogyan kerüljön a fény átszűrődése a világra.  §bBeépített:§r A shader dönti el, mi kapja meg. §bLabPBR SSS:§r A forráscsomag dönti el, mi kapja meg. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony",
   "option.SUN_SPECULAR_MULT.comment": " Kapcsold be vagy ki a Nap vagy a Hold tükröződését, vagy tedd fényesebbé. §bAkkor is látszik, ha a környezet és a háttér tükröződései is ki vannak kapcsolva§r. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony",
   "option.TAA.comment": " Kapcsold be vagy ki az időbeli élsimítást. Eltünteti a dolgok összes recés élét, lágyítja a képet, és sok hatásnál segít eltüntetni a zajt. Szellemképet vagy csíkhúzást okoz, mert korábbi képkockákból szerez további információt a világról. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsony",
@@ -78,7 +78,11 @@
   "option.NETHER_PLUME_DENSITY.comment": "§bⓘ Mi ez?§r Ezek a sűrű, világító füstoszlopok az Alvilágban. Itt állíthatod a sűrűségüket.",
   "screen.DepthOfField.comment": "A mélységi életlenséggel kapcsolatos beállítások.",
   "option.DOF_QUALITY": "Mélységi életlenség",
-  "screen.JITTER_DOF": "Szórásos mélységi életlenség"
+  "screen.JITTER_DOF": "Szórásos mélységi életlenség",
+  "option.SCREENSPACE_CONTACT_SHADOWS": "Képalapú árnyékok",
+  "option.DISTANT_SSS": "Képalapú árnyék SSS",
+  "option.SCREENSPACE_DIRECT_SSS_BLENDING": "Képalapú árnyék SSS keverése §bⓘ Csak az árnyéktérképen belül",
+  "option.DH_SCREENSPACE_REFLECTIONS": "Képalapú tükröződések LOD-chunkokon"
  },
  "compl": {
   "option.ATM_COLOR_MULTS.comment": "Lehetővé teszi a légkör színeinek testreszabását; ezek főleg az égbolton és a ködben látszanak.",
@@ -154,14 +158,18 @@
   "option.WB_DB_NETHER_I": "Távoli életlenség – Alvilág",
   "option.WB_DB_NETHER_I.comment": "Távoli életlenség – Alvilág",
   "option.WB_DB_END_I": "Távoli életlenség – End",
-  "option.WB_DB_END_I.comment": "Távoli életlenség – End"
+  "option.WB_DB_END_I.comment": "Távoli életlenség – End",
+  "option.WATER_REFLECT_QUALITY.comment": "Az áttetsző felületeken megjelenő tükröződések minőségét állítja. §cKözepes§r: képalapú, sugárkövetéses tükröződések a vízen és az áttetsző felületeken. §eKrumpli§r: a víz és az áttetsző felületek tükröződését egy gyorsabb módszerrel váltja ki, ami bizonyos helyzetekben hibásan nézhet ki. §aKI§r: nincs tükröződés.",
+  "option.SSAO_QUALI_DEFINE.comment": "A képalapú környezeti árnyékolás (SSAO) minőségét állítja, amely extra környezeti árnyékolást ad a jelenet éleihez. Minden magasabb fokozat tovább csökkenti az SSAO zajos képhibáit.",
+  "option.WORLD_SPACE_REF_MODE.comment": "A térbeli tükröződések működési módját határozza meg. §e[*]§r A \"Csak WSR\" mód arra jó, hogy megszüntesse a képalapú tükröződések összes képhibáját, mert csak a térbeli tükröződéseket mutatja, a \"WSR + SSR\" mód viszont összességében részletesebb tükröződést ad, mert a képalapú tükröződések a képernyőn látható minden részlethez hozzáférnek, és nem korlátozódnak a blokkokra vagy egy adott távolságra.",
+  "option.SSAO_I.comment": "A képalapú környezeti árnyékolás (SSAO) erősségét határozza meg, amely extra környezeti árnyékolást ad a jelenet éleihez. §e[*]§r Ez a beállítás nem működik, ha az SSAO ki van kapcsolva a \"Teljesítmény-beállítások\" menüben."
  },
  "eclipse": {
   "option.BLEND_FACTOR.comment": " Állítsd be, mennyit használjon fel a korábbi képkockákból. A magas értékek kevésbé támaszkodnak a korábbi képkockákra, ezért a kép vibrálhat és zajos lehet. Az alacsony értékek jobban támaszkodnak rájuk, ezért a kép kevésbé zajos, de maszatosabb, és jobban csíkot húz.",
   "option.CLOUDS_SHADOWS": " Felhők árnyéka",
-  "option.DEFERRED_SSR_QUALITY.comment": " Állítsd be a körülötted lévő világ terepen látható tükröződéseinek minőségét. §bMi ez?§r Állítsd be, hány mintát vegyen az SSR (képernyőalapú tükröződés) a világ tükörképének elkészítéséhez. A §b\"tükrözött nézet mód\"§r szó szerint az a kép, amit látsz, csak minden felületen tükrözve - RENDKÍVÜL gyenge minőség. §aTELJESÍTMÉNYIGÉNY:§r alacsonytól nagyon magasig",
+  "option.DEFERRED_SSR_QUALITY.comment": "Állítsd be a körülötted lévő világ terepen látható tükröződéseinek minőségét. §bMi ez?§r Állítsd be, hány mintát vegyen az SSR (képalapú tükröződés) a világ tükörképének elkészítéséhez. A §b\"tükrözött nézet mód\"§r szó szerint az a kép, amit látsz, csak minden felületen tükrözve - RENDKÍVÜL gyenge minőség. §aTELJESÍTMÉNYIGÉNY:§r alacsonytól nagyon magasig",
   "option.Emissive_Brightness.comment": " Állítsd be, milyen fényes legyen a textúrák fénykibocsátása.",
-  "option.FORWARD_SSR_QUALITY.comment": " Állítsd be a körülötted lévő világ vízen, üvegen és más áttetsző dolgokon látható tükröződéseinek minőségét. §bMi ez?§r Állítsd be, hány mintát vegyen az SSR (képernyőalapú tükröződés) a világ tükörképének elkészítéséhez. A §b\"tükrözött nézet mód\"§r szó szerint az a kép, amit látsz, csak minden felületen tükrözve - RENDKÍVÜL gyenge minőség. §aTELJESÍTMÉNYIGÉNY:§r alacsonytól nagyon magasig",
+  "option.FORWARD_SSR_QUALITY.comment": "Állítsd be a körülötted lévő világ vízen, üvegen és más áttetsző dolgokon látható tükröződéseinek minőségét. §bMi ez?§r Állítsd be, hány mintát vegyen az SSR (képalapú tükröződés) a világ tükörképének elkészítéséhez. A §b\"tükrözött nézet mód\"§r szó szerint az a kép, amit látsz, csak minden felületen tükrözve - RENDKÍVÜL gyenge minőség. §aTELJESÍTMÉNYIGÉNY:§r alacsonytól nagyon magasig",
   "option.LPV_NORMAL_STRENGTH.comment": " Állítsd be, mennyire hassanak a felületi normálok a megvilágítás irányára.",
   "option.LPV_SATURATION.comment": " Állítsd be, mennyire erős legyen a színes megvilágítás színe.",
   "option.LPV_SIZE.comment": " Állítsd be a színes megvilágítás térfogatának méretét (blokkban).",
@@ -209,7 +217,11 @@
   "option.NETHER_PLUME_DENSITY.comment": "§bMi ez?§r Ezek a sűrű, világító füstoszlopok az Alvilágban. Itt állíthatod a sűrűségüket.",
   "option.DOF_QUALITY": "Mélységi életlenség",
   "screen.JITTER_DOF": "Szórásos mélységi életlenség",
-  "screen.DepthOfField.comment": "A mélységi életlenséggel kapcsolatos beállítások."
+  "screen.DepthOfField.comment": "A mélységi életlenséggel kapcsolatos beállítások.",
+  "option.SCREENSPACE_CONTACT_SHADOWS": "Képalapú árnyékok",
+  "option.HQ_SSGI.comment": "Kapcsold be vagy ki a nagy hatótávú képalapú sugárkövetést. Így az SSRT megvilágítás SOKKAL messzebbre jut el a jelenetben onnan, ahol visszaverődik vagy árnyékot vet. §aTELJESÍTMÉNYIGÉNY:§r nagyon magas",
+  "option.DH_SCREENSPACE_REFLECTIONS": "Képalapú tükröződések LOD-chunkokon",
+  "option.VOXY_REFLECTIONS": "Képalapú tükröződések LOD-chunkokon"
  },
  "ep": {
   "option.ATM_COLOR_MULTS.comment": "Lehetővé teszi a légkör színeinek testreszabását; ezek főleg az égbolton és a ködben látszanak.",
@@ -359,7 +371,15 @@
   "option.DOF_SHAPE.comment": "A mélységi életlenség alakja",
   "option.DOF_SHAPE_ROTATION_DEGREES.comment": "A mélységi életlenség alakjának elforgatása fokban.",
   "screen.DOF_SETTINGS": "Mélységi életlenség",
-  "option.DOF_VIEW_FOCUS_NEW2": "§cFókuszsík mutatása távcsővel"
+  "option.DOF_VIEW_FOCUS_NEW2": "§cFókuszsík mutatása távcsővel",
+  "option.WATER_REFLECT_QUALITY.comment": "Az áttetsző felületeken megjelenő tükröződések minőségét állítja. §cKözepes§r: képalapú, sugárkövetéses tükröződések a vízen és az áttetsző felületeken. §eKrumpli§r: a víz és az áttetsző felületek tükröződését egy gyorsabb módszerrel váltja ki, ami bizonyos helyzetekben hibásan nézhet ki. §aKI§r: nincs tükröződés.",
+  "option.SSAO_QUALI_DEFINE.comment": "A képalapú környezeti árnyékolás (SSAO) minőségét állítja, amely extra környezeti árnyékolást ad a jelenet éleihez. Minden magasabb fokozat tovább csökkenti az SSAO zajos képhibáit.",
+  "option.WORLD_SPACE_REF_MODE.comment": "A térbeli tükröződések működési módját határozza meg. §e[*]§r A \"Csak WSR\" mód arra jó, hogy megszüntesse a képalapú tükröződések összes képhibáját, mert csak a térbeli tükröződéseket mutatja, a \"WSR + SSR\" mód viszont összességében részletesebb tükröződést ad, mert a képalapú tükröződések a képernyőn látható minden részlethez hozzáférnek, és nem korlátozódnak a blokkokra vagy egy adott távolságra.",
+  "option.SSAO_I.comment": "A képalapú környezeti árnyékolás (SSAO) erősségét határozza meg, amely extra környezeti árnyékolást ad a jelenet éleihez. §e[*]§r Ez a beállítás nem működik, ha az SSAO ki van kapcsolva a \"Teljesítmény-beállítások\" menüben.",
+  "screen.SSBL_SETTINGS": "Képalapú színes blokkfény",
+  "option.MCBL_MAIN_DEFINE": "Képalapú színes megvilágítás",
+  "option.MCBL_MAIN_DEFINE.comment": "Bekapcsolja a képalapú színes megvilágítást, amely csak az Euphoria Patchesben érhető el. Állítsd Be + ACT értékre, ha a képalapú rendszert a Fejlett színkövetés mellett szeretnéd használni. Az ACT-vel ellentétben ez OptiFine-nal és Macen is működik. §e[*]§rCsak 1.16.5-ös és újabb verzión vagy Angelicával működik.",
+  "option.DISTANT_HORIZONS_SSAO.comment": "Bekapcsolja az SSAO-t (Screen Space Ambient Occlusion, képalapú környezeti árnyékolás) a Distant Horizons chunkjain. §e[*]§r Ez a beállítás csak akkor működik, ha a Distant Horizons telepítve van. §e[*]§r Ehhez a Teljesítmény-beállítások menüben az Élárnyékolás (SSAO) minősége nem lehet KI értéken."
  },
  "mellow": {
   "option.BLOOM_CURVE.comment": "Azt szabályozza, mennyire járulnak hozzá a ragyogáshoz a halvány pixelek a fényesekhez képest",
@@ -379,6 +399,7 @@
   "screen.WATER_NORMAL_SETTINGS": "Hullámok beállításai",
   "option.WATER_NORMALS": "Hullámok",
   "option.DOF": "Mélységi életlenség",
-  "screen.DOF_SETTINGS": "Mélységi életlenség beállításai"
+  "screen.DOF_SETTINGS": "Mélységi életlenség beállításai",
+  "value.COLORED_LIGHTS.2": "Képalapú"
  }
 }

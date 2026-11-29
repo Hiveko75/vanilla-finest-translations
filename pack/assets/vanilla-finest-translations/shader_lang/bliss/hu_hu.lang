@@ -44,7 +44,7 @@ screen.Direct_Light = Közvetlen fény
 
     screen.Shadows = Árnyékok
         option.TRANSLUCENT_COLORED_SHADOWS = Áttetsző színes árnyékok
-        option.SCREENSPACE_CONTACT_SHADOWS = Képernyőalapú árnyékok
+        option.SCREENSPACE_CONTACT_SHADOWS = Képalapú árnyékok
         value.ENTITY_SHADOW_AMOUNT.false = §cKI
         option.RENDER_PLAYER_SHADOWS = Játékos az árnyéktérképen
         option.shadowMapResolution = Árnyéktérkép felbontása
@@ -230,7 +230,7 @@ screen.Ambient_light = Környezeti fény
     screen.Ambient_light.comment = Az árnyékos helyek megvilágításával kapcsolatos beállítások
     option.AO_Strength.comment = Állítsd be az SSAO, a GTAO és az SSRT által létrehozott környezeti árnyékolás erősségét. §bⓘ Mi ez?§r A környezeti árnyékolás a sarkokban és hasonló helyeken látható apró, lágy árnyék.
     option.GI_Strength.comment = Állítsd be az SSRT által létrehozott globális megvilágítás erősségét. §bⓘ Mi ez?§r A globális megvilágítás itt azt a fényt jelenti, amely egy felületről visszaverődve egy másik területre jut.
-    option.LONG_RANGE_SSRT.comment = Kapcsold be vagy ki a nagy hatótávú képernyőalapú sugárkövetést. Ezzel az SSRT megvilágítás SOKKAL messzebbre jut el a jelenetben onnan, ahol visszaverődik vagy árnyékot vet. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon magas
+    option.LONG_RANGE_SSRT.comment = Kapcsold be vagy ki a nagy hatótávú képalapú sugárkövetést. Ezzel az SSRT megvilágítás SOKKAL messzebbre jut el a jelenetben onnan, ahol visszaverődik vagy árnyékot vet. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon magas
     option.SKY_CONTRIBUTION_IN_SSRT.comment = Az SSRT a teljes égboltot és a ködöt is figyelembe veszi, hogy jó minőségű megvilágítást adjon az árnyékos területeknek. Ez több zajt okozhat. §a⚠ TELJESÍTMÉNYIGÉNY:§r közepes
 
     option.ambientOcclusionLevel.comment = Állítsd be a vanilla Minecraft környezeti árnyékolásának erősségét. §bⓘ Mi ez?§r Ez a környezeti árnyékolás shaderek nélkül is megvan a Minecraftban.
@@ -308,8 +308,8 @@ screen.Resource_Pack_Support = Anyagok / Forráscsomag-támogatás
         option.DIRECT_SSS_ABSORBANCE_AMOUNT = Közvetlen fény SSS telítettségnövelése
             suffix.DIRECT_SSS_ABSORBANCE_AMOUNT =%
             value.DIRECT_SSS_ABSORBANCE_AMOUNT.0 = §cKI
-        option.DISTANT_SSS = Képernyőalapú árnyék SSS
-        option.SCREENSPACE_DIRECT_SSS_BLENDING = Képernyőalapú árnyék SSS keverése §bⓘ Csak az árnyéktérképen belül
+        option.DISTANT_SSS = Képalapú árnyék SSS
+        option.SCREENSPACE_DIRECT_SSS_BLENDING = Képalapú árnyék SSS keverése §bⓘ Csak az árnyéktérképen belül
 
 
     screen.POM = Térbeli felületmélység (POM)
@@ -354,8 +354,8 @@ screen.Resource_Pack_Support = Anyagok / Forráscsomag-támogatás
     option.DEFERRED_SPECULAR.comment = Kapcsold be vagy ki a részletes tükröződéseket minden tömör tárgyon. §bⓘ Mi ez?§r A "tömör" mindent jelent, amin nem látsz át, például: kő, fa, fű, levelek
     option.FORWARD_SPECULAR.comment = Kapcsold be vagy ki a részletes tükröződéseket minden áttetsző tárgyon. §bⓘ Mi ez?§r Az "áttetsző" azt jelenti, amin átlátsz, például: üveg, víz, jég, nyálka
 
-    option.DEFERRED_SSR_QUALITY.comment = Állítsd be a körülötted lévő világ terepen látható tükröződéseinek minőségét. §bⓘ Mi ez?§r Állítsd be, hány mintát vegyen az SSR (képernyőalapú tükröződés) a világ tükörképének elkészítéséhez. A §b"tükrözött nézet mód"§r szó szerint az a kép, amit látsz, csak minden felületen tükrözve - RENDKÍVÜL gyenge minőség. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsonytól nagyon magasig
-    option.FORWARD_SSR_QUALITY.comment = Állítsd be a körülötted lévő világ vízen, üvegen és más áttetsző dolgokon látható tükröződéseinek minőségét. §bⓘ Mi ez?§r Állítsd be, hány mintát vegyen az SSR (képernyőalapú tükröződés) a világ tükörképének elkészítéséhez. A §b"tükrözött nézet mód"§r szó szerint az a kép, amit látsz, csak minden felületen tükrözve - RENDKÍVÜL gyenge minőség. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsonytól nagyon magasig
+    option.DEFERRED_SSR_QUALITY.comment = Állítsd be a körülötted lévő világ terepen látható tükröződéseinek minőségét. §bⓘ Mi ez?§r Állítsd be, hány mintát vegyen az SSR (képalapú tükröződés) a világ tükörképének elkészítéséhez. A §b"tükrözött nézet mód"§r szó szerint az a kép, amit látsz, csak minden felületen tükrözve - RENDKÍVÜL gyenge minőség. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsonytól nagyon magasig
+    option.FORWARD_SSR_QUALITY.comment = Állítsd be a körülötted lévő világ vízen, üvegen és más áttetsző dolgokon látható tükröződéseinek minőségét. §bⓘ Mi ez?§r Állítsd be, hány mintát vegyen az SSR (képalapú tükröződés) a világ tükörképének elkészítéséhez. A §b"tükrözött nézet mód"§r szó szerint az a kép, amit látsz, csak minden felületen tükrözve - RENDKÍVÜL gyenge minőség. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsonytól nagyon magasig
 
     option.DEFERRED_BACKGROUND_REFLECTION.comment = Kapcsold be vagy ki az égbolt, a felhők és a köd terepen látható tükröződéseit. §bⓘ Mi ez?§r Olyan dolgok tükröződései, mint az égbolt, a felhők és a köd. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsony
     option.FORWARD_BACKGROUND_REFLECTION.comment = Kapcsold be vagy ki az égbolt, a felhők és a köd vízen, üvegen és más áttetsző dolgokon látható tükröződéseit. §bⓘ Mi ez?§r Olyan dolgok tükröződései, mint az égbolt, a felhők és a köd. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsony
@@ -373,7 +373,7 @@ screen.Resource_Pack_Support = Anyagok / Forráscsomag-támogatás
     option.Ambient_SSS.comment = §bⓘ Mi ez?§r Fény átszűrődése az égboltról érkező fényből, nem a Napéból. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsonytól közepesig; ha az SSAO be van kapcsolva, nagyon kevésbe kerül, de többe, ha az SSAO ki van kapcsolva
     option.ambientsss_brightness.comment = §bⓘ Mi ez?§r Állítsd be az égbolt fényéből származó fényátszűrődés fényerejét
     option.DIRECT_SSS_DENSITY_MULT.comment = §bⓘ Mi ez?§r Állítsd be, milyen mélyre hatolhat a fény a blokkokba, amikor szóródik bennük. §a⚠ TELJESÍTMÉNYIGÉNY:§r semmi
-    option.SCREENSPACE_DIRECT_SSS_BLENDING.comment = §bⓘ Mi ez?§r Állítsd be, mennyire keveredhetnek a képernyőalapú árnyékok az árnyéktérképpel az SSS-en belül. §a⚠ TELJESÍTMÉNYIGÉNY:§r semmi
+    option.SCREENSPACE_DIRECT_SSS_BLENDING.comment = §bⓘ Mi ez?§r Állítsd be, mennyire keveredhetnek a képalapú árnyékok az árnyéktérképpel az SSS-en belül. §a⚠ TELJESÍTMÉNYIGÉNY:§r semmi
     option.DIRECT_SSS_ABSORBANCE_AMOUNT.comment = §bⓘ Mi ez?§r Állítsd be, mennyire legyen színes a megvilágítás, ahogy a fény mélyebbre hatol a blokkba. §a⚠ TELJESÍTMÉNYIGÉNY:§r semmi
     option.INDIRECT_SSS_ABSORBANCE_AMOUNT.comment = §bⓘ Mi ez?§r Állítsd be, mennyire legyen színes a megvilágítás, ahogy a fény mélyebbre hatol a blokkba. §a⚠ TELJESÍTMÉNYIGÉNY:§r semmi
     option.DIRECT_SSS_BRIGHTNESS.comment = §bⓘ Mi ez?§r Állítsd be a Nap/Hold fényéből származó fényátszűrődés fényerejét.
@@ -1184,7 +1184,7 @@ screen.MOD_SETTINGS = Támogatott modok
         value.OVERDRAW_MAX_DISTANCE.256 = 16 chunk
     option.DH_AMBIENT_OCCLUSION = Környezeti árnyékolás LOD-chunkokon
     option.DH_SUBSURFACE_SCATTERING = Fény átszűrődése LOD-chunkokon
-    option.DH_SCREENSPACE_REFLECTIONS = Képernyőalapú tükröződések LOD-chunkokon
+    option.DH_SCREENSPACE_REFLECTIONS = Képalapú tükröződések LOD-chunkokon
     option.DISTANT_HORIZONS_SHADOWMAP = §c(NE HASZNÁLD, HA NEM TUDOD, MI EZ)§r DH árnyéktérkép-támogatás
     option.TOGGLE_VL_FOG = Volumetrikus köd be/ki
 
