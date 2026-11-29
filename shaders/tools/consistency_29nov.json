@@ -476,7 +476,9 @@
   "option.POM_DEPTH.comment": "A POM mélységét állítja. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.",
   "option.POM_QUALITY.comment": "A POM élességét/pontosságát állítja. §c[-]§r A 200-nál magasabb értékek súlyosan ronthatják a teljesítményt. §e[*]§r A 100-nál alacsonyabb értékek a \"POM megvilágítási módja\" beállítást \"Sima\" értékre kényszerítik. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.",
   "option.POM_DISTANCE.comment": "Azt állítja be, milyen messzire számolja a játék a POM-ot. §e[*]§r Ajánlott ezt az értéket 50 alatt tartani, mert így egy kicsit javul a teljesítmény. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.",
-  "option.DIRECTIONAL_BLOCKLIGHT.comment": "A felület normálja alapján mélységet ad a blokkfénynek. §c[-]§r Bizonyos helyzetekben képhibákat okozhat. §c[-]§r Ez a hatás ronthatja a teljesítményt. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod."
+  "option.DIRECTIONAL_BLOCKLIGHT.comment": "A felület normálja alapján mélységet ad a blokkfénynek. §c[-]§r Bizonyos helyzetekben képhibákat okozhat. §c[-]§r Ez a hatás ronthatja a teljesítményt. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.",
+  "option.BETTER_LABPBR_REFRACTIONS.comment": "Az áttetsző blokkok figyelembe veszik a forráscsomag normáltérképét (felületi egyenetlenség), és megtörik vagy eltorzítják azt, ami mögöttük van.",
+  "option.BETTER_LABPBR_AO.comment": "A közvetlen megvilágítást a forráscsomag normáltérképébe sütött anyagszintű környezeti árnyékolás alapján sötétíti. §e[*]§r Ez a beállítás csak akkor működik, ha a \"Forráscsomag-támogatás\" értéke LabPBR"
  },
  "mellow": {
   "option.BLOOM_CURVE.comment": "Azt szabályozza, mennyire járulnak hozzá a ragyogáshoz a halvány pixelek a fényesekhez képest",
