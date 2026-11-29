@@ -144,8 +144,8 @@ screen.Foliage = Növényzet
     option.GRASS_RANGE = Fű legnagyobb távolsága
     option.GRASS_WAVY_STRENGTH = Fű hullámzásának erőssége
     option.GRASS_RANDOMNESS = Fű véletlenszerűségének erőssége
-    option.GRASS_NOISE1_SCALE = Fű 1. véletlenzajának mérete
-    option.GRASS_NOISE2_SCALE = Fű 2. véletlenzajának mérete
+    option.GRASS_NOISE1_SCALE = Fű 1. mintázatának mérete
+    option.GRASS_NOISE2_SCALE = Fű 2. mintázatának mérete
 
 
 screen.Direct_Light = Közvetlen fény

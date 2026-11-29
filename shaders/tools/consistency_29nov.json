@@ -267,7 +267,9 @@
   "value.EMISSIVE_TRIMS.2": "BE (felülírja a LabPBR fénykibocsátást)",
   "option.MOON_NORMALS": "Valósághű Hold-domborzat §c(egyéni Hold-forgás kell!)§r",
   "option.LPV_NORMAL_STRENGTH": "Felületi egyenetlenség hatása",
-  "option.Horrible_slope_normals": "Borzalmas lejtőfelületek"
+  "option.Horrible_slope_normals": "Borzalmas lejtőfelületek",
+  "option.GRASS_NOISE1_SCALE": "Fű 1. mintázatának mérete",
+  "option.GRASS_NOISE2_SCALE": "Fű 2. mintázatának mérete"
  },
  "ep": {
   "option.ATM_COLOR_MULTS.comment": "Lehetővé teszi a légkör színeinek testreszabását; ezek főleg az égbolton és a ködben látszanak.",
@@ -497,7 +499,16 @@
   "option.BETTER_LABPBR_AO": "Textúrák saját árnyékolása (AO)",
   "option.REDSTONE_IPBR.comment": "Ez a beállítás világítóvá teszi a vörös pixeleket a redstone-hoz kapcsolódó blokkokon. A shader a színük alapján találja meg ezeket a pixeleket. Redstone-forráscsomagokkal működik a legjobban. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia",
   "option.NETHER_PORTAL_NOISE": "Nether-portál mintázata",
-  "option.NETHER_PORTAL_NOISE.comment": "Változó mintázatot ad a Nether-portál textúrájához, amitől mozgalmasabbnak látszik."
+  "option.NETHER_PORTAL_NOISE.comment": "Változó mintázatot ad a Nether-portál textúrájához, amitől mozgalmasabbnak látszik.",
+  "option.AURORA_NOISE_SCALE": "Sarki fény mintázatának mérete",
+  "option.AURORA_NOISE_SCALE.comment": "A sarki fény effektjéhez használt mintázat méretét állítja.",
+  "option.END_NEBULA_COVERAGE.comment": "Azt szabályozza, hogy a csillagköd mintázata az égbolt mekkora részét fedje le. Magasabb értéknél vékonyabb, foszlányosabb alakzatok jönnek létre.",
+  "option.END_NEBULA_QUALITY.comment": "Azt szabályozza, hány mintázatrétegből áll össze a csillagköd. §c[-]§r Ez az effekt ronthatja a teljesítményt.",
+  "option.COATED_TEXTURE_RES.comment": "Azt állítja be, milyen felbontásban jelenjen meg a mintázatból készült felületi bevonat. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia, és a Felületi bevonat beállítást be kell kapcsolni",
+  "option.SNOW_SIZE.comment": "A mintázat felbontását, vagyis méretét állítja.",
+  "option.AUTUMN_NOISE_SIZE": "Színmintázat mérete",
+  "option.AUTUMN_NOISE_SIZE.comment": "Annak a mintázatnak a mérete, amely a levelek színátmenetét adja",
+  "option.NETHER_NOISE": "Alvilág egének mintázata"
  },
  "mellow": {
   "option.BLOOM_CURVE.comment": "Azt szabályozza, mennyire járulnak hozzá a ragyogáshoz a halvány pixelek a fényesekhez képest",
@@ -524,6 +535,10 @@
   "option.PBR_INFORMATION.comment": "Az alábbi funkciók csak olyan forráscsomaggal működnek rendesen, amely támogatja a LabPBR 1.3 szabványt. Az ilyen forráscsomagokban plusz információ van a shaderek számára, például hogy mennyire tükröződjön egy blokk, mennyi fényt bocsásson ki stb..",
   "screen.PBR": "Anyagok és LabPBR",
   "option.PBR_NORMAL.comment": "A forráscsomag felületi egyenetlensége alapján \"3D-ssé\" teszi a blokkokat.",
-  "option.PBR_POM.comment": "Bekapcsolja a térbeli felületmélységet (POM, Parallax Occlusion Mapping): ez a technika a felületi egyenetlenségre épít, és meggyőzőbbé teszi a \"3D\" hatást. Teljesítményigény: §6Magas"
+  "option.PBR_POM.comment": "Bekapcsolja a térbeli felületmélységet (POM, Parallax Occlusion Mapping): ez a technika a felületi egyenetlenségre épít, és meggyőzőbbé teszi a \"3D\" hatást. Teljesítményigény: §6Magas",
+  "option.CLOUD_QUALITY.comment": "Növeli a felhőmintázat minőségét. A magasabb értékek rontják a teljesítményt.",
+  "option.DH_NOISE": "Mintázat a DH-chunkokon",
+  "option.DH_NOISE.comment": "Egy kis mintázattal kevésbé lapossá teszi a DH-chunkok kinézetét",
+  "option.DH_NOISE_SIZE": "Mintázat mérete"
  }
 }

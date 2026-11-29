@@ -95,3 +95,4 @@ Bloom
 → ragyogás (Hiveko, 28 Nov): "Ragyogás erőssége", "Ragyogás simasága" (Smoothing); the main on/off switch "Ragyogás (Bloom)", its page "Ragyogás (Bloom) beállításai"; Bloomy Fog "Ragyogás ködben", underwater "Ragyogás víz alatt" (no fog under water), rain/snow "Ragyogás esőben és hóban".
 
 - Improved → Jobb (Jobb üveg, Jobb LabPBR, Jobb tükröződések, Jobb időjárás-textúrák); "javítás" only for real fixes (Hiveko, 28 Nov)
+- Noise (a generated pattern on a surface, sky or portal) → mintázat, never zaj (Hiveko, 29 Nov). "zaj" only for picture noise: képzaj, zajos képhibák, zajszűrés, Vízszintes zaj, Kamerazaj.

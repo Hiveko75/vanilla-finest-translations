@@ -1553,8 +1553,8 @@ value.RANDOM_AURORA.7=70% esély
 value.RANDOM_AURORA.8=80% esély
 value.RANDOM_AURORA.9=90% esély
 
-option.AURORA_NOISE_SCALE=Sarki fény zajmérete
-option.AURORA_NOISE_SCALE.comment=A sarki fény effektjéhez használt zaj méretét állítja.
+option.AURORA_NOISE_SCALE=Sarki fény mintázatának mérete
+option.AURORA_NOISE_SCALE.comment=A sarki fény effektjéhez használt mintázat méretét állítja.
 
 option.AURORA_PATTERN_WARP=Örvénylés
 option.AURORA_PATTERN_WARP.comment=Azt állítja be, mennyire örvénylik és torzul a sarki fény.
@@ -1862,7 +1862,7 @@ option.END_NEBULA_RESOLUTION.comment=Azt szabályozza, hány cellára legyen fel
 value.END_NEBULA_RESOLUTION.0=Sima
 
 option.END_NEBULA_COVERAGE=Csillagköd kiterjedése
-option.END_NEBULA_COVERAGE.comment=Azt szabályozza, hogy a csillagköd zajmintája az égbolt mekkora részét fedje le. Magasabb értéknél vékonyabb, foszlányosabb alakzatok jönnek létre.
+option.END_NEBULA_COVERAGE.comment=Azt szabályozza, hogy a csillagköd mintázata az égbolt mekkora részét fedje le. Magasabb értéknél vékonyabb, foszlányosabb alakzatok jönnek létre.
 
 option.END_NEBULA_GRAININESS=Csillagköd szemcséssége
 option.END_NEBULA_GRAININESS.comment=Azt szabályozza, mennyi fehér zaj kerüljön a csillagködre, hogy szemcsés hatása legyen. Nem működik, ha a Csillagköd felbontása Sima értéken áll.
@@ -1871,7 +1871,7 @@ option.END_NEBULA_DISTORTION_INTENSITY=Torzítás intenzitása
 option.END_NEBULA_DISTORTION_INTENSITY.comment=Azt szabályozza, mennyire torzuljon el a csillagköd alakja az egyszerű sugárirányú színátmenethez képest.
 
 option.END_NEBULA_QUALITY=Csillagköd minősége
-option.END_NEBULA_QUALITY.comment=Azt szabályozza, hány zajrétegből áll össze a csillagköd. §c[-]§r Ez az effekt ronthatja a teljesítményt.
+option.END_NEBULA_QUALITY.comment=Azt szabályozza, hány mintázatrétegből áll össze a csillagköd. §c[-]§r Ez az effekt ronthatja a teljesítményt.
 value.END_NEBULA_QUALITY.1=Alacsony
 value.END_NEBULA_QUALITY.2=Közepes
 value.END_NEBULA_QUALITY.3=Magas
@@ -1982,7 +1982,7 @@ option.RANDOM_BLOCKLIGHT_SIZE=Véletlen színű blokkfény mérete
 option.RANDOM_BLOCKLIGHT_SIZE.comment=A véletlen színű blokkfény színfoltjainak méretét állítja.
 
 option.COATED_TEXTURE_RES=Felületi bevonat felbontása
-option.COATED_TEXTURE_RES.comment=Azt állítja be, milyen felbontásban jelenjen meg a zajból készült felületi bevonat. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia, és a Felületi bevonat beállítást be kell kapcsolni
+option.COATED_TEXTURE_RES.comment=Azt állítja be, milyen felbontásban jelenjen meg a mintázatból készült felületi bevonat. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia, és a Felületi bevonat beállítást be kell kapcsolni
 
 option.DIRECTIONAL_LIGHTMAP_NORMALS=Egyenetlenség blokkfényben
 option.DIRECTIONAL_LIGHTMAP_NORMALS.comment=A generált felületi egyenetlenség (GN) a blokkok fényében is látszik: a fáklyák, lámpások és a kézi fényforrás felé eső oldal világosabb, a másik árnyékosabb. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia, és a Felületi egyenetlenség beállítást be kell kapcsolni
@@ -2314,7 +2314,7 @@ option.SNOW_NOISE_INTENSITY.comment=Azt állítja be, milyen erős a hó mintáz
 option.SNOW_NOISE_REMOVE_INTENSITY=Hó ritkításának mértéke
 
 option.SNOW_SIZE=Hó felbontása
-option.SNOW_SIZE.comment=A zaj felbontását, vagyis méretét állítja.
+option.SNOW_SIZE.comment=A mintázat felbontását, vagyis méretét állítja.
 value.SNOW_SIZE.0=Automatikus
 
 option.MELTING_RADIUS=Olvadás sugara
@@ -2333,8 +2333,8 @@ value.LESS_LEAVES.0=KI
 
 option.AUTUMN_CONDITION=Csak erdőben
 
-option.AUTUMN_NOISE_SIZE=Színzaj mérete
-option.AUTUMN_NOISE_SIZE.comment=Annak a zajnak a mérete, amely a levelek színátmenetét adja
+option.AUTUMN_NOISE_SIZE=Színmintázat mérete
+option.AUTUMN_NOISE_SIZE.comment=Annak a mintázatnak a mérete, amely a levelek színátmenetét adja
 
 option.LEAVES_ON_GROUND=Levelek a földön
 option.LEAVES_ON_GROUND.comment=Ősszel levelek lesznek a földön.
@@ -2369,7 +2369,7 @@ option.END_AMBIENT_I=Környezeti szín – intenzitás
 option.ATLAS_ROTATION=Atlasz forgatása
 option.ATLAS_ROTATION.comment=:).
 
-option.NETHER_NOISE=Alvilág egének zaja
+option.NETHER_NOISE=Alvilág egének mintázata
 option.NETHER_NOISE.comment=Érdekesebbé teszi az Alvilág égboltját az Alvilág teteje felett.
 value.NETHER_NOISE.0=KI
 value.NETHER_NOISE.1=BE
