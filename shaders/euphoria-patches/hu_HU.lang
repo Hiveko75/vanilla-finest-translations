@@ -43,7 +43,7 @@ option.info3.comment=- A "Profil" beállítás a "Teljesítmény-beállítások"
 
 option.info4=Mi a Forráscsomag-támogatás
 value.info4.0=
-option.info4.comment=- A Forráscsomag-támogatás beállítás határozza meg, hogyan kezeli a shadercsomag a Minecraft különféle blokkjait. - Például az §bIntegratedPBR+§r az aranyblokkot tükröződő felületként kezeli, míg a §elabPBR§r vagy a §eseuspbr§r esetén telepítened kell egy forráscsomagot, amely ezt megmondja a shadernek. - Ha a Forráscsomag-támogatást §aAlap§r értékre állítod, egyetlen blokk sem lesz "különleges", néhány kivételtől (például a víztől) eltekintve.
+option.info4.comment=- A Forráscsomag-támogatás beállítás határozza meg, hogyan kezeli a shadercsomag a Minecraft különféle blokkjait. - Például az §bIntegratedPBR+§r az aranyblokkot tükröződő felületként kezeli, míg a §eLabPBR§r vagy a §eseuspbr§r esetén telepítened kell egy forráscsomagot, amely ezt megmondja a shadernek. - Ha a Forráscsomag-támogatást §aAlap§r értékre állítod, egyetlen blokk sem lesz "különleges", néhány kivételtől (például a víztől) eltekintve.
 
 option.info5=Mik a sárga beállítások
 value.info5.0=
@@ -194,8 +194,8 @@ screen.GLOWING_STUFF_SETTINGS.comment=Beállítások egyéb blokkok fénykibocs�
 screen.OTHER_IPBR_SETTINGS=Egyéb IPBR+ funkciók
 screen.OTHER_IPBR_SETTINGS.comment=Egyéb IntegratedPBR+ beállítások.
 
-screen.CUSTOM_PBR_SETTINGS=labPBR/seuspbr anyagok
-screen.CUSTOM_PBR_SETTINGS.comment=A labPBR/seuspbr funkcióival kapcsolatos beállítások.
+screen.CUSTOM_PBR_SETTINGS=LabPBR/seuspbr anyagok
+screen.CUSTOM_PBR_SETTINGS.comment=A LabPBR/seuspbr funkcióival kapcsolatos beállítások.
 
 screen.LIGHTING_SETTINGS=Megvilágítás
 screen.LIGHTING_SETTINGS.comment=A megvilágítással kapcsolatos beállítások.
@@ -245,11 +245,11 @@ screen.WORLD_OUTLINE_SETTINGS.comment=A választható kontúreffektek beállít�
 
 #Settings
 option.RP_MODE=Forráscsomag-támogatás
-option.RP_MODE.comment=Sok belső számítást megváltoztat, amelyek meghatározzák, hogyan jelennek meg a különböző blokkok és anyagok. §bIntegrated PBR+§r: számított PBR és extra effektek, a legtöbb esetben erősen ajánlott. §aAlap§r: nincs PBR és nincsenek extra effektek. §elabPBR/seuspbr§r: az anyagok a szükséges PBR-forráscsomagokból származnak.
+option.RP_MODE.comment=Sok belső számítást megváltoztat, amelyek meghatározzák, hogyan jelennek meg a különböző blokkok és anyagok. §bIntegrated PBR+§r: számított PBR és extra effektek, a legtöbb esetben erősen ajánlott. §aAlap§r: nincs PBR és nincsenek extra effektek. §eLabPBR/seuspbr§r: az anyagok a szükséges PBR-forráscsomagokból származnak.
 value.RP_MODE.0=§aAlap
 value.RP_MODE.1=§bIntegrated PBR+
 value.RP_MODE.2=§eseuspbr (csomag kell)
-value.RP_MODE.3=§elabPBR (csomag kell)
+value.RP_MODE.3=§eLabPBR (csomag kell)
 
 option.WATER_REFLECT_QUALITY=Víztükröződés minősége
 option.WATER_REFLECT_QUALITY.comment=Az áttetsző felületeken megjelenő tükröződések minőségét állítja. §cKözepes§r: képalapú, sugárkövetéses tükröződések a vízen és az áttetsző felületeken. §eKrumpli§r: a víz és az áttetsző felületek tükröződését egy gyorsabb módszerrel váltja ki, ami bizonyos helyzetekben hibásan nézhet ki. §aKI§r: nincs tükröződés.
@@ -872,9 +872,9 @@ value.CHROMA_ABERRATION.7=7 §c[-]
 value.CHROMA_ABERRATION.8=8 §c[-]
 
 option.IPBR_EMISSIVE_MODE=IPBR+ fénykibocsátás forrása
-option.IPBR_EMISSIVE_MODE.comment=Azt dönti el, mi szabja meg a blokkok világító részeit (fáklyák, ércek, láva…). Csak IPBR+: a shader beépített anyagai. labPBR > IPBR+ és seuspbr > IPBR+: ha egy forráscsomag saját anyagtextúrát (specular) ad egy blokkhoz, annak világító részei felülírják az IPBR+ világítását. §c[-]§r Nem ajánlott ezt a beállítást megváltoztatni, hacsak nem tudod, mit csinálsz.
+option.IPBR_EMISSIVE_MODE.comment=Azt dönti el, mi szabja meg a blokkok világító részeit (fáklyák, ércek, láva…). Csak IPBR+: a shader beépített anyagai. LabPBR > IPBR+ és seuspbr > IPBR+: ha egy forráscsomag saját anyagtextúrát (specular) ad egy blokkhoz, annak világító részei felülírják az IPBR+ világítását. §c[-]§r Nem ajánlott ezt a beállítást megváltoztatni, hacsak nem tudod, mit csinálsz.
 value.IPBR_EMISSIVE_MODE.1=Csak IPBR+
-value.IPBR_EMISSIVE_MODE.3=labPBR > IPBR+
+value.IPBR_EMISSIVE_MODE.3=LabPBR > IPBR+
 value.IPBR_EMISSIVE_MODE.2=seuspbr > IPBR+
 
 option.IPBR_COMPAT_MODE_DEFINE=IPBR+ kompatibilitási mód
@@ -1022,21 +1022,21 @@ option.GLOWING_ARMOR_TRIM=Világító páncéldísz §e[*]§r
 option.GLOWING_ARMOR_TRIM.comment=Világítóvá teszi a páncéldíszeket. §e[*]§r Ez a funkció csak Irisen működik, mert az Optifine nem tudja felismerni a páncéldíszeket.
 
 option.NORMAL_MAP_STRENGTH=Felületi egyenetlenség (forráscsomag)
-option.NORMAL_MAP_STRENGTH.comment=A forráscsomag normáltérképének (felületi egyenetlenség) erőssége: a textúrák domború részletei. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
+option.NORMAL_MAP_STRENGTH.comment=A forráscsomag normáltérképének (felületi egyenetlenség) erőssége: a textúrák domború részletei. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
 
 option.CUSTOM_EMISSION_INTENSITY=Forráscsomag fénykibocsátása
-option.CUSTOM_EMISSION_INTENSITY.comment=A forráscsomag által megadott világító részek erőssége. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
+option.CUSTOM_EMISSION_INTENSITY.comment=A forráscsomag által megadott világító részek erőssége. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
 
 option.POM=§eTérbeli felületmélység (POM)§r
-option.POM.comment=Térbeli felületmélység (POM, Parallax Occlusion Mapping): 3D hatást kapcsol be a felületeken. §c[-]§r Ez a hatás súlyosan ronthatja a teljesítményt. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
+option.POM.comment=Térbeli felületmélység (POM, Parallax Occlusion Mapping): 3D hatást kapcsol be a felületeken. §c[-]§r Ez a hatás súlyosan ronthatja a teljesítményt. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
 value.POM.false=KI
 value.POM.true=BE §c[-]
 
 option.POM_DEPTH=POM mélysége
-option.POM_DEPTH.comment=A POM mélységét állítja. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
+option.POM_DEPTH.comment=A POM mélységét állítja. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
 
 option.POM_QUALITY=§ePOM minősége§r
-option.POM_QUALITY.comment=A POM élességét/pontosságát állítja. §c[-]§r A 200-nál magasabb értékek súlyosan ronthatják a teljesítményt. §e[*]§r A 100-nál alacsonyabb értékek a "POM megvilágítási módja" beállítást "Sima" értékre kényszerítik. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
+option.POM_QUALITY.comment=A POM élességét/pontosságát állítja. §c[-]§r A 200-nál magasabb értékek súlyosan ronthatják a teljesítményt. §e[*]§r A 100-nál alacsonyabb értékek a "POM megvilágítási módja" beállítást "Sima" értékre kényszerítik. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
 value.POM_QUALITY.16=16 §e[*]
 value.POM_QUALITY.32=32 §e[*]
 value.POM_QUALITY.64=64 §e[*]
@@ -1044,7 +1044,7 @@ value.POM_QUALITY.256=256 §c[-]
 value.POM_QUALITY.512=512 §c[-]
 
 option.POM_DISTANCE=§ePOM távolsága§r
-option.POM_DISTANCE.comment=Azt állítja be, milyen messzire számolja a játék a POM-ot. §e[*]§r Ajánlott ezt az értéket 50 alatt tartani, mert így egy kicsit javul a teljesítmény. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
+option.POM_DISTANCE.comment=Azt állítja be, milyen messzire számolja a játék a POM-ot. §e[*]§r Ajánlott ezt az értéket 50 alatt tartani, mert így egy kicsit javul a teljesítmény. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
 value.POM_DISTANCE.64=64 §e[*]
 value.POM_DISTANCE.128=128 §e[*]
 value.POM_DISTANCE.256=256 §e[*]
@@ -1060,7 +1060,7 @@ option.POM_ALLOW_CUTOUT=§ePOM kivágott felületeken §c[-]§r
 option.POM_ALLOW_CUTOUT.comment=Lehetővé teszi, hogy a POM a blokkok kivágott részein is működjön (például a levelek résein). §c[-]§r Ez a hatás súlyosan ronthatja a teljesítményt.
 
 option.DIRECTIONAL_BLOCKLIGHT=§eIrányított blokkfény§r
-option.DIRECTIONAL_BLOCKLIGHT.comment=A felület normálja alapján mélységet ad a blokkfénynek. §c[-]§r Bizonyos helyzetekben képhibákat okozhat. §c[-]§r Ez a hatás ronthatja a teljesítményt. §e[*]§r A Forráscsomag-támogatás beállításnak labPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
+option.DIRECTIONAL_BLOCKLIGHT.comment=A felület normálja alapján mélységet ad a blokkfénynek. §c[-]§r Bizonyos helyzetekben képhibákat okozhat. §c[-]§r Ez a hatás ronthatja a teljesítményt. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
 value.DIRECTIONAL_BLOCKLIGHT.0=KI
 value.DIRECTIONAL_BLOCKLIGHT.3=Finom §c[-]
 value.DIRECTIONAL_BLOCKLIGHT.7=Normál §c[-]
@@ -2909,7 +2909,7 @@ option.REFLECTION_RESPONSIVENESS.comment=A tükröződések gyorsabban reagálna
 value.REFLECTION_RESPONSIVENESS.0.0=Alapértelmezett
 
 option.BETTER_LABPBR=Továbbfejlesztett LabPBR
-option.BETTER_LABPBR.comment=Javítja a labPBR anyagok megjelenését, hogy jobban megfeleljenek annak, amit a forráscsomag készítője elképzelt. §e[*]§r Ez a beállítás csak akkor működik, ha a "Forráscsomag-támogatás" értéke LabPBR
+option.BETTER_LABPBR.comment=Javítja a LabPBR anyagok megjelenését, hogy jobban megfeleljenek annak, amit a forráscsomag készítője elképzelt. §e[*]§r Ez a beállítás csak akkor működik, ha a "Forráscsomag-támogatás" értéke LabPBR
 
 option.BETTER_LABPBR_REFLECTIONS=Jobb tükröződések
 option.BETTER_LABPBR_REFRACTIONS=Fénytörés támogatása

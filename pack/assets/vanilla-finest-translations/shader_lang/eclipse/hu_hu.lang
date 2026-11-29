@@ -958,14 +958,14 @@ option.AEROCHROME_WOOL_ENABLED.comment = Technikailag a gyapjúból készült do
 
 option.EMISSIVE_ORES = Világító ércek
     value.EMISSIVE_ORES.0 = KI
-    value.EMISSIVE_ORES.1 = BE (nem írja felül a labPBR fénykibocsátást)
-    value.EMISSIVE_ORES.2 = BE (felülírja a labPBR fénykibocsátást)
+    value.EMISSIVE_ORES.1 = BE (nem írja felül a LabPBR fénykibocsátást)
+    value.EMISSIVE_ORES.2 = BE (felülírja a LabPBR fénykibocsátást)
 option.EMISSIVE_ORES_STRENGTH = Ércek fénykibocsátása
 
 option.EMISSIVE_TRIMS = Világító páncéldíszek
     value.EMISSIVE_TRIMS.0 = KI
-    value.EMISSIVE_TRIMS.1 = BE (nem írja felül a labPBR fénykibocsátást)
-    value.EMISSIVE_TRIMS.2 = BE (felülírja a labPBR fénykibocsátást)
+    value.EMISSIVE_TRIMS.1 = BE (nem írja felül a LabPBR fénykibocsátást)
+    value.EMISSIVE_TRIMS.2 = BE (felülírja a LabPBR fénykibocsátást)
 option.EMISSIVE_TRIMS_STRENGTH = Páncéldíszek fénykibocsátása
 
 option.PLANET_CURVATURE = Bolygógörbület §c(VOXYVAL NEM MŰKÖDIK!)

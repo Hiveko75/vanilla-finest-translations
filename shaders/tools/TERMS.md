@@ -7,7 +7,7 @@ check this list, so if you think a choice below is wrong, still use it and say s
 ## Kept as they are (names, abbreviations)
 Complementary, Complementary Shaders, Reimagined, Unbound, Euphoria Patches, EP, EuphoriaPatcher, BSL, Iris,
 Sodium, OptiFine, Voxy, Distant Horizons, Photonics, WindLink, Modrinth, Patreon, Discord, Github, EminGT,
-SpacEagle17, Capt Tatsu and every other person's name; IntegratedPBR+, IPBR+, labPBR, seuspbr, PBR, SSAO, FXAA,
+SpacEagle17, Capt Tatsu and every other person's name; IntegratedPBR+, IPBR+, LabPBR, seuspbr, PBR, SSAO, FXAA,
 TAA, POM, SSS, ACT, WSR, GI, GN, CT, SO, RGB, HDR, FPS, ReSTIR, Catmull-Rom; tonemap names (ACES, ACES
 Red Modified, AgX, Burgess, Lottes, Uncharted 2 - Filmic, Reinhard2, Filmic, Gran Turismo, Uchimura, Complementary
 Default, BSL/Complementary); bokeh, skybox (buttons only; in tooltips "égbolt", or "egyéni
