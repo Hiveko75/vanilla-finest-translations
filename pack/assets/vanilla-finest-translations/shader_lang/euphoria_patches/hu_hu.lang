@@ -2062,8 +2062,8 @@ value.NETHER_PORTAL_VARIATION.2=Lila űr
 option.BIOME_COLORED_NETHER_PORTALS=Kaméleon Nether-portálok
 option.BIOME_COLORED_NETHER_PORTALS.comment=Az Alvilágban lévő Nether-portálok színe attól függ, hogy éppen melyik biomban vagy.
 
-option.NETHER_PORTAL_NOISE=Nether-portál zaja
-option.NETHER_PORTAL_NOISE.comment=Zajt ad a Nether-portál textúrájához, amitől mozgalmasabbnak látszik.
+option.NETHER_PORTAL_NOISE=Nether-portál mintázata
+option.NETHER_PORTAL_NOISE.comment=Változó mintázatot ad a Nether-portál textúrájához, amitől mozgalmasabbnak látszik.
 value.NETHER_PORTAL_NOISE.0=KI
 value.NETHER_PORTAL_NOISE.1=Normál
 value.NETHER_PORTAL_NOISE.2=Pixeles
