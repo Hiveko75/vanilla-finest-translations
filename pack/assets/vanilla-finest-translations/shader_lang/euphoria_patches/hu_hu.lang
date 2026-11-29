@@ -440,7 +440,7 @@ option.CLOUD_B=Felhők – kék
 option.CLOUD_UNBOUND_AMOUNT=Felhők mennyisége
 option.CLOUD_UNBOUND_AMOUNT.comment=Az Unbound felhők mennyiségét állítja.
 
-option.CLOUD_UNBOUND_SIZE_MULT=Felhők aprósága §c[-]§r
+option.CLOUD_UNBOUND_SIZE_MULT=Felhők aprózottsága §c[-]§r
 option.CLOUD_UNBOUND_SIZE_MULT.comment=Az Unbound felhők méretét állítja. A magasabb értékek kisebb felhőket adnak. §c[-]§r Ha megváltoztatod ezt a beállítást, kikapcsol a Complementary "felhők szinkronizálása az azonos szerveren lévő játékosok között" funkciója.
 
 option.CLOUD_UNBOUND_RAIN_ADD=Többletfelhő esőben
@@ -499,8 +499,8 @@ option.END_FLASHES.comment=Bekapcsolja a Minecraft 1.21.9-ben bevezetett "End-vi
 option.END_BEAM_CENTER_ALT=End-sugarak középmagassága
 option.END_BEAM_CENTER_ALT.comment=Azt állítja be, hogy a világ melyik y-szintje legyen az End-sugarak középmagassága.
 
-option.END_BEAM_HEIGHT=End-sugarak magassága
-option.END_BEAM_HEIGHT.comment=Az End-sugarak tényleges magasságát állítja.
+option.END_BEAM_HEIGHT=End-sugarak hossza
+option.END_BEAM_HEIGHT.comment=Azt állítja be, milyen hosszúak az End-sugarak függőlegesen.
 
 option.TM_EXPOSURE=Általános fényerő
 option.TM_EXPOSURE.comment=Más néven "Tónusleképezés expozíciója". A teljes kép általános fényerejét állítja.
@@ -1804,8 +1804,8 @@ option.END_BEAM_POW=Sugárerősség
 option.END_BEAM_POW.comment=A sugarak hatványkitevőjét állítja. Magasabb értéknél kevésbé intenzívek, alacsonyabbnál intenzívebbek.
 option.END_BEAM_DIRECTION_BIAS=Függőleges irányeltolás
 option.END_BEAM_DIRECTION_BIAS.comment=Azt szabályozza, hogy a sugarak a közepüktől melyik irányba húzzanak inkább. -100-nál lefelé, 100-nál felfelé, 0-nál pedig tükrözve, mindkét irányba egyformán.
-option.END_BEAM_FLASH_HEIGHT_MULTIPLIER=Sugármagasság villanáskor
-option.END_BEAM_FLASH_HEIGHT_MULTIPLIER.comment=Az End-sugarak magasságát állítja az End-villanások alatt.
+option.END_BEAM_FLASH_HEIGHT_MULTIPLIER=Sugárhossz villanáskor
+option.END_BEAM_FLASH_HEIGHT_MULTIPLIER.comment=Az End-sugarak hosszát állítja az End-villanások alatt.
 option.END_BEAM_FLASH_POW_MULTIPLIER=Sugárerősség villanáskor
 option.END_BEAM_FLASH_POW_MULTIPLIER.comment=Az End-sugarak hatványkitevőjét állítja az End-villanások alatt.
 option.END_BEAM_FLASH_NARROWNESS=Villanási sáv keskenysége

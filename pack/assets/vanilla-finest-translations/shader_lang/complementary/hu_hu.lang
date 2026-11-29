@@ -386,7 +386,7 @@ option.CLOUD_B=Felhők – kék
 option.CLOUD_UNBOUND_AMOUNT=Felhők mennyisége
 option.CLOUD_UNBOUND_AMOUNT.comment=Az Unbound felhők mennyiségét állítja.
 
-option.CLOUD_UNBOUND_SIZE_MULT=Felhők aprósága §c[-]§r
+option.CLOUD_UNBOUND_SIZE_MULT=Felhők aprózottsága §c[-]§r
 option.CLOUD_UNBOUND_SIZE_MULT.comment=Az Unbound felhők méretét állítja. A magasabb értékek kisebb felhőket adnak. §c[-]§r Ha megváltoztatod ezt a beállítást, kikapcsol a Complementary "felhők szinkronizálása az azonos szerveren lévő játékosok között" funkciója.
 
 option.CLOUD_UNBOUND_RAIN_ADD=Többletfelhő esőben
@@ -445,8 +445,8 @@ option.END_FLASHES.comment=Bekapcsolja a Minecraft 1.21.9-ben bevezetett "End-vi
 option.END_BEAM_CENTER_ALT=End-sugarak középmagassága
 option.END_BEAM_CENTER_ALT.comment=Azt állítja be, hogy a világ melyik y-szintje legyen az End-sugarak középmagassága.
 
-option.END_BEAM_HEIGHT=End-sugarak magassága
-option.END_BEAM_HEIGHT.comment=Az End-sugarak tényleges magasságát állítja.
+option.END_BEAM_HEIGHT=End-sugarak hossza
+option.END_BEAM_HEIGHT.comment=Azt állítja be, milyen hosszúak az End-sugarak függőlegesen.
 
 option.TM_EXPOSURE=Általános fényerő
 option.TM_EXPOSURE.comment=Más néven "Tónusleképezés expozíciója". A teljes kép általános fényerejét állítja.
