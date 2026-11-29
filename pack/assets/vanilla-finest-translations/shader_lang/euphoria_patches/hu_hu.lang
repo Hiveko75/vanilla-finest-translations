@@ -523,7 +523,7 @@ option.T_SATURATION.comment=A kép általános színességét állítja.
 option.T_VIBRANCE=Halványabb színek telítettsége
 option.T_VIBRANCE.comment=Más néven "Vibrance". A kép színességét állítja, de az eleve színes pixelekre kevésbé hat.
 
-option.TM_DARK_DESATURATION=Színtelenítés sötétben
+option.TM_DARK_DESATURATION=Színhalványítás sötétben
 option.TM_DARK_DESATURATION.comment=Azt állítja be, mennyire csökkenjen a színek telítettsége a sötétebb területeken.
 
 option.TM_WHITE_PATH=Kifehéredés mértéke
@@ -1343,9 +1343,9 @@ screen.STARS_OVERWORLD=Csillagok
 screen.SHOOTING_STARS_SETTINGS=Hullócsillagok
 screen.STAR_COLORS_OW=Csillagok színei
 screen.RAIN_SETTINGS=Eső
-screen.NIGHT_DESATURATION_SETTINGS=Színtelenítés sötétben
-screen.MOON_PHASED_DESATURATION_SETTINGS=Színtelenítés holdfázis szerint
-screen.MOON_PHASED_DESATURATION_SETTINGS.comment=A színtelenítés mértékét az aktuális holdfázishoz igazítja.
+screen.NIGHT_DESATURATION_SETTINGS=Színhalványítás sötétben
+screen.MOON_PHASED_DESATURATION_SETTINGS=Színhalványítás holdfázis szerint
+screen.MOON_PHASED_DESATURATION_SETTINGS.comment=A színhalványítás mértékét az aktuális holdfázishoz igazítja.
 screen.NIGHT_NEBULA_SETTINGS=Éjszakai csillagköd
 screen.NIGHT_NEBULA_COLOR_SETTINGS=Színek
 screen.NEBULA_STAR_SETTINGS=Csillagköd csillagai
@@ -2299,7 +2299,7 @@ value.SEASON_TRANSITION_START.3=Évszak 75%-ánál
 value.SEASON_TRANSITION_START.4=Évszak 80%-ánál
 value.SEASON_TRANSITION_START.9=Évszak 90%-ánál
 
-option.SEASON_COLOR_DESATURATION=Színtelenítés
+option.SEASON_COLOR_DESATURATION=Színhalványítás
 option.SEASON_COLOR_DESATURATION.comment=Az évszakok beállításaihoz tartozó tél és ősz idején csökkenti a környezet színeinek telítettségét.
 
 option.SNOW_CONDITION=Hó feltétele
@@ -2822,7 +2822,7 @@ option.SITUATIONAL_GLOWING_TRIMS.comment=A páncéldíszek csak barlangban és �
 option.DO_IPBR_LIGHTS=ACT IPBR-fények
 option.DO_IPBR_LIGHTS.comment=Ezzel a beállítással azok a blokkok is fényt bocsátanak ki, amelyek a játékban nem fényforrások, de a shader világítóvá teszi őket. (Ajánlott: BE)
 
-option.NIGHT_DESATURATION=Színtelenítés sötétben
+option.NIGHT_DESATURATION=Színhalványítás sötétben
 option.NIGHT_DESATURATION.comment=Sötét helyeken csökkenti a környezet színeinek telítettségét.
 
 option.NIGHT_DESATURATION_OW=Intenzitása a Felszíni világban
@@ -2837,39 +2837,39 @@ option.NIGHT_DESATURATION_END=Intenzitása az Endben
 value.NIGHT_DESATURATION_END.0=KI
 value.NIGHT_DESATURATION_END.300=Fekete-fehér
 
-option.NIGHT_CAVE_DESATURATION=Színtelenítés barlangokban
+option.NIGHT_CAVE_DESATURATION=Színhalványítás barlangokban
 option.NIGHT_CAVE_DESATURATION.comment=Barlangokban csökkenti a környezet színeinek telítettségét.
 value.NIGHT_CAVE_DESATURATION.0=KI
 
 option.NIGHT_DESATURATION_REMOVE_NEAR_LIGHTS=Nincs fények közelében
-option.NIGHT_DESATURATION_REMOVE_NEAR_LIGHTS.comment=Fényforrások közelében nincs színtelenítés.
+option.NIGHT_DESATURATION_REMOVE_NEAR_LIGHTS.comment=Fényforrások közelében nincs színhalványítás.
 option.NIGHT_DESATURATION_REMOVE_LIGHTS_IN_HAND=Nincs, ha fényforrást tartasz
-option.NIGHT_DESATURATION_REMOVE_LIGHTS_IN_HAND.comment=Nincs színtelenítés, ha fényforrást tartasz a kezedben.
+option.NIGHT_DESATURATION_REMOVE_LIGHTS_IN_HAND.comment=Nincs színhalványítás, ha fényforrást tartasz a kezedben.
 option.NIGHT_DESATURATION_REMOVE_NIGHT_VISION=Nincs éjjellátással
-option.NIGHT_DESATURATION_REMOVE_NIGHT_VISION.comment=Nincs színtelenítés, ha éjjellátás hat rád.
-option.PURKINJE_RENDER_DISTANCE_FADE=Színtelenítés a távolban
-option.PURKINJE_RENDER_DISTANCE_FADE.comment=A távolban a fényforrások nem csökkentik a színtelenítést. Minél nagyobb az érték, annál közelebbről érvényes ez. 0: nincs hatása.
-option.PURKINJE_RENDER_DISTANCE_FADE_NETHER=Színtelenítés a távolban – Alvilág
-option.PURKINJE_RENDER_DISTANCE_FADE_NETHER.comment=A távolban a fényforrások nem csökkentik a színtelenítést. Minél nagyobb az érték, annál közelebbről érvényes ez. 0: nincs hatása.
-option.PURKINJE_RENDER_DISTANCE_FADE_END=Színtelenítés a távolban – End
-option.PURKINJE_RENDER_DISTANCE_FADE_END.comment=A távolban a fényforrások nem csökkentik a színtelenítést. Minél nagyobb az érték, annál közelebbről érvényes ez. 0: nincs hatása.
+option.NIGHT_DESATURATION_REMOVE_NIGHT_VISION.comment=Nincs színhalványítás, ha éjjellátás hat rád.
+option.PURKINJE_RENDER_DISTANCE_FADE=Színhalványítás a távolban
+option.PURKINJE_RENDER_DISTANCE_FADE.comment=A távolban a fényforrások nem csökkentik a színhalványítást. Minél nagyobb az érték, annál közelebbről érvényes ez. 0: nincs hatása.
+option.PURKINJE_RENDER_DISTANCE_FADE_NETHER=Színhalványítás a távolban – Alvilág
+option.PURKINJE_RENDER_DISTANCE_FADE_NETHER.comment=A távolban a fényforrások nem csökkentik a színhalványítást. Minél nagyobb az érték, annál közelebbről érvényes ez. 0: nincs hatása.
+option.PURKINJE_RENDER_DISTANCE_FADE_END=Színhalványítás a távolban – End
+option.PURKINJE_RENDER_DISTANCE_FADE_END.comment=A távolban a fényforrások nem csökkentik a színhalványítást. Minél nagyobb az érték, annál közelebbről érvényes ez. 0: nincs hatása.
 option.NO_PURKINJE_IN_SKYBOX=Nincs a skyboxon
 
-option.MOON_PHASE_INF_PURKINJE=Színtelenítés holdfázis szerint
-option.MOON_PHASED_DESATURATION_SETTINGS.comment=A színtelenítés mértékét az aktuális holdfázishoz igazítja.
+option.MOON_PHASE_INF_PURKINJE=Színhalványítás holdfázis szerint
+option.MOON_PHASED_DESATURATION_SETTINGS.comment=A színhalványítás mértékét az aktuális holdfázishoz igazítja.
 
 option.MOON_PHASE_FULL_PURKINJE=Telihold
-option.MOON_PHASE_FULL_PURKINJE.comment=A színtelenítés erőssége teliholdkor (a legvilágosabb holdfázis).
+option.MOON_PHASE_FULL_PURKINJE.comment=A színhalványítás erőssége teliholdkor (a legvilágosabb holdfázis).
 value.MOON_PHASE_FULL_PURKINJE.0=KI
 value.MOON_PHASE_FULL_PURKINJE.300=Fekete-fehér
 
 option.MOON_PHASE_PARTIAL_PURKINJE=Növő és fogyó hold
-option.MOON_PHASE_PARTIAL_PURKINJE.comment=A színtelenítés erőssége a telihold és az újhold közötti összes holdfázisban. A Minecraftban ezt a fázist látod a legtöbbször.
+option.MOON_PHASE_PARTIAL_PURKINJE.comment=A színhalványítás erőssége a telihold és az újhold közötti összes holdfázisban. A Minecraftban ezt a fázist látod a legtöbbször.
 value.MOON_PHASE_PARTIAL_PURKINJE.0=KI
 value.MOON_PHASE_PARTIAL_PURKINJE.300=Fekete-fehér
 
 option.MOON_PHASE_DARK_PURKINJE=Újhold
-option.MOON_PHASE_DARK_PURKINJE.comment=A színtelenítés erőssége újholdkor (a legsötétebb holdfázis).
+option.MOON_PHASE_DARK_PURKINJE.comment=A színhalványítás erőssége újholdkor (a legsötétebb holdfázis).
 value.MOON_PHASE_DARK_PURKINJE.0=KI
 value.MOON_PHASE_DARK_PURKINJE.300=Fekete-fehér
 
