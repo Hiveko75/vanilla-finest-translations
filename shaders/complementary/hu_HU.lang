@@ -1044,7 +1044,7 @@ option.WAVING_LILY_PAD.comment=Mozgást ad a tavirózsáknak és a békapetékne
 option.WAVING_WATER_VERTEX=Hullámzó víz magassága
 option.WAVING_WATER_VERTEX.comment=Mozgatja a víz felszínének helyzetét, hogy a szelet utánozza. §e[*]§r Ez a beállítás nem függ össze a "Hullámerősség" beállítással.
 
-option.WATER_NOISE_COLORING=Hullámzó víz fényereje
+option.WATER_NOISE_COLORING=Hullámzó víz árnyékolása
 option.WATER_NOISE_COLORING.comment=Enyhe színeltéréseket ad az óceánoknak, amitől hullámosabbnak látszanak. §e[*]§r A "Részletesség szerint" azt jelenti, hogy ezt a beállítást a Teljesítmény-beállítások "Részletesség" beállítása határozza meg, amíg meg nem változtatod.
 value.WATER_NOISE_COLORING.-1=§aRészletesség szerint
 value.WATER_NOISE_COLORING.0=§aKI
