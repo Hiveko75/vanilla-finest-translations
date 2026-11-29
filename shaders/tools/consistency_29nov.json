@@ -443,7 +443,8 @@
   "screen.BETTER_LABPBR_SETTINGS": "Továbbfejlesztett LabPBR",
   "option.SKYLIGHT_SSS.comment": "Égbolt fényének átszűrődése (SSS, Subsurface Scattering). A leveleken, növényeken és más áttetsző anyagokon átvilágít az égbolt fénye, ezért ragyogni látszanak; ez leginkább akkor látható, ha alulról nézel fel rájuk. Mindig be van kapcsolva, ha a \"Továbbfejlesztett LabPBR\" menüben a \"Fény átszűrődése (SSS)\" be van kapcsolva. §e[*]§r Ez a beállítás csak akkor működik, ha a \"Fény átszűrődése (SSS)\" be van kapcsolva, és csak a Felszíni világban.",
   "option.BLOCKLIGHT_SSS.comment": "Blokkok fényének átszűrődése (SSS, Subsurface Scattering). A leveleken, növényeken és más áttetsző anyagokon átvilágítanak a mögöttük lévő blokkfényforrások, ezért ragyogni látszanak, és enyhén a fény színét is felveszik. Mindig be van kapcsolva, ha a \"Továbbfejlesztett LabPBR\" menüben a \"Fény átszűrődése (SSS)\" be van kapcsolva. §e[*]§r Ez a beállítás csak akkor működik, ha a \"Fény átszűrődése (SSS)\" és a \"Színes megvilágítás\" be van kapcsolva.",
-  "option.BETTER_LABPBR": "Továbbfejlesztett LabPBR"
+  "option.BETTER_LABPBR": "Továbbfejlesztett LabPBR",
+  "option.BETTER_LABPBR.comment": "Javítja a labPBR anyagok megjelenését, hogy jobban megfeleljenek annak, amit a forráscsomag készítője elképzelt. §e[*]§r Ez a beállítás csak akkor működik, ha a \"Forráscsomag-támogatás\" értéke LabPBR"
  },
  "mellow": {
   "option.BLOOM_CURVE.comment": "Azt szabályozza, mennyire járulnak hozzá a ragyogáshoz a halvány pixelek a fényesekhez képest",

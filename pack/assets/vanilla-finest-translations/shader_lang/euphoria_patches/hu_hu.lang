@@ -2909,7 +2909,7 @@ option.REFLECTION_RESPONSIVENESS.comment=A tükröződések gyorsabban reagálna
 value.REFLECTION_RESPONSIVENESS.0.0=Alapértelmezett
 
 option.BETTER_LABPBR=Továbbfejlesztett LabPBR
-option.BETTER_LABPBR.comment=Úgy változtatja meg a LabPBR anyagok megjelenését, hogy jobban megfeleljenek annak, amit a forráscsomag készítője elképzelt. §e[*]§r Ez a beállítás csak akkor működik, ha a "Forráscsomag-támogatás" értéke LabPBR
+option.BETTER_LABPBR.comment=Javítja a labPBR anyagok megjelenését, hogy jobban megfeleljenek annak, amit a forráscsomag készítője elképzelt. §e[*]§r Ez a beállítás csak akkor működik, ha a "Forráscsomag-támogatás" értéke LabPBR
 
 option.BETTER_LABPBR_REFLECTIONS=Jobb tükröződések
 option.BETTER_LABPBR_REFRACTIONS=Fénytörés támogatása
