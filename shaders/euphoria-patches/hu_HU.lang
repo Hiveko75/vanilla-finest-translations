@@ -2665,8 +2665,8 @@ option.SKYLIGHT_SSS.comment=Égbolt fényének átszűrődése (SSS, Subsurface 
 option.BLOCKLIGHT_SSS=SSS a blokkok fényéből
 option.BLOCKLIGHT_SSS.comment=Blokkok fényének átszűrődése (SSS, Subsurface Scattering). A leveleken, növényeken és más áttetsző anyagokon átvilágítanak a mögöttük lévő blokkfényforrások, ezért ragyogni látszanak, és enyhén a fény színét is felveszik. Mindig be van kapcsolva, ha a "Jobb LabPBR" menüben a "Fény átszűrődése (SSS)" be van kapcsolva. §e[*]§r Ez a beállítás csak akkor működik, ha a "Fény átszűrődése (SSS)" és a "Színes megvilágítás" be van kapcsolva.
 
-option.PIXEL_WATER=Pixeles vízfelszín
-option.PIXEL_WATER.comment=A shader saját, algoritmikusan generált pixeles vízfelületet rajzol a játéké helyett.
+option.PIXEL_WATER=Pixeles vízfelület
+option.PIXEL_WATER.comment=A shader saját, algoritmikusan generált pixeles textúrát rajzol a játéké helyett.
 value.PIXEL_WATER.0=KI
 value.PIXEL_WATER.1=BE
 
