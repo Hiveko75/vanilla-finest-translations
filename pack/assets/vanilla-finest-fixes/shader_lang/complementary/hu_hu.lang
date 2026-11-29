@@ -294,8 +294,8 @@ value.COLORED_LIGHTING.512=§4§l§n§o16 chunk
 value.COLORED_LIGHTING.768=§4§l§n§o24 chunk §r§c[-]
 value.COLORED_LIGHTING.1024=§4§k-§r§4§l§n§o32 chunk§r§4§k- §r§c[-]
 
-option.WORLD_SPACE_REFLECTIONS=Térbeli tükröződések §e[*]§r
-option.WORLD_SPACE_REFLECTIONS.comment=A tükröződéseket a képernyőn látható kép helyett a 3D világból számítja ki. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színkövetés be van kapcsolva a Teljesítmény-beállításokban, és a rendszered támogatja. §e[*]§r Az effekt legnagyobb távolsága a Fejlett színkövetés távolságától függ, de technikai okokból belsőleg legfeljebb 16 chunk lehet. §c[-]§r Ez az effekt súlyosan ronthatja a teljesítményt, különösen a Fejlett színkövetés nagyobb távolságainál. §c[-]§r A térbeli tükröződéseknél többféle hiba is előfordulhat modokkal vagy forráscsomagokkal.
+option.WORLD_SPACE_REFLECTIONS=Térbeli tükröződések (WSR) §e[*]§r
+option.WORLD_SPACE_REFLECTIONS.comment=Térbeli tükröződések (World Space Reflections): a tükröződéseket a képernyőn látható kép helyett a 3D világból számítja ki. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színkövetés be van kapcsolva a Teljesítmény-beállításokban, és a rendszered támogatja. §e[*]§r Az effekt legnagyobb távolsága a Fejlett színkövetés távolságától függ, de technikai okokból belsőleg legfeljebb 16 chunk lehet. §c[-]§r Ez az effekt súlyosan ronthatja a teljesítményt, különösen a Fejlett színkövetés nagyobb távolságainál. §c[-]§r A térbeli tükröződéseknél többféle hiba is előfordulhat modokkal vagy forráscsomagokkal.
 value.WORLD_SPACE_REFLECTIONS.-1=§aKI
 value.WORLD_SPACE_REFLECTIONS.1=§4§l§n§oBE
 
