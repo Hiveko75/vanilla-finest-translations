@@ -5,6 +5,9 @@
 - First version, made from the mods of the Vanilla Finest 26.3 pack: the texts players see first (video
   settings, Xaero's Minimap and World Map, Jade and tooltips, menus and screens, key bindings, Mod Menu),
   and the Dungeons and Taverns and Chat Reporting Helper resource packs.
+- Data pack advancements in Hungarian (with Vanilla Finest Fixes 1.0.1 on 26.3): All Mob Heads' 662 head names,
+  its collections and drop chances, and the info tabs of Mini Blocks, Almost Double Shulker Shells, Players Drop
+  Heads and Wandering Trader Microblocks (`assets/vanilla_finest/lang/hu_hu.json`, keys `vanilla-finest-fixes.dp.<English>`).
 - Chat messages: Axiom's tips and server notices (33, with Vanilla Finest Fixes 1.0.1 on 26.3), the Vanilla
   Finest profile data packs' two messages, and No Creative in Survival's warning.
 - Video Settings colours: Particles "Minden" is green, Texture Filtering "Nincs" is red. In English ("All", "None")
