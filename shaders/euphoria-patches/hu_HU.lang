@@ -390,7 +390,7 @@ option.ATM_FOG_ALTITUDE.comment=Azt a magasságot határozza meg, ahol a légkö
 option.CAVE_FOG=Barlangi köd
 option.CAVE_FOG.comment=Extra ködöt kapcsol be a mélyen a föld alatt lévő területeken.
 
-option.LIGHTSHAFT_BEHAVIOUR=Fénynyalábok módja
+option.LIGHTSHAFT_BEHAVIOUR=Fénynyalábok
 option.LIGHTSHAFT_BEHAVIOUR.comment=A fénynyalábok viselkedését határozza meg. §a[+]§r A jelenetfüggő fénynyalábok automatikusan váltanak a hagyományos és az extrém mód között, hogy a legjobb eredményt adják. §c[-]§r Az extrém mód általános játékhoz nem ajánlott, és súlyosan ronthatja a teljesítményt.
 value.LIGHTSHAFT_BEHAVIOUR.0=KI
 value.LIGHTSHAFT_BEHAVIOUR.1=Jelenetfüggő §a[+]
