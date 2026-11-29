@@ -491,7 +491,8 @@
   "screen.WATER_WAVE_SETTINGS.comment": "Beállítások a víz felszínének irányát módosító hullámok testreszabásához. §e[*]§r Ezek a beállítások csak akkor működnek, ha a Víz stílusa \"Reimagined + hullámok\" vagy \"Unbound\".",
   "option.WATER_BUMPINESS.comment": "A víz felszínének irányát módosító hullámok intenzitását állítja.",
   "option.WATER_SPEED_MULT.comment": "A víz felszínének irányát módosító hullámok mozgási sebességét állítja.",
-  "option.WATER_SIZE_MULT.comment": "Azt állítja be, mekkorának látszanak a víz felszínének irányát módosító hullámok."
+  "option.WATER_SIZE_MULT.comment": "Azt állítja be, mekkorának látszanak a víz felszínének irányát módosító hullámok.",
+  "option.BETTER_LABPBR_POM_PUDDLES.comment": "Az eső megtölti a blokkok mélyedéseit ott, ahol a felület térbeli felületmélységet (POM) használ. A POM (Parallax Occlusion Mapping) 3D hatású mélységet ad a forráscsomag textúráinak. §e[*]§r Ez a beállítás csak akkor működik, ha a \"Forráscsomag-támogatás\" értéke LabPBR, és a \"Térbeli felületmélység (POM)\" be van kapcsolva."
  },
  "mellow": {
   "option.BLOOM_CURVE.comment": "Azt szabályozza, mennyire járulnak hozzá a ragyogáshoz a halvány pixelek a fényesekhez képest",
