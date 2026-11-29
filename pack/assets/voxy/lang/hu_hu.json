@@ -23,7 +23,7 @@
   "voxy.config.general.environmental_fog.fade": "Csak halványítás",
   "voxy.config.general.environmental_fog.off": "KI",
   "voxy.config.general.ssao_mode": "SSAO-mód",
-  "voxy.config.general.ssao_mode.tooltip": "A képernyőtérbeli környezeti árnyékolás (SSAO) módja (az Auto igyekszik a legjobb lehetőséget választani úgy, hogy közben kíméli a teljesítményt)",
+  "voxy.config.general.ssao_mode.tooltip": "A képalapú környezeti árnyékolás (SSAO) módja (az Auto igyekszik a legjobb lehetőséget választani úgy, hogy közben kíméli a teljesítményt)",
   "voxy.config.general.ssao_mode.auto": "Auto",
   "voxy.config.general.ssao_mode.basic": "Alap",
   "voxy.config.general.ssao_mode.better": "Jobb",
