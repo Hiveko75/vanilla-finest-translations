@@ -25,7 +25,7 @@
   "option.INDIRECT_SSS_ABSORBANCE_AMOUNT.comment": " §bⓘ Mi ez?§r Állítsd be, mennyire legyen színes a megvilágítás, ahogy a fény mélyebbre hatol a blokkba. §a⚠ TELJESÍTMÉNYIGÉNY:§r semmi",
   "option.LONG_RANGE_SSRT.comment": "Kapcsold be vagy ki a nagy hatótávú képalapú sugárkövetést. Ezzel az SSRT megvilágítás SOKKAL messzebbre jut el a jelenetben onnan, ahol visszaverődik vagy árnyékot vet. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon magas",
   "option.LOW_HEALTH_EFFECT_START.comment": " §bⓘ Mi ez?§r Ez a lüktető vörös színhatás, amely alacsony életerőnél jelenik meg. Állítsd be, mekkora életerő alatt kapcsoljon be ez a képernyőhatás. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon-nagyon alacsony",
-  "option.LPV_NORMAL_STRENGTH.comment": " Állítsd be, mennyire hassanak a felületi normálok a megvilágítás irányára.",
+  "option.LPV_NORMAL_STRENGTH.comment": "Állítsd be, mennyire hasson a felületi egyenetlenség a megvilágítás irányára.",
   "option.LPV_SATURATION.comment": " Állítsd be, mennyire erős legyen a színes megvilágítás színe.",
   "option.LPV_SIZE.comment": " Állítsd be a színes megvilágítás térfogatának méretét.",
   "option.LPV_TINT_SATURATION.comment": " Állítsd be, mennyire erős legyen az áttetsző dolgokon, például festett üvegen áthaladó színes megvilágítás színe.",
@@ -89,7 +89,9 @@
   "option.VL_RENDERING_RESOLUTION_SCALE.comment": "§bⓘ Mi ez?§r Állítsd be, hogy a térfogati hatások (felhők, köd) a képernyő felbontásának mekkora hányadán jelenjenek meg. §a⚠ TELJESÍTMÉNYIGÉNY:§r magas",
   "option.VL_SAMPLES.comment": "Állítsd be a térfogati köd minőségét. §a⚠ TELJESÍTMÉNYIGÉNY:§r magas",
   "screen.Clouds.comment": "A sugármeneteléssel (raymarching) számolt térfogati felhők beállításai.",
-  "option.TOGGLE_VL_FOG": "Térfogati köd be/ki"
+  "option.TOGGLE_VL_FOG": "Térfogati köd be/ki",
+  "option.LPV_NORMAL_STRENGTH": "Felületi egyenetlenség hatása",
+  "option.Horrible_slope_normals": "Borzalmas lejtőfelületek"
  },
  "compl": {
   "option.ATM_COLOR_MULTS.comment": "Lehetővé teszi a légkör színeinek testreszabását; ezek főleg az égbolton és a ködben látszanak.",
@@ -180,13 +182,17 @@
   "value.RP_MODE.3": "§eLabPBR (csomag kell)",
   "option.IPBR_EMISSIVE_MODE.comment": "Azt dönti el, mi szabja meg a blokkok világító részeit (fáklyák, ércek, láva…). Csak IPBR+: a shader beépített anyagai. LabPBR > IPBR+ és seuspbr > IPBR+: ha egy forráscsomag saját anyagtextúrát (specular) ad egy blokkhoz, annak világító részei felülírják az IPBR+ világítását. §c[-]§r Nem ajánlott ezt a beállítást megváltoztatni, hacsak nem tudod, mit csinálsz.",
   "value.IPBR_EMISSIVE_MODE.3": "LabPBR > IPBR+",
-  "option.NORMAL_MAP_STRENGTH.comment": "A forráscsomag normáltérképének (felületi egyenetlenség) erőssége: a textúrák domború részletei. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.",
+  "option.NORMAL_MAP_STRENGTH.comment": "A forráscsomag felületi egyenetlenségének erőssége: a textúrák domború részletei. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.",
   "option.CUSTOM_EMISSION_INTENSITY.comment": "A forráscsomag által megadott világító részek erőssége. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.",
   "option.POM.comment": "Térbeli felületmélység (POM, Parallax Occlusion Mapping): 3D hatást kapcsol be a felületeken. §c[-]§r Ez a hatás súlyosan ronthatja a teljesítményt. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.",
   "option.POM_DEPTH.comment": "A POM mélységét állítja. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.",
   "option.POM_QUALITY.comment": "A POM élességét/pontosságát állítja. §c[-]§r A 200-nál magasabb értékek súlyosan ronthatják a teljesítményt. §e[*]§r A 100-nál alacsonyabb értékek a \"POM megvilágítási módja\" beállítást \"Sima\" értékre kényszerítik. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.",
   "option.POM_DISTANCE.comment": "Azt állítja be, milyen messzire számolja a játék a POM-ot. §e[*]§r Ajánlott ezt az értéket 50 alatt tartani, mert így egy kicsit javul a teljesítmény. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.",
-  "option.DIRECTIONAL_BLOCKLIGHT.comment": "A felület normálja alapján mélységet ad a blokkfénynek. §c[-]§r Bizonyos helyzetekben képhibákat okozhat. §c[-]§r Ez a hatás ronthatja a teljesítményt. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod."
+  "option.DIRECTIONAL_BLOCKLIGHT.comment": "A felület egyenetlensége alapján mélységet ad a blokkfénynek. §c[-]§r Bizonyos helyzetekben képhibákat okozhat. §c[-]§r Ez a hatás ronthatja a teljesítményt. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.",
+  "screen.WATER_WAVE_SETTINGS.comment": "Beállítások a víz felszínének irányát módosító hullámok testreszabásához. §e[*]§r Ezek a beállítások csak akkor működnek, ha a Víz stílusa \"Reimagined + hullámok\" vagy \"Unbound\".",
+  "option.WATER_BUMPINESS.comment": "A víz felszínének irányát módosító hullámok intenzitását állítja.",
+  "option.WATER_SPEED_MULT.comment": "A víz felszínének irányát módosító hullámok mozgási sebességét állítja.",
+  "option.WATER_SIZE_MULT.comment": "Azt állítja be, mekkorának látszanak a víz felszínének irányát módosító hullámok."
  },
  "eclipse": {
   "option.BLEND_FACTOR.comment": " Állítsd be, mennyit használjon fel a korábbi képkockákból. A magas értékek kevésbé támaszkodnak a korábbi képkockákra, ezért a kép vibrálhat és zajos lehet. Az alacsony értékek jobban támaszkodnak rájuk, ezért a kép kevésbé zajos, de maszatosabb, és jobban csíkot húz.",
@@ -194,7 +200,7 @@
   "option.DEFERRED_SSR_QUALITY.comment": "Állítsd be a körülötted lévő világ terepen látható tükröződéseinek minőségét. §bMi ez?§r Állítsd be, hány mintát vegyen az SSR (képalapú tükröződés) a világ tükörképének elkészítéséhez. A §b\"tükrözött nézet mód\"§r szó szerint az a kép, amit látsz, csak minden felületen tükrözve - RENDKÍVÜL gyenge minőség. §aTELJESÍTMÉNYIGÉNY:§r alacsonytól nagyon magasig",
   "option.Emissive_Brightness.comment": " Állítsd be, milyen fényes legyen a textúrák fénykibocsátása.",
   "option.FORWARD_SSR_QUALITY.comment": "Állítsd be a körülötted lévő világ vízen, üvegen és más áttetsző dolgokon látható tükröződéseinek minőségét. §bMi ez?§r Állítsd be, hány mintát vegyen az SSR (képalapú tükröződés) a világ tükörképének elkészítéséhez. A §b\"tükrözött nézet mód\"§r szó szerint az a kép, amit látsz, csak minden felületen tükrözve - RENDKÍVÜL gyenge minőség. §aTELJESÍTMÉNYIGÉNY:§r alacsonytól nagyon magasig",
-  "option.LPV_NORMAL_STRENGTH.comment": " Állítsd be, mennyire hassanak a felületi normálok a megvilágítás irányára.",
+  "option.LPV_NORMAL_STRENGTH.comment": "Állítsd be, mennyire hasson a felületi egyenetlenség a megvilágítás irányára.",
   "option.LPV_SATURATION.comment": " Állítsd be, mennyire erős legyen a színes megvilágítás színe.",
   "option.LPV_SIZE.comment": " Állítsd be a színes megvilágítás térfogatának méretét (blokkban).",
   "option.LPV_TINT_SATURATION.comment": " Állítsd be, mennyire színezzék meg az áttetsző blokkok a színes megvilágítást.",
@@ -258,7 +264,10 @@
   "value.EMISSIVE_ORES.1": "BE (nem írja felül a LabPBR fénykibocsátást)",
   "value.EMISSIVE_ORES.2": "BE (felülírja a LabPBR fénykibocsátást)",
   "value.EMISSIVE_TRIMS.1": "BE (nem írja felül a LabPBR fénykibocsátást)",
-  "value.EMISSIVE_TRIMS.2": "BE (felülírja a LabPBR fénykibocsátást)"
+  "value.EMISSIVE_TRIMS.2": "BE (felülírja a LabPBR fénykibocsátást)",
+  "option.MOON_NORMALS": "Valósághű Hold-domborzat §c(egyéni Hold-forgás kell!)§r",
+  "option.LPV_NORMAL_STRENGTH": "Felületi egyenetlenség hatása",
+  "option.Horrible_slope_normals": "Borzalmas lejtőfelületek"
  },
  "ep": {
   "option.ATM_COLOR_MULTS.comment": "Lehetővé teszi a légkör színeinek testreszabását; ezek főleg az égbolton és a ködben látszanak.",
@@ -470,15 +479,19 @@
   "value.RP_MODE.3": "§eLabPBR (csomag kell)",
   "option.IPBR_EMISSIVE_MODE.comment": "Azt dönti el, mi szabja meg a blokkok világító részeit (fáklyák, ércek, láva…). Csak IPBR+: a shader beépített anyagai. LabPBR > IPBR+ és seuspbr > IPBR+: ha egy forráscsomag saját anyagtextúrát (specular) ad egy blokkhoz, annak világító részei felülírják az IPBR+ világítását. §c[-]§r Nem ajánlott ezt a beállítást megváltoztatni, hacsak nem tudod, mit csinálsz.",
   "value.IPBR_EMISSIVE_MODE.3": "LabPBR > IPBR+",
-  "option.NORMAL_MAP_STRENGTH.comment": "A forráscsomag normáltérképének (felületi egyenetlenség) erőssége: a textúrák domború részletei. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.",
+  "option.NORMAL_MAP_STRENGTH.comment": "A forráscsomag felületi egyenetlenségének erőssége: a textúrák domború részletei. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.",
   "option.CUSTOM_EMISSION_INTENSITY.comment": "A forráscsomag által megadott világító részek erőssége. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.",
   "option.POM.comment": "Térbeli felületmélység (POM, Parallax Occlusion Mapping): 3D hatást kapcsol be a felületeken. §c[-]§r Ez a hatás súlyosan ronthatja a teljesítményt. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.",
   "option.POM_DEPTH.comment": "A POM mélységét állítja. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.",
   "option.POM_QUALITY.comment": "A POM élességét/pontosságát állítja. §c[-]§r A 200-nál magasabb értékek súlyosan ronthatják a teljesítményt. §e[*]§r A 100-nál alacsonyabb értékek a \"POM megvilágítási módja\" beállítást \"Sima\" értékre kényszerítik. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.",
   "option.POM_DISTANCE.comment": "Azt állítja be, milyen messzire számolja a játék a POM-ot. §e[*]§r Ajánlott ezt az értéket 50 alatt tartani, mert így egy kicsit javul a teljesítmény. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.",
-  "option.DIRECTIONAL_BLOCKLIGHT.comment": "A felület normálja alapján mélységet ad a blokkfénynek. §c[-]§r Bizonyos helyzetekben képhibákat okozhat. §c[-]§r Ez a hatás ronthatja a teljesítményt. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.",
+  "option.DIRECTIONAL_BLOCKLIGHT.comment": "A felület egyenetlensége alapján mélységet ad a blokkfénynek. §c[-]§r Bizonyos helyzetekben képhibákat okozhat. §c[-]§r Ez a hatás ronthatja a teljesítményt. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.",
   "option.BETTER_LABPBR_REFRACTIONS.comment": "Az áttetsző blokkok figyelembe veszik a forráscsomag felületi egyenetlenségét, és megtörik vagy eltorzítják azt, ami mögöttük van.",
-  "option.BETTER_LABPBR_AO.comment": "A közvetlen megvilágítást a forráscsomag normáltérképébe sütött anyagszintű környezeti árnyékolás alapján sötétíti. §e[*]§r Ez a beállítás csak akkor működik, ha a \"Forráscsomag-támogatás\" értéke LabPBR"
+  "option.BETTER_LABPBR_AO.comment": "A közvetlen megvilágítást a forráscsomag anyagtextúráiba sütött anyagszintű környezeti árnyékolás alapján sötétíti. §e[*]§r Ez a beállítás csak akkor működik, ha a \"Forráscsomag-támogatás\" értéke LabPBR",
+  "screen.WATER_WAVE_SETTINGS.comment": "Beállítások a víz felszínének irányát módosító hullámok testreszabásához. §e[*]§r Ezek a beállítások csak akkor működnek, ha a Víz stílusa \"Reimagined + hullámok\" vagy \"Unbound\".",
+  "option.WATER_BUMPINESS.comment": "A víz felszínének irányát módosító hullámok intenzitását állítja.",
+  "option.WATER_SPEED_MULT.comment": "A víz felszínének irányát módosító hullámok mozgási sebességét állítja.",
+  "option.WATER_SIZE_MULT.comment": "Azt állítja be, mekkorának látszanak a víz felszínének irányát módosító hullámok."
  },
  "mellow": {
   "option.BLOOM_CURVE.comment": "Azt szabályozza, mennyire járulnak hozzá a ragyogáshoz a halvány pixelek a fényesekhez képest",
@@ -503,6 +516,8 @@
   "option.CLOUD_STYLE.comment": "Válaszd ki a felhők stílusát. A \"vanilla\" stílus az alapértelmezett felhőket használja, ezért csak akkor működik, ha a felhők be vannak kapcsolva a beállításaidban. Teljesítményigény: §aAlacsony §r(Térfogati: §cMagas§r)",
   "value.CLOUD_STYLE.2": "Térfogati",
   "option.PBR_INFORMATION.comment": "Az alábbi funkciók csak olyan forráscsomaggal működnek rendesen, amely támogatja a LabPBR 1.3 szabványt. Az ilyen forráscsomagokban plusz információ van a shaderek számára, például hogy mennyire tükröződjön egy blokk, mennyi fényt bocsásson ki stb..",
-  "screen.PBR": "Anyagok és LabPBR"
+  "screen.PBR": "Anyagok és LabPBR",
+  "option.PBR_NORMAL.comment": "A forráscsomag felületi egyenetlensége alapján \"3D-ssé\" teszi a blokkokat.",
+  "option.PBR_POM.comment": "Bekapcsolja a térbeli felületmélységet (POM, Parallax Occlusion Mapping): ez a technika a felületi egyenetlenségre épít, és meggyőzőbbé teszi a \"3D\" hatást. Teljesítményigény: §6Magas"
  }
 }

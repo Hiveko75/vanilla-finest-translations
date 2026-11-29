@@ -229,7 +229,7 @@ screen.WATER_COLOR_SETTINGS=Vízfelszín színe
 screen.UNDERWATER_COLOR_SETTINGS=Víz alatti szín
 
 screen.WATER_WAVE_SETTINGS=Vízfelszín hullámai §e[*]§r
-screen.WATER_WAVE_SETTINGS.comment=Beállítások a víz felszínének irányát módosító hullámok (normálok) testreszabásához. §e[*]§r Ezek a beállítások csak akkor működnek, ha a Víz stílusa "Reimagined + hullámok" vagy "Unbound".
+screen.WATER_WAVE_SETTINGS.comment=Beállítások a víz felszínének irányát módosító hullámok testreszabásához. §e[*]§r Ezek a beállítások csak akkor működnek, ha a Víz stílusa "Reimagined + hullámok" vagy "Unbound".
 
 screen.WAVING_SETTINGS=Hullámzó textúrák
 screen.WAVING_SETTINGS.comment=A hullámzó textúrákkal kapcsolatos beállítások.
@@ -593,7 +593,7 @@ option.UNDERWATERCOLOR_G=Víz alatt – zöld
 option.UNDERWATERCOLOR_B=Víz alatt – kék
 
 option.WATER_BUMPINESS=Hullámerősség
-option.WATER_BUMPINESS.comment=A víz felszínének irányát módosító hullámok (normálok) intenzitását állítja.
+option.WATER_BUMPINESS.comment=A víz felszínének irányát módosító hullámok intenzitását állítja.
 
 option.WATER_BUMP_SMALL=Hullámerősség – kis hullámok
 option.WATER_BUMP_SMALL.comment=A többinél kisebb hullámok intenzitását állítja.
@@ -605,10 +605,10 @@ option.WATER_BUMP_BIG=Hullámerősség – nagy hullámok
 option.WATER_BUMP_BIG.comment=A többinél nagyobb hullámok intenzitását állítja.
 
 option.WATER_SPEED_MULT=Hullámsebesség
-option.WATER_SPEED_MULT.comment=A víz felszínének irányát módosító hullámok (normálok) mozgási sebességét állítja.
+option.WATER_SPEED_MULT.comment=A víz felszínének irányát módosító hullámok mozgási sebességét állítja.
 
 option.WATER_SIZE_MULT=Hullámméret
-option.WATER_SIZE_MULT.comment=Azt állítja be, mekkorának látszanak a víz felszínének irányát módosító hullámok (normálok).
+option.WATER_SIZE_MULT.comment=Azt állítja be, mekkorának látszanak a víz felszínének irányát módosító hullámok.
 
 option.SUN_ANGLE=Nap/Hold szöge
 option.SUN_ANGLE.comment=A Nap/Hold világhoz viszonyított szögét állítja délben. §a[+]§r A Reimagined megvilágítási modelljét kifejezetten úgy terveztem, hogy a "0" napszög ugyanolyan jól működjön, mint a többi.
@@ -1022,7 +1022,7 @@ option.GLOWING_ARMOR_TRIM=Világító páncéldísz §e[*]§r
 option.GLOWING_ARMOR_TRIM.comment=Világítóvá teszi a páncéldíszeket. §e[*]§r Ez a funkció csak Irisen működik, mert az Optifine nem tudja felismerni a páncéldíszeket.
 
 option.NORMAL_MAP_STRENGTH=Felületi egyenetlenség (forráscsomag)
-option.NORMAL_MAP_STRENGTH.comment=A forráscsomag normáltérképének (felületi egyenetlenség) erőssége: a textúrák domború részletei. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
+option.NORMAL_MAP_STRENGTH.comment=A forráscsomag felületi egyenetlenségének erőssége: a textúrák domború részletei. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
 
 option.CUSTOM_EMISSION_INTENSITY=Forráscsomag fénykibocsátása
 option.CUSTOM_EMISSION_INTENSITY.comment=A forráscsomag által megadott világító részek erőssége. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
@@ -1060,7 +1060,7 @@ option.POM_ALLOW_CUTOUT=§ePOM kivágott felületeken §c[-]§r
 option.POM_ALLOW_CUTOUT.comment=Lehetővé teszi, hogy a POM a blokkok kivágott részein is működjön (például a levelek résein). §c[-]§r Ez a hatás súlyosan ronthatja a teljesítményt.
 
 option.DIRECTIONAL_BLOCKLIGHT=§eIrányított blokkfény§r
-option.DIRECTIONAL_BLOCKLIGHT.comment=A felület normálja alapján mélységet ad a blokkfénynek. §c[-]§r Bizonyos helyzetekben képhibákat okozhat. §c[-]§r Ez a hatás ronthatja a teljesítményt. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
+option.DIRECTIONAL_BLOCKLIGHT.comment=A felület egyenetlensége alapján mélységet ad a blokkfénynek. §c[-]§r Bizonyos helyzetekben képhibákat okozhat. §c[-]§r Ez a hatás ronthatja a teljesítményt. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
 value.DIRECTIONAL_BLOCKLIGHT.0=KI
 value.DIRECTIONAL_BLOCKLIGHT.3=Finom §c[-]
 value.DIRECTIONAL_BLOCKLIGHT.7=Normál §c[-]
@@ -2924,7 +2924,7 @@ option.BETTER_LABPBR_POM_PUDDLES=POM-esőtócsák
 option.BETTER_LABPBR_POM_PUDDLES.comment=Az eső megtölti a POM-ot használó blokkok mélyedéseit §e[*]§r Ez a beállítás csak akkor működik, ha a "Forráscsomag-támogatás" értéke LabPBR, és a "Térbeli felületmélység (POM)" be van kapcsolva.
 
 option.BETTER_LABPBR_AO=Anyag-AO támogatása
-option.BETTER_LABPBR_AO.comment=A közvetlen megvilágítást a forráscsomag normáltérképébe sütött anyagszintű környezeti árnyékolás alapján sötétíti. §e[*]§r Ez a beállítás csak akkor működik, ha a "Forráscsomag-támogatás" értéke LabPBR
+option.BETTER_LABPBR_AO.comment=A közvetlen megvilágítást a forráscsomag anyagtextúráiba sütött anyagszintű környezeti árnyékolás alapján sötétíti. §e[*]§r Ez a beállítás csak akkor működik, ha a "Forráscsomag-támogatás" értéke LabPBR
 
 option.BETTER_LABPBR_SSS=Fény átszűrődése (SSS)
 option.BETTER_LABPBR_SSS.comment=Az anyagokat hátulról átvilágítja a fény a forráscsomag LabPBR anyagtextúrájában (specular) tárolt fényátszűrődési érték alapján. Működik blokkokon, áttetsző blokkokon, entitásokon, ha az "Entitások árnyéka" be van kapcsolva, és blokkentitásokon, ha az értéke "Teljes". §e[*]§r Ez a beállítás csak akkor működik, ha a "Forráscsomag-támogatás" értéke LabPBR, és a "Valós idejű árnyékok" értéke Alacsony vagy magasabb.

@@ -56,7 +56,7 @@ Saturation → telítettség · Desaturation → színtelenítés ("Darkness Des
   mélységélesség (written out, never "DoF" or an abbreviation; Hiveko, 27 Nov) · Focus → fókusz · Blur → elmosódás (Distance Blur, "Dis. Blur" → távoli elmosódás, short "Táv.
   elmosódás") · Vignette → vinyetta · Chromatic aberration → kromatikus aberráció · Chromatic blur → kromatikus
   elmosódás · Panini Projection → Panini-vetítés · Render scale → megjelenítési arány
-- Materials → anyagok · Normal map → normáltérkép · Generated normals → generált normálok · Coated textures →
+- Materials → anyagok · Normals / normal map → felületi egyenetlenség, never "normál…" (Hiveko, 29 Nov) · Generated normals → generált felületi egyenetlenség (GN) · Coated textures →
   bevont textúrák · Parallax Occlusion Mapping → térbeli felületmélység (POM), sub-settings "POM …"; Generated Normals → generált felületi egyenetlenség (Hiveko, 28 Nov) · Roughness → érdesség ·
   Porosity → porozitás · Mirrorness → tükrösség
 - Emissive → világító (Emissive Flowers → világító virágok) · Emission → fénykibocsátás · Glowing → világító
