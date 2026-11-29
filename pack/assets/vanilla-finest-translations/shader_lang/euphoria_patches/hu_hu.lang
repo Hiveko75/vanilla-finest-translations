@@ -2671,7 +2671,7 @@ value.PIXEL_WATER.0=KI
 value.PIXEL_WATER.1=BE
 
 option.PIXELATED_WATER_REFLECTIONS=Pixeles tükröződések a vízen
-option.PIXELATED_WATER_REFLECTIONS.comment=Pixelessé teszi a víz tükröződéseit.
+option.PIXELATED_WATER_REFLECTIONS.comment=Pixelessé teszi a vízen tükröződő képet.
 
 option.COMP_WATER_TWEAKS=Complementary vízfinomítások
 option.COMP_WATER_TWEAKS.comment=A víz színének finomításai, amelyeket a shadercsomag végez
