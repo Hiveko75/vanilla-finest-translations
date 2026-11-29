@@ -471,5 +471,7 @@
   "biome.minecraft.snowy_plains": "Havas síkság",
   "enchantment.minecraft.wind_burst": "Széllöket",
   "enchantment.minecraft.fire_aspect": "Tűzpenge",
-  "controls.resetAll": "Visszaállítás"
+  "controls.resetAll": "Visszaállítás",
+  "options.invertMouseX": "Egér invertálása X",
+  "options.invertMouseY": "Egér invertálása Y"
 }
