@@ -1,0 +1,4 @@
+{
+  "vanilla_finest.datapacks.synced": "az adatcsomagok most ennek a profilnak felelnek meg: %s. Nyisd meg újra a világot, hogy mindegyik érvénybe lépjen.",
+  "vanilla_finest.datapacks.sync_failed": "nem sikerült befejezni az adatcsomagok frissítését ehhez a profilhoz: %s. Nézd meg őket az adatcsomagok menüjében."
+}
