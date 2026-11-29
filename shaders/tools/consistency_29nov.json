@@ -58,7 +58,7 @@
   "screen.Ambient_Colors.comment": " Állítsd be az árnyékos területek fényének színét.",
   "screen.Camera_Settings": " Kamera",
   "screen.Climate": " Éghajlat",
-  "screen.DepthOfField": " Mélységélesség",
+  "screen.DepthOfField": "Mélységi életlenség",
   "screen.Exposure": " Expozíció",
   "screen.FLASHLIGHT_SETTING": " Zseblámpa",
   "screen.Filtering": " Árnyékszűrés",
@@ -75,7 +75,10 @@
   "value.MINIMUM_WATER_ABSORBANCE.-1": " Automatikus",
   "screen.HANDHELD_LIGHTSOURCE_SETTINGS": "Kézi fényforrások beállításai",
   "option.NETHER_PLUME_DENSITY": "Alvilági füstoszlopok sűrűsége",
-  "option.NETHER_PLUME_DENSITY.comment": "§bⓘ Mi ez?§r Ezek a sűrű, világító füstoszlopok az Alvilágban. Itt állíthatod a sűrűségüket."
+  "option.NETHER_PLUME_DENSITY.comment": "§bⓘ Mi ez?§r Ezek a sűrű, világító füstoszlopok az Alvilágban. Itt állíthatod a sűrűségüket.",
+  "screen.DepthOfField.comment": "A mélységi életlenséggel kapcsolatos beállítások.",
+  "option.DOF_QUALITY": "Mélységi életlenség",
+  "screen.JITTER_DOF": "Szórásos mélységi életlenség"
  },
  "compl": {
   "option.ATM_COLOR_MULTS.comment": "Lehetővé teszi a légkör színeinek testreszabását; ezek főleg az égbolton és a ködben látszanak.",
@@ -179,7 +182,7 @@
   "screen.Climate": " Éghajlat",
   "screen.Clouds": " Felhők",
   "screen.DAILY_WEATHER": " Napi időjárás",
-  "screen.DepthOfField": " Mélységélesség",
+  "screen.DepthOfField": "Mélységi életlenség",
   "screen.Exposure": " Expozíció",
   "screen.FLASHLIGHT_SETTING": " Zseblámpa",
   "screen.Filtering": " Árnyékszűrés",
@@ -203,7 +206,10 @@
   "option.Dirt_Amount.comment": "Állítsd be, mennyi szennyeződés legyen a vízben. Ettől függ, mennyire zavaros a víz.",
   "option.NETHER_PLUME_DENSITY": "Alvilági füstoszlopok sűrűsége",
   "option.NETHER_CEILING_SMOKE_DENSITY": "Alvilág mennyezetén a füst sűrűsége",
-  "option.NETHER_PLUME_DENSITY.comment": "§bMi ez?§r Ezek a sűrű, világító füstoszlopok az Alvilágban. Itt állíthatod a sűrűségüket."
+  "option.NETHER_PLUME_DENSITY.comment": "§bMi ez?§r Ezek a sűrű, világító füstoszlopok az Alvilágban. Itt állíthatod a sűrűségüket.",
+  "option.DOF_QUALITY": "Mélységi életlenség",
+  "screen.JITTER_DOF": "Szórásos mélységi életlenség",
+  "screen.DepthOfField.comment": "A mélységi életlenséggel kapcsolatos beállítások."
  },
  "ep": {
   "option.ATM_COLOR_MULTS.comment": "Lehetővé teszi a légkör színeinek testreszabását; ezek főleg az égbolton és a ködben látszanak.",
@@ -351,7 +357,8 @@
   "option.DOF_SNEAKING.comment": "Az optikai elmosódás csak akkor kapcsol be, ha lopakodsz, és távcső van a kezedben.",
   "option.DOF_VIEW_FOCUS_NEW2.comment": "Láthatóvá teszi a mélységi életlenség fókuszsíkját, amikor a GUI látszik, és távcső van a kezedben.",
   "option.DOF_SHAPE.comment": "A mélységi életlenség alakja",
-  "option.DOF_SHAPE_ROTATION_DEGREES.comment": "A mélységi életlenség alakjának elforgatása fokban."
+  "option.DOF_SHAPE_ROTATION_DEGREES.comment": "A mélységi életlenség alakjának elforgatása fokban.",
+  "screen.DOF_SETTINGS": "Mélységi életlenség"
  },
  "mellow": {
   "option.BLOOM_CURVE.comment": "Azt szabályozza, mennyire járulnak hozzá a ragyogáshoz a halvány pixelek a fényesekhez képest",
@@ -369,6 +376,8 @@
   "screen.SHADOW_SETTINGS": "Árnyékok beállításai",
   "screen.STAR_SETTINGS": "Csillagok beállításai",
   "screen.WATER_NORMAL_SETTINGS": "Hullámok beállításai",
-  "option.WATER_NORMALS": "Hullámok"
+  "option.WATER_NORMALS": "Hullámok",
+  "option.DOF": "Mélységi életlenség",
+  "screen.DOF_SETTINGS": "Mélységi életlenség beállításai"
  }
 }
