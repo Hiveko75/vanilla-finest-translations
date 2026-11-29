@@ -343,7 +343,7 @@ value.LIGHTSHAFT_BEHAVIOUR.1=Jelenetfüggő §a[+]
 value.LIGHTSHAFT_BEHAVIOUR.2=Hagyományos
 value.LIGHTSHAFT_BEHAVIOUR.3=Extrém §c[-]
 
-option.LIGHTSHAFT_SMOKE=§eFüstös fénynyalábok§r
+option.LIGHTSHAFT_SMOKE=§eGomolygó fénynyalábok§r
 option.LIGHTSHAFT_SMOKE.comment=Volumetrikus füstöt ad a fénynyalábokhoz. §c[-]§r Ez az effekt súlyosan ronthatja a teljesítményt.
 
 option.SPECIAL_PALE_GARDEN_LIGHTSHAFTS=Fakó liget fénynyalábjai
