@@ -867,7 +867,7 @@ value.SHOW_LIGHT_LEVEL.3=Mindig BE
 option.COLOR_CODED_PROGRAMS=Színkódolt programok §c[-]§r
 option.COLOR_CODED_PROGRAMS.comment=Megmutatja, mely shaderprogramok rajzolják ki a geometriát. §c[-]§r Ez a beállítás csak fejlesztési célokra való, játékhoz ne használd. §e[*]§r A színértékeket a shadercsomag fájljai között találod: shaders/lib/misc/colorCodedPrograms.glsl
 
-option.GLOWING_COLORED_PARTICLES=Színes részecskék világítanak §c[-]§r
+option.GLOWING_COLORED_PARTICLES=Részecskék világítanak §c[-]§r
 option.GLOWING_COLORED_PARTICLES.comment=Világítóvá tesz minden olyan részecskét, amely technikailag "színezett". §c[-]§r Ezt a beállítást nem ajánlom általános játékhoz, mert sok olyan részecske is világítani kezd tőle, amelynek az anyaga egyáltalán nem világíthatna.
 
 option.CAVE_LIGHTING=Barlangi megvilágítás erőssége
