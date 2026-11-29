@@ -1199,8 +1199,8 @@ option.MOON_PHASE_PARTIAL.comment=A holdfázis hatását állítja a telihold é
 option.MOON_PHASE_DARK=Újhold intenzitása
 option.MOON_PHASE_DARK.comment=A holdfázis hatását állítja újhold idején (ez a legsötétebb fázis).
 
-option.CONNECTED_GLASS_EFFECT=Összekapcsolt üveg
-option.CONNECTED_GLASS_EFFECT.comment=Összekapcsolja egymással az üveg minden fajtáját. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színkövetés be van kapcsolva a Teljesítmény-beállításokban, és a géped támogatja. §e[*]§r Ez a funkció magától kikapcsol, ha a "Continuity" mod telepítve van.
+option.CONNECTED_GLASS_EFFECT=Egybefüggő üveg
+option.CONNECTED_GLASS_EFFECT.comment=Az egymás melletti üvegblokkok (különböző színűek is) között eltűnnek a belső keretek, így csak az üvegfal külső széle látszik. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színkövetés be van kapcsolva a Teljesítmény-beállításokban, és a géped támogatja. §e[*]§r Ez a funkció magától kikapcsol, ha a "Continuity" mod telepítve van.
 
 option.PORTAL_EDGE_EFFECT=Világító portálszélek
 option.PORTAL_EDGE_EFFECT.comment=Világító szegélyt ad az End- és a Nether-portáloknak. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színkövetés be van kapcsolva a Teljesítmény-beállításokban, és a géped támogatja.
