@@ -2544,7 +2544,7 @@ option.TILT_SHIFT2=Döntés Y
 option.TILT_SHIFT2.comment=Tilt-shift effekt – függőleges
 value.TILT_SHIFT2.0=KI
 
-option.DOF_VIEW_FOCUS_NEW2=§cFókuszsík és távcső
+option.DOF_VIEW_FOCUS_NEW2=§cFókuszsík mutatása távcsővel
 option.DOF_VIEW_FOCUS_NEW2.comment=Láthatóvá teszi a mélységi életlenség fókuszsíkját, amikor a GUI látszik, és távcső van a kezedben.
 
 option.DOF_SHAPE=Alak

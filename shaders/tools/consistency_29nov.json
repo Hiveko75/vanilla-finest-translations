@@ -358,7 +358,8 @@
   "option.DOF_VIEW_FOCUS_NEW2.comment": "Láthatóvá teszi a mélységi életlenség fókuszsíkját, amikor a GUI látszik, és távcső van a kezedben.",
   "option.DOF_SHAPE.comment": "A mélységi életlenség alakja",
   "option.DOF_SHAPE_ROTATION_DEGREES.comment": "A mélységi életlenség alakjának elforgatása fokban.",
-  "screen.DOF_SETTINGS": "Mélységi életlenség"
+  "screen.DOF_SETTINGS": "Mélységi életlenség",
+  "option.DOF_VIEW_FOCUS_NEW2": "§cFókuszsík mutatása távcsővel"
  },
  "mellow": {
   "option.BLOOM_CURVE.comment": "Azt szabályozza, mennyire járulnak hozzá a ragyogáshoz a halvány pixelek a fényesekhez képest",
