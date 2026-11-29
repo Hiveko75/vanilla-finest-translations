@@ -16069,7 +16069,8 @@
   "vanilla-finest-fixes.emf_compat.crouch_fix.off": "Leave the crouch to the mods' animations and your resource pack.",
   "vanilla-finest-fixes.emf_compat.nea": "Not Enough Animations",
   "vanilla-finest-fixes.emf_compat.nea.on": "Apply EMF compatibility to NotEnoughAnimations poses.",
-  "vanilla-finest-fixes.emf_compat.nea.off": "Disable all EMF compatibility for NotEnoughAnimations."
+  "vanilla-finest-fixes.emf_compat.nea.off": "Disable all EMF compatibility for NotEnoughAnimations.",
+  "subtitles.entity.baby_chicken.hurt": "Chick hurts"
  },
  "viafabricplus": {
   "modmenu.descriptionTranslation.viafabricplus": "Minecraft Fabric mod which allows you to join EVERY Minecraft server version (Classic, Alpha, Beta, Release, April Fools)",

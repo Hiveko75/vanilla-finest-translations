@@ -996,5 +996,6 @@
   "vanilla-finest-fixes.esm.sound.ambientsounds.wind.howling-wind": "Szél, süvítő",
   "vanilla-finest-fixes.esm.sound.ambientsounds.wind.light-wind": "Szél, enyhe",
   "vanilla-finest-fixes.esm.sound.ambientsounds.wind.mesa": "Szél, badland",
-  "vanilla-finest-fixes.esm.sound.ambientsounds.wind.wind-in-leaves": "Szél a lombok között"
+  "vanilla-finest-fixes.esm.sound.ambientsounds.wind.wind-in-leaves": "Szél a lombok között",
+  "subtitles.entity.baby_chicken.hurt": "Csibe sérül"
 }
