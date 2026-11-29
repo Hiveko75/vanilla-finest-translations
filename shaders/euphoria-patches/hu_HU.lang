@@ -1103,7 +1103,7 @@ option.WAVING_FOLIAGE.comment=Mozgást ad a fűnek és a hozzá hasonló növén
 option.WAVING_LEAVES=Hullámzó levelek
 option.WAVING_LEAVES.comment=Mozgást ad a leveleknek, hogy a szelet utánozza.
 
-option.WAVING_LAVA=Hullámzó lávatextúra
+option.WAVING_LAVA=Hullámzó lávafelszín
 option.WAVING_LAVA.comment=Folyamatos mozgást ad a lávának. §e[*]§r Éppen a láva hullámzására nem hat a "Nincs hullámzás zárt térben" beállítás.
 
 option.WAVING_LILY_PAD=Hullámzó tavirózsa §c[-]§r
@@ -2108,7 +2108,7 @@ option.LAVA_TEMPERATURE=Láva hőmérséklete
 option.LAVA_TEMPERATURE.comment=A láva hőmérsékletét állítja: vörösebbé vagy fehérebbé teheted.
 
 option.WAVIER_LAVA=Hullámzóbb láva
-option.WAVIER_LAVA.comment=Az Alvilágban még erősebbé teszi a Hullámzó lávatextúra beállítás hatását.
+option.WAVIER_LAVA.comment=Az Alvilágban még erősebbé teszi a Hullámzó lávafelszín beállítás hatását.
 
 option.LAVA_EMISSION=Láva fénykibocsátása
 
