@@ -494,7 +494,8 @@
   "option.WATER_SIZE_MULT.comment": "Azt állítja be, mekkorának látszanak a víz felszínének irányát módosító hullámok.",
   "option.BETTER_LABPBR_POM_PUDDLES.comment": "Az eső megtölti a blokkok mélyedéseit ott, ahol a felület térbeli felületmélységet (POM) használ. A POM (Parallax Occlusion Mapping) 3D hatású mélységet ad a forráscsomag textúráinak. §e[*]§r Ez a beállítás csak akkor működik, ha a \"Forráscsomag-támogatás\" értéke LabPBR, és a \"Térbeli felületmélység (POM)\" be van kapcsolva.",
   "option.BETTER_LABPBR_POM_PUDDLES": "Esőtócsák a mélyedésekben (POM)",
-  "option.BETTER_LABPBR_AO": "Textúrák saját árnyékolása (AO)"
+  "option.BETTER_LABPBR_AO": "Textúrák saját árnyékolása (AO)",
+  "option.REDSTONE_IPBR.comment": "Ez a beállítás világítóvá teszi a vörös pixeleket a redstone-hoz kapcsolódó blokkokon. A shader a színük alapján találja meg ezeket a pixeleket. Redstone-forráscsomagokkal működik a legjobban. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia"
  },
  "mellow": {
   "option.BLOOM_CURVE.comment": "Azt szabályozza, mennyire járulnak hozzá a ragyogáshoz a halvány pixelek a fényesekhez képest",

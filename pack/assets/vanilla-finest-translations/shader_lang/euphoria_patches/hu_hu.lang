@@ -2148,7 +2148,7 @@ option.END_ROD_RAINBOW_ANIMATE=Szivárványsebesség
 value.END_ROD_RAINBOW_ANIMATE.0.0=KI
 
 option.REDSTONE_IPBR=Redstone IPBR+
-option.REDSTONE_IPBR.comment=Ez a beállítás világítóvá teszi a vörös pixeleket a redstone-hoz kapcsolódó blokkokon. Redstone-forráscsomagokkal működik a legjobban. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia
+option.REDSTONE_IPBR.comment=Ez a beállítás világítóvá teszi a vörös pixeleket a redstone-hoz kapcsolódó blokkokon. A shader a színük alapján találja meg ezeket a pixeleket. Redstone-forráscsomagokkal működik a legjobban. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia
 option.REDSTONE_IPBR_R=Vörös észlelése
 option.REDSTONE_IPBR_R.comment=Ezt akkor állítsd át, ha az észlelés nem működik a forráscsomagoddal. Növeld, ha a pixelek vörösebbek, csökkentsd, ha kevésbé vörösek.
 option.REDSTONE_IPBR_G=Zöld észlelése
