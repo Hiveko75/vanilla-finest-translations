@@ -2913,7 +2913,7 @@ option.BETTER_LABPBR.comment=Javítja a LabPBR anyagok megjelenését, hogy jobb
 
 option.BETTER_LABPBR_REFLECTIONS=Jobb tükröződések
 option.BETTER_LABPBR_REFRACTIONS=Fénytörés támogatása
-option.BETTER_LABPBR_REFRACTIONS.comment=Az áttetsző blokkok figyelembe veszik a forráscsomag normáltérképét (felületi egyenetlenség), és megtörik vagy eltorzítják azt, ami mögöttük van.
+option.BETTER_LABPBR_REFRACTIONS.comment=Az áttetsző blokkok figyelembe veszik a forráscsomag felületi egyenetlenségét, és megtörik vagy eltorzítják azt, ami mögöttük van.
 value.BETTER_LABPBR_REFRACTIONS.0=KI
 suffix.BETTER_LABPBR_REFRACTIONS=%
 
