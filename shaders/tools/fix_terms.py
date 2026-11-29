@@ -380,6 +380,9 @@ RULES = [
     # "Debug" as a heading is "Hibakeresés", as in the mods' menus (Jade, malilib, EMF, Touch'n Motion…), Hiveko 28 Nov
     (re.compile(r'^Debug$'), 'Hibakeresés'),
     (re.compile(r'^(§c)?Debug beállítása(§r)?$'), r'\1Hibakeresési beállítások\2'),
+    # Mellow (Vanilla Finest fix): Custom Skyboxes no longer switches Mellow's own sky off where no skybox is drawn
+    (re.compile(r'^(Engedi, hogy a forráscsomagok a saját égboltjukat rajzolják ki a Mellow égboltja helyett\.) Ez a beállítás kikapcsol más effekteket, például a felhőket, a peremködöt stb\.+$'),
+     r'\1 Ahol egy csomag nem rajzol égboltot, ott megmarad a Mellow saját égboltja, felhői és peremköde.'),
 ]
 def fix(text):
     for rx, rep in RULES:
