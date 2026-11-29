@@ -508,7 +508,9 @@
   "option.SNOW_SIZE.comment": "A mintázat felbontását, vagyis méretét állítja.",
   "option.AUTUMN_NOISE_SIZE": "Színmintázat mérete",
   "option.AUTUMN_NOISE_SIZE.comment": "Annak a mintázatnak a mérete, amely a levelek színátmenetét adja",
-  "option.NETHER_NOISE": "Alvilág egének mintázata"
+  "option.NETHER_NOISE": "Alvilág egének mintázata",
+  "option.SMOKE_PARTICLE_OPACITY": "Füst láthatósága",
+  "option.WATER_CAULDRON_COLOR_OVERRIDE": "Üstben lévő víz saját színe"
  },
  "mellow": {
   "option.BLOOM_CURVE.comment": "Azt szabályozza, mennyire járulnak hozzá a ragyogáshoz a halvány pixelek a fényesekhez képest",

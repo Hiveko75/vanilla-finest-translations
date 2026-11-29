@@ -2932,7 +2932,7 @@ option.BETTER_LABPBR_SSS.comment=Az anyagokat hátulról átvilágítja a fény 
 option.SHADOW_SATURATION=Árnyékok telítettsége
 option.SHADOW_SATURATION.comment=Az árnyékok és a fénynyalábok telítettségét állítja. §e[*]§r Ez a beállítás csak akkor működik, ha a "Valós idejű árnyékok" értéke Alacsony vagy magasabb.
 
-option.SMOKE_PARTICLE_OPACITY=Füstrészecskék láthatósága
+option.SMOKE_PARTICLE_OPACITY=Füst láthatósága
 
 option.END_SUN_ANGLE=End-Nap szöge
 option.END_SUN_ANGLE.comment=A Nap/Hold világhoz viszonyított szögét állítja délben.
@@ -3026,7 +3026,7 @@ option.ANAMORPHIC_LENS_FLARE=Anamorf becsillanás
 option.ANAMORPHIC_LENS_FLARE.comment=Be- vagy kikapcsolja az anamorf becsillanásokat.
 value.ANAMORPHIC_LENS_FLARE.0=KI
 
-option.WATER_CAULDRON_COLOR_OVERRIDE=Üstvíz színének felülbírálása
+option.WATER_CAULDRON_COLOR_OVERRIDE=Üstben lévő víz saját színe
 option.WATER_CAULDRON_COLOR_OVERRIDE.comment=Megakadályozza, hogy a vízfelszín egyéni színbeállításai a vízzel teli üstökre is hassanak.
 
 option.END_FLASH_SHADOW=End-villanás árnyékai
