@@ -1145,7 +1145,7 @@ option.WORLD_OUTLINE_I.comment=Meghatározza, milyen erős legyen a Világos kon
 option.WORLD_OUTLINE_ON_ENTITIES=Világos kontúr entitásokon
 option.WORLD_OUTLINE_ON_ENTITIES.comment=Meghatározza, hogy a Világos kontúr hatás az entitásokra is vonatkozzon-e. §c[-]§r Ez a beállítás néhány egyéni PBR-forráscsomaggal nem működik tökéletesen.
 
-option.WORLD_OUTLINE_SCALED=Távolságarányos világos kontúr
+option.WORLD_OUTLINE_SCALED=Távolságarányos kontúr
 option.WORLD_OUTLINE_SCALED.comment=A világos kontúr méretét a távolsághoz igazítja.
 
 option.DARK_OUTLINE=§eSötét kontúr§r
