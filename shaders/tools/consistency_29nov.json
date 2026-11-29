@@ -379,7 +379,8 @@
   "screen.SSBL_SETTINGS": "Képalapú színes blokkfény",
   "option.MCBL_MAIN_DEFINE": "Képalapú színes megvilágítás",
   "option.MCBL_MAIN_DEFINE.comment": "Bekapcsolja a képalapú színes megvilágítást, amely csak az Euphoria Patchesben érhető el. Állítsd Be + ACT értékre, ha a képalapú rendszert a Fejlett színkövetés mellett szeretnéd használni. Az ACT-vel ellentétben ez OptiFine-nal és Macen is működik. §e[*]§rCsak 1.16.5-ös és újabb verzión vagy Angelicával működik.",
-  "option.DISTANT_HORIZONS_SSAO.comment": "Bekapcsolja az SSAO-t (Screen Space Ambient Occlusion, képalapú környezeti árnyékolás) a Distant Horizons chunkjain. §e[*]§r Ez a beállítás csak akkor működik, ha a Distant Horizons telepítve van. §e[*]§r Ehhez a Teljesítmény-beállítások menüben az Élárnyékolás (SSAO) minősége nem lehet KI értéken."
+  "option.DISTANT_HORIZONS_SSAO.comment": "Bekapcsolja az SSAO-t (Screen Space Ambient Occlusion, képalapú környezeti árnyékolás) a Distant Horizons chunkjain. §e[*]§r Ez a beállítás csak akkor működik, ha a Distant Horizons telepítve van. §e[*]§r Ehhez a Teljesítmény-beállítások menüben az Élárnyékolás (SSAO) minősége nem lehet KI értéken.",
+  "value.LAVA_VARIATION.1": "Adaptív (ajánlott)"
  },
  "mellow": {
   "option.BLOOM_CURVE.comment": "Azt szabályozza, mennyire járulnak hozzá a ragyogáshoz a halvány pixelek a fényesekhez képest",
