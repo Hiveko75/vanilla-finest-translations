@@ -3489,6 +3489,7 @@
   "cbh.config.scale": "Scaling Animation",
   "cbh.config.line_thickness": "Line Thickness Animation",
   "cbh.config.line_cuts": "Line Cut Animation",
+  "cbh.config.thickness_multipliers": "Thickness Multiplier Animation",
   "cbh.config.copy_to_clipboard": "Copy To Clipboard",
   "cbh.config.copy": "Copy",
   "cbh.config.load_from_clipboard": "Load From Clipboard",
