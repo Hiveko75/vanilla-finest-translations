@@ -1050,8 +1050,8 @@ value.WATER_NOISE_COLORING.-1=§aRészletesség szerint
 value.WATER_NOISE_COLORING.0=§aKI
 value.WATER_NOISE_COLORING.1=§cBE
 
-option.WAVING_RAIN=Hullámzó eső-/hótextúra
-option.WAVING_RAIN.comment=Mozgást ad a hulló eső és hó textúrájának, hogy elevenebbnek hasson.
+option.WAVING_RAIN=Hullámzó eső/hóesés
+option.WAVING_RAIN.comment=Mozgást ad a hulló esőnek és hónak, hogy elevenebbnek hasson.
 
 option.SPECIAL_PORTAL_EFFECT=Különleges portálhatások
 option.SPECIAL_PORTAL_EFFECT.comment=Különleges animációkat és fénykibocsátást ad a Nether-portáloknak, az Endportáloknak és az End-kapuknak.

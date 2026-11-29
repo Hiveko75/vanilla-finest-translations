@@ -111,7 +111,9 @@
   "option.GLOWING_COLORED_PARTICLES": "Részecskék világítanak §c[-]§r",
   "option.WATER_NOISE_COLORING": "Hullámzó víz árnyékolása",
   "option.WAVING_LAVA": "Hullámzó lávafelszín",
-  "option.WAVING_WATER_VERTEX": "Hullámzó vízfelszín"
+  "option.WAVING_WATER_VERTEX": "Hullámzó vízfelszín",
+  "option.WAVING_RAIN": "Hullámzó eső/hóesés",
+  "option.WAVING_RAIN.comment": "Mozgást ad a hulló esőnek és hónak, hogy elevenebbnek hasson."
  },
  "eclipse": {
   "option.BLEND_FACTOR.comment": " Állítsd be, mennyit használjon fel a korábbi képkockákból. A magas értékek kevésbé támaszkodnak a korábbi képkockákra, ezért a kép vibrálhat és zajos lehet. Az alacsony értékek jobban támaszkodnak rájuk, ezért a kép kevésbé zajos, de maszatosabb, és jobban csíkot húz.",
@@ -262,7 +264,9 @@
   "option.WATER_NOISE_COLORING": "Hullámzó víz árnyékolása",
   "option.WAVING_LAVA": "Hullámzó lávafelszín",
   "option.WAVIER_LAVA.comment": "Az Alvilágban még erősebbé teszi a Hullámzó lávafelszín beállítás hatását.",
-  "option.WAVING_WATER_VERTEX": "Hullámzó vízfelszín"
+  "option.WAVING_WATER_VERTEX": "Hullámzó vízfelszín",
+  "option.WAVING_RAIN": "Hullámzó eső/hóesés",
+  "option.WAVING_RAIN.comment": "Mozgást ad a hulló esőnek és hónak, hogy elevenebbnek hasson."
  },
  "mellow": {
   "option.BLOOM_CURVE.comment": "Azt szabályozza, mennyire járulnak hozzá a ragyogáshoz a halvány pixelek a fényesekhez képest",
