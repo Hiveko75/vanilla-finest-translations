@@ -120,7 +120,7 @@
   "option.END_BEAM_HEIGHT": "End-sugarak hossza",
   "option.END_BEAM_HEIGHT.comment": "Azt állítja be, milyen hosszúak az End-sugarak függőlegesen.",
   "option.SPECIAL_PALE_GARDEN_LIGHTSHAFTS": "Fakó liget fénynyalábjai",
-  "option.LIGHTSHAFT_SMOKE": "§eGomolygó fénynyalábok§r",
+  "option.LIGHTSHAFT_SMOKE": "§eKödös fénynyalábok§r",
   "option.LIGHTSHAFT_SMOKE.comment": "A fénynyalábokban köd gomolyog. §c[-]§r Ez az effekt súlyosan ronthatja a teljesítményt.",
   "option.NETHER_STORM.comment": "Az Alvilágban gomolygó füst kavarog. §c[-]§r Ez az effekt ronthatja a teljesítményt."
  },
@@ -285,7 +285,7 @@
   "option.END_BEAM_FLASH_HEIGHT_MULTIPLIER": "Sugárhossz villanáskor",
   "option.END_BEAM_FLASH_HEIGHT_MULTIPLIER.comment": "Az End-sugarak hosszát állítja az End-villanások alatt.",
   "option.SPECIAL_PALE_GARDEN_LIGHTSHAFTS": "Fakó liget fénynyalábjai",
-  "option.LIGHTSHAFT_SMOKE": "§eGomolygó fénynyalábok§r",
+  "option.LIGHTSHAFT_SMOKE": "§eKödös fénynyalábok§r",
   "option.CAVE_SMOKE": "Gomolygó barlangi köd",
   "option.CAVE_SMOKE.comment": "Barlangban a fényforrások körüli színes köd gomolyog. §c[-]§r Ez az effekt ronthatja a teljesítményt. §e[*]§r Ez a funkció csak akkor működik, ha a Teljesítmény-beállítások menüben be van kapcsolva a Fejlett színkövetés.",
   "option.LIGHTSHAFT_SMOKE.comment": "A fénynyalábokban köd gomolyog. §c[-]§r Ez az effekt súlyosan ronthatja a teljesítményt.",
