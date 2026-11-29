@@ -240,7 +240,7 @@ screen.OTHER_SETTINGS.comment=Olyan beállítások, amelyek egyik másik kategó
 screen.SELECT_OUTLINE_SETTINGS=Kijelölés körvonala
 screen.SELECT_OUTLINE_SETTINGS.comment=A blokk-kijelölés körvonalát módosító beállítások.
 
-screen.WORLD_OUTLINE_SETTINGS=Kontúrok
+screen.WORLD_OUTLINE_SETTINGS=Megjelenített világ kontúrjai
 screen.WORLD_OUTLINE_SETTINGS.comment=A választható kontúreffektek beállításai.
 
 #Settings
