@@ -2924,7 +2924,7 @@ option.BETTER_LABPBR_POM_PUDDLES=Esőtócsák a mélyedésekben
 option.BETTER_LABPBR_POM_PUDDLES.comment=Az eső megtölti a blokkok mélyedéseit ott, ahol a felület térbeli felületmélységet (POM) használ. A POM (Parallax Occlusion Mapping) 3D hatású mélységet ad a forráscsomag textúráinak. §e[*]§r Ez a beállítás csak akkor működik, ha a "Forráscsomag-támogatás" értéke LabPBR, és a "Térbeli felületmélység (POM)" be van kapcsolva.
 
 option.BETTER_LABPBR_AO=Textúrák saját árnyékolása
-option.BETTER_LABPBR_AO.comment=A forráscsomag textúrái saját környezeti árnyékolást (AO) is tárolhatnak: apró árnyékokat a repedésekben és mélyedésekben. Bekapcsolva ezek a közvetlen fényben is látszanak, vagyis ott sötétebb a felület. §e[*]§r Ez a beállítás csak akkor működik, ha a "Forráscsomag-támogatás" értéke LabPBR
+option.BETTER_LABPBR_AO.comment=A forráscsomag textúrái saját környezeti árnyékolást (AO, Ambient Occlusion) is tárolhatnak: apró árnyékokat a repedésekben és mélyedésekben. Bekapcsolva ezek a közvetlen fényben is látszanak, vagyis ott sötétebb a felület. §e[*]§r Ez a beállítás csak akkor működik, ha a "Forráscsomag-támogatás" értéke LabPBR
 
 option.BETTER_LABPBR_SSS=Fény átszűrődése (SSS)
 option.BETTER_LABPBR_SSS.comment=Az anyagokat hátulról átvilágítja a fény a forráscsomag LabPBR anyagtextúrájában (specular) tárolt fényátszűrődési érték alapján. Működik blokkokon, áttetsző blokkokon, entitásokon, ha az "Entitások árnyéka" be van kapcsolva, és blokkentitásokon, ha az értéke "Teljes". §e[*]§r Ez a beállítás csak akkor működik, ha a "Forráscsomag-támogatás" értéke LabPBR, és a "Valós idejű árnyékok" értéke Alacsony vagy magasabb.
