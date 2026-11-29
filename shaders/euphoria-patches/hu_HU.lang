@@ -173,8 +173,8 @@ screen.TONEMAP_SETTINGS.comment=A látvány színegyensúlyát meghatározó be�
 screen.COLORGRADING_SETTINGS=Színkorrekció
 screen.COLORGRADING_SETTINGS.comment=Beállítások a végső színcsatornák keveréséhez.
 
-screen.WORLD_BLUR_SETTINGS=Világ elmosódása
-screen.WORLD_BLUR_SETTINGS.comment=A világot látványosan elmosó effektek beállításai.
+screen.WORLD_BLUR_SETTINGS=Optikai elmosódás
+screen.WORLD_BLUR_SETTINGS.comment=A kamera életlenségét utánzó effektek beállításai.
 
 screen.TAA_SETTINGS=Időbeli szűrés
 screen.TAA_SETTINGS.comment=Az időbeli élsimítás (TAA) működését meghatározó beállítások.
@@ -826,39 +826,39 @@ value.MOTION_BLUR_EFFECT.1=§eBE
 option.MOTION_BLURRING_STRENGTH=Mozgási elmosódás erőssége
 option.MOTION_BLURRING_STRENGTH.comment=A mozgási elmosódás intenzitását állítja.
 
-option.WORLD_BLUR=§eVilág elmosódása§r
-option.WORLD_BLUR.comment=Bekapcsolja a világ elmosódását. Távoli elmosódás: az elmosódás a ködhöz hasonlóan, a kamerától mért távolság szerint jelenik meg. Mélységélesség: az elmosódás a kamera fókuszpontjától függ. §c[-]§r Ez a hatás súlyosan ronthatja a teljesítményt.
+option.WORLD_BLUR=§eElmosódás típusa§r
+option.WORLD_BLUR.comment=Életlenné teszi a kép egy részét. Távoli életlenség: az elmosódás a ködhöz hasonlóan, a kamerától mért távolság szerint jelenik meg. Mélységi életlenség: az elmosódás a kamera fókuszpontjától függ. §c[-]§r Ez a hatás súlyosan ronthatja a teljesítményt.
 value.WORLD_BLUR.-1=§aKI
-value.WORLD_BLUR.1=§cTávoli elmosódás
-value.WORLD_BLUR.2=§cMélységélesség
+value.WORLD_BLUR.1=§cTávoli életlenség
+value.WORLD_BLUR.2=§cMélységi életlenség
 
 option.WB_FOV_SCALED=FOV-arányos elmosódás
-option.WB_FOV_SCALED.comment=A világ elmosódását a kamera látószögéhez igazítja. Ha ez be van kapcsolva, a világ elmosódása erősebb lesz, amikor ránagyítasz.
+option.WB_FOV_SCALED.comment=Az optikai elmosódást a kamera látószögéhez igazítja. Ha ez be van kapcsolva, az elmosódás erősebb lesz, amikor ránagyítasz.
 
 option.WB_CHROMATIC=Kromatikus elmosódás
 option.WB_CHROMATIC.comment=Kromatikus aberrációt alkalmaz az elmosódott területeken, vagyis ott szétválasztja a különböző színeket.
 
 option.WB_ANAMORPHIC=Anamorf elmosódás
-option.WB_ANAMORPHIC.comment=Egy irányban megnyújtja az elmosódást. §c[-]§r Ez a beállítás ronthatja a világ elmosódásának minőségét
+option.WB_ANAMORPHIC.comment=Egy irányban megnyújtja az elmosódást. §c[-]§r Ez a beállítás ronthatja az optikai elmosódás minőségét
 
-option.WB_DOF_I=Mélységélesség erőssége
-option.WB_DOF_FOCUS=Mélységélesség fókusza
+option.WB_DOF_I=Mélységi életlenség erőssége
+option.WB_DOF_FOCUS=Fókuszpont
 option.WB_DOF_FOCUS.comment=Meghatározza a kamera fókusztávolságát. Automatikus: a fókuszpont a képernyő középpontjához igazodik. Fényerő: a fókuszpontot a Videobeállítások "Fényerő" csúszkája határozza meg.
 value.WB_DOF_FOCUS.-1=Fényerő §e[*]
 value.WB_DOF_FOCUS.0=Automatikus
 
-option.WB_DB_DAY_I=Táv. elmosódás – nappal
-option.WB_DB_DAY_I.comment=Távoli elmosódás – nappal
-option.WB_DB_NIGHT_I=Táv. elmosódás – éjjel és beltér
-option.WB_DB_NIGHT_I.comment=Távoli elmosódás – éjjel és beltér
-option.WB_DB_RAIN_I=Táv. elmosódás – eső és hó
-option.WB_DB_RAIN_I.comment=Távoli elmosódás – eső és hó
-option.WB_DB_WATER_I=Táv. elmosódás – víz alatt
-option.WB_DB_WATER_I.comment=Távoli elmosódás – víz alatt
-option.WB_DB_NETHER_I=Táv. elmosódás – Alvilág
-option.WB_DB_NETHER_I.comment=Távoli elmosódás – Alvilág
-option.WB_DB_END_I=Táv. elmosódás – End
-option.WB_DB_END_I.comment=Távoli elmosódás – End
+option.WB_DB_DAY_I=Távoli életlenség – nappal
+option.WB_DB_DAY_I.comment=Távoli életlenség – nappal
+option.WB_DB_NIGHT_I=Távoli életlenség – éjjel és beltér
+option.WB_DB_NIGHT_I.comment=Távoli életlenség – éjjel és beltér
+option.WB_DB_RAIN_I=Távoli életlenség – eső és hó
+option.WB_DB_RAIN_I.comment=Távoli életlenség – eső és hó
+option.WB_DB_WATER_I=Távoli életlenség – víz alatt
+option.WB_DB_WATER_I.comment=Távoli életlenség – víz alatt
+option.WB_DB_NETHER_I=Távoli életlenség – Alvilág
+option.WB_DB_NETHER_I.comment=Távoli életlenség – Alvilág
+option.WB_DB_END_I=Távoli életlenség – End
+option.WB_DB_END_I.comment=Távoli életlenség – End
 
 option.VIGNETTE_R=Vinyetta
 option.VIGNETTE_R.comment=Sötétíti a képernyő széleit.
@@ -2409,7 +2409,7 @@ option.SNOW_TEX_OPACITY_MULTIPLIER=Hó láthatósága
 option.SNOW_TEX_OPACITY_MULTIPLIER.comment=A hó részecsketextúrájának láthatóságát állítja, amitől a havazás sűrűbbnek vagy gyérebbnek látszik.
 
 option.DOF_SNEAKING=Csak lopakodva, távcsővel
-option.DOF_SNEAKING.comment=A világ elmosódása csak akkor kapcsol be, ha lopakodsz, és távcső van a kezedben.
+option.DOF_SNEAKING.comment=Az optikai elmosódás csak akkor kapcsol be, ha lopakodsz, és távcső van a kezedben.
 
 option.CLEAR_SKY_WHEN_RAINING=Tisztább égbolt esőben
 option.CLEAR_SKY_WHEN_RAINING.comment=Esőben is halványan látszanak a csillagok és az égbolt többi effektje.
@@ -2545,10 +2545,10 @@ option.TILT_SHIFT2.comment=Tilt-shift effekt – függőleges
 value.TILT_SHIFT2.0=KI
 
 option.DOF_VIEW_FOCUS_NEW2=§cFókuszsík és távcső
-option.DOF_VIEW_FOCUS_NEW2.comment=Láthatóvá teszi a mélységélesség fókuszsíkját, amikor a GUI látszik, és távcső van a kezedben.
+option.DOF_VIEW_FOCUS_NEW2.comment=Láthatóvá teszi a mélységi életlenség fókuszsíkját, amikor a GUI látszik, és távcső van a kezedben.
 
 option.DOF_SHAPE=Alak
-option.DOF_SHAPE.comment=A mélységélesség alakja
+option.DOF_SHAPE.comment=A mélységi életlenség alakja
 value.DOF_SHAPE.0=Eredeti
 value.DOF_SHAPE.3=Háromszög
 value.DOF_SHAPE.4=Négyzet
@@ -2564,7 +2564,7 @@ option.DOF_POLYGON_RINGS=Gyűrűk száma
 option.DOF_POLYGON_RINGS.comment=A sokszög alakokhoz használt gyűrűk száma. Minél magasabb az érték, annál simább lesz az alak. §c[-]§r Magasabb értéknél csökken a teljesítmény.
 
 option.DOF_SHAPE_ROTATION_DEGREES=Forgatás
-option.DOF_SHAPE_ROTATION_DEGREES.comment=A mélységélesség alakjának elforgatása fokban.
+option.DOF_SHAPE_ROTATION_DEGREES.comment=A mélységi életlenség alakjának elforgatása fokban.
 
 option.LET_THERE_BE_COLORS=LEGYENEK SZÍNEK
 
