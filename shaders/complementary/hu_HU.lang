@@ -1137,7 +1137,7 @@ option.CONNECTED_GLASS_EFFECT.comment=Az egymás melletti üvegblokkok (különb
 option.PORTAL_EDGE_EFFECT=Világító portálszélek
 option.PORTAL_EDGE_EFFECT.comment=Világító szegélyt ad az End- és a Nether-portáloknak. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színkövetés be van kapcsolva a Teljesítmény-beállításokban, és a géped támogatja.
 
-option.PUDDLE_VOXELIZATION=Tócsák javítása üveg alatt
+option.PUDDLE_VOXELIZATION=Üveg alatt nincsenek tócsák
 option.PUDDLE_VOXELIZATION.comment=Megakadályozza, hogy esőtócsák keletkezzenek üvegtetős zárt terekben, amikor az Esőtócsák beállítás be van kapcsolva. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színkövetés be van kapcsolva, és a Részletesség Magas vagy annál jobb.
 
 option.COLORED_CANDLE_LIGHT=Színes gyertyafény
