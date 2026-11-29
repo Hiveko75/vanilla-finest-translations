@@ -421,7 +421,8 @@
   "option.DRAGON_DEATH_EFFECT.comment": "A haldokló sárkány fénysugarait térfogati hatásra cseréli. §4[***]§r Bekapcsolja ezt: §cEntitások árnyéka§r. §e[*]§r Csak Irisszel működik. §e[*]§r MacOS-en nem működik.",
   "value.DRAGON_DEATH_EFFECT.1": "Térfogati hatás",
   "value.DRAGON_DEATH_EFFECT.2": "Térfogati + eredeti sugarak",
-  "value.SEASONS.0": "Nincs"
+  "value.SEASONS.0": "Nincsenek",
+  "option.SEASONS": "Évszakok"
  },
  "mellow": {
   "option.BLOOM_CURVE.comment": "Azt szabályozza, mennyire járulnak hozzá a ragyogáshoz a halvány pixelek a fényesekhez képest",
