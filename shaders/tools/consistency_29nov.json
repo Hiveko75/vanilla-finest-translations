@@ -213,11 +213,11 @@
   "option.WATER_NORMAL_STRENGTH": "Hullámerősség",
   "option.WAVE_SIZE": "Hullámzás mérete",
   "option.entityShadowDistanceMul": "Entitások árnyéktávolsága",
-  "screen.CLOUDS": "Felhők",
-  "screen.PBR_POM_SETTINGS": "POM",
-  "screen.PBR_SPECULAR_SETTINGS": "Tükröződés",
-  "screen.SHADOW_SETTINGS": "Árnyékok",
-  "screen.STAR_SETTINGS": "Csillagok",
+  "screen.CLOUDS": "Felhők beállításai",
+  "screen.PBR_POM_SETTINGS": "POM beállításai",
+  "screen.PBR_SPECULAR_SETTINGS": "Tükröződés beállításai",
+  "screen.SHADOW_SETTINGS": "Árnyékok beállításai",
+  "screen.STAR_SETTINGS": "Csillagok beállításai",
   "screen.WATER_NORMAL_SETTINGS": "Hullámok beállításai",
   "option.WATER_NORMALS": "Hullámok"
  }
