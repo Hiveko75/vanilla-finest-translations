@@ -62,7 +62,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Dithering | Pixelkeverés (Hiveko, 29 Nov; the switch is "Pixelkeverés (Dithering)", and the tooltips of it and of Poszterizálás give the English word in brackets; not "pontozás", not "raszterezés") |
 | Letterbox | Fekete sávok |
 | Heat distortion / Shockwave | Hőremegés / Lökéshullám |
-| X Settings (menu button) | Just the name: "Felhők", "Köd", "Élsimítás" (Hiveko, 29 Nov). Only when a setting in the same shader has the same name (the switch the menu belongs to): "X beállításai" ("Peremköd beállításai", "Sarki fény beállításai"). Never one word like "Felhőbeállítások"; "Teljesítmény-beállítások", "Egyéb beállítások" stay |
+| X Settings (menu button) | Just the name: "Felhők", "Köd", "Élsimítás" (Hiveko, 29 Nov). Only when a setting with the same name is on the same page, next to the menu button: "X beállításai" ("Peremköd beállításai", "Sarki fény beállításai"). Never one word like "Felhőbeállítások"; "Teljesítmény-beállítások", "Egyéb beállítások" stay |
 | Preset | Előbeállítás |
 | Set by Style / Set by DQ | Stílus szerint / Részletesség szerint |
 | Performance impact / cost | Teljesítményigény |

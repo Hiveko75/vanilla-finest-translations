@@ -411,14 +411,14 @@ screen.Resource_Pack_Support = Anyagok / Forráscsomag-támogatás
 screen.Post_Processing = Utófeldolgozás
 
     option.TONEMAP = Tónusleképező operátor
-    screen.Exposure = Expozíció beállításai
+    screen.Exposure = Expozíció
         option.Manual_exposure_value = Kézi expozíciószint §a(EHHEZ KAPCSOLD KI AZ AUTOEXPOZÍCIÓT)
         option.EXPOSURE_MULTIPLIER = Expozíció
         option.AUTO_EXPOSURE = Autoexpozíció
         option.AUTO_EXPOSURE_ADJUST_RATE = Autoexpozíció sebessége
         option.EXPOSURE_DARKENING = Sötétítés erőssége
         option.EXPOSURE_BRIGHTENING = Világosítás erőssége
-    screen.DepthOfField = Mélységélesség beállításai
+    screen.DepthOfField = Mélységélesség
     screen.Purkinje_effect = Purkinje-effektus
         option.PURKINJE_AMOUNT = Purkinje-effektus keverési mértéke
         value.PURKINJE_AMOUNT.0 = §cKI

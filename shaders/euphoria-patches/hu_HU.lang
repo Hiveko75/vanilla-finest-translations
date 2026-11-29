@@ -146,8 +146,8 @@ screen.CLOUD_SETTINGS.comment=A felhőkkel kapcsolatos beállítások.
 screen.CLOUD_COLOR_SETTINGS=Felhők színe
 screen.CLOUD_COLOR_SETTINGS.comment=Beállítások a felhők színének megváltoztatásához.
 
-screen.CLOUD_UNBOUND_SETTINGS=Unbound felhők beállításai
-screen.CLOUD_REIMAGINED_SETTINGS=Reimagined felhők beállításai
+screen.CLOUD_UNBOUND_SETTINGS=Unbound felhők
+screen.CLOUD_REIMAGINED_SETTINGS=Reimagined felhők
 
 screen.FOG_SETTINGS=Köd
 screen.FOG_SETTINGS.comment=A különféle ködfajtákkal kapcsolatos beállítások.
@@ -176,7 +176,7 @@ screen.COLORGRADING_SETTINGS.comment=Beállítások a végső színcsatornák ke
 screen.WORLD_BLUR_SETTINGS=Világ elmosódása
 screen.WORLD_BLUR_SETTINGS.comment=A világot látványosan elmosó effektek beállításai.
 
-screen.TAA_SETTINGS=Időbeli szűrés beállításai
+screen.TAA_SETTINGS=Időbeli szűrés
 screen.TAA_SETTINGS.comment=Az időbeli élsimítás (TAA) működését meghatározó beállítások.
 
 screen.MATERIAL_SETTINGS=Anyagok
@@ -1352,7 +1352,7 @@ screen.NEBULA_STAR_SETTINGS=Csillagköd csillagai
 
 screen.WORLD=Világ
 screen.WORLD.comment=A világgal kapcsolatos beállítások.
-screen.BLOOD_MOON_SETTINGS=Vérhold beállításai
+screen.BLOOD_MOON_SETTINGS=Vérhold
 screen.OVERWORLD_WORLD=Felszíni világ
 screen.OVERWORLD_BEAM=Felszíni sugarak
 screen.OVERWORLD_BEAM.comment=A Felszíni sugarakkal kapcsolatos beállítások.
@@ -1391,8 +1391,8 @@ screen.ACT_SETTINGS=Fejlett színkövetés (ACT)
 screen.LIGHTMAP_CURVES_SETTINGS=Fényerőgörbék
 screen.OVERLAY_NOISE=Moha- és homokréteg
 screen.OVERLAY_NOISE.comment=Pixeles moha- vagy homokréteget terít a blokkokra a közeledben, hogy a táj benőttnek vagy homokkal belepettnek látsszon. Alapból mindkettő ki van kapcsolva.
-screen.MOSS_NOISE_SETTINGS=Moharéteg beállításai
-screen.SAND_NOISE_SETTINGS=Homokréteg beállításai
+screen.MOSS_NOISE_SETTINGS=Moharéteg
+screen.SAND_NOISE_SETTINGS=Homokréteg
 
 screen.MATERIALS=Anyagok
 screen.MATERIALS.comment=Az anyagokkal kapcsolatos beállítások.
@@ -1432,22 +1432,22 @@ screen.BSL_SETTINGS=BSL
 screen.BSL_SETTINGS.comment=A BSL tónusleképezés beállításai.
 screen.CAMERA_EFFECTS=Kameraeffektek
 screen.RETRO_SETTINGS=Retró beállítások
-screen.STATIC_NOISE_SETTINGS=Képzaj beállításai
-screen.HORIZONTAL_NOISE_SETTINGS=Vízszintes zaj beállításai
+screen.STATIC_NOISE_SETTINGS=Képzaj
+screen.HORIZONTAL_NOISE_SETTINGS=Vízszintes zaj
 screen.VERTICAL_SCREEN_DISPLACEMENT_SETTINGS=Függőleges képeltolás
 screen.PIXELATE_SCREEN_SETTINGS=Pixelesítés
 screen.DITHERING_SETTINGS=Pixelkeverés
-screen.PALETTE_SETTINGS=Paletta beállításai
-screen.SCANLINE_SETTINGS=Képsorok beállításai
-screen.HALFTONE_SETTINGS=Féltónus beállításai
+screen.PALETTE_SETTINGS=Paletta
+screen.SCANLINE_SETTINGS=Képsorok
+screen.HALFTONE_SETTINGS=Féltónus
 screen.SPEED_LINES_SETTINGS=Sebességvonalak
-screen.CAMERA_NOISE_OVERLAY_SETTINGS=Kamerazaj-réteg beállításai
+screen.CAMERA_NOISE_OVERLAY_SETTINGS=Kamerazaj-réteg
 screen.SCREEN_BORDER=Keret
 screen.LETTERBOX_SETTINGS=Fekete sávok
 screen.GRID_SETTINGS=Rács
 screen.WATERMARK_SETTINGS=Vízjel
 screen.DOF_SETTINGS=Mélységélesség
-screen.DOF_SHAPE_SETTINGS=Alak beállításai
+screen.DOF_SHAPE_SETTINGS=Alak
 screen.LENS_FLARE_SETTINGS=Lencse becsillanása
 screen.LENS_FLARE_SETTINGS.comment=A lencse becsillanásával kapcsolatos beállítások.
 

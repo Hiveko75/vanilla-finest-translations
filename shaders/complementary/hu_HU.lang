@@ -91,8 +91,8 @@ screen.CLOUD_SETTINGS.comment=A felhőkkel kapcsolatos beállítások.
 screen.CLOUD_COLOR_SETTINGS=Felhők színe
 screen.CLOUD_COLOR_SETTINGS.comment=Beállítások a felhők színének megváltoztatásához.
 
-screen.CLOUD_UNBOUND_SETTINGS=Unbound felhők beállításai
-screen.CLOUD_REIMAGINED_SETTINGS=Reimagined felhők beállításai
+screen.CLOUD_UNBOUND_SETTINGS=Unbound felhők
+screen.CLOUD_REIMAGINED_SETTINGS=Reimagined felhők
 
 screen.FOG_SETTINGS=Köd
 screen.FOG_SETTINGS.comment=A különféle ködfajtákkal kapcsolatos beállítások.
@@ -121,7 +121,7 @@ screen.COLORGRADING_SETTINGS.comment=Beállítások a végső színcsatornák ke
 screen.WORLD_BLUR_SETTINGS=Világ elmosódása
 screen.WORLD_BLUR_SETTINGS.comment=A világot látványosan elmosó effektek beállításai.
 
-screen.TAA_SETTINGS=Időbeli szűrés beállításai
+screen.TAA_SETTINGS=Időbeli szűrés
 screen.TAA_SETTINGS.comment=Az időbeli élsimítás (TAA) működését meghatározó beállítások.
 
 screen.MATERIAL_SETTINGS=Anyagok

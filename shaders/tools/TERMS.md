@@ -23,7 +23,7 @@ Krumpli / Nagyon alacsony / Alacsony / Közepes / Magas / Nagyon magas / Ultra �
 Performance Settings → Teljesítmény-beállítások · Profile → Profil · Visual Style → Vizuális stílus · Information →
 Információ · Credits → Közreműködők · Frequently Asked Questions → Gyakori kérdések · Page 2 → 2. oldal · Popular
 Settings → Népszerű beállítások · Miscellaneous / Other → Egyéb · Settings (in a menu name) → just the name
-("Felhők", "Csillagok"); "X beállításai" only when a setting in the same shader has the same name (Hiveko, 29 Nov); never one word like "Felhőbeállítások"; vanilla's "Videobeállítások" and EP's "Teljesítmény-beállítások" stay) · Condition → Feltétel · Preset → Előbeállítás · Mode →
+("Felhők", "Csillagok"); "X beállításai" only when a setting with the same name is on the same page as the menu button (Hiveko, 29 Nov); never one word like "Felhőbeállítások"; vanilla's "Videobeállítások" and EP's "Teljesítmény-beállítások" stay) · Condition → Feltétel · Preset → Előbeállítás · Mode →
 mód · Style → stílus · Quality → minőség · Resolution → felbontás · Distance → távolság · Size → méret · Speed →
 sebesség · Amount → mennyiség · Density → sűrűség · Intensity → intenzitás · Strength → erősség · Multiplier / Mult
 → never "szorzó" in a setting name; say what changes (Hiveko, 27 Nov): "Bloom Multiplier" → "Ragyogás erőssége", "Sun Size Factor" → "Nap mérete", "Cloud Speed Multiplier" → "Felhők sebessége", "Light Shaft Noon Multiplier" → "Fénynyalábok erőssége délben", "Exposure Multiplier" → "Expozíció", "Lighting Color Multipliers" (menu) → "Megvilágítás színei" · Opacity → láthatóság · Transparency → átlátszóság · Influence → hatás · Offset → eltolás · Scale →

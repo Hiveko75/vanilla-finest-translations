@@ -466,7 +466,7 @@ screen.Clouds = Felhők
         option.CloudLayer3_scale    = Méret
         option.CloudLayer3_distance = Távolság
 
-screen.DAILY_WEATHER = Napi időjárás beállításai
+screen.DAILY_WEATHER = Napi időjárás
 option.CHOOSE_RANDOM_WEATHER_PROFILE = Véletlen időjárásprofil
     screen.DAY0_WEATHER = 0. nap időjárásprofilja
         option.DAY0_l0_coverage = Kis gomolyfelhők borítottsága
@@ -751,14 +751,14 @@ screen.World = Világ
 
 screen.Post_Processing = Utófeldolgozás
     option.TONEMAP = Tónusleképező operátor
-    screen.Exposure = Expozíció beállításai
+    screen.Exposure = Expozíció
         option.Manual_exposure_value = Kézi expozíciószint §a(EHHEZ KAPCSOLD KI AZ AUTOEXPOZÍCIÓT)
         option.EXPOSURE_MULTIPLIER = Expozíció
         option.AUTO_EXPOSURE = Autoexpozíció
         option.Exposure_Speed = Autoexpozíció sebessége
         option.EXPOSURE_DARKENING = Sötétítés erőssége
         option.EXPOSURE_BRIGHTENING = Világosítás erőssége
-    screen.DepthOfField = Mélységélesség beállításai
+    screen.DepthOfField = Mélységélesség
     screen.Purkinje_effect = Purkinje-effektus
     option.FILM_GRAIN = Filmszemcsézettség
     option.SHARPENING = Élesítés mértéke
@@ -885,7 +885,7 @@ screen.Subsurface_Scattering = Fény átszűrődése (SSS)
 screen.Porosity = Porozitás / Tócsák
     option.Porosity = Porozitás
 
-screen.Rainbow_Settings = Szivárvány beállításai
+screen.Rainbow_Settings = Szivárvány
     option.RAINBOW = Szivárvány
         value.RAINBOW.0 = KI
         value.RAINBOW.1 = Eső után
@@ -901,7 +901,7 @@ option.RAIN_MODE = Eső módja
     value.RAIN_MODE.0 = Fényerő növelése (Bliss)
     value.RAIN_MODE.1 = Részecskék albedója
 
-screen.AURORA_SETTINGS = Sarki fény beállításai
+screen.AURORA_SETTINGS = Sarki fény
     option.AURORA_LOCATION = Sarki fény
         value.AURORA_LOCATION.0 = KI
         value.AURORA_LOCATION.1 = Csak havas biomban
