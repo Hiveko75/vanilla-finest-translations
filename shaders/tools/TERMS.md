@@ -76,8 +76,7 @@ Saturation → telítettség · Desaturation → színtelenítés ("Darkness Des
   egyszínű · Letterbox → fekete sávok (letterbox) · Aspect ratio → képarány · Static noise → képzaj · Glitch →
   képhiba · Speed lines → sebességvonalak · Shockwave → lökéshullám · Curvature → görbület (World Curvature →
   világ görbülete) · Curved display → ívelt kijelző · Heat distortion → hőremegés · Silhouette → sziluett ·
-  Watermark → vízjel · Outline → körvonal (Selection Outline → kijelölés körvonala, World Outline → világ
-  körvonala)
+  Watermark → vízjel · Outline → körvonal (Selection Outline → kijelölés körvonala, World Outline → világos körvonal, its menu: Blokkok körvonala (Hiveko, 29 Nov: "Világ körvonala" says nothing; the effect is the bright twin of Dark Outline, sötét körvonal))
 - Sky → égbolt · Sun / Moon → Nap / Hold · Moon phase → holdfázis · Full / Partial / Dark Moon → telihold /
   részleges hold / újhold · Stars → csillagok · Shooting stars → hullócsillagok · Nebula → csillagköd · Aurora
   Borealis → sarki fény · Black hole → fekete lyuk · Gravitational lensing → gravitációs lencsehatás · Blood Moon →

@@ -72,7 +72,8 @@
   "value.LPV_SIZE.6": " 4 chunk",
   "value.LPV_SIZE.7": " 8 chunk",
   "value.LPV_SIZE.8": " 16 chunk",
-  "value.MINIMUM_WATER_ABSORBANCE.-1": " Automatikus"
+  "value.MINIMUM_WATER_ABSORBANCE.-1": " Automatikus",
+  "screen.HANDHELD_LIGHTSOURCE_SETTINGS": "Kézi fényforrások beállításai"
  },
  "compl": {
   "option.ATM_COLOR_MULTS.comment": "Lehetővé teszi a légkör színeinek testreszabását; ezek főleg az égbolton és a ködben látszanak.",
@@ -82,7 +83,17 @@
   "option.WATER_ALPHA_MULT.comment": "Azt állítja be, mennyire látszik a vízfelszín: nagyobb értéknél kevésbé látszik át rajta a meder. Csak a felszínre hat, víz alatt nem. §c[-]§r A szélsőséges értékek felborítják a víz megvilágításának egyensúlyát. §e[*]§r Ez a beállítás csak akkor működik, ha a Részletesség Közepes vagy magasabb.",
   "screen.CLOUD_REIMAGINED_SETTINGS": "Reimagined felhők",
   "screen.CLOUD_UNBOUND_SETTINGS": "Unbound felhők",
-  "screen.TAA_SETTINGS": "Időbeli szűrés"
+  "screen.TAA_SETTINGS": "Időbeli szűrés",
+  "screen.WORLD_OUTLINE_SETTINGS": "Blokkok körvonala",
+  "option.WORLD_OUTLINE": "§eVilágos körvonal§r",
+  "option.WORLD_OUTLINE_THICKNESS": "§eVilágos körvonal vastagsága§r",
+  "option.WORLD_OUTLINE_THICKNESS.comment": "Meghatározza a Világos körvonal hatás vastagságát. §c[-]§r Ennek a beállításnak a növelése ronthatja a teljesítményt.",
+  "option.WORLD_OUTLINE_I": "Világos körvonal fényereje",
+  "option.WORLD_OUTLINE_I.comment": "Meghatározza, milyen erős legyen a Világos körvonal hatás.",
+  "option.WORLD_OUTLINE_ON_ENTITIES": "Világos körvonal entitásokon",
+  "option.WORLD_OUTLINE_ON_ENTITIES.comment": "Meghatározza, hogy a Világos körvonal hatás az entitásokra is vonatkozzon-e. §c[-]§r Ez a beállítás néhány egyéni PBR-forráscsomaggal nem működik tökéletesen.",
+  "option.WORLD_OUTLINE_SCALED": "Távolságarányos világos körvonal",
+  "option.WORLD_OUTLINE_SCALED.comment": "A világos körvonal méretét a távolsághoz igazítja."
  },
  "eclipse": {
   "option.BLEND_FACTOR.comment": " Állítsd be, mennyit használjon fel a korábbi képkockákból. A magas értékek kevésbé támaszkodnak a korábbi képkockákra, ezért a kép vibrálhat és zajos lehet. Az alacsony értékek jobban támaszkodnak rájuk, ezért a kép kevésbé zajos, de maszatosabb, és jobban csíkot húz.",
@@ -122,7 +133,7 @@
   "screen.Purkinje_effect": " Purkinje-effektus",
   "screen.Rainbow_Settings": " Szivárvány",
   "screen.SSRT_SETTINGS": " SSRT",
-  "screen.Smoothing_Settings": " Simítás",
+  "screen.Smoothing_Settings": "Simítás beállításai",
   "screen.SunOptions": " Nap",
   "screen.TAA_OPTIONS": " Élsimítás",
   "screen.Torch_Colors.comment": " Állítsd be a fáklyák és más lehelyezett fényforrások fényének színét.",
@@ -201,7 +212,17 @@
   "screen.VERTICAL_SCREEN_DISPLACEMENT_SETTINGS": "Függőleges képeltolás",
   "screen.WATERMARK_SETTINGS": "Vízjel",
   "screen.WINTER": "Tél",
-  "value.SILHOUETTE.1": "Csak éjszaka"
+  "value.SILHOUETTE.1": "Csak éjszaka",
+  "screen.WORLD_OUTLINE_SETTINGS": "Blokkok körvonala",
+  "option.WORLD_OUTLINE": "§eVilágos körvonal§r",
+  "option.WORLD_OUTLINE_THICKNESS": "§eVilágos körvonal vastagsága§r",
+  "option.WORLD_OUTLINE_THICKNESS.comment": "Meghatározza a Világos körvonal hatás vastagságát. §c[-]§r Ennek a beállításnak a növelése ronthatja a teljesítményt.",
+  "option.WORLD_OUTLINE_I": "Világos körvonal fényereje",
+  "option.WORLD_OUTLINE_I.comment": "Meghatározza, milyen erős legyen a Világos körvonal hatás.",
+  "option.WORLD_OUTLINE_ON_ENTITIES": "Világos körvonal entitásokon",
+  "option.WORLD_OUTLINE_ON_ENTITIES.comment": "Meghatározza, hogy a Világos körvonal hatás az entitásokra is vonatkozzon-e. §c[-]§r Ez a beállítás néhány egyéni PBR-forráscsomaggal nem működik tökéletesen.",
+  "option.WORLD_OUTLINE_SCALED": "Távolságarányos világos körvonal",
+  "option.WORLD_OUTLINE_SCALED.comment": "A világos körvonal méretét a távolsághoz igazítja."
  },
  "mellow": {
   "option.BLOOM_CURVE.comment": "Azt szabályozza, mennyire járulnak hozzá a ragyogáshoz a halvány pixelek a fényesekhez képest",

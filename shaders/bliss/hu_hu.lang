@@ -196,7 +196,7 @@ screen.Ambient_light = Környezeti fény
         value.HANDHELD_LIGHTSOURCE_MODE.2 = Zseblámpa §bⓘ világító tárgyakból§
         value.HANDHELD_LIGHTSOURCE_MODE.3 = Zseblámpa §bⓘ mindig világít§r
 
-    screen.HANDHELD_LIGHTSOURCE_SETTINGS = Kézi fényforrások
+    screen.HANDHELD_LIGHTSOURCE_SETTINGS = Kézi fényforrások beállításai
 
         option.HANDHELD_LIGHTSOURCE_RANGE = Kézi fényforrás hatótávja
             value.HANDHELD_LIGHTSOURCE_RANGE.0 = Tárgy fényereje szerint
