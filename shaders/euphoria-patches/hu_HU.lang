@@ -2677,7 +2677,7 @@ option.COMP_WATER_TWEAKS=Complementary vízfinomítások
 option.COMP_WATER_TWEAKS.comment=A víz színének finomításai, amelyeket a shadercsomag végez
 
 option.CAVE_SMOKE=Gomolygó barlangi köd
-option.CAVE_SMOKE.comment=Barlangban füsteffektet ad a volumetrikus blokkfényködhöz. §c[-]§r Ez az effekt ronthatja a teljesítményt. §e[*]§r Ez a funkció csak akkor működik, ha a Teljesítmény-beállítások menüben be van kapcsolva a Fejlett színkövetés.
+option.CAVE_SMOKE.comment=Barlangban a fényforrások körüli színes köd gomolyog. §c[-]§r Ez az effekt ronthatja a teljesítményt. §e[*]§r Ez a funkció csak akkor működik, ha a Teljesítmény-beállítások menüben be van kapcsolva a Fejlett színkövetés.
 
 option.WAVING_SUGAR_CANE=Hullámzó cukornád
 
