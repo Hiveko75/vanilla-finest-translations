@@ -1109,7 +1109,7 @@ option.WAVING_LAVA.comment=Folyamatos mozgást ad a lávának. §e[*]§r Éppen 
 option.WAVING_LILY_PAD=Hullámzó tavirózsa §c[-]§r
 option.WAVING_LILY_PAD.comment=Mozgást ad a tavirózsáknak és a békapetéknek, hogy a víz hullámainak hatását utánozza. §c[-]§r Emiatt a vízzel telített blokkokon lévő tavirózsák láthatatlanná válnak
 
-option.WAVING_WATER_VERTEX=Hullámzó víz magassága
+option.WAVING_WATER_VERTEX=Hullámzó vízfelszín
 option.WAVING_WATER_VERTEX.comment=Mozgatja a víz felszínének helyzetét, hogy a szelet utánozza. §e[*]§r Ez a beállítás nem függ össze a "Hullámerősség" beállítással.
 
 option.WATER_NOISE_COLORING=Hullámzó víz árnyékolása
