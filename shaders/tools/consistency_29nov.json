@@ -435,7 +435,9 @@
   "option.PIXEL_WATER.comment": "A shader saját, algoritmikusan generált pixeles vízfelületet rajzol a játéké helyett.",
   "option.PIXELATED_WATER_REFLECTIONS": "Pixeles tükröződések a vízen",
   "option.DARKER_DEPTH_OCEANS": "Mélyben sötétedő óceán",
-  "option.PIXELATED_WATER_REFLECTIONS.comment": "Pixelessé teszi a vízen tükröződő képet."
+  "option.PIXELATED_WATER_REFLECTIONS.comment": "Pixelessé teszi a vízen tükröződő képet.",
+  "option.COMP_WATER_TWEAKS": "Complementary módosításai",
+  "option.COMP_WATER_TWEAKS.comment": "A Complementary saját színmódosításai a vízen."
  },
  "mellow": {
   "option.BLOOM_CURVE.comment": "Azt szabályozza, mennyire járulnak hozzá a ragyogáshoz a halvány pixelek a fényesekhez képest",

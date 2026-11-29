@@ -2673,8 +2673,8 @@ value.PIXEL_WATER.1=BE
 option.PIXELATED_WATER_REFLECTIONS=Pixeles tükröződések a vízen
 option.PIXELATED_WATER_REFLECTIONS.comment=Pixelessé teszi a vízen tükröződő képet.
 
-option.COMP_WATER_TWEAKS=Complementary vízfinomítások
-option.COMP_WATER_TWEAKS.comment=A víz színének finomításai, amelyeket a shadercsomag végez
+option.COMP_WATER_TWEAKS=Complementary módosításai
+option.COMP_WATER_TWEAKS.comment=A Complementary saját színmódosításai a vízen.
 
 option.CAVE_SMOKE=Gomolygó barlangi köd
 option.CAVE_SMOKE.comment=Barlangban a fényforrások körüli színes köd gomolyog. §c[-]§r Ez az effekt ronthatja a teljesítményt. §e[*]§r Ez a funkció csak akkor működik, ha a Teljesítmény-beállítások menüben be van kapcsolva a Fejlett színkövetés.
