@@ -218,6 +218,7 @@
   "screen.PBR_SPECULAR_SETTINGS": "Tükröződés",
   "screen.SHADOW_SETTINGS": "Árnyékok",
   "screen.STAR_SETTINGS": "Csillagok",
-  "screen.WATER_NORMAL_SETTINGS": "Hullámok"
+  "screen.WATER_NORMAL_SETTINGS": "Hullámok beállításai",
+  "option.WATER_NORMALS": "Hullámok"
  }
 }
