@@ -2272,11 +2272,11 @@ value.MONOTONE_WORLD.3=Szürke
 option.SEASONS=Évszakok
 option.SEASONS.comment=A környezet színeit a világidő (worldTime) alapján változtatja. Télen még hó is van! §e[*]§r Ajánlott a Forráscsomag-támogatás beállítást Integrated PBR+ értékre állítani
 value.SEASONS.0=Nincsenek
-value.SEASONS.1=Váltakozó
-value.SEASONS.2=Nyár
-value.SEASONS.3=Ősz
-value.SEASONS.4=Tél
-value.SEASONS.5=Tavasz
+value.SEASONS.1=Váltakoznak
+value.SEASONS.2=Csak nyár
+value.SEASONS.3=Csak ősz
+value.SEASONS.4=Csak tél
+value.SEASONS.5=Csak tavasz
 
 option.SEASON_START=Kezdő évszak
 option.SEASON_START.comment=Az az évszak, amellyel a körforgás kezdődik.
