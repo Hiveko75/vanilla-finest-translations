@@ -493,7 +493,7 @@
   "option.WATER_SPEED_MULT.comment": "A víz felszínének irányát módosító hullámok mozgási sebességét állítja.",
   "option.WATER_SIZE_MULT.comment": "Azt állítja be, mekkorának látszanak a víz felszínének irányát módosító hullámok.",
   "option.BETTER_LABPBR_POM_PUDDLES.comment": "Az eső megtölti a blokkok mélyedéseit ott, ahol a felület térbeli felületmélységet (POM) használ. A POM (Parallax Occlusion Mapping) 3D hatású mélységet ad a forráscsomag textúráinak. §e[*]§r Ez a beállítás csak akkor működik, ha a \"Forráscsomag-támogatás\" értéke LabPBR, és a \"Térbeli felületmélység (POM)\" be van kapcsolva.",
-  "option.BETTER_LABPBR_POM_PUDDLES": "Esőtócsák a mélyedésekben",
+  "option.BETTER_LABPBR_POM_PUDDLES": "Esőtócsák a mélyedésekben (POM)",
   "option.BETTER_LABPBR_AO": "Textúrák saját árnyékolása (AO)"
  },
  "mellow": {
