@@ -1,8 +1,8 @@
-# Zips the pack when started by hand (Actions -> Build and release -> Run workflow).
-# When the version in VERSION has no release yet, it is also published as a release
-# (with "replace" ticked, an existing release of that version is rebuilt).
-# GitHub turns spaces in release file names into dots; the label after # shows the name with spaces.
-name: Build and release
+# Builds every jar and publishes them as a GitHub release, with the version's section of
+# CHANGELOG.md as the notes. Run from the Actions tab: Release -> Run workflow.
+# The version is mod_version in mod/gradle.properties. The 26.3 jar has the Hungarian resource
+# packs built in (pack/ and addons/); they are no longer released as separate zips.
+name: Release
 
 on:
   workflow_dispatch:
@@ -16,73 +16,49 @@ permissions:
   contents: write
 
 jobs:
-  build:
+  release:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
-      - name: Zip the pack
+      - name: Check the packs' JSON files
+        run: python3 tools/check_json.py
+      - name: Setup JDK 21 and 25
+        uses: actions/setup-java@v4
+        with:
+          java-version: |
+            21
+            25
+          distribution: 'temurin'
+      - uses: gradle/actions/setup-gradle@v5
+      - name: Build
+        working-directory: mod
         run: |
-          python3 -c "import json; json.load(open('pack/pack.mcmeta', encoding='utf-8'))"
-          for f in pack/assets/*/lang/hu_hu.json; do python3 -c "import json,sys; json.load(open(sys.argv[1], encoding='utf-8'))" "$f"; done
-          mkdir -p dist
-          (cd pack && zip -q -r -X "../dist/Hungarian Translations.zip" . -x '.*' -x '*/.*' -x '__MACOSX/*')
-          unzip -l "dist/Hungarian Translations.zip" | tail -1
-          # add-on for Darkmode Colourful Containers (its own small pack, see addons/colourful-containers/README.md)
-          python3 -c "import json; json.load(open('addons/colourful-containers/pack.mcmeta', encoding='utf-8')); json.load(open('addons/colourful-containers/assets/minecraft/lang/hu_hu.json', encoding='utf-8'))"
-          (cd addons/colourful-containers && zip -q -r -X "../../dist/Hungarian Translations - Colourful Containers.zip" . -x '.*' -x '*/.*' -x 'README.md')
-          unzip -l "dist/Hungarian Translations - Colourful Containers.zip" | tail -1
-          # add-on for Axiom's editor (its own pack, see addons/axiom-editor/README.md)
-          python3 -c "import json; json.load(open('addons/axiom-editor/pack.mcmeta', encoding='utf-8')); json.load(open('addons/axiom-editor/assets/axiom/lang/hu_hu.json', encoding='utf-8'))"
-          (cd addons/axiom-editor && zip -q -r -X "../../dist/Hungarian Translations - Axiom Editor.zip" . -x '.*' -x '*/.*' -x 'README.md')
-          unzip -l "dist/Hungarian Translations - Axiom Editor.zip" | tail -1
-          # add-on for Flashback's replay editor (its own pack, see addons/flashback-editor/README.md)
-          python3 -c "import json; json.load(open('addons/flashback-editor/pack.mcmeta', encoding='utf-8')); json.load(open('addons/flashback-editor/assets/flashback/lang/hu_hu.json', encoding='utf-8'))"
-          (cd addons/flashback-editor && zip -q -r -X "../../dist/Hungarian Translations - Flashback Editor.zip" . -x '.*' -x '*/.*' -x 'README.md')
-          unzip -l "dist/Hungarian Translations - Flashback Editor.zip" | tail -1
-
-      # The run's Artifacts download is "Hungarian Translations.zip" and is the resource pack itself (pack.mcmeta at its root).
-      - uses: actions/upload-artifact@v4
-        with:
-          name: Hungarian Translations
-          path: pack/
-          retention-days: 14
-
-      - uses: actions/upload-artifact@v4
-        with:
-          name: Hungarian Translations - Colourful Containers
-          path: |
-            addons/colourful-containers/
-            !addons/colourful-containers/README.md
-          retention-days: 14
-
-      - uses: actions/upload-artifact@v4
-        with:
-          name: Hungarian Translations - Axiom Editor
-          path: |
-            addons/axiom-editor/
-            !addons/axiom-editor/README.md
-          retention-days: 14
-
-      - uses: actions/upload-artifact@v4
-        with:
-          name: Hungarian Translations - Flashback Editor
-          path: |
-            addons/flashback-editor/
-            !addons/flashback-editor/README.md
-          retention-days: 14
-
-      - name: Release
+          chmod +x ./gradlew
+          mkdir ../dist
+          for mc in 26.3 26.2 26.1.2; do
+            ./gradlew clean build -Pmc=$mc --stacktrace
+            cp build/libs/*+mc$mc.jar ../dist/
+          done
+          for mc in 1.21.11 1.21.1; do
+            ./gradlew -p mc$mc build --stacktrace
+            cp mc$mc/build/libs/*+mc$mc.jar ../dist/
+          done
+          ls -l ../dist
+          # the 26.3 jar must carry the four packs
+          for p in hungarian hungarian_colourful_containers hungarian_axiom_editor hungarian_flashback_editor; do
+            unzip -l ../dist/*+mc26.3.jar "resourcepacks/$p/pack.mcmeta" >/dev/null || { echo "missing pack $p"; exit 1; }
+          done
+      - name: Create release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          TAG=$(tr -d ' \n' < VERSION)
+          VERSION=$(grep '^mod_version=' mod/gradle.properties | cut -d= -f2)
+          TAG="$VERSION"
+          # Notes: the "## <version>" section of CHANGELOG.md
+          awk -v v="$VERSION" '/^## /{f = (index($0, "## " v " ") == 1 || $0 == "## " v)} f' CHANGELOG.md | tail -n +2 > notes.md
+          [ -s notes.md ] || { echo "No CHANGELOG section for $VERSION"; exit 1; }
           if gh release view "$TAG" >/dev/null 2>&1; then
-            if [ "${{ inputs.replace }}" != "true" ]; then echo "release $TAG exists"; exit 0; fi
+            if [ "${{ inputs.replace }}" != "true" ]; then echo "release $TAG exists"; exit 1; fi
             gh release delete "$TAG" --yes --cleanup-tag
           fi
-          gh release create "$TAG" "dist/Hungarian Translations.zip#Hungarian Translations.zip" \
-            "dist/Hungarian Translations - Colourful Containers.zip#Hungarian Translations - Colourful Containers.zip" \
-            "dist/Hungarian Translations - Axiom Editor.zip#Hungarian Translations - Axiom Editor.zip" \
-            "dist/Hungarian Translations - Flashback Editor.zip#Hungarian Translations - Flashback Editor.zip" --target "$GITHUB_SHA" --title "Hungarian Translations $TAG" \
-            --notes "See [CHANGELOG.md](CHANGELOG.md)."
+          gh release create "$TAG" dist/*.jar --target "$GITHUB_SHA" --title "Vanilla Finest Translations $TAG" --notes-file notes.md

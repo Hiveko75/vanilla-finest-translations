@@ -1,24 +1,4 @@
 {
   "better-clouds-toggle.message.off": "§cOff",
-  "better-clouds-toggle.message.on": "§aOn",
-  "vanilla-finest-fixes.emf_compat.off": "§cOff",
-  "vanilla-finest-fixes.emf_compat.on": "§aOn",
-  "vanilla-finest-fixes.ghastcontrols.automatic_pitch.off": "Automatic Pitch: §cOFF",
-  "vanilla-finest-fixes.ghastcontrols.automatic_pitch.on": "Automatic Pitch: §aON",
-  "vanilla-finest-fixes.ghastcontrols.disable_ambient_sound.off": "Disable Ambient Sound: §cOFF",
-  "vanilla-finest-fixes.ghastcontrols.disable_ambient_sound.on": "Disable Ambient Sound: §aON",
-  "vanilla-finest-fixes.ghastcontrols.disable_mining_penalty.off": "Disable Mining Penalty: §cOFF",
-  "vanilla-finest-fixes.ghastcontrols.disable_mining_penalty.on": "Disable Mining Penalty: §aON",
-  "vanilla-finest-fixes.ghastcontrols.disable_roaming.off": "Disable Roaming: §cOFF",
-  "vanilla-finest-fixes.ghastcontrols.disable_roaming.on": "Disable Roaming: §aON",
-  "vanilla-finest-fixes.ghastcontrols.fixed_rotation.off": "Fixed Rotation: §cOFF",
-  "vanilla-finest-fixes.ghastcontrols.fixed_rotation.on": "Fixed Rotation: §aON",
-  "vanilla-finest-fixes.ghastcontrols.off": "§cOFF",
-  "vanilla-finest-fixes.ghastcontrols.smooth_glide.off": "Smooth Glide: §cOFF",
-  "vanilla-finest-fixes.ghastcontrols.smooth_glide.on": "Smooth Glide: §aON",
-  "vanilla-finest-fixes.macos_input_fixes-values.off": "§cOFF",
-  "vanilla-finest-fixes.macos_input_fixes-values.on": "§aON",
-  "vanilla-finest-fixes.puzzleslib_config.default_false": "Default Value: §cfalse",
-  "vanilla-finest-fixes.puzzleslib_config.default_true": "Default Value: §atrue",
-  "vanilla-finest-fixes.screenshotgallery.select_on": "Select: §aON"
+  "better-clouds-toggle.message.on": "§aOn"
 }

@@ -11,7 +11,7 @@ add-on has its texts in Hungarian (143), with the same colours:
 - its Respackopts settings screen in Hungarian.
 - the mods' own on/off values in the same colours, in Hungarian and in English (all English variants of
   the pack): BE/ON green, KI/OFF red, Gnetum's AUTO yellow (Sodium, Iris, Jade, Voxy, Xaero, Atmospherics,
-  Presence Footsteps, the masa mods' messages, Vanilla Finest Fixes and others).
+  Presence Footsteps, the masa mods' messages, Vanilla Finest Fixes, Vanilla Finest Translations and others).
 - Video Settings: Particles "Minden"/"All" green and Texture Filtering "Nincs"/"None" red, also in English
   (`assets/minecraft/lang/en_us.json`).
 

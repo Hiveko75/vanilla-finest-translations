@@ -1,0 +1,22 @@
+{
+  "vanilla-finest-translations.emf_compat.off": "§cKI",
+  "vanilla-finest-translations.emf_compat.on": "§aBE",
+  "vanilla-finest-translations.ghastcontrols.automatic_pitch.off": "Nézés szerinti emelkedés: §cKI",
+  "vanilla-finest-translations.ghastcontrols.automatic_pitch.on": "Nézés szerinti emelkedés: §aBE",
+  "vanilla-finest-translations.ghastcontrols.disable_ambient_sound.off": "Ghasthangok némítása: §cKI",
+  "vanilla-finest-translations.ghastcontrols.disable_ambient_sound.on": "Ghasthangok némítása: §aBE",
+  "vanilla-finest-translations.ghastcontrols.disable_mining_penalty.off": "Bányászási lassítás tiltása: §cKI",
+  "vanilla-finest-translations.ghastcontrols.disable_mining_penalty.on": "Bányászási lassítás tiltása: §aBE",
+  "vanilla-finest-translations.ghastcontrols.disable_roaming.off": "Kóborlás tiltása: §cKI",
+  "vanilla-finest-translations.ghastcontrols.disable_roaming.on": "Kóborlás tiltása: §aBE",
+  "vanilla-finest-translations.ghastcontrols.fixed_rotation.off": "Rögzített forgás: §cKI",
+  "vanilla-finest-translations.ghastcontrols.fixed_rotation.on": "Rögzített forgás: §aBE",
+  "vanilla-finest-translations.ghastcontrols.off": "§cKI",
+  "vanilla-finest-translations.ghastcontrols.smooth_glide.off": "Sima siklás: §cKI",
+  "vanilla-finest-translations.ghastcontrols.smooth_glide.on": "Sima siklás: §aBE",
+  "vanilla-finest-translations.macos_input_fixes-values.off": "§cKI",
+  "vanilla-finest-translations.macos_input_fixes-values.on": "§aBE",
+  "vanilla-finest-translations.puzzleslib_config.default_false": "Alapérték: §cKI",
+  "vanilla-finest-translations.puzzleslib_config.default_true": "Alapérték: §aBE",
+  "vanilla-finest-translations.screenshotgallery.select_on": "Kijelölés: §aBE"
+}

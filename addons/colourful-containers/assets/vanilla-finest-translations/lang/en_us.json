@@ -1,0 +1,22 @@
+{
+  "vanilla-finest-translations.emf_compat.off": "§cOff",
+  "vanilla-finest-translations.emf_compat.on": "§aOn",
+  "vanilla-finest-translations.ghastcontrols.automatic_pitch.off": "Automatic Pitch: §cOFF",
+  "vanilla-finest-translations.ghastcontrols.automatic_pitch.on": "Automatic Pitch: §aON",
+  "vanilla-finest-translations.ghastcontrols.disable_ambient_sound.off": "Disable Ambient Sound: §cOFF",
+  "vanilla-finest-translations.ghastcontrols.disable_ambient_sound.on": "Disable Ambient Sound: §aON",
+  "vanilla-finest-translations.ghastcontrols.disable_mining_penalty.off": "Disable Mining Penalty: §cOFF",
+  "vanilla-finest-translations.ghastcontrols.disable_mining_penalty.on": "Disable Mining Penalty: §aON",
+  "vanilla-finest-translations.ghastcontrols.disable_roaming.off": "Disable Roaming: §cOFF",
+  "vanilla-finest-translations.ghastcontrols.disable_roaming.on": "Disable Roaming: §aON",
+  "vanilla-finest-translations.ghastcontrols.fixed_rotation.off": "Fixed Rotation: §cOFF",
+  "vanilla-finest-translations.ghastcontrols.fixed_rotation.on": "Fixed Rotation: §aON",
+  "vanilla-finest-translations.ghastcontrols.off": "§cOFF",
+  "vanilla-finest-translations.ghastcontrols.smooth_glide.off": "Smooth Glide: §cOFF",
+  "vanilla-finest-translations.ghastcontrols.smooth_glide.on": "Smooth Glide: §aON",
+  "vanilla-finest-translations.macos_input_fixes-values.off": "§cOFF",
+  "vanilla-finest-translations.macos_input_fixes-values.on": "§aON",
+  "vanilla-finest-translations.puzzleslib_config.default_false": "Default Value: §cfalse",
+  "vanilla-finest-translations.puzzleslib_config.default_true": "Default Value: §atrue",
+  "vanilla-finest-translations.screenshotgallery.select_on": "Select: §aON"
+}

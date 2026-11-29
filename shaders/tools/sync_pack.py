@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Copies the shader menu translations into the resource pack, where Vanilla Finest Fixes hands them to Iris
-(assets/vanilla-finest-fixes/shader_lang/<folder>/hu_hu.lang; index.json there says which shader pack uses which
+"""Copies the shader menu translations into the resource pack, where Vanilla Finest Translations hands them to Iris
+(assets/vanilla-finest-translations/shader_lang/<folder>/hu_hu.lang; index.json there says which shader pack uses which
 folder). Run it after every change to shaders/*/hu_*.lang.
 
   python3 -I shaders/tools/sync_pack.py              copy into pack/
@@ -16,7 +16,7 @@ SOURCES = {  # folder in the resource pack: file in shaders/
     'bliss': 'bliss/hu_hu.lang',
     'eclipse': 'eclipse/hu_hu.lang',
 }
-target = ROOT / 'pack/assets/vanilla-finest-fixes/shader_lang'
+target = ROOT / 'pack/assets/vanilla-finest-translations/shader_lang'
 for folder, source in SOURCES.items():
     data = (ROOT / 'shaders' / source).read_bytes()
     out = target / folder / 'hu_hu.lang'

@@ -43,7 +43,7 @@ for ns, keys in inp.items():
         ea, _ = args(en); ha, mixed = args(hu)
         if mixed: errors.append(f'{where}: do not mix %s and %1$s in one text: {hu!r}')
         # numbered placeholders (%1$s) may leave a value out, like the English plural "s" in "%s screenshot%s"
-        # (Minecraft and Vanilla Finest Fixes allow unused values); everything else must match exactly
+        # (Minecraft and Vanilla Finest Translations allow unused values); everything else must match exactly
         elif ea != ha and not (ha and re.search(r'%\d+\$', hu) and set(ha) < set(ea)):
             errors.append(f'{where}: placeholders differ. English {en!r}  Hungarian {hu!r}')
         elif ea != ha: warnings.append(f'{where}: leaves out a value of the English (fine for a plural "s"): {hu!r}')

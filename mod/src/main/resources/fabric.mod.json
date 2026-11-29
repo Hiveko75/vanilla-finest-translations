@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "vanilla-finest-translations",
+  "version": "${version}",
+  "name": "Vanilla Finest Translations",
+  "description": "Translations for the mods, shader packs and data packs in the Vanilla Finest modpacks, with the code that makes them possible. On 26.3: texts that are hard-coded in other mods become translatable (Screenshot Gallery, Better Advancements, Axiom's chat messages and more), plain advancement, chat and title texts from data packs can be translated, shader pack menus take their texts from resource packs, Extreme Sound Muffler lists blocks and sounds in the game's language, and the Hungarian Translations resource pack with its three add-ons is built in (Options > Resource Packs). On every version: Gnetum's page in Video Settings follows the game's language. Each module only runs when its mod is installed in a version it was made for.",
+  "authors": ["Hiveko"],
+  "contact": {
+    "sources": "https://github.com/Hiveko75/vanilla-finest-translations",
+    "issues": "https://github.com/Hiveko75/vanilla-finest-translations/issues"
+  },
+  "license": "ARR",
+  "icon": "assets/vanilla-finest-translations/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [${entrypoints}]
+  },
+  "mixins": [
+    {
+      "config": "vanilla-finest-translations.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_min}",
+    "minecraft": "${minecraft_range}",
+    "java": ">=${java_version}"
+  },
+  "recommends": {
+    "fabric-api": "*"
+  }
+}

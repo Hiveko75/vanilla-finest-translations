@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "package": "io.github.hiveko.vanillafinest.translations.mixin",
+  "plugin": "io.github.hiveko.vanillafinest.translations.MixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "gnetum.GnetumSodiumPageMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

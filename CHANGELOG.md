@@ -1,21 +1,37 @@
 # Changelog
 
-## 1.0.0 (Minecraft 1.21 – 26.4)
+## 1.0.0
 
-- First version, made from the mods of the Vanilla Finest 26.3 pack: the texts players see first (video
+First version of **Vanilla Finest Translations**, for Minecraft 26.3, 26.2, 26.1.2, 1.21.11 and 1.21.1.
+
+The mod:
+
+- The translation modules of Vanilla Finest Fixes moved here, so the code and the translations it needs are
+  always the same version: hard-coded texts, data pack texts, shader menu texts from resource packs, the Iris
+  language fix, Extreme Sound Muffler's lists and the editor modules (all 26.3), and Gnetum's page (every version).
+- Text keys are now `vanilla-finest-translations.<mod>.<name>` and `vanilla-finest-translations.dp.<English>`
+  (they were `vanilla-finest-fixes.…`), and shader menu texts are read from
+  `assets/vanilla-finest-translations/shader_lang/`.
+- **Hungarian Translations and its three add-ons are built into the 26.3 jar** and listed under Resource Packs
+  (`vanilla-finest-translations:hungarian`, `…:hungarian_colourful_containers`, `…:hungarian_axiom_editor`,
+  `…:hungarian_flashback_editor`). The main pack is on by default; the add-ons are off. They are no longer
+  released as zips.
+
+Hungarian Translations (the built-in pack):
+
+- Made from the mods of the Vanilla Finest 26.3 pack: the texts players see first (video
   settings, Xaero's Minimap and World Map, Jade and tooltips, menus and screens, key bindings, Mod Menu),
   and the Dungeons and Taverns and Chat Reporting Helper resource packs.
-- Data pack advancements in Hungarian (with Vanilla Finest Fixes 1.0.1 on 26.3): All Mob Heads' 662 head names,
+- Data pack advancements in Hungarian: All Mob Heads' 662 head names,
   its collections and drop chances, and the info tabs of Mini Blocks, Almost Double Shulker Shells, Players Drop
-  Heads and Wandering Trader Microblocks (`assets/vanilla_finest/lang/hu_hu.json`, keys `vanilla-finest-fixes.dp.<English>`).
-- Chat messages: Axiom's tips and server notices (33, with Vanilla Finest Fixes 1.0.1 on 26.3), the Vanilla
+  Heads and Wandering Trader Microblocks (`assets/vanilla_finest/lang/hu_hu.json`, keys `vanilla-finest-translations.dp.<English>`).
+- Chat messages: Axiom's tips and server notices (33), the Vanilla
   Finest profile data packs' two messages, and No Creative in Survival's warning.
 - Video Settings colours: Particles "Minden" is green, Texture Filtering "Nincs" is red. In English ("All", "None")
   the Colourful Containers add-on does the same.
 - Improved Hungarian for Xaero's Minimap, Iris and Mod Menu, whose own Hungarian had typos and Title Case.
 - **Shader menus in Hungarian** for Complementary Reimagined / Unbound, the same with Euphoria Patches, Bliss and
-  Eclipse (about 6,200 texts in `assets/vanilla-finest-fixes/shader_lang/`). They need Vanilla Finest Fixes on
-  26.3, which hands them to Iris; the shader packs themselves are not changed (Complementary's licence does not
+  Eclipse (about 6,200 texts in `assets/vanilla-finest-translations/shader_lang/`). The mod hands them to Iris; the shader packs themselves are not changed (Complementary's licence does not
   allow a modpack to modify it, and it takes no translations). A shader's own Hungarian file wins where it has one.
 - "Hide Sky Flashes" is "Ég villanásainak elrejtése" (vanilla: "Ég villogásának elrejtése"), and its tooltip now
   says it also hides End flashes, as the English does (the vanilla Hungarian still mentions only lightning).
@@ -24,8 +40,8 @@
   Behind (their NeoForge-style settings, `<mod>.configuration.<setting>`), Ambient Sounds (CreativeCore's
   `config.ambientsounds.…` names for its general settings, dimensions, areas, sounds and sound categories),
   and Toggle Nametags' key bindings. Key Overlay, Mouse Tweaks, Network Protocol Disconnect, Toggle Nametags
-  (screen and chat messages) and EMF Compat write their texts into their code; with Vanilla Finest Fixes they
-  are translated too (`vanilla-finest-fixes.<mod>.…`).
+  (screen and chat messages) and EMF Compat write their texts into their code; the hard-coded texts module
+  makes them translatable (`vanilla-finest-translations.<mod>.…`).
 - Bedrock's Hungarian names for about 240 blocks, items, mobs, effects and enchantments (Boldog Ghast,
   Sorvasztó, Zombi falusi…), with the vanilla texts that mention them; "páncél" names, Sorvadás
   and the netherite names stay as in Java. The Pale Garden is Fakó liget (Java: Sápadt liget, Bedrock: Fakó kert), to match
