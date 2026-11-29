@@ -2880,8 +2880,8 @@ value.DELTARUNE_BATTLE_BACKGROUND.2=BE – entitások nélkül
 
 option.END_CRYSTAL_EMISSION=Endkristály fénykibocsátása
 
-option.CLEAR_WATER_SPOTS=Tiszta vízfoltok
-option.CLEAR_WATER_SPOTS.comment=Tiszta foltokat ad a vízhez, hogy változatosabb legyen. §e[*]§r Hullámzó vízstílus kell hozzá: Unbound vagy Reimagined + hullámok.
+option.CLEAR_WATER_SPOTS=Foltokban átlátszóbb víz
+option.CLEAR_WATER_SPOTS.comment=A víz helyenként átlátszóbb, így változatosabb. §e[*]§r Hullámzó vízstílus kell hozzá: Unbound vagy Reimagined + hullámok.
 
 option.ACT_ORE_INTENSITY=ACT ércintenzitás
 option.ACT_ORE_INTENSITY.comment=Az ércek ACT-fényének intenzitását állítja.
