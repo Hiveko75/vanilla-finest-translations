@@ -2419,8 +2419,8 @@ option.RETRO_ON=Retró főkapcsoló
 option.RETRO_LOOK=Retró megjelenés
 option.RETRO_LOOK.comment=Válts a különböző retró előbeállítások között.
 value.RETRO_LOOK.0=KI
-value.RETRO_LOOK.1=Körvonalak
-value.RETRO_LOOK.2=Körvonalak – csak éjjellátással
+value.RETRO_LOOK.1=Csak kontúrok
+value.RETRO_LOOK.2=Csak kontúrok – éjjellátással
 
 option.RETRO_LOOK_R=Retró – vörös
 option.RETRO_LOOK_G=Retró – zöld

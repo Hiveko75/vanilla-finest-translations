@@ -234,7 +234,9 @@
   "option.DARK_OUTLINE": "§eSötét kontúr§r",
   "option.DARK_OUTLINE.comment": "Sötét kontúrt rajzol a bemélyedő élekre. §c[-]§r Ez a hatás ronthatja a teljesítményt.",
   "option.DARK_OUTLINE_THICKNESS": "§eSötét kontúr vastagsága§r",
-  "option.DARK_OUTLINE_THICKNESS.comment": "Meghatározza a Sötét kontúr hatás vastagságát. §c[-]§r Ennek a beállításnak a növelése ronthatja a teljesítményt."
+  "option.DARK_OUTLINE_THICKNESS.comment": "Meghatározza a Sötét kontúr hatás vastagságát. §c[-]§r Ennek a beállításnak a növelése ronthatja a teljesítményt.",
+  "value.RETRO_LOOK.1": "Csak kontúrok",
+  "value.RETRO_LOOK.2": "Csak kontúrok – éjjellátással"
  },
  "mellow": {
   "option.BLOOM_CURVE.comment": "Azt szabályozza, mennyire járulnak hozzá a ragyogáshoz a halvány pixelek a fényesekhez képest",
