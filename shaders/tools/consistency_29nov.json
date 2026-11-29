@@ -155,7 +155,8 @@
   "screen.Water": " Víz",
   "screen.Water_fog_color": " Víz opálossága",
   "value.LIGHTLEAKFIX_MODE.2": " Égbolt fényereje szerint. §cGyenge fényben nincs napfény§r",
-  "value.MINIMUM_WATER_ABSORBANCE.-1": " Automatikus"
+  "value.MINIMUM_WATER_ABSORBANCE.-1": " Automatikus",
+  "option.Dirt_Amount.comment": "Állítsd be, mennyi szennyeződés legyen a vízben. Ettől függ, mennyire zavaros a víz."
  },
  "ep": {
   "option.ATM_COLOR_MULTS.comment": "Lehetővé teszi a légkör színeinek testreszabását; ezek főleg az égbolton és a ködben látszanak.",

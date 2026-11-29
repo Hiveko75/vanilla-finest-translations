@@ -1143,7 +1143,7 @@ screen.Clouds.comment = A sugármeneteléssel (raymarching) számolt volumetriku
 
 screen.World.comment = A világban történő különféle dolgok beállításai, a hullámzó növényektől a vízzel kapcsolatos beállításokig.
     screen.Water.comment = A vízzel kapcsolatos beállítások.
-        option.Dirt_Amount.comment = Állítsd be, mennyi szennyeződés legyen a vízben. Ez szabályozza, mennyi köd van a vízben.
+        option.Dirt_Amount.comment = Állítsd be, mennyi szennyeződés legyen a vízben. Ettől függ, mennyire zavaros a víz.
         option.Water_Top_Layer.comment = Állítsd be, melyik Y-koordinátán legyen az óceán a világban.
     screen.Water_fog_color.comment = Állítsd be a víz opálosságának színeit.
 
