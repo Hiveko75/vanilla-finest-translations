@@ -116,7 +116,8 @@
   "option.WAVING_RAIN.comment": "Mozgást ad a hulló esőnek és hónak, hogy elevenebbnek hasson.",
   "option.CLOUD_UNBOUND_SIZE_MULT": "Felhők aprózottsága §c[-]§r",
   "option.END_BEAM_HEIGHT": "End-sugarak hossza",
-  "option.END_BEAM_HEIGHT.comment": "Azt állítja be, milyen hosszúak az End-sugarak függőlegesen."
+  "option.END_BEAM_HEIGHT.comment": "Azt állítja be, milyen hosszúak az End-sugarak függőlegesen.",
+  "option.SPECIAL_PALE_GARDEN_LIGHTSHAFTS": "Fakó liget fénynyalábjai"
  },
  "eclipse": {
   "option.BLEND_FACTOR.comment": " Állítsd be, mennyit használjon fel a korábbi képkockákból. A magas értékek kevésbé támaszkodnak a korábbi képkockákra, ezért a kép vibrálhat és zajos lehet. Az alacsony értékek jobban támaszkodnak rájuk, ezért a kép kevésbé zajos, de maszatosabb, és jobban csíkot húz.",
@@ -274,7 +275,8 @@
   "option.END_BEAM_HEIGHT": "End-sugarak hossza",
   "option.END_BEAM_HEIGHT.comment": "Azt állítja be, milyen hosszúak az End-sugarak függőlegesen.",
   "option.END_BEAM_FLASH_HEIGHT_MULTIPLIER": "Sugárhossz villanáskor",
-  "option.END_BEAM_FLASH_HEIGHT_MULTIPLIER.comment": "Az End-sugarak hosszát állítja az End-villanások alatt."
+  "option.END_BEAM_FLASH_HEIGHT_MULTIPLIER.comment": "Az End-sugarak hosszát állítja az End-villanások alatt.",
+  "option.SPECIAL_PALE_GARDEN_LIGHTSHAFTS": "Fakó liget fénynyalábjai"
  },
  "mellow": {
   "option.BLOOM_CURVE.comment": "Azt szabályozza, mennyire járulnak hozzá a ragyogáshoz a halvány pixelek a fényesekhez képest",

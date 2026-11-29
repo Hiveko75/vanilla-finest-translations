@@ -346,7 +346,7 @@ value.LIGHTSHAFT_BEHAVIOUR.3=Extrém §c[-]
 option.LIGHTSHAFT_SMOKE=§eFüstös fénynyalábok§r
 option.LIGHTSHAFT_SMOKE.comment=Volumetrikus füstöt ad a fénynyalábokhoz. §c[-]§r Ez az effekt súlyosan ronthatja a teljesítményt.
 
-option.SPECIAL_PALE_GARDEN_LIGHTSHAFTS=Fakó liget különleges fénynyalábjai
+option.SPECIAL_PALE_GARDEN_LIGHTSHAFTS=Fakó liget fénynyalábjai
 option.SPECIAL_PALE_GARDEN_LIGHTSHAFTS.comment=Különösen látványossá teszi a fénynyalábokat a "Fakó liget" biomban.
 
 option.LIGHTSHAFT_NOON_I=Fénynyalábok erőssége délben
