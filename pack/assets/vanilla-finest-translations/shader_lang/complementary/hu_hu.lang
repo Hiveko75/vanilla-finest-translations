@@ -607,7 +607,7 @@ value.AURORA_CONDITION.3=Telihold havas biomban
 value.AURORA_CONDITION.4=Telihold vagy havas biom
 
 option.NIGHT_NEBULAE=§eÉjszakai csillagködök§r
-option.NIGHT_NEBULAE.comment=Galaxisszerű csillagködöket ad az éjszakai égbolthoz. A csillagködök procedurálisan jönnek létre, és minden éjjel máshogy néznek ki. §c[-]§r Ez az effekt ronthatja a teljesítményt. §e[*]§r Az angol névben a "Nebulae" nem elírás, hanem a Nebula (csillagköd) többes száma =D
+option.NIGHT_NEBULAE.comment=Galaxisszerű csillagködöket ad az éjszakai égbolthoz. A csillagködök algoritmikusan jönnek létre, és minden éjjel máshogy néznek ki. §c[-]§r Ez az effekt ronthatja a teljesítményt. §e[*]§r Az angol névben a "Nebulae" nem elírás, hanem a Nebula (csillagköd) többes száma =D
 value.NIGHT_NEBULAE.-1=KI
 value.NIGHT_NEBULAE.1=§eBE
 

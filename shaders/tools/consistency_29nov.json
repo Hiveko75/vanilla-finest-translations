@@ -171,7 +171,8 @@
   "option.WORLD_SPACE_REF_MODE.comment": "A térbeli tükröződések működési módját határozza meg. §e[*]§r A \"Csak WSR\" mód arra jó, hogy megszüntesse a képalapú tükröződések összes képhibáját, mert csak a térbeli tükröződéseket mutatja, a \"WSR + SSR\" mód viszont összességében részletesebb tükröződést ad, mert a képalapú tükröződések a képernyőn látható minden részlethez hozzáférnek, és nem korlátozódnak a blokkokra vagy egy adott távolságra.",
   "option.SSAO_I.comment": "A képalapú környezeti árnyékolás (SSAO) erősségét határozza meg, amely extra környezeti árnyékolást ad a jelenet éleihez. §e[*]§r Ez a beállítás nem működik, ha az SSAO ki van kapcsolva a \"Teljesítmény-beállítások\" menüben.",
   "option.TM_DARK_DESATURATION": "Színhalványítás sötétben",
-  "option.COLORED_LIGHT_FOG.comment": "Térfogati blokkfényködöt ad a környezethez, amely éjszaka és a föld alatt látszik a legjobban. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színkövetés be van kapcsolva a Teljesítmény-beállításokban, és a géped támogatja. §c[-]§r Ez a hatás súlyosan ronthatja a teljesítményt."
+  "option.COLORED_LIGHT_FOG.comment": "Térfogati blokkfényködöt ad a környezethez, amely éjszaka és a föld alatt látszik a legjobban. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színkövetés be van kapcsolva a Teljesítmény-beállításokban, és a géped támogatja. §c[-]§r Ez a hatás súlyosan ronthatja a teljesítményt.",
+  "option.NIGHT_NEBULAE.comment": "Galaxisszerű csillagködöket ad az éjszakai égbolthoz. A csillagködök algoritmikusan jönnek létre, és minden éjjel máshogy néznek ki. §c[-]§r Ez az effekt ronthatja a teljesítményt. §e[*]§r Az angol névben a \"Nebulae\" nem elírás, hanem a Nebula (csillagköd) többes száma =D"
  },
  "eclipse": {
   "option.BLEND_FACTOR.comment": " Állítsd be, mennyit használjon fel a korábbi képkockákból. A magas értékek kevésbé támaszkodnak a korábbi képkockákra, ezért a kép vibrálhat és zajos lehet. Az alacsony értékek jobban támaszkodnak rájuk, ezért a kép kevésbé zajos, de maszatosabb, és jobban csíkot húz.",
@@ -427,7 +428,11 @@
   "value.SEASONS.2": "Csak nyár",
   "value.SEASONS.3": "Csak ősz",
   "value.SEASONS.4": "Csak tél",
-  "value.SEASONS.5": "Csak tavasz"
+  "value.SEASONS.5": "Csak tavasz",
+  "option.NIGHT_NEBULAE.comment": "Galaxisszerű csillagködöket ad az éjszakai égbolthoz. A csillagködök algoritmikusan jönnek létre, és minden éjjel máshogy néznek ki. §c[-]§r Ez az effekt ronthatja a teljesítményt. §e[*]§r Az angol névben a \"Nebulae\" nem elírás, hanem a Nebula (csillagköd) többes száma =D",
+  "option.END_NEBULA.comment": "Algoritmikusan generált csillagködöt ad az End égboltjához, amely a galaxis stílusú Éjszakai csillagködökhöz hasonlít. Az intenzitását is ezzel állíthatod. §c[-]§r Ez az effekt ronthatja a teljesítményt.",
+  "option.PIXEL_WATER": "Pixeles vízfelszín",
+  "option.PIXEL_WATER.comment": "A shader saját, algoritmikusan generált pixeles víztextúrát rajzol a játéké helyett."
  },
  "mellow": {
   "option.BLOOM_CURVE.comment": "Azt szabályozza, mennyire járulnak hozzá a ragyogáshoz a halvány pixelek a fényesekhez képest",

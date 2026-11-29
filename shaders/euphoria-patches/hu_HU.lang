@@ -671,7 +671,7 @@ value.AURORA_CONDITION.3=Telihold havas biomban
 value.AURORA_CONDITION.4=Telihold vagy havas biom
 
 option.NIGHT_NEBULAE=§eÉjszakai csillagködök§r
-option.NIGHT_NEBULAE.comment=Galaxisszerű csillagködöket ad az éjszakai égbolthoz. A csillagködök procedurálisan jönnek létre, és minden éjjel máshogy néznek ki. §c[-]§r Ez az effekt ronthatja a teljesítményt. §e[*]§r Az angol névben a "Nebulae" nem elírás, hanem a Nebula (csillagköd) többes száma =D
+option.NIGHT_NEBULAE.comment=Galaxisszerű csillagködöket ad az éjszakai égbolthoz. A csillagködök algoritmikusan jönnek létre, és minden éjjel máshogy néznek ki. §c[-]§r Ez az effekt ronthatja a teljesítményt. §e[*]§r Az angol névben a "Nebulae" nem elírás, hanem a Nebula (csillagköd) többes száma =D
 value.NIGHT_NEBULAE.-1=KI
 value.NIGHT_NEBULAE.1=§eBE
 
@@ -1854,7 +1854,7 @@ value.END_STAR_HEMISPHERE.1=Csak a felső félteke
 value.END_STAR_HEMISPHERE.-1=Csak az alsó félteke
 
 option.END_NEBULA=End csillagköde
-option.END_NEBULA.comment=Procedurálisan generált csillagködöt ad az End égboltjához, amely a galaxis stílusú Éjszakai csillagködökhöz hasonlít. Az intenzitását is ezzel állíthatod. §c[-]§r Ez az effekt ronthatja a teljesítményt.
+option.END_NEBULA.comment=Algoritmikusan generált csillagködöt ad az End égboltjához, amely a galaxis stílusú Éjszakai csillagködökhöz hasonlít. Az intenzitását is ezzel állíthatod. §c[-]§r Ez az effekt ronthatja a teljesítményt.
 value.END_NEBULA.0=KI
 
 option.END_NEBULA_RESOLUTION=Csillagköd felbontása
@@ -2665,8 +2665,8 @@ option.SKYLIGHT_SSS.comment=Égbolt fényének átszűrődése (SSS, Subsurface 
 option.BLOCKLIGHT_SSS=SSS a blokkok fényéből
 option.BLOCKLIGHT_SSS.comment=Blokkok fényének átszűrődése (SSS, Subsurface Scattering). A leveleken, növényeken és más áttetsző anyagokon átvilágítanak a mögöttük lévő blokkfényforrások, ezért ragyogni látszanak, és enyhén a fény színét is felveszik. Mindig be van kapcsolva, ha a "Jobb LabPBR" menüben a "Fény átszűrődése (SSS)" be van kapcsolva. §e[*]§r Ez a beállítás csak akkor működik, ha a "Fény átszűrődése (SSS)" és a "Színes megvilágítás" be van kapcsolva.
 
-option.PIXEL_WATER=Procedurális pixelvíz
-option.PIXEL_WATER.comment=Procedurálisan generált, pixeles víztextúra.
+option.PIXEL_WATER=Pixeles vízfelszín
+option.PIXEL_WATER.comment=A shader saját, algoritmikusan generált pixeles víztextúrát rajzol a játéké helyett.
 value.PIXEL_WATER.0=KI
 value.PIXEL_WATER.1=BE
 
