@@ -479,5 +479,6 @@
   "options.graphicsApi.vulkan": "Inkább Vulkan (kísérleti)",
   "options.graphicsApi.tooltip": "Melyik grafikus felülettel rajzolja a játék a képet. Hagyd Alapértelmezett értéken, hacsak nincs rá konkrét okod!",
   "options.graphicsApi.tooltip.vulkan": "Kísérleti. Egyes gépeken ronthatja a teljesítményt, vagy instabillá teheti a játékot.",
-  "options.graphicsApi.restart": "A grafikus API váltásához újra kell indítanod a játékot."
+  "options.graphicsApi.restart": "A grafikus API váltásához újra kell indítanod a játékot.",
+  "options.particles.all": "§aMinden"
 }
