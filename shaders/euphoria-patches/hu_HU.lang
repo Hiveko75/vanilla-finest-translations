@@ -912,8 +912,8 @@ value.HAND_SWAYING.1=Finom
 value.HAND_SWAYING.2=Normál
 value.HAND_SWAYING.3=Erős
 
-option.LESS_LAVA_FOG=Átlátszóbb láva és porhó
-option.LESS_LAVA_FOG.comment=Ha beleesel a lávába vagy a porhóba (a hóba, amelybe belesüllyedsz), messzebbre és tisztábban látsz benne.
+option.LESS_LAVA_FOG=Átlátszó láva és porhó
+option.LESS_LAVA_FOG.comment=Ha beleesel a lávába vagy a porhóba (a hóba, amelybe belesüllyedsz), szinte teljesen átlátsz rajta.
 
 option.REDUCE_CLOSE_PARTICLES=Közeli részecskék halványítása
 option.REDUCE_CLOSE_PARTICLES.comment=Halványítja a kamerához közeli részecskéket, hogy jobban láss.

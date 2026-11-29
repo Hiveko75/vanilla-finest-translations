@@ -106,8 +106,8 @@
   "option.PUDDLE_VOXELIZATION": "Üveg alatt nincsenek tócsák",
   "option.WORLD_SPACE_REFLECTIONS": "Térbeli tükröződések (WSR) §e[*]§r",
   "option.WORLD_SPACE_REFLECTIONS.comment": "Térbeli tükröződések (World Space Reflections): a tükröződéseket a képernyőn látható kép helyett a 3D világból számítja ki. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színkövetés be van kapcsolva a Teljesítmény-beállításokban, és a rendszered támogatja. §e[*]§r Az effekt legnagyobb távolsága a Fejlett színkövetés távolságától függ, de technikai okokból belsőleg legfeljebb 16 chunk lehet. §c[-]§r Ez az effekt súlyosan ronthatja a teljesítményt, különösen a Fejlett színkövetés nagyobb távolságainál. §c[-]§r A térbeli tükröződéseknél többféle hiba is előfordulhat modokkal vagy forráscsomagokkal.",
-  "option.LESS_LAVA_FOG": "Átlátszóbb láva és porhó",
-  "option.LESS_LAVA_FOG.comment": "Ha beleesel a lávába vagy a porhóba (a hóba, amelybe belesüllyedsz), messzebbre és tisztábban látsz benne."
+  "option.LESS_LAVA_FOG": "Átlátszó láva és porhó",
+  "option.LESS_LAVA_FOG.comment": "Ha beleesel a lávába vagy a porhóba (a hóba, amelybe belesüllyedsz), szinte teljesen átlátsz rajta."
  },
  "eclipse": {
   "option.BLEND_FACTOR.comment": " Állítsd be, mennyit használjon fel a korábbi képkockákból. A magas értékek kevésbé támaszkodnak a korábbi képkockákra, ezért a kép vibrálhat és zajos lehet. Az alacsony értékek jobban támaszkodnak rájuk, ezért a kép kevésbé zajos, de maszatosabb, és jobban csíkot húz.",
@@ -252,8 +252,8 @@
   "option.PUDDLE_VOXELIZATION": "Üveg alatt nincsenek tócsák",
   "option.WORLD_SPACE_REFLECTIONS": "Térbeli tükröződések (WSR) §e[*]§r",
   "option.WORLD_SPACE_REFLECTIONS.comment": "Térbeli tükröződések (World Space Reflections): a tükröződéseket a képernyőn látható kép helyett a 3D világból számítja ki. §c[-]§r A modok blokkjaival valószínűleg hibásan működik. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színkövetés be van kapcsolva a Teljesítmény-beállításokban, és a rendszered támogatja. §e[*]§r Az effekt legnagyobb távolsága a Fejlett színkövetés távolságától függ, de technikai okokból belsőleg legfeljebb 16 chunk lehet. §c[-]§r Ez az effekt súlyosan ronthatja a teljesítményt, különösen a Fejlett színkövetés nagyobb távolságainál. §c[-]§r A térbeli tükröződéseknél többféle hiba is előfordulhat modokkal vagy forráscsomagokkal.",
-  "option.LESS_LAVA_FOG": "Átlátszóbb láva és porhó",
-  "option.LESS_LAVA_FOG.comment": "Ha beleesel a lávába vagy a porhóba (a hóba, amelybe belesüllyedsz), messzebbre és tisztábban látsz benne."
+  "option.LESS_LAVA_FOG": "Átlátszó láva és porhó",
+  "option.LESS_LAVA_FOG.comment": "Ha beleesel a lávába vagy a porhóba (a hóba, amelybe belesüllyedsz), szinte teljesen átlátsz rajta."
  },
  "mellow": {
   "option.BLOOM_CURVE.comment": "Azt szabályozza, mennyire járulnak hozzá a ragyogáshoz a halvány pixelek a fényesekhez képest",
