@@ -186,8 +186,8 @@ screen.OTHER_SETTINGS.comment=Olyan beállítások, amelyek egyik másik kategó
 screen.SELECT_OUTLINE_SETTINGS=Kijelölés körvonala
 screen.SELECT_OUTLINE_SETTINGS.comment=A blokk-kijelölés körvonalát módosító beállítások.
 
-screen.WORLD_OUTLINE_SETTINGS=Blokkok körvonala
-screen.WORLD_OUTLINE_SETTINGS.comment=A választható körvonaleffektek beállításai.
+screen.WORLD_OUTLINE_SETTINGS=Kontúrok
+screen.WORLD_OUTLINE_SETTINGS.comment=A választható kontúreffektek beállításai.
 
 #Settings
 option.RP_MODE=Forráscsomag-támogatás
@@ -1065,26 +1065,26 @@ option.REFLECTION_RES.comment=Megváltoztatja a blokkok PBR-tükröződéseinek 
 value.REFLECTION_RES.1.0=§4§l§n§oTeljes
 value.REFLECTION_RES.0.5=§aFél
 
-option.WORLD_OUTLINE=§eVilágos körvonal§r
-option.WORLD_OUTLINE.comment=Világos körvonalat ad a blokkoknak. §c[-]§r Ez a hatás ronthatja a teljesítményt.
+option.WORLD_OUTLINE=§eVilágos kontúr§r
+option.WORLD_OUTLINE.comment=Világos kontúrt rajzol a kiálló élekre. §c[-]§r Ez a hatás ronthatja a teljesítményt.
 
-option.WORLD_OUTLINE_THICKNESS=§eVilágos körvonal vastagsága§r
-option.WORLD_OUTLINE_THICKNESS.comment=Meghatározza a Világos körvonal hatás vastagságát. §c[-]§r Ennek a beállításnak a növelése ronthatja a teljesítményt.
+option.WORLD_OUTLINE_THICKNESS=§eVilágos kontúr vastagsága§r
+option.WORLD_OUTLINE_THICKNESS.comment=Meghatározza a Világos kontúr hatás vastagságát. §c[-]§r Ennek a beállításnak a növelése ronthatja a teljesítményt.
 
-option.WORLD_OUTLINE_I=Világos körvonal fényereje
-option.WORLD_OUTLINE_I.comment=Meghatározza, milyen erős legyen a Világos körvonal hatás.
+option.WORLD_OUTLINE_I=Világos kontúr fényereje
+option.WORLD_OUTLINE_I.comment=Meghatározza, milyen erős legyen a Világos kontúr hatás.
 
-option.WORLD_OUTLINE_ON_ENTITIES=Világos körvonal entitásokon
-option.WORLD_OUTLINE_ON_ENTITIES.comment=Meghatározza, hogy a Világos körvonal hatás az entitásokra is vonatkozzon-e. §c[-]§r Ez a beállítás néhány egyéni PBR-forráscsomaggal nem működik tökéletesen.
+option.WORLD_OUTLINE_ON_ENTITIES=Világos kontúr entitásokon
+option.WORLD_OUTLINE_ON_ENTITIES.comment=Meghatározza, hogy a Világos kontúr hatás az entitásokra is vonatkozzon-e. §c[-]§r Ez a beállítás néhány egyéni PBR-forráscsomaggal nem működik tökéletesen.
 
-option.WORLD_OUTLINE_SCALED=Távolságarányos világos körvonal
-option.WORLD_OUTLINE_SCALED.comment=A világos körvonal méretét a távolsághoz igazítja.
+option.WORLD_OUTLINE_SCALED=Távolságarányos világos kontúr
+option.WORLD_OUTLINE_SCALED.comment=A világos kontúr méretét a távolsághoz igazítja.
 
-option.DARK_OUTLINE=§eSötét körvonal§r
-option.DARK_OUTLINE.comment=Sötét körvonalat ad a blokkoknak. §c[-]§r Ez a hatás ronthatja a teljesítményt.
+option.DARK_OUTLINE=§eSötét kontúr§r
+option.DARK_OUTLINE.comment=Sötét kontúrt rajzol a bemélyedő élekre. §c[-]§r Ez a hatás ronthatja a teljesítményt.
 
-option.DARK_OUTLINE_THICKNESS=§eSötét körvonal vastagsága§r
-option.DARK_OUTLINE_THICKNESS.comment=Meghatározza a Sötét körvonal hatás vastagságát. §c[-]§r Ennek a beállításnak a növelése ronthatja a teljesítményt.
+option.DARK_OUTLINE_THICKNESS=§eSötét kontúr vastagsága§r
+option.DARK_OUTLINE_THICKNESS.comment=Meghatározza a Sötét kontúr hatás vastagságát. §c[-]§r Ennek a beállításnak a növelése ronthatja a teljesítményt.
 
 option.RAIN_PUDDLES=Esőtócsák
 option.RAIN_PUDDLES.comment=Esőben víztócsákat ad a terephez. §e[*]§r Ehhez a "Blokktükröződés minősége" beállításnak bekapcsolva kell lennie. §e[*]§r Az esőtócsáknak van egy hibájuk: épületek belsejében is megjelenhetnek, ha a tető üvegből van, de ezt a "Fejlett színkövetés" rendszer kijavítja, ha az a beállítás be van kapcsolva.
