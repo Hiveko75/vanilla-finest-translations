@@ -1418,7 +1418,7 @@ screen.MISC_SETTINGS.comment=Beállítások, amelyek egyik másik kategóriába 
 screen.MISC_EMISSIVE_SETTINGS=Egyéb világító blokkok
 screen.REFLECTION_SETTINGS=Tükröződések
 screen.REFLECTION_SETTINGS.comment=A tükröződésekkel kapcsolatos beállítások.
-screen.BETTER_LABPBR_SETTINGS=Jobb LabPBR
+screen.BETTER_LABPBR_SETTINGS=Továbbfejlesztett LabPBR
 
 screen.CAMERA=Kamera
 screen.CAMERA.comment=A kamerával kapcsolatos beállítások.
@@ -2660,10 +2660,10 @@ value.SSS_STRENGTH.0=KI
 value.SSS_STRENGTH.1=BE
 
 option.SKYLIGHT_SSS=SSS az égbolt fényéből
-option.SKYLIGHT_SSS.comment=Égbolt fényének átszűrődése (SSS, Subsurface Scattering). A leveleken, növényeken és más áttetsző anyagokon átvilágít az égbolt fénye, ezért ragyogni látszanak; ez leginkább akkor látható, ha alulról nézel fel rájuk. Mindig be van kapcsolva, ha a "Jobb LabPBR" menüben a "Fény átszűrődése (SSS)" be van kapcsolva. §e[*]§r Ez a beállítás csak akkor működik, ha a "Fény átszűrődése (SSS)" be van kapcsolva, és csak a Felszíni világban.
+option.SKYLIGHT_SSS.comment=Égbolt fényének átszűrődése (SSS, Subsurface Scattering). A leveleken, növényeken és más áttetsző anyagokon átvilágít az égbolt fénye, ezért ragyogni látszanak; ez leginkább akkor látható, ha alulról nézel fel rájuk. Mindig be van kapcsolva, ha a "Továbbfejlesztett LabPBR" menüben a "Fény átszűrődése (SSS)" be van kapcsolva. §e[*]§r Ez a beállítás csak akkor működik, ha a "Fény átszűrődése (SSS)" be van kapcsolva, és csak a Felszíni világban.
 
 option.BLOCKLIGHT_SSS=SSS a blokkok fényéből
-option.BLOCKLIGHT_SSS.comment=Blokkok fényének átszűrődése (SSS, Subsurface Scattering). A leveleken, növényeken és más áttetsző anyagokon átvilágítanak a mögöttük lévő blokkfényforrások, ezért ragyogni látszanak, és enyhén a fény színét is felveszik. Mindig be van kapcsolva, ha a "Jobb LabPBR" menüben a "Fény átszűrődése (SSS)" be van kapcsolva. §e[*]§r Ez a beállítás csak akkor működik, ha a "Fény átszűrődése (SSS)" és a "Színes megvilágítás" be van kapcsolva.
+option.BLOCKLIGHT_SSS.comment=Blokkok fényének átszűrődése (SSS, Subsurface Scattering). A leveleken, növényeken és más áttetsző anyagokon átvilágítanak a mögöttük lévő blokkfényforrások, ezért ragyogni látszanak, és enyhén a fény színét is felveszik. Mindig be van kapcsolva, ha a "Továbbfejlesztett LabPBR" menüben a "Fény átszűrődése (SSS)" be van kapcsolva. §e[*]§r Ez a beállítás csak akkor működik, ha a "Fény átszűrődése (SSS)" és a "Színes megvilágítás" be van kapcsolva.
 
 option.PIXEL_WATER=Pixeles vízfelület
 option.PIXEL_WATER.comment=A shader saját, algoritmikusan generált pixeles vízfelületet rajzol a játéké helyett.
@@ -2908,7 +2908,7 @@ option.REFLECTION_RESPONSIVENESS=Tükröződések reakciója
 option.REFLECTION_RESPONSIVENESS.comment=A tükröződések gyorsabban reagálnak a mozgásra, így kevésbé húznak maguk után szellemképet. §e[*]§r Magasabb értéknél a tükröződések zajosabbak lehetnek.
 value.REFLECTION_RESPONSIVENESS.0.0=Alapértelmezett
 
-option.BETTER_LABPBR=Jobb LabPBR
+option.BETTER_LABPBR=Továbbfejlesztett LabPBR
 option.BETTER_LABPBR.comment=Úgy változtatja meg a LabPBR anyagok megjelenését, hogy jobban megfeleljenek annak, amit a forráscsomag készítője elképzelt. §e[*]§r Ez a beállítás csak akkor működik, ha a "Forráscsomag-támogatás" értéke LabPBR
 
 option.BETTER_LABPBR_REFLECTIONS=Jobb tükröződések
