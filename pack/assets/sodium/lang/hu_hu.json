@@ -70,7 +70,7 @@
   "sodium.options.quad_splitting.off": "Alap",
   "sodium.options.quad_splitting.safe": "Biztonságos",
   "sodium.options.quad_splitting.unlimited": "Korlátlan",
-  "sodium.options.hidden_fluid_culling.name": "Folyadékselejtezés",
+  "sodium.options.hidden_fluid_culling.name": "Folyadékfelszínek",
   "sodium.options.hidden_fluid_culling.tooltip": "Azt szabályozza, hogy a játék mennyire szigorúan hagyja ki a nem látható folyadékfelszíneket. Az „Optimalizált” többet hagy ki belőlük, ami javíthatja a teljesítményt elárasztott barlangokban és víz alatt, de nagyon lapos szögből nézve ritkán megszakadhat a folyadék felszíne. Az „Alapértelmezett” megtartja a szokásos működést.",
   "sodium.options.hidden_fluid_culling.default": "Alapértelmezett",
   "sodium.options.hidden_fluid_culling.optimized": "Optimalizált",
