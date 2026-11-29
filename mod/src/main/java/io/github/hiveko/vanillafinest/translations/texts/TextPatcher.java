@@ -60,7 +60,7 @@ import java.util.Set;
 public final class TextPatcher {
     static final String FILE = "vanilla-finest-translations.texts.json";
     private static final Logger LOG = LoggerFactory.getLogger("Vanilla Finest Translations");
-    private static final String TEXTS = "io/github/hiveko/vanillafinest/fixes/texts/Texts";
+    private static final String TEXTS = "io/github/hiveko/vanillafinest/translations/texts/Texts";
     private static final String STRING = "Ljava/lang/String;";
     private static final String COMPONENT = "net/minecraft/network/chat/Component";
 
