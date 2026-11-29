@@ -848,7 +848,7 @@ value.HAND_SWAYING.1=Finom
 value.HAND_SWAYING.2=Normál
 value.HAND_SWAYING.3=Erős
 
-option.LESS_LAVA_FOG=Kevesebb köd lávában és hóban
+option.LESS_LAVA_FOG=Láva és porhó átlátszóbb, ha beleesel
 option.LESS_LAVA_FOG.comment=Csökkenti a lávában és a porhóban látható ködöt, hogy jobban láss bennük.
 
 option.REDUCE_CLOSE_PARTICLES=Közeli részecskék halványítása
