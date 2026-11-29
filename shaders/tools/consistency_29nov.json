@@ -122,7 +122,13 @@
   "option.SPECIAL_PALE_GARDEN_LIGHTSHAFTS": "Fakó liget fénynyalábjai",
   "option.LIGHTSHAFT_SMOKE": "§eKödös fénynyalábok§r",
   "option.LIGHTSHAFT_SMOKE.comment": "A fénynyalábokban köd gomolyog. §c[-]§r Ez az effekt súlyosan ronthatja a teljesítményt.",
-  "option.NETHER_STORM.comment": "Az Alvilágban gomolygó füst kavarog. §c[-]§r Ez az effekt ronthatja a teljesítményt."
+  "option.NETHER_STORM.comment": "Az Alvilágban gomolygó füst kavarog. §c[-]§r Ez az effekt ronthatja a teljesítményt.",
+  "option.LIGHTSHAFT_NOON_I": "Nyalábok erőssége délben",
+  "option.LIGHTSHAFT_SUNSET_I": "Nyalábok erőssége napnyugtakor",
+  "option.LIGHTSHAFT_NIGHT_I": "Nyalábok erőssége éjjel",
+  "option.LIGHTSHAFT_RAIN_I": "Nyalábok erőssége esőben",
+  "option.LIGHTSHAFT_WATER_I": "Nyalábok erőssége víz alatt",
+  "option.LIGHTSHAFT_SUNSET_SATURATION": "Nyalábok színe napnyugtakor"
  },
  "eclipse": {
   "option.BLEND_FACTOR.comment": " Állítsd be, mennyit használjon fel a korábbi képkockákból. A magas értékek kevésbé támaszkodnak a korábbi képkockákra, ezért a kép vibrálhat és zajos lehet. Az alacsony értékek jobban támaszkodnak rájuk, ezért a kép kevésbé zajos, de maszatosabb, és jobban csíkot húz.",
@@ -289,7 +295,13 @@
   "option.CAVE_SMOKE": "Gomolygó barlangi köd",
   "option.CAVE_SMOKE.comment": "Barlangban a fényforrások körüli színes köd gomolyog. §c[-]§r Ez az effekt ronthatja a teljesítményt. §e[*]§r Ez a funkció csak akkor működik, ha a Teljesítmény-beállítások menüben be van kapcsolva a Fejlett színkövetés.",
   "option.LIGHTSHAFT_SMOKE.comment": "A fénynyalábokban köd gomolyog. §c[-]§r Ez az effekt súlyosan ronthatja a teljesítményt.",
-  "option.NETHER_STORM.comment": "Az Alvilágban gomolygó füst kavarog. §c[-]§r Ez az effekt ronthatja a teljesítményt."
+  "option.NETHER_STORM.comment": "Az Alvilágban gomolygó füst kavarog. §c[-]§r Ez az effekt ronthatja a teljesítményt.",
+  "option.LIGHTSHAFT_NOON_I": "Nyalábok erőssége délben",
+  "option.LIGHTSHAFT_SUNSET_I": "Nyalábok erőssége napnyugtakor",
+  "option.LIGHTSHAFT_NIGHT_I": "Nyalábok erőssége éjjel",
+  "option.LIGHTSHAFT_RAIN_I": "Nyalábok erőssége esőben",
+  "option.LIGHTSHAFT_WATER_I": "Nyalábok erőssége víz alatt",
+  "option.LIGHTSHAFT_SUNSET_SATURATION": "Nyalábok színe napnyugtakor"
  },
  "mellow": {
   "option.BLOOM_CURVE.comment": "Azt szabályozza, mennyire járulnak hozzá a ragyogáshoz a halvány pixelek a fényesekhez képest",

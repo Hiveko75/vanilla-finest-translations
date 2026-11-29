@@ -403,13 +403,13 @@ option.LIGHTSHAFT_SMOKE.comment=A fénynyalábokban köd gomolyog. §c[-]§r Ez 
 option.SPECIAL_PALE_GARDEN_LIGHTSHAFTS=Fakó liget fénynyalábjai
 option.SPECIAL_PALE_GARDEN_LIGHTSHAFTS.comment=Különösen látványossá teszi a fénynyalábokat a "Fakó liget" biomban.
 
-option.LIGHTSHAFT_NOON_I=Fénynyalábok erőssége délben
-option.LIGHTSHAFT_SUNSET_I=Fénynyalábok erőssége napnyugtakor
-option.LIGHTSHAFT_NIGHT_I=Fénynyalábok erőssége éjjel
-option.LIGHTSHAFT_RAIN_I=Fénynyalábok erőssége esőben
-option.LIGHTSHAFT_WATER_I=Fénynyalábok erőssége víz alatt
+option.LIGHTSHAFT_NOON_I=Nyalábok erőssége délben
+option.LIGHTSHAFT_SUNSET_I=Nyalábok erőssége napnyugtakor
+option.LIGHTSHAFT_NIGHT_I=Nyalábok erőssége éjjel
+option.LIGHTSHAFT_RAIN_I=Nyalábok erőssége esőben
+option.LIGHTSHAFT_WATER_I=Nyalábok erőssége víz alatt
 
-option.LIGHTSHAFT_SUNSET_SATURATION=Fénynyalábok színe napnyugtakor
+option.LIGHTSHAFT_SUNSET_SATURATION=Nyalábok színe napnyugtakor
 option.LIGHTSHAFT_SUNSET_SATURATION.comment=Azt állítja be, mennyi extra színtelítettséget kap a fénynyalábok színe napkeltekor és napnyugtakor. A magasabb értékek vöröses narancssárgát adnak, az alacsonyabbak a sárga felé tolják el a színt.
 
 option.CLOUD_STYLE_DEFINE=Felhők stílusa
