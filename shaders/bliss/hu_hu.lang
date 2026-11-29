@@ -667,7 +667,7 @@ screen.VOLUMETRICS = Volumetrikus hatások
 
     screen.END_AND_NETHER_FOG = Alvilág/End köde
         option.END_STORM_DENSTIY = End-vihar sűrűsége
-        option.NETHER_PLUME_DENSITY = Alvilági füst sűrűsége
+        option.NETHER_PLUME_DENSITY = Alvilági füstoszlopok sűrűsége
 
     option.SMALL_CUMULUS_LABEL = Kis gomolyfelhők rétege
     option.LARGE_CUMULUS_LABEL = Nagy gomolyfelhők rétege
@@ -722,7 +722,7 @@ screen.VOLUMETRICS = Volumetrikus hatások
     option.CaveFogFallOff.comment = Állítsd be, milyen gyorsan érje el a köd színátmenete a legvilágosabb részét.
 
     option.END_STORM_DENSTIY.comment =  §bⓘ Mi ez?§r Ez a sötét, felhős köd az Endben. Állítsd be az End-vihar sűrűségét.
-    option.NETHER_PLUME_DENSITY.comment =  §bⓘ Mi ez?§r Ezek a sűrű, világító füstoszlopok az Alvilágban. Állítsd be az alvilági füst sűrűségét.
+    option.NETHER_PLUME_DENSITY.comment =  §bⓘ Mi ez?§r Ezek a sűrű, világító füstoszlopok az Alvilágban. Itt állíthatod a sűrűségüket.
    
  ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
 screen.ATMOSPHERICS = Légköri hatások

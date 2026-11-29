@@ -73,7 +73,9 @@
   "value.LPV_SIZE.7": " 8 chunk",
   "value.LPV_SIZE.8": " 16 chunk",
   "value.MINIMUM_WATER_ABSORBANCE.-1": " Automatikus",
-  "screen.HANDHELD_LIGHTSOURCE_SETTINGS": "Kézi fényforrások beállításai"
+  "screen.HANDHELD_LIGHTSOURCE_SETTINGS": "Kézi fényforrások beállításai",
+  "option.NETHER_PLUME_DENSITY": "Alvilági füstoszlopok sűrűsége",
+  "option.NETHER_PLUME_DENSITY.comment": "§bⓘ Mi ez?§r Ezek a sűrű, világító füstoszlopok az Alvilágban. Itt állíthatod a sűrűségüket."
  },
  "compl": {
   "option.ATM_COLOR_MULTS.comment": "Lehetővé teszi a légkör színeinek testreszabását; ezek főleg az égbolton és a ködben látszanak.",
@@ -118,7 +120,9 @@
   "option.END_BEAM_HEIGHT": "End-sugarak hossza",
   "option.END_BEAM_HEIGHT.comment": "Azt állítja be, milyen hosszúak az End-sugarak függőlegesen.",
   "option.SPECIAL_PALE_GARDEN_LIGHTSHAFTS": "Fakó liget fénynyalábjai",
-  "option.LIGHTSHAFT_SMOKE": "§eGomolygó fénynyalábok§r"
+  "option.LIGHTSHAFT_SMOKE": "§eGomolygó fénynyalábok§r",
+  "option.LIGHTSHAFT_SMOKE.comment": "A fénynyalábokban köd gomolyog. §c[-]§r Ez az effekt súlyosan ronthatja a teljesítményt.",
+  "option.NETHER_STORM.comment": "Az Alvilágban gomolygó füst kavarog. §c[-]§r Ez az effekt ronthatja a teljesítményt."
  },
  "eclipse": {
   "option.BLEND_FACTOR.comment": " Állítsd be, mennyit használjon fel a korábbi képkockákból. A magas értékek kevésbé támaszkodnak a korábbi képkockákra, ezért a kép vibrálhat és zajos lehet. Az alacsony értékek jobban támaszkodnak rájuk, ezért a kép kevésbé zajos, de maszatosabb, és jobban csíkot húz.",
@@ -167,7 +171,10 @@
   "screen.Water_fog_color": " Víz opálossága",
   "value.LIGHTLEAKFIX_MODE.2": " Égbolt fényereje szerint. §cGyenge fényben nincs napfény§r",
   "value.MINIMUM_WATER_ABSORBANCE.-1": " Automatikus",
-  "option.Dirt_Amount.comment": "Állítsd be, mennyi szennyeződés legyen a vízben. Ettől függ, mennyire zavaros a víz."
+  "option.Dirt_Amount.comment": "Állítsd be, mennyi szennyeződés legyen a vízben. Ettől függ, mennyire zavaros a víz.",
+  "option.NETHER_PLUME_DENSITY": "Alvilági füstoszlopok sűrűsége",
+  "option.NETHER_CEILING_SMOKE_DENSITY": "Alvilág mennyezetén a füst sűrűsége",
+  "option.NETHER_PLUME_DENSITY.comment": "§bMi ez?§r Ezek a sűrű, világító füstoszlopok az Alvilágban. Itt állíthatod a sűrűségüket."
  },
  "ep": {
   "option.ATM_COLOR_MULTS.comment": "Lehetővé teszi a légkör színeinek testreszabását; ezek főleg az égbolton és a ködben látszanak.",
@@ -280,7 +287,9 @@
   "option.SPECIAL_PALE_GARDEN_LIGHTSHAFTS": "Fakó liget fénynyalábjai",
   "option.LIGHTSHAFT_SMOKE": "§eGomolygó fénynyalábok§r",
   "option.CAVE_SMOKE": "Gomolygó barlangi köd",
-  "option.CAVE_SMOKE.comment": "Barlangban a fényforrások körüli színes köd gomolyog. §c[-]§r Ez az effekt ronthatja a teljesítményt. §e[*]§r Ez a funkció csak akkor működik, ha a Teljesítmény-beállítások menüben be van kapcsolva a Fejlett színkövetés."
+  "option.CAVE_SMOKE.comment": "Barlangban a fényforrások körüli színes köd gomolyog. §c[-]§r Ez az effekt ronthatja a teljesítményt. §e[*]§r Ez a funkció csak akkor működik, ha a Teljesítmény-beállítások menüben be van kapcsolva a Fejlett színkövetés.",
+  "option.LIGHTSHAFT_SMOKE.comment": "A fénynyalábokban köd gomolyog. §c[-]§r Ez az effekt súlyosan ronthatja a teljesítményt.",
+  "option.NETHER_STORM.comment": "Az Alvilágban gomolygó füst kavarog. §c[-]§r Ez az effekt ronthatja a teljesítményt."
  },
  "mellow": {
   "option.BLOOM_CURVE.comment": "Azt szabályozza, mennyire járulnak hozzá a ragyogáshoz a halvány pixelek a fényesekhez képest",

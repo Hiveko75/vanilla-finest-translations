@@ -352,8 +352,8 @@ screen.Fog = Köd
         option.END_STORM_DENSTIY = End-vihar sűrűsége
         option.END_LIGHTNING = End-villámok a ködben
         option.END_HAZE_DENSTIY = End-pára sűrűsége
-        option.NETHER_PLUME_DENSITY = Alvilági füst sűrűsége
-        option.NETHER_CEILING_SMOKE_DENSITY = Alvilág mennyezeti füstjének sűrűsége
+        option.NETHER_PLUME_DENSITY = Alvilági füstoszlopok sűrűsége
+        option.NETHER_CEILING_SMOKE_DENSITY = Alvilág mennyezetén a füst sűrűsége
         option.NETHER_HAZE_DENSITY = Alvilági pára sűrűsége
         
         screen.FOG_LIGHTING_COLORS = Ködszínek
@@ -1224,7 +1224,7 @@ option.WATER_WAVE_STRENGTH.comment = Állítsd be, milyen erősnek látsszanak a
 option.MOONPHASE_BASED_MOONLIGHT.comment = §bMi ez?§r A Hold minden éjjel másképp világít. Ez a beállítás ahhoz igazítja a holdfény erejét, hogy a Hold mekkora része világít. Ennek a beállításnak nincs hatása, ha az "Egyéni Hold-forgás" be van kapcsolva. §aTELJESÍTMÉNYIGÉNY:§r szinte semmi
 
 option.END_STORM_DENSTIY.comment =  §bMi ez?§r Ez a sötét, felhős köd az Endben. Állítsd be az End-vihar sűrűségét.
-option.NETHER_PLUME_DENSITY.comment =  §bMi ez?§r Ezek a sűrű, világító füstoszlopok az Alvilágban. Állítsd be az alvilági füst sűrűségét.
+option.NETHER_PLUME_DENSITY.comment =  §bMi ez?§r Ezek a sűrű, világító füstoszlopok az Alvilágban. Itt állíthatod a sűrűségüket.
 
 option.CloudLayer0.comment          = Kapcsold be vagy ki a kis felhők rétegét. §aTELJESÍTMÉNYIGÉNY:§r közepes
 option.CloudLayer0_coverage.comment = Állítsd be, hogy ezek a felhők az égbolt mekkora részét takarják.
