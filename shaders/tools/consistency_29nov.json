@@ -99,7 +99,8 @@
   "option.DARK_OUTLINE": "§eSötét kontúr§r",
   "option.DARK_OUTLINE.comment": "Sötét kontúrt rajzol a bemélyedő élekre. §c[-]§r Ez a hatás ronthatja a teljesítményt.",
   "option.DARK_OUTLINE_THICKNESS": "§eSötét kontúr vastagsága§r",
-  "option.DARK_OUTLINE_THICKNESS.comment": "Meghatározza a Sötét kontúr hatás vastagságát. §c[-]§r Ennek a beállításnak a növelése ronthatja a teljesítményt."
+  "option.DARK_OUTLINE_THICKNESS.comment": "Meghatározza a Sötét kontúr hatás vastagságát. §c[-]§r Ennek a beállításnak a növelése ronthatja a teljesítményt.",
+  "option.COLORED_CANDLE_LIGHT.comment": "A gyertyák fénye ugyanolyan színű lesz, mint maga a gyertya. §e[*]§r A nem színes gyertyák (sima, fehér, világosszürke, szürke, fekete és barna) továbbra is a szokásos lángszínnel világítanak."
  },
  "eclipse": {
   "option.BLEND_FACTOR.comment": " Állítsd be, mennyit használjon fel a korábbi képkockákból. A magas értékek kevésbé támaszkodnak a korábbi képkockákra, ezért a kép vibrálhat és zajos lehet. Az alacsony értékek jobban támaszkodnak rájuk, ezért a kép kevésbé zajos, de maszatosabb, és jobban csíkot húz.",
@@ -236,7 +237,8 @@
   "option.DARK_OUTLINE_THICKNESS": "§eSötét kontúr vastagsága§r",
   "option.DARK_OUTLINE_THICKNESS.comment": "Meghatározza a Sötét kontúr hatás vastagságát. §c[-]§r Ennek a beállításnak a növelése ronthatja a teljesítményt.",
   "value.RETRO_LOOK.1": "Csak kontúrok",
-  "value.RETRO_LOOK.2": "Csak kontúrok – éjjellátással"
+  "value.RETRO_LOOK.2": "Csak kontúrok – éjjellátással",
+  "option.COLORED_CANDLE_LIGHT.comment": "A gyertyák fénye ugyanolyan színű lesz, mint maga a gyertya. §e[*]§r A nem színes gyertyák (sima, fehér, világosszürke, szürke, fekete és barna) továbbra is a szokásos lángszínnel világítanak."
  },
  "mellow": {
   "option.BLOOM_CURVE.comment": "Azt szabályozza, mennyire járulnak hozzá a ragyogáshoz a halvány pixelek a fényesekhez képest",

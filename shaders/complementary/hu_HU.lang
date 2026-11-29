@@ -1141,7 +1141,7 @@ option.PUDDLE_VOXELIZATION=Tócsák javítása üveg alatt
 option.PUDDLE_VOXELIZATION.comment=Megakadályozza, hogy esőtócsák keletkezzenek üvegtetős zárt terekben, amikor az Esőtócsák beállítás be van kapcsolva. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színkövetés be van kapcsolva, és a Részletesség Magas vagy annál jobb.
 
 option.COLORED_CANDLE_LIGHT=Színes gyertyafény
-option.COLORED_CANDLE_LIGHT.comment=A gyertyák fénye ugyanolyan színű lesz, mint maga a gyertya. §e[*]§r A fakó színű gyertyák továbbra is a szokásos tűzszínt használják.
+option.COLORED_CANDLE_LIGHT.comment=A gyertyák fénye ugyanolyan színű lesz, mint maga a gyertya. §e[*]§r A nem színes gyertyák (sima, fehér, világosszürke, szürke, fekete és barna) továbbra is a szokásos lángszínnel világítanak.
 
 option.COLORED_LIGHT_SATURATION=Színes megvilágítás telítettsége
 option.COLORED_LIGHT_SATURATION.comment=Azt állítja be, mennyire legyenek telítettek a Fejlett színkövetés által előállított színek, a fáklyákét is beleértve §e[*]§r Nem ajánlott ezt az értéket megváltoztatni, mert a látvány az alapértelmezett telítettséggel a legkiegyensúlyozottabb.
