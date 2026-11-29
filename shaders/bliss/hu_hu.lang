@@ -631,9 +631,9 @@ screen.Camera_Settings = Kamera
     option.CINEMATIC_BORDER_COVERAGE_HORIZONTAL.comment = §bⓘ Mi ez?§r Ezek a fekete sávok a képernyő bal és jobb oldalán, amilyeneket filmekben láthattál. §a⚠ TELJESÍTMÉNYIGÉNY:§r lényegében semmi
 
  ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
-screen.VOLUMETRICS = Volumetrikus hatások
+screen.VOLUMETRICS = Térfogati hatások
 
-    option.VL_RENDERING_RESOLUTION_SCALE = Volumetrikus hatások felbontása
+    option.VL_RENDERING_RESOLUTION_SCALE = Térfogati hatások felbontása
     suffix.VL_RENDERING_RESOLUTION_SCALE = x
     option.VL_SAMPLES = Ködminták
     option.BLOOMY_FOG = Ragyogás ködben
@@ -706,9 +706,9 @@ screen.VOLUMETRICS = Volumetrikus hatások
     
  ###################################################### ↑↑↑ THIS SUBMENU'S DESCRIPTIONS
 
-    screen.Fog.comment = A sugármeneteléssel (raymarching) számolt volumetrikus köd és a távolságalapú köd beállításai.
-    option.VL_RENDERING_RESOLUTION_SCALE.comment = §bⓘ Mi ez?§r Állítsd be, hogy a volumetrikus hatások (felhők, köd) a képernyő felbontásának mekkora hányadán jelenjenek meg. §a⚠ TELJESÍTMÉNYIGÉNY:§r magas
-    option.VL_SAMPLES.comment = Állítsd be a volumetrikus köd minőségét. §a⚠ TELJESÍTMÉNYIGÉNY:§r magas
+    screen.Fog.comment = A sugármeneteléssel (raymarching) számolt térfogati köd és a távolságalapú köd beállításai.
+    option.VL_RENDERING_RESOLUTION_SCALE.comment = §bⓘ Mi ez?§r Állítsd be, hogy a térfogati hatások (felhők, köd) a képernyő felbontásának mekkora hányadán jelenjenek meg. §a⚠ TELJESÍTMÉNYIGÉNY:§r magas
+    option.VL_SAMPLES.comment = Állítsd be a térfogati köd minőségét. §a⚠ TELJESÍTMÉNYIGÉNY:§r magas
     option.BLOOMY_FOG.comment = Állítsd be a köd okozta ragyogás erősségét. §bⓘ Mi ez?§r Ettől a hatástól a köd lágyabbnak látszik, és a zajt is segít egy kicsit elrejteni. A részletes éleken látható vibrálást okozhat. §a⚠ TELJESÍTMÉNYIGÉNY:§r nagyon alacsony
     option.Haze_amount.comment = Állítsd be, milyen sűrű legyen körülötted a légkör. §bⓘ Mi ez?§r Ez az a kék pára, amelyet a távolban látsz.
     option.RainFog_amount.comment = Állítsd be, milyen sűrű legyen a köd esőben.
@@ -953,7 +953,7 @@ screen.ATMOSPHERICS = Légköri hatások
 
  ###################################################### ↑↑↑ THIS SUBMENU'S DESCRIPTIONS
 
-    screen.Clouds.comment = A sugármeneteléssel (raymarching) számolt volumetrikus felhők beállításai.
+    screen.Clouds.comment = A sugármeneteléssel (raymarching) számolt térfogati felhők beállításai.
     ption.CLOUD_SHADOW_AMOUNT.comment = §bⓘ Mi ez?§r Állítsd be azokat az árnyékokat, amelyeket a felhők a talajra és az alattuk lévő ködre vetnek. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsony–közepes
     ption.DAILY_WEATHER_PROFILE.comment = Kapcsold be vagy ki a naponta változó időjárást. §bⓘ Mi ez?§r 10 időjárásprofil van, amelyeket a shader naponta váltogat. Amíg ez be van kapcsolva, a felhőborítottság beállításait nem módosíthatod. §a⚠ TELJESÍTMÉNYIGÉNY:§r alacsony
     ption.CHOOSE_RANDOM_WEATHER_PROFILE.comment = §bⓘ Mi ez?§r Ha be van kapcsolva, a shader véletlenszerűen választja ki az időjárást a lenti napok egyikéből. Ha ki van kapcsolva, a shader sorrendben választja a napokat.
@@ -1186,7 +1186,7 @@ screen.MOD_SETTINGS = Támogatott modok
     option.DH_SUBSURFACE_SCATTERING = Fény átszűrődése LOD-chunkokon
     option.DH_SCREENSPACE_REFLECTIONS = Képalapú tükröződések LOD-chunkokon
     option.DISTANT_HORIZONS_SHADOWMAP = §c(NE HASZNÁLD, HA NEM TUDOD, MI EZ)§r DH árnyéktérkép-támogatás
-    option.TOGGLE_VL_FOG = Volumetrikus köd be/ki
+    option.TOGGLE_VL_FOG = Térfogati köd be/ki
 
     screen.PHYSICS_MOD_OCEAN = Physics Mod §c⚠ OLVASD EL A LEÍRÁST§r
 

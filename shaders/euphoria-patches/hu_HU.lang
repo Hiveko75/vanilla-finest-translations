@@ -1219,7 +1219,7 @@ option.ACT_FIRE_COLOR_WARMNESS.comment=A fáklya, a tűz és a lámpás fénysz�
 value.ACT_FIRE_COLOR_WARMNESS.100=Normál
 
 option.COLORED_LIGHT_FOG=§eSzínes fényköd§r
-option.COLORED_LIGHT_FOG.comment=Volumetrikus blokkfényködöt ad a környezethez, amely éjszaka és a föld alatt látszik a legjobban. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színkövetés be van kapcsolva a Teljesítmény-beállításokban, és a géped támogatja. §c[-]§r Ez a hatás súlyosan ronthatja a teljesítményt.
+option.COLORED_LIGHT_FOG.comment=Térfogati blokkfényködöt ad a környezethez, amely éjszaka és a föld alatt látszik a legjobban. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színkövetés be van kapcsolva a Teljesítmény-beállításokban, és a géped támogatja. §c[-]§r Ez a hatás súlyosan ronthatja a teljesítményt.
 
 option.COLORED_LIGHT_FOG_I=Fényköd intenzitása
 option.COLORED_LIGHT_FOG_I.comment=Meghatározza a Színes fényköd fényerejét.
@@ -1377,7 +1377,7 @@ screen.FOG_BORDER_NETHER.comment=A peremköddel kapcsolatos beállítások.
 screen.HEAT_DISTORTION_SETTINGS=Hőremegés
 screen.HEAT_DISTORTION_SETTINGS.comment=A hőremegéssel kapcsolatos beállítások.
 screen.END_WORLD=Az End
-screen.END_VOLUMETRIC_SETTINGS=End volumetrikus hatásai
+screen.END_VOLUMETRIC_SETTINGS=End térfogati hatásai
 screen.END_AMBIENT=End környezete
 screen.FOG_BORDER_END=Peremköd
 screen.FOG_BORDER_END.comment=A peremköddel kapcsolatos beállítások.
@@ -1773,10 +1773,10 @@ value.END_CRYSTAL_VORTEX.1=Örvény
 value.END_CRYSTAL_VORTEX.2=Gyógyító sugár
 value.END_CRYSTAL_VORTEX.3=Mindkettő
 option.DRAGON_DEATH_EFFECT=Sárkányhalál-effekt
-option.DRAGON_DEATH_EFFECT.comment=A haldokló sárkány fénysugarait volumetrikus hatásra cseréli. §4[***]§r Bekapcsolja ezt: §cEntitások árnyéka§r. §e[*]§r Csak Irisszel működik. §e[*]§r MacOS-en nem működik.
+option.DRAGON_DEATH_EFFECT.comment=A haldokló sárkány fénysugarait térfogati hatásra cseréli. §4[***]§r Bekapcsolja ezt: §cEntitások árnyéka§r. §e[*]§r Csak Irisszel működik. §e[*]§r MacOS-en nem működik.
 value.DRAGON_DEATH_EFFECT.0=KI
-value.DRAGON_DEATH_EFFECT.1=Volumetrikus hatás
-value.DRAGON_DEATH_EFFECT.2=Volumetrikus + eredeti sugarak
+value.DRAGON_DEATH_EFFECT.1=Térfogati hatás
+value.DRAGON_DEATH_EFFECT.2=Térfogati + eredeti sugarak
 
 option.END_CRYSTAL_VOXEL_PIXEL=Voxelpixelesítés
 option.END_CRYSTAL_VOXEL_PIXEL.comment=Bekapcsolja a voxelpixelesítést az Endkristály-sugarakon és a sárkányhalál-effekten.
