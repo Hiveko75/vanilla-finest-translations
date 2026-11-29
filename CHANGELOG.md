@@ -5,8 +5,8 @@
 - First version, made from the mods of the Vanilla Finest 26.3 pack: the texts players see first (video
   settings, Xaero's Minimap and World Map, Jade and tooltips, menus and screens, key bindings, Mod Menu),
   and the Dungeons and Taverns and Chat Reporting Helper resource packs.
-- Video Settings colours, also in English (the pack carries `assets/minecraft/lang/en_us.json` for this): Particles
-  "Minden"/"All" is green, Texture Filtering "Nincs"/"None" is red.
+- Video Settings colours: Particles "Minden" is green, Texture Filtering "Nincs" is red. In English ("All", "None")
+  the Colourful Containers add-on does the same.
 - Improved Hungarian for Xaero's Minimap, Iris and Mod Menu, whose own Hungarian had typos and Title Case.
 - **Shader menus in Hungarian** for Complementary Reimagined / Unbound, the same with Euphoria Patches, Bliss and
   Eclipse (about 6,200 texts in `assets/vanilla-finest-fixes/shader_lang/`). They need Vanilla Finest Fixes on
