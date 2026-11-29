@@ -2704,7 +2704,7 @@ option.FROZEN_TIME.comment=Megállítja a shader animációs idejét: a képkock
 option.USE_SYNCED_TIME=Szinkronizált idő
 option.USE_SYNCED_TIME.comment=A felhők, a csillagköd és más effektek a játék tickjei alapján minden játékosnál egyszerre mozognak.
 
-option.DARKER_DEPTH_OCEANS=Mélyben sötétebb óceán
+option.DARKER_DEPTH_OCEANS=Mélyben sötétedő óceán
 option.DARKER_DEPTH_OCEANS.comment=Az óceánban a mélységgel csökken a fény
 value.DARKER_DEPTH_OCEANS.0=KI
 

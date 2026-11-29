@@ -433,7 +433,8 @@
   "option.END_NEBULA.comment": "Algoritmikusan generált csillagködöt ad az End égboltjához, amely a galaxis stílusú Éjszakai csillagködökhöz hasonlít. Az intenzitását is ezzel állíthatod. §c[-]§r Ez az effekt ronthatja a teljesítményt.",
   "option.PIXEL_WATER": "Pixeles vízfelszín",
   "option.PIXEL_WATER.comment": "A shader saját, algoritmikusan generált pixeles vízfelületet rajzol a játéké helyett.",
-  "option.PIXELATED_WATER_REFLECTIONS": "Pixeles tükröződések a vízen"
+  "option.PIXELATED_WATER_REFLECTIONS": "Pixeles tükröződések a vízen",
+  "option.DARKER_DEPTH_OCEANS": "Mélyben sötétedő óceán"
  },
  "mellow": {
   "option.BLOOM_CURVE.comment": "Azt szabályozza, mennyire járulnak hozzá a ragyogáshoz a halvány pixelek a fényesekhez képest",
