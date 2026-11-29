@@ -1436,7 +1436,7 @@ screen.STATIC_NOISE_SETTINGS=Képzaj beállításai
 screen.HORIZONTAL_NOISE_SETTINGS=Vízszintes zaj beállításai
 screen.VERTICAL_SCREEN_DISPLACEMENT_SETTINGS=Függőleges képeltolás
 screen.PIXELATE_SCREEN_SETTINGS=Pixelesítés
-screen.DITHERING_SETTINGS=Dithering beállításai
+screen.DITHERING_SETTINGS=Pixelkeverés
 screen.PALETTE_SETTINGS=Paletta beállításai
 screen.SCANLINE_SETTINGS=Képsorok beállításai
 screen.HALFTONE_SETTINGS=Féltónus beállításai
@@ -2460,9 +2460,9 @@ value.PIXELATED_SCREEN_SIZE.0=KI
 option.PIXELATED_SCREEN_SMOOTHNESS=Pixelek simasága
 option.PIXELATED_SCREEN_SMOOTHNESS.comment=A képernyő pixelesítésének simaságát állítja. Magasabb értéknél a pixelek jobban egymásba olvadnak.
 option.COLOR_LEVELS=Poszterizálás
-option.COLOR_LEVELS.comment=Csökkenti a kép színeinek számát, hogy retróbb hatást keltsen.
+option.COLOR_LEVELS.comment=Poszterizálás (Posterization): kevés színfokozatra csökkenti a képet, így a sima átmenetekből éles szélű, egyszínű sávok lesznek, mint egy nyomtatott plakáton. Az érték a megmaradó fokozatok száma: minél kisebb, annál sávosabb és retróbb a kép.
 option.POSTERIZE_STRENGTH=Poszterizálás erőssége
-option.POSTERIZE_STRENGTH.comment=A poszterizálás erősségét állítja.
+option.POSTERIZE_STRENGTH.comment=Azt állítja be, mennyire erősen hat a poszterizálás (Posterization): a legnagyobb értéknél csak a csökkentett színfokozatok látszanak, kisebbnél az eredeti kép is átüt.
 value.POSTERIZE_STRENGTH.0.0=KI
 
 option.PALETTE_SWAP=Paletta
@@ -2488,10 +2488,12 @@ option.USE_TEXTURE_PALETTE=Textúrapaletta
 option.USE_TEXTURE_PALETTE.comment=A beállításokban megadott paletta helyett a palettes mappában lévő paletta PNG-képét használja.
 value.USE_TEXTURE_PALETTE.0=KI
 
-option.SCREEN_DITHERING=Dithering
-option.SCREEN_DITHERING.comment=Ditheringet ad a képernyőhöz, hogy több színt utánozzon, mint amennyit a paletta megenged.
-option.SCREEN_DITHER_AMOUNT=Dithering mennyisége
-option.SCREEN_DITHER_I=Dithering intenzitása
+option.SCREEN_DITHERING=Pixelkeverés (Dithering)
+option.SCREEN_DITHERING.comment=Pixelkeverés (Dithering): két közeli szín pixeleit finom, rácsos mintában keveri, így a kép több árnyalatot mutat, mint amennyit a paletta megenged. Ez adja a régi, kevés színű játékok jellegzetes képét.
+option.SCREEN_DITHER_AMOUNT=Pixelkeverés mennyisége
+option.SCREEN_DITHER_AMOUNT.comment=Azt állítja be, mennyire látszik a pixelkeverés (Dithering) mintája. Nagyobb értéknél a minta erősebben tolja el a színeket, a színes részeken a legjobban.
+option.SCREEN_DITHER_I=Pixelkeverés intenzitása
+option.SCREEN_DITHER_I.comment=A pixelkeverés (Dithering) mintájának világosságát tolja el. A 0.5 a semleges: kisebb értéknél a minta világosít, nagyobbnál sötétít a képen.
 
 option.SCANLINE=Képsorok
 value.SCANLINE.0=KI

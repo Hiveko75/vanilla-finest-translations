@@ -4,7 +4,7 @@ Change anything you don't like and I'll replace it in every file.
 
 ## Kept in English on purpose
 Bloom, bokeh, skybox (on buttons only; tooltips say "égbolt", or "egyéni égbolt" for a resource pack's or
-mod's sky, like vanilla's Chat / csevegés), voxel, Dithering, LOD, SSAO, FXAA, TAA, SMAA, POM, SSS, PBR / labPBR /
+mod's sky, like vanilla's Chat / csevegés), voxel, LOD, SSAO, FXAA, TAA, SMAA, POM, SSS, PBR / labPBR /
 IntegratedPBR+ (IPBR+), ACT, WSR, GI, ReSTIR, LUT, tonemap names (ACES, AgX, Reinhard, Lottes,
 Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile names like Ultra.
 
@@ -59,6 +59,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Rainbow stars / Rainbow clouds | Szivárványszínű csillagok / Szivárványszínű felhők |
 | Cumulus / Altostratus / Cirrus / Cumulonimbus clouds | Gomolyfelhők / Lepelfelhők / Pehelyfelhők / Zivatarfelhők |
 | Pixelated / Posterization / Halftone / Scanline | Pixeles / Poszterizálás / Féltónus / Képsorok |
+| Dithering | Pixelkeverés (Hiveko, 29 Nov; the switch is "Pixelkeverés (Dithering)", and the tooltips of it and of Poszterizálás give the English word in brackets; not "pontozás", not "raszterezés") |
 | Letterbox | Fekete sávok |
 | Heat distortion / Shockwave | Hőremegés / Lökéshullám |
 | X Settings (menu button) | Just the name: "Felhők", "Köd", "Élsimítás" (Hiveko, 29 Nov). Only when a setting in the same shader has the same name (the switch the menu belongs to): "X beállításai" ("Peremköd beállításai", "Sarki fény beállításai"). Never one word like "Felhőbeállítások"; "Teljesítmény-beállítások", "Egyéb beállítások" stay |
