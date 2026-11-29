@@ -6,6 +6,10 @@
   settings, Xaero's Minimap and World Map, Jade and tooltips, menus and screens, key bindings, Mod Menu),
   and the Dungeons and Taverns and Chat Reporting Helper resource packs.
 - Improved Hungarian for Xaero's Minimap, Iris and Mod Menu, whose own Hungarian had typos and Title Case.
+- **Shader menus in Hungarian** for Complementary Reimagined / Unbound, the same with Euphoria Patches, Bliss and
+  Eclipse (about 6,200 texts in `assets/vanilla-finest-fixes/shader_lang/`). They need Vanilla Finest Fixes on
+  26.3, which hands them to Iris; the shader packs themselves are not changed (Complementary's licence does not
+  allow a modpack to modify it, and it takes no translations). A shader's own Hungarian file wins where it has one.
 - "Hide Sky Flashes" is "Ég villanásainak elrejtése" (vanilla: "Ég villogásának elrejtése"), and its tooltip now
   says it also hides End flashes, as the English does (the vanilla Hungarian still mentions only lightning).
   The End flash subtitle is "End-villanás morajlik" (vanilla: mennydörög).

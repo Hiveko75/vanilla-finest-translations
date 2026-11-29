@@ -916,7 +916,6 @@ screen.AURORA_SETTINGS = Sarki fény
 
 option.MATERIAL_AO = Anyagok környezeti árnyékolása
 option.NORMAL_MAP_MULT = Felületi egyenetlenség
-option.NORMAL_MAP_MULT.comment = A forráscsomag normáltérképének (felületi egyenetlenség) erőssége: a textúrák domború részletei.
 value.NORMAL_MAP_MULT.1.0 = Alapértelmezett 1.0 §aa forráscsomagok ezt várják
 suffix.NORMAL_MAP_MULT = §c a forráscsomagok NEM ezt várják
 

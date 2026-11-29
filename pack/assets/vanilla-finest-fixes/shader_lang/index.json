@@ -1,0 +1,9 @@
+{
+  "_comment": "Shader menu texts for Vanilla Finest Fixes: the first entry whose regular expression is found in the shader pack's file or folder name is used; its texts are in <texts>/<language>.lang. The shader packs themselves are not changed.",
+  "packs": [
+    {"name": "EuphoriaPatches", "texts": "euphoria_patches"},
+    {"name": "^Complementary(Reimagined|Unbound)", "texts": "complementary"},
+    {"name": "(?i)^bliss", "texts": "bliss"},
+    {"name": "(?i)^eclipse", "texts": "eclipse"}
+  ]
+}

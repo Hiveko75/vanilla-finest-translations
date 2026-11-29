@@ -1,0 +1,26 @@
+# Tooltips the English file does not have (our own; not for Crowdin). One key per line.
+option.MOSS_NOISE.comment
+option.MOSS_NOISE_DISTANCE.comment
+option.MOSS_NOISE_INTENSITY.comment
+option.MOSS_NOISE_REMOVE_INTENSITY.comment
+option.MOSS_SIDE_INTENSITY.comment
+option.MOSS_TRANSPARENCY.comment
+option.PURKINJE_RENDER_DISTANCE_FADE.comment
+option.PURKINJE_RENDER_DISTANCE_FADE_END.comment
+option.PURKINJE_RENDER_DISTANCE_FADE_NETHER.comment
+option.SAND_IN_CAVES.comment
+option.SAND_NOISE.comment
+option.SAND_NOISE_DISTANCE.comment
+option.SAND_NOISE_INTENSITY.comment
+option.SAND_NOISE_REMOVE_INTENSITY.comment
+option.SAND_SIDE_INTENSITY.comment
+option.SAND_TRANSPARENCY.comment
+option.SCREEN_DITHER_AMOUNT.comment
+option.SCREEN_DITHER_I.comment
+option.WB_DB_DAY_I.comment
+option.WB_DB_END_I.comment
+option.WB_DB_NETHER_I.comment
+option.WB_DB_NIGHT_I.comment
+option.WB_DB_RAIN_I.comment
+option.WB_DB_WATER_I.comment
+screen.OVERLAY_NOISE.comment

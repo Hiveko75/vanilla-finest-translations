@@ -14,3 +14,11 @@ resource pack; each file is meant for the shader's developer (or, for Mellow v3.
 Each file keeps the English file's lines and order; only the values are translated. Words: WORDS.md;
 rules for helpers: tools/TERMS.md and tools/SHADER_RULES.md; check: `python3 -I tools/check_shader.py <batch>`.
 Translated 27 Nov 2026 (Fable helpers, reviewed); not yet checked in game.
+
+## How the texts reach the game
+- **In the Vanilla Finest packs:** the resource pack carries them (`pack/assets/vanilla-finest-fixes/shader_lang/`,
+  copied from here by `tools/sync_pack.py`; run it after every change), and Vanilla Finest Fixes hands them to
+  Iris on 26.3. The shader packs are not changed. Mellow is our own fork and has its file built in.
+- **Officially:** Euphoria Patches through Crowdin (only texts the English file has:
+  `python3 -I shaders/tools/sync_pack.py --crowdin <file>` writes the file without the tooltips listed in
+  `euphoria-patches/extra_keys.txt`), Bliss and Eclipse as pull requests. Complementary takes no translations.
