@@ -2920,7 +2920,7 @@ suffix.BETTER_LABPBR_REFRACTIONS=%
 option.BETTER_LABPBR_POROSITY=Porozitás támogatása
 option.BETTER_LABPBR_POROSITY.comment=Az esőnek kitett LabPBR anyagok a porozitásuk szerint sötétednek el, és nedves, tükröző fényt kapnak. §e[*]§r Ez a beállítás csak akkor működik, ha a "Forráscsomag-támogatás" értéke LabPBR
 
-option.BETTER_LABPBR_POM_PUDDLES=POM-esőtócsák
+option.BETTER_LABPBR_POM_PUDDLES=Esőtócsák a mélyedésekben
 option.BETTER_LABPBR_POM_PUDDLES.comment=Az eső megtölti a blokkok mélyedéseit ott, ahol a felület térbeli felületmélységet (POM) használ. A POM (Parallax Occlusion Mapping) 3D hatású mélységet ad a forráscsomag textúráinak. §e[*]§r Ez a beállítás csak akkor működik, ha a "Forráscsomag-támogatás" értéke LabPBR, és a "Térbeli felületmélység (POM)" be van kapcsolva.
 
 option.BETTER_LABPBR_AO=Anyag-AO támogatása
