@@ -2670,7 +2670,7 @@ option.PIXEL_WATER.comment=A shader saját, algoritmikusan generált pixeles ví
 value.PIXEL_WATER.0=KI
 value.PIXEL_WATER.1=BE
 
-option.PIXELATED_WATER_REFLECTIONS=Pixeles víztükröződések
+option.PIXELATED_WATER_REFLECTIONS=Pixeles tükröződések a vízen
 option.PIXELATED_WATER_REFLECTIONS.comment=Pixelessé teszi a víz tükröződéseit.
 
 option.COMP_WATER_TWEAKS=Complementary vízfinomítások
