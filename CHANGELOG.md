@@ -20,6 +20,8 @@
   the End.
 - **Hungarian, Photonics settings (Euphoria Patches, Eclipse):** "Max. fényforrásszám" (was "Max. fényszám"),
   also where the tooltips name it.
+- **Hungarian, Euphoria Patches:** "Elvarázsolt tárgyak fénye" (was "Megbűvölt…"; Minecraft's own word, as in
+  "Elvarázsolt könyv").
 
 ## 1.0.1
 
