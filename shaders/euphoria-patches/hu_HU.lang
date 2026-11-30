@@ -1758,7 +1758,7 @@ option.OVERWORLD_BEAMS_CONDITION.comment=Alapból csak teliholdkor jelennek meg;
 value.OVERWORLD_BEAMS_CONDITION.0=Teliholdkor
 value.OVERWORLD_BEAMS_CONDITION.1=Minden éjjel
 option.OVERWORLD_BEAMS_INTENSITY=Éjszakai sugarak intenzitása
-option.BEAMS_AMBIENT_INFLUENCE=Ködszín hatása
+option.BEAMS_AMBIENT_INFLUENCE=Köd színének átvétele
 option.BEAMS_AMBIENT_INFLUENCE.comment=1.00-nál a sugarak a köd színét veszik fel, 0.00-nál az általad megadott színt.
 option.OW_BEAM_R_NEW=Éjszakai sugarak – vörös
 option.OW_BEAM_G_NEW=Éjszakai sugarak – zöld
@@ -1782,7 +1782,7 @@ option.END_CRYSTAL_VOXEL_PIXEL=Pixeles sugarak
 option.END_CRYSTAL_VOXEL_PIXEL.comment=Kis kockákból álló, pixeles külsőt ad az Endkristály-sugaraknak és az Endersárkány halálakor megjelenő sugaraknak.
 value.END_CRYSTAL_VOXEL_PIXEL.0=KI
 
-option.E_BEAMS_AMBIENT_INFLUENCE=Környezeti szín hatása
+option.E_BEAMS_AMBIENT_INFLUENCE=Környezeti szín átvétele
 option.E_BEAMS_AMBIENT_INFLUENCE.comment=1.00-nál a sugarak a környezeti színt veszik fel, 0.00-nál az általad megadott színt. A sárkányharc sugaraira nem vonatkozik.
 option.E_BEAM_R_NEW=Ender-sugarak – vörös
 option.E_BEAM_G_NEW=Ender-sugarak – zöld

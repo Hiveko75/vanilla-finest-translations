@@ -34,6 +34,8 @@
   was "… – intenzitás"). The red, green and blue ones stay "… – vörös / zöld / kék".
 - **Hungarian, Euphoria Patches:** "Éjszakai sugarak" (was "Felszíni sugarak"; the Overworld's night-sky beams); its
   "Feltétel" is "Megjelenése: Teliholdkor / Minden éjjel".
+- **Hungarian, Euphoria Patches:** the beams' colour mix sliders are "Köd színének átvétele" (Éjszakai sugarak) and
+  "Környezeti szín átvétele" (Ender-sugarak); were "… hatása".
 
 ## 1.0.1
 
