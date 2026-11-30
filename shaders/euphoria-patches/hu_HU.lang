@@ -1542,7 +1542,7 @@ value.AURORA_TERRAIN_INFLUENCE_INTENSITY.0.00=KI
 
 option.RANDOM_AURORA=Véletlen sarki fény
 option.RANDOM_AURORA.comment=Azt állítja be, mekkora eséllyel jelenik meg a sarki fény az egyes éjszakákon. A Complementary beállításaiban megadott szokásos sarkifény-feltételeket továbbra is figyelembe veszi.
-value.RANDOM_AURORA.0=Alap
+value.RANDOM_AURORA.0=Complementary
 value.RANDOM_AURORA.1=10% esély
 value.RANDOM_AURORA.2=20% esély
 value.RANDOM_AURORA.3=30% esély
