@@ -13,6 +13,8 @@
   clouds and the land), with "Felhők színezése" and "Táj színezése".
 - **Hungarian, Euphoria Patches:** "Véletlen sarki fény" without a random chance is called "Complementary" (was
   "Alap"), like Euphoria Patches' other "behaves as in Complementary" choices.
+- **Hungarian, Euphoria Patches:** "Felhőárnyék kezdete" (was "Felhőárnyék távolsága": the setting is the
+  distance around the player inside which there are no cloud shadows).
 
 ## 1.0.1
 

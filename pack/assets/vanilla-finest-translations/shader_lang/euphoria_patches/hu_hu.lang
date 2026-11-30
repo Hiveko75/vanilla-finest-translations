@@ -1587,7 +1587,7 @@ option.CLOUD_SHADOW_ROUNDNESS.comment=Azt állítja be, mennyire kerekek a felh�
 option.CLOUD_SHADOW_STRENGTH=Felhőárnyék erőssége
 option.CLOUD_SHADOW_STRENGTH.comment=Csak a felhőárnyékok sötétségét állítja. Alacsonyabb értéknél a felhőárnyékok világosabbak, magasabbnál sötétebbek.
 
-option.CLOUD_SHADOW_FADE_DISTANCE=Felhőárnyék távolsága
+option.CLOUD_SHADOW_FADE_DISTANCE=Felhőárnyék kezdete
 option.CLOUD_SHADOW_FADE_DISTANCE.comment=Azt a távolságot adja meg a játékos körül, amelyen belül nem jelennek meg felhőárnyékok.
 value.CLOUD_SHADOW_FADE_DISTANCE.0=KI
 
