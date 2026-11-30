@@ -2302,10 +2302,10 @@ value.SEASON_TRANSITION_START.9=Évszak 90%-ánál
 option.SEASON_COLOR_DESATURATION=Színhalványítás
 option.SEASON_COLOR_DESATURATION.comment=Az évszakok beállításaihoz tartozó tél és ősz idején csökkenti a környezet színeinek telítettségét.
 
-option.SNOW_CONDITION=Hó feltétele
-option.SNOW_CONDITION.comment=Azt adja meg, milyen feltétel(ek) mellett jelenjen meg a hó.
-value.SNOW_CONDITION.0=Havas biom és eső
-value.SNOW_CONDITION.1=Havas biom
+option.SNOW_CONDITION=Hó megjelenése
+option.SNOW_CONDITION.comment=Azt adja meg, hol és mikor jelenjen meg a hó.
+value.SNOW_CONDITION.0=Havas biomban, ha esik
+value.SNOW_CONDITION.1=Havas biomban
 value.SNOW_CONDITION.2=Mindenhol
 
 option.SNOW_NOISE_INTENSITY=Mintázat intenzitása

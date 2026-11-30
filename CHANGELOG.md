@@ -27,6 +27,8 @@
   száraz biomokban", which read "Ki száraz biomokban: BE"), with a tooltip of our own.
 - **Hungarian, Euphoria Patches:** "Ősz intenzitása" and "Nyár intenzitása" (were "… erőssége"), like "Tavasz
   intenzitása".
+- **Hungarian, Euphoria Patches:** "Hó megjelenése" (was "Hó feltétele"), choices "Havas biomban, ha esik",
+  "Havas biomban", "Mindenhol".
 
 ## 1.0.1
 
