@@ -2342,7 +2342,7 @@ option.LEAVES_ON_GROUND.comment=Ősszel levelek lesznek a földön.
 option.EXTRA_FLOOR_LEAVES_IN_FORESTS=Több avar az erdőkben
 option.EXTRA_FLOOR_LEAVES_IN_FORESTS.comment=Az erdőkben több levél lesz a földön.
 
-option.AUTUMN_STRENGTH=Ősz erőssége
+option.AUTUMN_STRENGTH=Ősz intenzitása
 option.AUTUMN_STRENGTH.comment=Azt állítja be, mennyire írják felül az őszi színek az eredetieket.
 
 option.FLOWER_DENSITY=Virágok sűrűsége
@@ -2355,7 +2355,7 @@ option.EMISSIVE_SPRING_FLOWERS.comment=Ezzel bekapcsolhatod az évszakokhoz tart
 option.DISABLE_SPRING_IN_DRY_BIOMES=Száraz biomok kihagyása
 option.DISABLE_SPRING_IN_DRY_BIOMES.comment=Bekapcsolva a tavasz nem jelenik meg a száraz biomokban, például a sivatagban.
 
-option.SUMMER_STRENGTH=Nyár erőssége
+option.SUMMER_STRENGTH=Nyár intenzitása
 
 option.INTENSE_DEEP_DARK=Intenzív Mélyhomály
 option.INTENSE_DEEP_DARK.comment=Intenzívebbé teszi a Mélyhomályt. §e[*]§r Ehhez a játékoson rajta kell lennie a Sötétség hatásnak.

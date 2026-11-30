@@ -25,6 +25,8 @@
 - **Hungarian, shader menus (Euphoria Patches, Eclipse, Bliss):** "Évszakok hossza" (was "Évszak hossza").
 - **Hungarian, Euphoria Patches:** the spring switch "Disable In Dry Biomes" is "Száraz biomok kihagyása" (was "Ki
   száraz biomokban", which read "Ki száraz biomokban: BE"), with a tooltip of our own.
+- **Hungarian, Euphoria Patches:** "Ősz intenzitása" and "Nyár intenzitása" (were "… erőssége"), like "Tavasz
+  intenzitása".
 
 ## 1.0.1
 
