@@ -22,6 +22,7 @@
   also where the tooltips name it.
 - **Hungarian, Euphoria Patches:** "Elvarázsolt tárgyak fénye" (was "Megbűvölt…"; Minecraft's own word, as in
   "Elvarázsolt könyv").
+- **Hungarian, shader menus (Euphoria Patches, Eclipse, Bliss):** "Évszakok hossza" (was "Évszak hossza").
 
 ## 1.0.1
 

@@ -2285,7 +2285,7 @@ value.SEASON_START.1=Ősz
 value.SEASON_START.2=Tél
 value.SEASON_START.3=Tavasz
 
-option.SEASON_LENGTH=Évszak hossza
+option.SEASON_LENGTH=Évszakok hossza
 option.SEASON_LENGTH.comment=Egy évszak hosszát állítja Minecraft-napokban.
 value.SEASON_LENGTH.1=1 Minecraft-nap
 suffix.SEASON_LENGTH=\ Minecraft-nap

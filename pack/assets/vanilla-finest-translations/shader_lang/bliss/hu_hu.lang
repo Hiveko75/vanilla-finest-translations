@@ -979,7 +979,7 @@ screen.ATMOSPHERICS = Légköri hatások
 screen.Climate = Éghajlat
     
     option.Seasons = Évszakok színei
-    option.Season_Length = Évszak hossza (napban)
+    option.Season_Length = Évszakok hossza (napban)
 	option.Start_Season = Kezdő évszak
 		value.Start_Season.0 = Nyár (alap)
 		value.Start_Season.1 = Ősz
