@@ -29,8 +29,9 @@
   intenzitása".
 - **Hungarian, Euphoria Patches:** "Hó megjelenése" (was "Hó feltétele"), choices "Havas biomban, ha esik",
   "Havas biomban", "Mindenhol".
-- **Hungarian, Complementary and Euphoria Patches:** the fog slider is "Légköri köd intenzitása" (was "Légköri
-  köd", the same name as its menu).
+- **Hungarian, Euphoria Patches:** the intensity of the ten colour settings is "… intenzitása" ("Barlangi köd
+  intenzitása", "Légköri köd intenzitása", "Sárkányharc sugarainak intenzitása", "Retró megjelenés intenzitása"…;
+  was "… – intenzitás"). The red, green and blue ones stay "… – vörös / zöld / kék".
 
 ## 1.0.1
 

@@ -320,7 +320,7 @@ value.VANILLAAO_I.0=KI
 option.BORDER_FOG=Peremköd
 option.BORDER_FOG.comment=Sűrű köd a betöltött világ szélén, amely elrejti a chunkok határát. §e[*]§r 8 chunknál kisebb látótávolságnál érdemes kikapcsolni a Peremködöt.
 
-option.ATM_FOG_MULT=Légköri köd intenzitása
+option.ATM_FOG_MULT=Légköri köd
 option.ATM_FOG_MULT.comment=A magasságtól függő köd intenzitását állítja.
 value.ATM_FOG_MULT.0.50=Nagyon finom
 value.ATM_FOG_MULT.0.65=Finom
