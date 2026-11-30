@@ -282,7 +282,8 @@ RULES = [
     (re.compile(r'(?m)^(option\.BEDROCK_NOISE\.comment=)Zajeffektet ad az alapkő alá az Alvilágban és a Felvilágban\.'),
      r'\1Halvány, lassan mozgó, csillagszerű mintázatot rajzol az alapkő alatti ürességbe a Felvilágban és az Alvilágban, ha lefelé nézel. Az alapkőhöz közel erősebb.'),
     # Hiveko 28 Nov: Overworld = Felszíni világ, Pale Garden = Fakó liget, Illusioner = Illuzionista (last, so they win)
-    (re.compile(r'Felvilág-sugar'), 'Felszíni sugar'),
+    (re.compile(r'Felvilág-sugar'), 'Éjszakai sugar'),
+    (re.compile(r'Felszíni sugar'), 'Éjszakai sugar'),
     (re.compile(r'FELVILÁG'), 'FELSZÍNI VILÁG'),
     (re.compile(r'felvilág-mappa'), 'mappa a Felszíni világhoz'),
     (re.compile(r'Felvilági'), 'Felszíni'),
