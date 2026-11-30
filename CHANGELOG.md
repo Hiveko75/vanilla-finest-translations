@@ -4,6 +4,8 @@
 
 - **Hungarian, Euphoria Patches:** "Az End központjának fénye" (was "End közepének fénye"), also in the option's
   description.
+- **Hungarian, Euphoria Patches:** "Sárkány halála" (was "Sárkányhalál-effekt"), with the shorter choices
+  "Térfogati" and "Térfogati + eredeti".
 
 ## 1.0.1
 

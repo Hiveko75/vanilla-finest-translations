@@ -1772,14 +1772,14 @@ value.END_CRYSTAL_VORTEX.0=KI
 value.END_CRYSTAL_VORTEX.1=Örvény
 value.END_CRYSTAL_VORTEX.2=Gyógyító sugár
 value.END_CRYSTAL_VORTEX.3=Mindkettő
-option.DRAGON_DEATH_EFFECT=Sárkányhalál-effekt
+option.DRAGON_DEATH_EFFECT=Sárkány halála
 option.DRAGON_DEATH_EFFECT.comment=A haldokló sárkány fénysugarait térfogati hatásra cseréli. §4[***]§r Bekapcsolja ezt: §cEntitások árnyéka§r. §e[*]§r Csak Irisszel működik. §e[*]§r MacOS-en nem működik.
 value.DRAGON_DEATH_EFFECT.0=KI
-value.DRAGON_DEATH_EFFECT.1=Térfogati hatás
-value.DRAGON_DEATH_EFFECT.2=Térfogati + eredeti sugarak
+value.DRAGON_DEATH_EFFECT.1=Térfogati
+value.DRAGON_DEATH_EFFECT.2=Térfogati + eredeti
 
 option.END_CRYSTAL_VOXEL_PIXEL=Voxelpixelesítés
-option.END_CRYSTAL_VOXEL_PIXEL.comment=Bekapcsolja a voxelpixelesítést az Endkristály-sugarakon és a sárkányhalál-effekten.
+option.END_CRYSTAL_VOXEL_PIXEL.comment=Bekapcsolja a voxelpixelesítést az Endkristály-sugarakon és a haldokló sárkány sugarain.
 value.END_CRYSTAL_VOXEL_PIXEL.0=KI
 
 option.E_BEAMS_AMBIENT_INFLUENCE=Környezeti szín hatása
