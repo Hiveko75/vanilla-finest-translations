@@ -24,3 +24,4 @@ option.WB_DB_NIGHT_I.comment
 option.WB_DB_RAIN_I.comment
 option.WB_DB_WATER_I.comment
 screen.OVERLAY_NOISE.comment
+option.DISABLE_SPRING_IN_DRY_BIOMES.comment

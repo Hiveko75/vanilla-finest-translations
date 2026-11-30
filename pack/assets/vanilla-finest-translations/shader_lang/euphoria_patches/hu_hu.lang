@@ -2352,7 +2352,8 @@ value.FLOWER_AMOUNT.0=KI
 option.SPRING_GREEN_INTENSITY=Tavasz intenzitása
 option.EMISSIVE_SPRING_FLOWERS=Világító tavaszi virágok
 option.EMISSIVE_SPRING_FLOWERS.comment=Ezzel bekapcsolhatod az évszakokhoz tartozó tavaszi virágok fénykibocsátását, ha használod az Euphoria anyagbeállításainak oldalán található Világító virágok beállítást
-option.DISABLE_SPRING_IN_DRY_BIOMES=Ki száraz biomokban
+option.DISABLE_SPRING_IN_DRY_BIOMES=Száraz biomok kihagyása
+option.DISABLE_SPRING_IN_DRY_BIOMES.comment=Bekapcsolva a tavasz nem jelenik meg a száraz biomokban, például a sivatagban.
 
 option.SUMMER_STRENGTH=Nyár erőssége
 
