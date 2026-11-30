@@ -1320,7 +1320,7 @@ screen.DOUBLE_UNBOUND_CLOUDS_SETTINGS=Dupla Unbound felhők
 screen.CLOUD_SHADING_SETTINGS=Felhők árnyalása
 screen.AURORA_SETTINGS=Sarki fény
 screen.AURORA_SETTINGS.comment=A sarki fénnyel kapcsolatos beállítások.
-screen.AURORA_INFLUENCE_SETTINGS=Sarki fény hatása
+screen.AURORA_INFLUENCE_SETTINGS=Sarki fény színezése
 screen.AURORA_COLOR_SETTINGS=Sarki fény színei
 screen.AURORA_COLOR_SETTINGS.comment=A sarki fény színével kapcsolatos beállítások.
 screen.END_SKY=End égboltja
@@ -1529,15 +1529,15 @@ option.AURORA_SIZE.comment=A sűrűség a sarki fény látszólagos magasságát
 option.AURORA_DRAW_DISTANCE=Sarki fény távolsága
 option.AURORA_DRAW_DISTANCE.comment=A távolság azt szabályozza, milyen messzire látszik a sarki fény.
 
-option.AURORA_INFLUENCE=Sarki fény hatása
-option.AURORA_INFLUENCE.comment=A sarki fény színe hat a felhőkre és a terepre.
+option.AURORA_INFLUENCE=Sarki fény színezése
+option.AURORA_INFLUENCE.comment=A sarki fény a saját színére festi a felhőket és a tájat.
 
-option.AURORA_CLOUD_INFLUENCE_INTENSITY=Hatás a felhőkre
-option.AURORA_CLOUD_INFLUENCE_INTENSITY.comment=Azt állítja be, milyen erősen hat a sarki fény a felhőkre.
+option.AURORA_CLOUD_INFLUENCE_INTENSITY=Felhők színezése
+option.AURORA_CLOUD_INFLUENCE_INTENSITY.comment=Azt állítja be, mennyire festi meg a sarki fény a felhőket.
 value.AURORA_CLOUD_INFLUENCE_INTENSITY.0.00=KI
 
-option.AURORA_TERRAIN_INFLUENCE_INTENSITY=Hatás a terepre
-option.AURORA_TERRAIN_INFLUENCE_INTENSITY.comment=Azt állítja be, milyen erősen hat a sarki fény a terepre.
+option.AURORA_TERRAIN_INFLUENCE_INTENSITY=Táj színezése
+option.AURORA_TERRAIN_INFLUENCE_INTENSITY.comment=Azt állítja be, mennyire festi meg a sarki fény a tájat.
 value.AURORA_TERRAIN_INFLUENCE_INTENSITY.0.00=KI
 
 option.RANDOM_AURORA=Véletlen sarki fény
