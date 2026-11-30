@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- **Hungarian, Euphoria Patches:** "Az End központjának fénye" (was "End közepének fénye"), also in the option's
+  description.
+
 ## 1.0.1
 
 - **Extreme Sound Muffler:** music discs are named from the jukebox song's text ("Music Disc – C418 – far"),

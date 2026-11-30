@@ -1381,7 +1381,7 @@ screen.END_VOLUMETRIC_SETTINGS=End térfogati hatásai
 screen.END_AMBIENT=End környezete
 screen.FOG_BORDER_END=Peremköd
 screen.FOG_BORDER_END.comment=A peremköddel kapcsolatos beállítások.
-screen.END_CENTER_LIGHTING_SETTINGS=End közepének fénye
+screen.END_CENTER_LIGHTING_SETTINGS=Az End központjának fénye
 screen.LIGHT_SETTINGS=Fények
 screen.BLOCKLIGHT=Blokkfény
 screen.BLOCKLIGHT.comment=A blokkfény színével kapcsolatos beállítások.
@@ -2984,8 +2984,8 @@ value.NEBULA_MOON_CONDITION.3=Növő és fogyó hold
 value.NEBULA_MOON_CONDITION.4=Véletlen
 value.NEBULA_MOON_CONDITION.5=Mindig, kivéve újholdkor
 
-option.END_CENTER_LIGHTING=End közepének fénye
-option.END_CENTER_LIGHTING.comment=Az End közepének megvilágítását változtatja meg. §e[*]§r Ez a funkció csak a Minecraft 1.9 vagy újabb verzióin működik
+option.END_CENTER_LIGHTING=Az End központjának fénye
+option.END_CENTER_LIGHTING.comment=Az End központjának megvilágítását változtatja meg. §e[*]§r Ez a funkció csak a Minecraft 1.9 vagy újabb verzióin működik
 value.END_CENTER_LIGHTING.0=KI
 
 option.END_CENTER_LIGHTING_R=Megvilágítás – vörös
