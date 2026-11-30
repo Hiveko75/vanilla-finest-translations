@@ -3056,7 +3056,7 @@ option.EMISSIVE_BLOOD_MOON_FLOWERS=Világító vérholdvirágok
 option.EMISSIVE_BLOOD_MOON_FLOWERS.comment=Vérhold idején világítanak a vörös virágok. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell lennie.
 
 option.PHOTONICS_LIGHTING_MODE=Megvilágítás módja
-option.PHOTONICS_LIGHTING_MODE.comment=A Photonics megvilágítási algoritmusát változtatja meg.\n\nÉles - Éles megvilágítási algoritmus zaj nélkül, de korlátozott számú fénnyel (Max. mintaszám)\nReSTIR - ReSTIR-t használ a megvilágításhoz, korlátlan (Max. fényszám) számú fényt támogat, de egyes helyeken zajos lehet. §e[*]§r Ez a beállítás csak akkor működik, ha a Photonics telepítve van.
+option.PHOTONICS_LIGHTING_MODE.comment=A Photonics megvilágítási algoritmusát változtatja meg.\n\nÉles - Éles megvilágítási algoritmus zaj nélkül, de korlátozott számú fénnyel (Max. mintaszám)\nReSTIR - ReSTIR-t használ a megvilágításhoz, korlátlan (Max. fényforrásszám) számú fényt támogat, de egyes helyeken zajos lehet. §e[*]§r Ez a beállítás csak akkor működik, ha a Photonics telepítve van.
 value.PHOTONICS_LIGHTING_MODE.0=KI
 value.PHOTONICS_LIGHTING_MODE.1=Éles
 value.PHOTONICS_LIGHTING_MODE.2=ReSTIR
@@ -3077,7 +3077,7 @@ option.PHOTONICS_INDIRECT_INTENSITY=Globális megvilágítás
 option.PHOTONICS_INDIRECT_INTENSITY.comment=A közvetett megvilágítás intenzitását állítja a Photonics modban. §e[*]§r Ez a beállítás csak akkor működik, ha a Photonics telepítve van.
 value.PHOTONICS_INDIRECT_INTENSITY.0=KI
 
-option.PHOTONICS_MAX_LIGHTS=Max. fényszám
+option.PHOTONICS_MAX_LIGHTS=Max. fényforrásszám
 option.PHOTONICS_MAX_LIGHTS.comment=A betölthető, követett fények legnagyobb száma\n\n§6Közepes teljesítményigény.§r\n\nKI értéken a Photonics blokkfénye helyett a vanilla blokkfény látszik.
 value.PHOTONICS_MAX_LIGHTS.0=KI
 
@@ -3126,7 +3126,7 @@ option.PHOTONICS_COMBINED_GI=Égbolt fénye a GI-ben
 option.PHOTONICS_COMBINED_GI.comment=Azt adja meg, hogy a globális megvilágítás a szokásos útja helyett a ReSTIR zajszűrőjén menjen-e át. \nSokkal erősebb GI-t ad, de rontja a teljesítményt, és zajosabb\n\n§cNAGY TELJESÍTMÉNYIGÉNY. §b[*]§r Ajánlott legalább 5 zajszűrőmenettel használni.
 
 option.PHOTONICS_MAX_ALLOWED_DISTANCE=Engedélyezett távolság
-option.PHOTONICS_MAX_ALLOWED_DISTANCE.comment=A legnagyobb távolság, ameddig a Photonics megvilágítása érvényesül a tárgyakon. Ezen túl a vanilla megvilágítás látszik. Ez azt a hibát előzi meg, hogy a távoli fényforrások semmit sem világítanak meg. §e[*]§r Ahhoz, hogy a beállítás magasabb értékei jól működjenek, lehet, hogy növelned kell a Max. fényszám értékét.
+option.PHOTONICS_MAX_ALLOWED_DISTANCE.comment=A legnagyobb távolság, ameddig a Photonics megvilágítása érvényesül a tárgyakon. Ezen túl a vanilla megvilágítás látszik. Ez azt a hibát előzi meg, hogy a távoli fényforrások semmit sem világítanak meg. §e[*]§r Ahhoz, hogy a beállítás magasabb értékei jól működjenek, lehet, hogy növelned kell a Max. fényforrásszám értékét.
 value.PHOTONICS_MAX_ALLOWED_DISTANCE.6=6 chunk
 value.PHOTONICS_MAX_ALLOWED_DISTANCE.7=7 chunk
 value.PHOTONICS_MAX_ALLOWED_DISTANCE.8=8 chunk

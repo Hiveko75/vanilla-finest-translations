@@ -18,6 +18,8 @@
 - **Hungarian, Euphoria Patches:** "Felhőárnyék sötétsége" (was "Felhőárnyék erőssége").
 - **Hungarian, Euphoria Patches:** "Csillagok kereksége" (was "Kerek csillagok"; a slider) for the Overworld and
   the End.
+- **Hungarian, Photonics settings (Euphoria Patches, Eclipse):** "Max. fényforrásszám" (was "Max. fényszám"),
+  also where the tooltips name it.
 
 ## 1.0.1
 
