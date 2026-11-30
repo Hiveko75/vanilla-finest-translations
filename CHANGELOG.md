@@ -9,7 +9,7 @@
 - **Hungarian, Euphoria Patches:** "Pixeles sugarak" (was "Voxelpixelesítés"), with a plainer tooltip.
 - **Hungarian, shader menus:** "Csak Irisen működik" instead of "Csak Irisszel működik" (as the other tooltips
   already said); the dragon tooltips say "az Endersárkány halálakor megjelenő fénysugarak".
-- **Hungarian, Euphoria Patches:** "Színezés sarki fénnyel" (was "Sarki fény hatása": the aurora's colour on the
+- **Hungarian, Euphoria Patches:** "Fényhatás a világra" (was "Sarki fény hatása": the aurora's colour on the
   clouds and the land), with "Felhők színezése" and "Táj színezése".
 - **Hungarian, Euphoria Patches:** "Véletlen sarki fény" without a random chance is called "Complementary" (was
   "Alap"), like Euphoria Patches' other "behaves as in Complementary" choices.

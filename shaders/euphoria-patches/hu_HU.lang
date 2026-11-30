@@ -1320,7 +1320,7 @@ screen.DOUBLE_UNBOUND_CLOUDS_SETTINGS=Dupla Unbound felhők
 screen.CLOUD_SHADING_SETTINGS=Felhők árnyalása
 screen.AURORA_SETTINGS=Sarki fény
 screen.AURORA_SETTINGS.comment=A sarki fénnyel kapcsolatos beállítások.
-screen.AURORA_INFLUENCE_SETTINGS=Színezés sarki fénnyel
+screen.AURORA_INFLUENCE_SETTINGS=Fényhatás a világra
 screen.AURORA_COLOR_SETTINGS=Sarki fény színei
 screen.AURORA_COLOR_SETTINGS.comment=A sarki fény színével kapcsolatos beállítások.
 screen.END_SKY=End égboltja
@@ -1529,7 +1529,7 @@ option.AURORA_SIZE.comment=A sűrűség a sarki fény látszólagos magasságát
 option.AURORA_DRAW_DISTANCE=Sarki fény távolsága
 option.AURORA_DRAW_DISTANCE.comment=A távolság azt szabályozza, milyen messzire látszik a sarki fény.
 
-option.AURORA_INFLUENCE=Színezés sarki fénnyel
+option.AURORA_INFLUENCE=Fényhatás a világra
 option.AURORA_INFLUENCE.comment=A sarki fény a saját színére festi a felhőket és a tájat.
 
 option.AURORA_CLOUD_INFLUENCE_INTENSITY=Felhők színezése
