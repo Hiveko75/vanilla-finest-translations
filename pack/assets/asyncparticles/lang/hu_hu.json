@@ -123,7 +123,7 @@
   "config.asyncparticles.enum.CompatibilityTryIt": "Kompatibilitás: próbáld ki!",
   "config.asyncparticles.enum.CompatibilityTryIt.CUSTOM": "Egyéni",
   "config.asyncparticles.enum.CompatibilityTryIt.CUSTOM.tooltip": "Az alapértelmezett beállítások már jó kompatibilitást nyújtanak.\nA legtöbb helyzetben megfelelnek.",
-  "config.asyncparticles.enum.CompatibilityTryIt.DEFAULT": "Alapértelmezett",
+  "config.asyncparticles.enum.CompatibilityTryIt.DEFAULT": "Alap",
   "config.asyncparticles.enum.CompatibilityTryIt.DEFAULT.tooltip": "Az alapértelmezett beállítások már jó kompatibilitást nyújtanak.\nA legtöbb helyzetben megfelelnek.",
   "config.asyncparticles.enum.CompatibilityTryIt.PARTICLE_ASYNC_ONLY": "Csak részecskék aszinkron",
   "config.asyncparticles.enum.CompatibilityTryIt.PARTICLE_ASYNC_ONLY.tooltip": "Aszinkron feldolgozás csak a részecskéknél.",

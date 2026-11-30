@@ -31,7 +31,7 @@ mods that have none, so every text sits next to vanilla Minecraft's own Hungaria
    (the Nether as a place: az Alvilágban; structures there are "alvilági": alvilági erőd; things named after
    it keep Nether: Nether-portál, nethertégla, netherit; Hiveko, 28 Nov), Az End (The End), Entitás, debugfelület (debug overlay). Grep vanilla when unsure.
 3. **Common words** (use these unless vanilla says otherwise): Enabled/Disabled → Bekapcsolva/Kikapcsolva (BE/KI
-   in tight space); True/False → Igaz/Hamis; Default → Alapértelmezett; Reset → Visszaállítás; General → Általános;
+   in tight space); True/False → Igaz/Hamis; Default → "Alap" as a button or list value ("Zene gyakorisága: Alap", "5 (alap)"; Hiveko, 30 Nov: "All should be Alap"), "alapértelmezett" only inside sentences and in labels such as "Alapértelmezett nyelv"; Reset to Default → Visszaállítás; Reset → Visszaállítás; General → Általános;
    Advanced → Speciális; Performance → Teljesítmény; Quality → Minőség; Color/Colour → Szín; Opacity →
    Láthatóság (also for vanilla's own two options, which say Átlátszatlanság, and for a mod's "Alpha" or
    "Transparency" setting that sets how visible something is: "Csík láthatósága", "Láthatatlanság sebessége"

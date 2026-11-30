@@ -474,10 +474,10 @@
   "controls.resetAll": "Visszaállítás",
   "options.invertMouseX": "Egér invertálása X",
   "options.invertMouseY": "Egér invertálása Y",
-  "options.graphicsApi.default": "Alapértelmezett",
+  "options.graphicsApi.default": "Alap",
   "options.graphicsApi.opengl": "Inkább OpenGL",
   "options.graphicsApi.vulkan": "Inkább Vulkan",
-  "options.graphicsApi.tooltip": "Melyik grafikus felülettel rajzolja a játék a képet. Hagyd Alapértelmezett értéken, hacsak nincs rá konkrét okod!",
+  "options.graphicsApi.tooltip": "Melyik grafikus felülettel rajzolja a játék a képet. Hagyd Alap értéken, hacsak nincs rá konkrét okod!",
   "options.graphicsApi.tooltip.vulkan": "Kísérleti. Egyes gépeken ronthatja a teljesítményt, vagy instabillá teheti a játékot.",
   "options.graphicsApi.restart": "A grafikus API váltásához újra kell indítanod a játékot.",
   "options.particles.all": "§aMinden",
@@ -486,5 +486,10 @@
   "attribute.name.generic.fall_damage_multiplier": "esési sebzés",
   "commands.data.block.get": "A(z) %2$s, %3$s, %4$s helyen lévő blokk '%1$s' tulajdonsága (×%5$s): %6$s",
   "commands.data.entity.get": "%2$s '%1$s' tulajdonsága (×%3$s): %4$s",
-  "commands.data.storage.get": "%2$s tároló '%1$s' tulajdonsága (×%3$s): %4$s"
+  "commands.data.storage.get": "%2$s tároló '%1$s' tulajdonsága (×%3$s): %4$s",
+  "options.gamma.default": "Alap",
+  "options.music_frequency.default": "Alap",
+  "generator.minecraft.normal": "Alap",
+  "resourcePack.vanilla.name": "Alap",
+  "dataPack.vanilla.name": "Alap"
 }

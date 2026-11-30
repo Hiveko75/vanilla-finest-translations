@@ -13,7 +13,7 @@
   "text.inventory_item_groups.option.groups.equivalent_items": "Egyező tárgyazonosítók",
   "text.inventory_item_groups.option.groups.equivalent_items.tooltip": "Tárgyak, amelyek azonosítója teljesen megegyezik ezzel",
   "text.inventory_item_groups.option.sort": "Tárgyak rendezése",
-  "text.inventory_item_groups.enum.sort.default": "Alapértelmezett",
+  "text.inventory_item_groups.enum.sort.default": "Alap",
   "text.inventory_item_groups.enum.sort.alphabetically": "Betűrendben",
   "text.inventory_item_groups.option.show_items_in_group": "Tárgyak mutatása a csoportban",
   "text.inventory_item_groups.option.show_items_in_group.tooltip": "A csoport ikonja helyett a benne lévő tárgyak jelenjenek-e meg",

@@ -72,7 +72,7 @@
   "config.dynamic_fps.frame_rate_target": "Cél-képkockasebesség",
   "config.dynamic_fps.volume_multiplier": "Hangerő",
   "config.dynamic_fps.graphics_state": "Grafikai beállítások",
-  "config.dynamic_fps.graphics_state_default": "Alapértelmezett",
+  "config.dynamic_fps.graphics_state_default": "Alap",
   "config.dynamic_fps.graphics_state_reduced": "Csökkentett",
   "config.dynamic_fps.graphics_state_minimal": "Minimális",
   "config.dynamic_fps.graphics_state_minimal_tooltip": "Minimális grafikánál a világ újratöltődik!",

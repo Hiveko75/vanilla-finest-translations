@@ -70,7 +70,7 @@
   "yacl3.config.zoomify.category.misc.group.presets.label.applyWarning": "Az előbeállítás azonnal életbe lép, és elveti a még nem mentett módosításokat.",
   "yacl3.config.zoomify.category.misc.group.presets.presetBtn.button": "Előbeállítás alkalmazása",
   "yacl3.config.zoomify.category.misc.group.presets.presetBtn.description": "A Zoomify úgy működik majd, mint ez: %s.",
-  "zoomify.gui.preset.default": "Alapértelmezett",
+  "zoomify.gui.preset.default": "Alap",
   "zoomify.gui.preset.optifine": "OptiFine",
   "zoomify.gui.preset.ok_zoomer": "OK Zoomer",
   "zoomify.gui.preset.toast.title": "Előbeállítás alkalmazva",

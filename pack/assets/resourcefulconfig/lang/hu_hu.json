@@ -28,7 +28,7 @@
   "rconfig.ui.constant.move_down": "Mozgatás le",
   "rconfig.ui.constant.mod_configs": "Modok beállításai",
   "rconfig.ui.constant.mod_configs.description": "Válaszd ki a megnyitandó konfigurációt.",
-  "rconfig.color.preset.defaults": "Alapértelmezettek",
+  "rconfig.color.preset.defaults": "Alap",
   "rconfig.color.preset.recents": "Legutóbbiak",
   "rconfig.color.preset.mc_colors": "Szövegszínek"
 }

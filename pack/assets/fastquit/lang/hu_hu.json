@@ -6,7 +6,7 @@
   "fastquit.config.general.showSavingTime.toastsOnly": "Csak értesítésekben",
   "fastquit.config.performance.backgroundPriority.1": "1 (minimum)",
   "fastquit.config.performance.backgroundPriority.2": "2 (ajánlott)",
-  "fastquit.config.performance.backgroundPriority.5": "5 (alapértelmezett)",
+  "fastquit.config.performance.backgroundPriority.5": "5 (alap)",
   "fastquit.config.performance.backgroundPriority.10": "10 (maximum)",
   "fastquit.config.compat.allowMultipleServers.disabledForCompat": "§cEz a beállítás ki van kapcsolva, hogy ne okozzon gondot a következő modokkal:\n%s",
   "text.autoconfig.fastquit.title": "FastQuit",

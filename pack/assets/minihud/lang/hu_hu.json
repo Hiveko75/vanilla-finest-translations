@@ -1223,7 +1223,7 @@
   "minihud.label.speed_units.mach": "mach",
   "minihud.label.speed_units.mph": "mph",
   "minihud.label.speed_units.mps": "m/s",
-  "minihud.label.worker_profile.default": "Alapértelmezett",
+  "minihud.label.worker_profile.default": "Alap",
   "minihud.label.worker_profile.max": "Maximális",
   "minihud.label.worker_profile.min": "Minimális",
   "minihud.label.worker_profile.potato": "Krumpli",

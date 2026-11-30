@@ -39,7 +39,7 @@
   "freecam.config.gui.fallback.title": "A beállítások felülete nem érhető el.",
   "freecam.config.gui.title": "Freecam beállításai",
   "freecam.config.movement.flightMode.CREATIVE": "Kreatív",
-  "freecam.config.movement.flightMode.DEFAULT": "Alapértelmezett",
+  "freecam.config.movement.flightMode.DEFAULT": "Alap",
   "freecam.config.movement.flightMode.label": "Repülési mód",
   "freecam.config.movement.flightMode.tooltip": "A Freecam által használt repülés típusa.",
   "freecam.config.movement.label": "Mozgás beállításai",

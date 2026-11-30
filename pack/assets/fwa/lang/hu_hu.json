@@ -42,7 +42,7 @@
   "fwa.config.option.intensity.name": "Animáció erőssége",
   "fwa.config.value.true": "Bekapcsolva",
   "fwa.config.value.false": "Kikapcsolva",
-  "fwa.config.value.default": "Alapértelmezett",
+  "fwa.config.value.default": "Alap",
   "fwa.config.value.linear": "Lineáris",
   "fwa.config.value.springy": "Rugós",
   "fwa.config.value.elastic": "Rugalmas",

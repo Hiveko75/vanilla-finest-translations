@@ -76,7 +76,7 @@
   "config.entity_texture_features.emissive_fix.players": "Játékospixelek eltávolítása: ",
   "config.entity_texture_features.emissive_fix.title": "Világító textúrák hibajavításai",
   "config.entity_texture_features.emissive_mode.bright": "Fényesebb",
-  "config.entity_texture_features.emissive_mode.dull": "Alapértelmezett",
+  "config.entity_texture_features.emissive_mode.dull": "Alap",
   "config.entity_texture_features.emissive_mode.title": "Világító részek megjelenítési módja",
   "config.entity_texture_features.emissive_mode.tooltip": "Megadja, hogy a világító részek 'Fényesebb' vagy 'Alapértelmezett' megjelenítést használjanak\nNehéz leírni, próbáld ki a játékban :)\nA fényesebb megjelenítésnél a világító rész szükség esetén maximális fényerővel jelenik meg,\nés csak részben kompatibilis a shaderekkel stb.\nAz alapértelmezett megjelenítés megtartja az alapértelmezett megjelenítő hatásait az entitásokon,\na felületek fényereje az irányuktól függően kissé eltér,\na világító részek összességében kicsit halványabbak,\nés shaderekkel általában kisebb a ragyogásuk (bloom).",
   "config.entity_texture_features.emissive_select.title": "Jelöld ki a világító pixeleket",

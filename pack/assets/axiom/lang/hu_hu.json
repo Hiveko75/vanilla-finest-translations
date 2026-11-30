@@ -153,7 +153,7 @@
   "axiom.keybinds.undo": "Visszavonás",
   "axiom.keybinds.use_tool": "Eszköz használata",
   "axiom.preset.create_new_preset": "Új előbeállítás",
-  "axiom.preset.default": "Alapértelmezett",
+  "axiom.preset.default": "Alap",
   "axiom.preset.delete": "'%s' törlése",
   "axiom.preset.name": "Név",
   "axiom.preset.save": "Mentés",
