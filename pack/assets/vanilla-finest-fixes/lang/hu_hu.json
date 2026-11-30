@@ -6,6 +6,5 @@
   "better-clouds-toggle.message.off": "KI",
   "better-clouds-toggle.message.failed": "A Better Clouds átkapcsolása nem sikerült (lásd a naplót)",
   "subtitles.entity.baby_chicken.hurt": "Csibe sérül",
-  "vf-fixes.skinshuffle.keybind_id.info": "A gyorsbillentyűt a kinézet helye adja meg a listában: az első kilenc kinézet kapja az 1–9. gyorsbillentyűt.",
-  "vf-fixes.lanworld.data_packs.tooltip": "Ennek a világnak az adatcsomagjait kapcsolhatod be és ki. A képernyő bezárásakor a világ újratölti az adatcsomagokat."
+  "vf-fixes.skinshuffle.keybind_id.info": "A gyorsbillentyűt a kinézet helye adja meg a listában: az első kilenc kinézet kapja az 1–9. gyorsbillentyűt."
 }
