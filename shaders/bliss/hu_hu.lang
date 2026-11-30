@@ -339,7 +339,7 @@ screen.Resource_Pack_Support = Anyagok / Forráscsomag-támogatás
 
     option.MATERIAL_AO = Anyagok környezeti árnyékolása
     option.NORMAL_MAP_MULT = Felületi egyenetlenség
-    value.NORMAL_MAP_MULT.1.0 = Alapértelmezett 1.0 §aa forráscsomagok ezt várják
+    value.NORMAL_MAP_MULT.1.0 = Alap 1.0 §aa forráscsomagok ezt várják
     suffix.NORMAL_MAP_MULT = §c ⚠ a forráscsomagok NEM ezt várják
     option.RESOURCEPACK_SKY = Forráscsomag égboltja
         value.RESOURCEPACK_SKY.0 = Nincs használva
@@ -981,7 +981,7 @@ screen.Climate = Éghajlat
     option.Seasons = Évszakok színei
     option.Season_Length = Évszak hossza (napban)
 	option.Start_Season = Kezdő évszak
-		value.Start_Season.0 = Nyár (alapértelmezett)
+		value.Start_Season.0 = Nyár (alap)
 		value.Start_Season.1 = Ősz
 		value.Start_Season.2 = Tél
 		value.Start_Season.3 = Tavasz

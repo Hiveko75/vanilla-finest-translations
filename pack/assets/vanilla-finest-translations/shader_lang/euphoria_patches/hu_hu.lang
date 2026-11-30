@@ -12,7 +12,7 @@ profile.POTATO=Teljesítmény: §aKrumpli
 profile.VERYLOW=Teljesítmény: §aNagyon alacsony
 profile.LOW=Teljesítmény: §aAlacsony
 profile.MEDIUM=Teljesítmény: §aKözepes
-profile.HIGH=Teljesítmény: §eMagas (alapértelmezett)
+profile.HIGH=Teljesítmény: §eMagas (alap)
 profile.VERYHIGH=Teljesítmény: §eNagyon magas
 profile.ULTRA=Teljesítmény: §cUltra
 profile.COMPLEMENTARY=Teljesítmény: §4§lComplementary
@@ -975,7 +975,7 @@ option.GENERATED_NORMAL_RES.comment=A felületek automatikusan generált, dombor
 
 option.GENERATED_NORMAL_ENTITY_MULT=Felületi egyenetlenség entitásokon
 option.GENERATED_NORMAL_ENTITY_MULT.comment=Az entitások automatikusan generált, domború részleteinek erősségét állítja.
-value.GENERATED_NORMAL_ENTITY_MULT.0=Alapértelmezett
+value.GENERATED_NORMAL_ENTITY_MULT.0=Alap
 
 option.COATED_TEXTURE_MULT=Felületi bevonat erőssége
 option.COATED_TEXTURE_MULT.comment=A textúrák automatikusan generált, poros részleteinek erősségét állítja.
@@ -1168,7 +1168,7 @@ option.UNDERWATER_DISTORTION.comment=Finom fénytörést ad a képernyőnek, ami
 option.SELECT_OUTLINE=Kijelölés körvonala
 option.SELECT_OUTLINE.comment=Meghatározza a blokk kijelölését mutató körvonal színét.
 value.SELECT_OUTLINE.0=KI
-value.SELECT_OUTLINE.1=Alapértelmezett
+value.SELECT_OUTLINE.1=Alap
 value.SELECT_OUTLINE.2=Szivárvány
 value.SELECT_OUTLINE.3=Választott szín
 value.SELECT_OUTLINE.4=Sokoldalú
@@ -1292,7 +1292,7 @@ option.XLIGHT_CURVE.comment=Azt állítja be, milyen gyorsan halványul a blokkf
 
 
 ####### Euphoria Patches #######
-profile2.DEFAULT=§bVizuális beállítások:§r Alapértelmezett
+profile2.DEFAULT=§bVizuális beállítások:§r Alap
 profile2.SPACEAGLE17=§f۞ §kO§fDEBUG (ne használd)§f§kO
 profile2.POPULAR=§bVizuális beállítások: §dNépszerű
 profile2.comment=Ezek az Euphoria Patches profil-előbeállításai. §c[-] FIGYELEM:§r Ha ezt használod, az sok különböző beállítást megváltoztathat, és akár a saját kezűleg összerakott beállításaidat is elronthatja.\n\n• Az Alapértelmezett beállítások a Complementary shader alapértelmezett beállításai.\n\n• A §bNépszerű §dbeállítások§r előbeállításban az Euphoria Patches és a Complementary legnépszerűbb beállításai közül van bekapcsolva néhány.\n\n• A Debug profil tesztelésre való, nem átlagos felhasználóknak készült.
@@ -1542,7 +1542,7 @@ value.AURORA_TERRAIN_INFLUENCE_INTENSITY.0.00=KI
 
 option.RANDOM_AURORA=Véletlen sarki fény
 option.RANDOM_AURORA.comment=Azt állítja be, mekkora eséllyel jelenik meg a sarki fény az egyes éjszakákon. A Complementary beállításaiban megadott szokásos sarkifény-feltételeket továbbra is figyelembe veszi.
-value.RANDOM_AURORA.0=Alapértelmezett
+value.RANDOM_AURORA.0=Alap
 value.RANDOM_AURORA.1=10% esély
 value.RANDOM_AURORA.2=20% esély
 value.RANDOM_AURORA.3=30% esély
@@ -1562,7 +1562,7 @@ value.AURORA_PATTERN_WARP.0=KI
 
 option.AURORA_SATURATION=Sarki fény telítettsége
 option.AURORA_SATURATION.comment=A sarki fény színeinek telítettségét állítja.
-value.AURORA_SATURATION.10=Alapértelmezett
+value.AURORA_SATURATION.10=Alap
 
 option.AURORA_COLOR_MIX_POWER=Domináns réteg
 option.AURORA_COLOR_MIX_POWER.comment=Azt állítja be, hogy a sarki fény melyik rétege legyen a leghangsúlyosabb.
@@ -1603,7 +1603,7 @@ option.CLOUD_TRANSPARENCY.comment=A felhők láthatóságát állítja.
 option.CLOUD_DIRECTION=Felhők iránya
 option.CLOUD_DIRECTION.comment=Azt állítja be, milyen irányba mozognak a felhők.
 option.CLOUD_TEXTURE=Minecraft-felhőtextúra
-value.CLOUD_TEXTURE.0=Alapértelmezett
+value.CLOUD_TEXTURE.0=Alap
 value.CLOUD_TEXTURE.1=Régi Minecraft
 value.CLOUD_TEXTURE.2=Régi Complementary
 
@@ -1971,7 +1971,7 @@ option.UNDERWATER_DISTORTION_STRENGTH=Víz alatti torzítás erőssége
 option.UNDERWATER_DISTORTION_STRENGTH.comment=A víz alatti torzítás erősségét állítja.
 option.FRESNEL_MULTIPLIER=Vízfelszín tükröződése víz alól nézve
 option.FRESNEL_MULTIPLIER.comment=Azt állítja be, milyen erősen tükröződik a vízfelszín, amikor a víz alól nézed.
-option.SHADER_WATER=Shadervíz
+option.SHADER_WATER=Shaderrel generált víz
 option.SHADER_WATER.comment=Ezzel be- vagy kikapcsolhatod a shadervizet.
 
 option.WATER_GENERATED_NORMALS=Víz felületi egyenetlensége
@@ -2140,7 +2140,7 @@ option.END_ROD_I=End-rúd – intenzitás
 option.RAINBOW_END_ROD_COORD_OFFSET=Szivárványszínek eltolása
 value.RAINBOW_END_ROD_COORD_OFFSET.0=Mind egyszerre
 value.RAINBOW_END_ROD_COORD_OFFSET.3=Minimális
-value.RAINBOW_END_ROD_COORD_OFFSET.5=Alapértelmezett
+value.RAINBOW_END_ROD_COORD_OFFSET.5=Alap
 value.RAINBOW_END_ROD_COORD_OFFSET.7=Közepes
 value.RAINBOW_END_ROD_COORD_OFFSET.11=Erős
 value.RAINBOW_END_ROD_COORD_OFFSET.13=Nagyon erős
@@ -2237,7 +2237,7 @@ option.ACES_BRIGHTNESS_ROLLOFF=Fényerő lecsengése
 option.ACES_BRIGHTNESS_ROLLOFF.comment=A fényerő lecsengését állítja az ACES tónusleképezésnél.
 
 option.AGX_LOOK=AgX megjelenés
-value.AGX_LOOK.0=Alapértelmezett
+value.AGX_LOOK.0=Alap
 value.AGX_LOOK.1=Aranyló
 value.AGX_LOOK.2=Élénk
 value.AGX_LOOK.3=Egyéni
@@ -2639,7 +2639,7 @@ option.VANILLA_ENTITY_SHADOWS=Vanilla entitásárnyékok
 option.VANILLA_ENTITY_SHADOWS.comment=Bekapcsolja a vanilla entitásárnyékokat, ha a valós idejű árnyékok ki vannak kapcsolva.
 
 option.FROGLIGHT_SATURATION=Békafény telítettsége
-value.FROGLIGHT_SATURATION.1=Alapértelmezett
+value.FROGLIGHT_SATURATION.1=Alap
 value.FROGLIGHT_SATURATION.2=2x
 value.FROGLIGHT_SATURATION.3=3x
 
@@ -2731,7 +2731,7 @@ option.LOWER_LIGHTMAP_CURVE=Alsó fényerőgörbe
 option.LOWER_LIGHTMAP_CURVE.comment=A fényforrástól távolabbi, halvány fény erőssége. Nagyobb értéknél messzebbre ér a fény, kisebbnél hamarabb sötétedik. 0: csak a fényforrás közvetlen környéke világos.
 
 option.ALTERNATIVE_AMETHYST_STYLE=Alternatív ametiszt
-value.ALTERNATIVE_AMETHYST_STYLE.0=Alapértelmezett
+value.ALTERNATIVE_AMETHYST_STYLE.0=Alap
 value.ALTERNATIVE_AMETHYST_STYLE.1=Fényes rózsaszín
 
 option.SHOCKWAVE=Lökéshullám
@@ -2902,11 +2902,11 @@ option.ROUGHNESS_INTENSITY.comment=Az anyagok érdességét állítja, így fén
 option.BLURRED_REFLECTIONS_I=Elmosódott tükröződések
 option.BLURRED_REFLECTIONS_I.comment=Az anyagokon látható elmosódott tükröződések intenzitását állítja. §e[*]§r Alacsonyabb értékeknél erősen ajánlott a Tükröződések felbontása beállítást TELJES értékre állítani.
 value.BLURRED_REFLECTIONS_I.0=KI
-value.BLURRED_REFLECTIONS_I.10=Alapértelmezett
+value.BLURRED_REFLECTIONS_I.10=Alap
 
 option.REFLECTION_RESPONSIVENESS=Tükröződések reakciója
 option.REFLECTION_RESPONSIVENESS.comment=A tükröződések gyorsabban reagálnak a mozgásra, így kevésbé húznak maguk után szellemképet. §e[*]§r Magasabb értéknél a tükröződések zajosabbak lehetnek.
-value.REFLECTION_RESPONSIVENESS.0.0=Alapértelmezett
+value.REFLECTION_RESPONSIVENESS.0.0=Alap
 
 option.BETTER_LABPBR=Továbbfejlesztett LabPBR
 option.BETTER_LABPBR.comment=Javítja a LabPBR anyagok megjelenését, hogy jobban megfeleljenek annak, amit a forráscsomag készítője elképzelt. §e[*]§r Ez a beállítás csak akkor működik, ha a "Forráscsomag-támogatás" értéke LabPBR
@@ -2936,7 +2936,7 @@ option.SMOKE_PARTICLE_OPACITY=Füst láthatósága
 
 option.END_SUN_ANGLE=End-Nap szöge
 option.END_SUN_ANGLE.comment=A Nap/Hold világhoz viszonyított szögét állítja délben.
-value.END_SUN_ANGLE.0=0 §r(§bAlapértelmezett§r)
+value.END_SUN_ANGLE.0=0 §r(§bAlap§r)
 
 option.PIXELATED_NEBULA=Pixeles csillagköd
 value.PIXELATED_NEBULA.0=KI
@@ -2949,7 +2949,7 @@ option.NEBULA_PATTERN_WARP.comment=Azt állítja be, mennyire torzak a csillagk�
 value.NEBULA_PATTERN_WARP.0=KI
 option.NEBULA_HORIZON_STRENGTH=Láthatóság a horizonton
 option.NEBULA_HORIZON_STRENGTH.comment=Azt állítja be, mennyire látszanak a csillagködök a horizonton.
-value.NEBULA_HORIZON_STRENGTH.10=Alapértelmezett
+value.NEBULA_HORIZON_STRENGTH.10=Alap
 
 option.NEBULA_R_1=1. csillagköd – vörös
 option.NEBULA_G_1=1. csillagköd – zöld
@@ -3011,7 +3011,7 @@ option.LENS_FLARE_RADIUS.comment=A becsillanás teljes méretét állítja.
 
 option.LENS_FLARE_SHAPE=Becsillanás alakja
 option.LENS_FLARE_SHAPE.comment=A becsillanások alakját állítja.
-value.LENS_FLARE_SHAPE.0=Alapértelmezett
+value.LENS_FLARE_SHAPE.0=Alap
 value.LENS_FLARE_SHAPE.3=Háromszög
 value.LENS_FLARE_SHAPE.4=Négyzet
 value.LENS_FLARE_SHAPE.5=Ötszög
@@ -3035,17 +3035,17 @@ value.END_FLASH_SHADOW.0=KI
 
 option.EP_END_FLASH=End-villanás
 option.EP_END_FLASH.comment=Az End-villanás típusát állítja: az alapértelmezett, az egyéni Euphoria-féle vagy mindkettő. §e[*]§r Ez a funkció csak Irisszel, 1.21.9-től működik
-value.EP_END_FLASH.0=Csak alapértelmezett
+value.EP_END_FLASH.0=Csak alap
 value.EP_END_FLASH.1=Csak Euphoria
 value.EP_END_FLASH.2=Mindkettő
 
 option.COLORED_LIGHT_FOG_RAIN_I=Színes fényköd intenzitása esőben
 option.COLORED_LIGHT_FOG_RAIN_I.comment=A színes fényköd intenzitását állítja esőben.
-value.COLORED_LIGHT_FOG_RAIN_I.0=Alapértelmezett
+value.COLORED_LIGHT_FOG_RAIN_I.0=Alap
 
 option.COLORED_LIGHT_FOG_CAVE_I=Barlangi intenzitás
 option.COLORED_LIGHT_FOG_CAVE_I.comment=A színes fényköd intenzitását állítja barlangokban.
-value.COLORED_LIGHT_FOG_CAVE_I.0=Alapértelmezett
+value.COLORED_LIGHT_FOG_CAVE_I.0=Alap
 
 option.BLOOD_MOON=Vérhold
 option.BLOOD_MOON.comment=Bekapcsolja a vérholdakat, amelyek az itt beállított számú Minecraft-éjszakánként jelennek meg. Ha az érték nagyobb, mint Minden éjjel, az első éjszakán nincs vérhold. Ha az érték nagyobb, mint Minden éjjel, újholdkor sincs vérhold.
@@ -3283,4 +3283,4 @@ option.MODDED_FOG_SUPPORT.comment=Támogatja a modok által hozzáadott ködöke
 
 option.ENTITY_SHADOW_DISTANCE=§4§lEntitások árnyéktávolsága
 option.ENTITY_SHADOW_DISTANCE.comment=Az entitások árnyéktávolságát állítja be a Felszíni világban és az Endben. §c[-]§r Az alapértelmezettnél magasabb értékeknél elég nagy hatással van a teljesítményre (FPS).
-value.ENTITY_SHADOW_DISTANCE.0.125=Alapértelmezett (0.125)
+value.ENTITY_SHADOW_DISTANCE.0.125=Alap (0.125)

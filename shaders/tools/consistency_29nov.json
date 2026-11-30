@@ -91,7 +91,9 @@
   "screen.Clouds.comment": "A sugármeneteléssel (raymarching) számolt térfogati felhők beállításai.",
   "option.TOGGLE_VL_FOG": "Térfogati köd be/ki",
   "option.LPV_NORMAL_STRENGTH": "Felületi egyenetlenség hatása",
-  "option.Horrible_slope_normals": "Borzalmas lejtőfelületek"
+  "option.Horrible_slope_normals": "Borzalmas lejtőfelületek",
+  "value.NORMAL_MAP_MULT.1.0": "Alap 1.0 §aa forráscsomagok ezt várják",
+  "value.Start_Season.0": "Nyár (alap)"
  },
  "compl": {
   "option.ATM_COLOR_MULTS.comment": "Lehetővé teszi a légkör színeinek testreszabását; ezek főleg az égbolton és a ködben látszanak.",
@@ -192,7 +194,9 @@
   "screen.WATER_WAVE_SETTINGS.comment": "Beállítások a víz felszínének irányát módosító hullámok testreszabásához. §e[*]§r Ezek a beállítások csak akkor működnek, ha a Víz stílusa \"Reimagined + hullámok\" vagy \"Unbound\".",
   "option.WATER_BUMPINESS.comment": "A víz felszínének irányát módosító hullámok intenzitását állítja.",
   "option.WATER_SPEED_MULT.comment": "A víz felszínének irányát módosító hullámok mozgási sebességét állítja.",
-  "option.WATER_SIZE_MULT.comment": "Azt állítja be, mekkorának látszanak a víz felszínének irányát módosító hullámok."
+  "option.WATER_SIZE_MULT.comment": "Azt állítja be, mekkorának látszanak a víz felszínének irányát módosító hullámok.",
+  "profile.HIGH": "§eMagas (alap)",
+  "value.SELECT_OUTLINE.1": "Alap"
  },
  "eclipse": {
   "option.BLEND_FACTOR.comment": " Állítsd be, mennyit használjon fel a korábbi képkockákból. A magas értékek kevésbé támaszkodnak a korábbi képkockákra, ezért a kép vibrálhat és zajos lehet. Az alacsony értékek jobban támaszkodnak rájuk, ezért a kép kevésbé zajos, de maszatosabb, és jobban csíkot húz.",
@@ -269,7 +273,9 @@
   "option.LPV_NORMAL_STRENGTH": "Felületi egyenetlenség hatása",
   "option.Horrible_slope_normals": "Borzalmas lejtőfelületek",
   "option.GRASS_NOISE1_SCALE": "Fű 1. mintázatának mérete",
-  "option.GRASS_NOISE2_SCALE": "Fű 2. mintázatának mérete"
+  "option.GRASS_NOISE2_SCALE": "Fű 2. mintázatának mérete",
+  "value.Start_Season.0": "Nyár (alap)",
+  "value.NORMAL_MAP_MULT.1.0": "Alap 1.0 §aa forráscsomagok ezt várják"
  },
  "ep": {
   "option.ATM_COLOR_MULTS.comment": "Lehetővé teszi a légkör színeinek testreszabását; ezek főleg az égbolton és a ködben látszanak.",
@@ -510,7 +516,28 @@
   "option.AUTUMN_NOISE_SIZE.comment": "Annak a mintázatnak a mérete, amely a levelek színátmenetét adja",
   "option.NETHER_NOISE": "Alvilág egének mintázata",
   "option.SMOKE_PARTICLE_OPACITY": "Füst láthatósága",
-  "option.WATER_CAULDRON_COLOR_OVERRIDE": "Üstben lévő víz saját színe"
+  "option.WATER_CAULDRON_COLOR_OVERRIDE": "Üstben lévő víz saját színe",
+  "profile.HIGH": "Teljesítmény: §eMagas (alap)",
+  "value.GENERATED_NORMAL_ENTITY_MULT.0": "Alap",
+  "value.SELECT_OUTLINE.1": "Alap",
+  "profile2.DEFAULT": "§bVizuális beállítások:§r Alap",
+  "value.RANDOM_AURORA.0": "Alap",
+  "value.AURORA_SATURATION.10": "Alap",
+  "value.CLOUD_TEXTURE.0": "Alap",
+  "option.SHADER_WATER": "Shaderrel generált víz",
+  "value.RAINBOW_END_ROD_COORD_OFFSET.5": "Alap",
+  "value.AGX_LOOK.0": "Alap",
+  "value.FROGLIGHT_SATURATION.1": "Alap",
+  "value.ALTERNATIVE_AMETHYST_STYLE.0": "Alap",
+  "value.BLURRED_REFLECTIONS_I.10": "Alap",
+  "value.REFLECTION_RESPONSIVENESS.0.0": "Alap",
+  "value.END_SUN_ANGLE.0": "0 §r(§bAlap§r)",
+  "value.NEBULA_HORIZON_STRENGTH.10": "Alap",
+  "value.LENS_FLARE_SHAPE.0": "Alap",
+  "value.EP_END_FLASH.0": "Csak alap",
+  "value.COLORED_LIGHT_FOG_RAIN_I.0": "Alap",
+  "value.COLORED_LIGHT_FOG_CAVE_I.0": "Alap",
+  "value.ENTITY_SHADOW_DISTANCE.0.125": "Alap (0.125)"
  },
  "mellow": {
   "option.BLOOM_CURVE.comment": "Azt szabályozza, mennyire járulnak hozzá a ragyogáshoz a halvány pixelek a fényesekhez képest",
@@ -541,6 +568,7 @@
   "option.CLOUD_QUALITY.comment": "Növeli a felhőmintázat minőségét. A magasabb értékek rontják a teljesítményt.",
   "option.DH_NOISE": "Mintázat a DH-chunkokon",
   "option.DH_NOISE.comment": "Egy kis mintázattal kevésbé lapossá teszi a DH-chunkok kinézetét",
-  "option.DH_NOISE_SIZE": "Mintázat mérete"
+  "option.DH_NOISE_SIZE": "Mintázat mérete",
+  "value.COLOR_SCHEME.1": "Alap"
  }
 }
