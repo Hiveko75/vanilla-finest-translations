@@ -1,11 +1,22 @@
 # Changelog
 
-## Unreleased
+## 1.0.1
 
 - **Extreme Sound Muffler:** music discs are named from the jukebox song's text ("Music Disc – C418 – far"),
   also other mods' discs. A row that cannot be named keeps its id without the rows after it losing their
   names too (before, one failed row left every later row with its id until the game restarted), and names
   with a "%" in them no longer break the naming.
+- **Hungarian Translations:**
+  - Zoomify in Hungarian (122 texts).
+  - Skin Shuffle: presets are "kinézet" everywhere (Kinézet beállításai, Új kinézet, Kinézet neve, keys
+    "1. Kinézet" … "9. Kinézet", "Gyorsbillentyű"); "Kinézetek képernyő" and "lapozás" instead of "karusszel";
+    the Mojang API upload setting in Hiveko's words, with a red warning that it overwrites the skin stored in
+    the Minecraft account; the tooltip of Vanilla Finest Fixes' greyed-out quick-change key button.
+  - No "szorzó" in any mod's texts: the setting says what changes instead (78 texts in 24 mods).
+  - Every Default button or list value is "Alap" (vanilla and mods, also shader menus); Flashback's "Reset to
+    Default" is "Visszaállítás".
+  - Dungeons and Taverns: Swift Soar's tooltip says the rider holds the Futás key; Aerial's Bane is
+    "Levegőben lévők veszedelme".
 
 ## 1.0.0
 
