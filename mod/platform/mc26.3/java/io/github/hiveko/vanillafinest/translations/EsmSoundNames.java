@@ -20,7 +20,7 @@ import net.minecraft.resources.Identifier;
  * <ol>
  *   <li>our own name, {@code vanilla-finest-translations.esm.sound.<namespace>.<path>} (sounds without a subtitle);</li>
  *   <li>names built from the game's own texts: music ("Music – Lush Caves", from the biome name), music discs
- *       (the disc's text), the Nether biomes' ambient loops, and AmbientSounds' numbered sounds
+ *       (the jukebox song's text, else the disc's text; any mod's discs), the Nether biomes' ambient loops, and AmbientSounds' numbered sounds
  *       ({@code vanilla-finest-translations.esm.sound.ambientsounds.<path without the number>} + the number);</li>
  *   <li>the sound's subtitle (what the game shows with subtitles on). When other sounds share that subtitle, the
  *       part of the id that tells them apart is added: "Footsteps – Grass" (a block, item or mob of that name, or
@@ -68,17 +68,20 @@ public final class EsmSoundNames {
         String key = subtitle.getContents() instanceof TranslatableContents t ? t.getKey() : null;
         if (key != null && uses(manager, key) > 1) {
             String part = part(lang, ns, path, key);
-            if (part != null) return lang.getOrDefault(P + "with", "%s – %s").formatted(text, part);
+            if (part != null) return fill(lang.getOrDefault(P + "with", "%s – %s"), text, part);
         }
         return text;
     }
 
     private static String built(Language lang, String ns, String path) {
-        if (ns.equals("minecraft")) {
-            if (path.startsWith("music_disc.")) {
-                String disc = "item.minecraft.music_disc_" + path.substring("music_disc.".length()) + ".desc";
-                if (lang.has(disc)) return fmt(lang, "music_disc", lang.getOrDefault(disc, disc));
+        if (path.startsWith("music_disc.")) {
+            // the song's name: its jukebox song text, else the disc item's text (also for other mods' discs)
+            String song = path.substring("music_disc.".length());
+            for (String key : new String[] {"jukebox_song." + ns + "." + song, "item." + ns + ".music_disc_" + song + ".desc"}) {
+                if (lang.has(key)) return fmt(lang, "music_disc", lang.getOrDefault(key, key));
             }
+        }
+        if (ns.equals("minecraft")) {
             String[] parts = path.split("\\.");
             if (parts.length == 3 && parts[0].equals("music") && (parts[1].equals("overworld") || parts[1].equals("nether"))) {
                 String biome = "biome.minecraft." + parts[2];
@@ -100,7 +103,24 @@ public final class EsmSoundNames {
     }
 
     private static String fmt(Language lang, String what, String value) {
-        return lang.getOrDefault(P + what, "%s").formatted(value);
+        return fill(lang.getOrDefault(P + what, "%s"), value);
+    }
+
+    /** Puts the values into the pattern's "%s" places in turn (no format parsing, so a "%" in a name is harmless). */
+    private static String fill(String pattern, String... values) {
+        StringBuilder out = new StringBuilder();
+        int from = 0;
+        for (String value : values) {
+            int at = pattern.indexOf("%s", from);
+            if (at < 0) {
+                out.append(pattern, from, pattern.length()).append(' ').append(value);
+                from = pattern.length();
+                continue;
+            }
+            out.append(pattern, from, at).append(value);
+            from = at + 2;
+        }
+        return out.append(pattern, Math.min(from, pattern.length()), pattern.length()).toString();
     }
 
     /** The part of the id that differs from the subtitle's key, as a name ("grass" → "Grass"). */

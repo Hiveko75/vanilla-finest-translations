@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- **Extreme Sound Muffler:** music discs are named from the jukebox song's text ("Music Disc – C418 – far"),
+  also other mods' discs. A row that cannot be named keeps its id without the rows after it losing their
+  names too (before, one failed row left every later row with its id until the game restarted), and names
+  with a "%" in them no longer break the naming.
+
 ## 1.0.0
 
 First version of **Vanilla Finest Translations**, for Minecraft 26.3, 26.2, 26.1.2, 1.21.11 and 1.21.1.

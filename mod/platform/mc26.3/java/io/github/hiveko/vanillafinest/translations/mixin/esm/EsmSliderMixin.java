@@ -26,6 +26,8 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 public abstract class EsmSliderMixin {
     @Unique
     private static boolean vanillaFinest$failed;
+    @Unique
+    private static boolean vanillaFinest$warned;
 
     @Inject(method = "<init>", at = @At("RETURN"), remap = false, require = 0)
     private void vanillaFinest$blockNameInGameLanguage(CallbackInfo ci) {
@@ -47,7 +49,14 @@ public abstract class EsmSliderMixin {
                 self.setMessage(Component.literal(name).withStyle(message.getStyle()));
                 self.setTooltip(Tooltip.create(Component.literal(text)));
             }
-        } catch (RuntimeException | LinkageError e) {
+        } catch (RuntimeException e) {
+            // only this row keeps ESM's own text; the next rows are still named
+            if (!vanillaFinest$warned) {
+                vanillaFinest$warned = true;
+                org.slf4j.LoggerFactory.getLogger("Vanilla Finest Translations")
+                        .warn("Extreme Sound Muffler module: a list row keeps ESM's own text: {}", e.toString());
+            }
+        } catch (LinkageError e) {
             vanillaFinest$failed = true;
             org.slf4j.LoggerFactory.getLogger("Vanilla Finest Translations")
                     .warn("Extreme Sound Muffler module: could not rename the list rows, they keep ESM's own text: {}", e.toString());
