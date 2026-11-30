@@ -32,7 +32,8 @@
 - **Hungarian, Euphoria Patches:** the intensity of the ten colour settings is "… intenzitása" ("Barlangi köd
   intenzitása", "Légköri köd intenzitása", "Sárkányharc sugarainak intenzitása", "Retró megjelenés intenzitása"…;
   was "… – intenzitás"). The red, green and blue ones stay "… – vörös / zöld / kék".
-- **Hungarian, Euphoria Patches:** "Éjszakai sugarak" (was "Felszíni sugarak"; the Overworld's night-sky beams).
+- **Hungarian, Euphoria Patches:** "Éjszakai sugarak" (was "Felszíni sugarak"; the Overworld's night-sky beams); its
+  "Feltétel" is "Megjelenése: Teliholdkor / Minden éjjel".
 
 ## 1.0.1
 

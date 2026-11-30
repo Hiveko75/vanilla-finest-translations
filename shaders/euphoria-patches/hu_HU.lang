@@ -1753,9 +1753,9 @@ option.GLOWING_NETHER_TREES.comment=Bekapcsolja a világító karmazsin és torz
 
 option.OVERWORLD_BEAMS=Éjszakai sugarak
 option.OVERWORLD_BEAMS.comment=Csillagködszerű sugarakat jelenít meg éjszaka a Felszíni világban.
-option.OVERWORLD_BEAMS_CONDITION=Feltétel
+option.OVERWORLD_BEAMS_CONDITION=Megjelenése
 option.OVERWORLD_BEAMS_CONDITION.comment=Alapból csak teliholdkor jelennek meg; ha ezt átállítod, minden éjjel láthatod őket.
-value.OVERWORLD_BEAMS_CONDITION.0=Telihold
+value.OVERWORLD_BEAMS_CONDITION.0=Teliholdkor
 value.OVERWORLD_BEAMS_CONDITION.1=Minden éjjel
 option.OVERWORLD_BEAMS_INTENSITY=Éjszakai sugarak intenzitása
 option.BEAMS_AMBIENT_INFLUENCE=Ködszín hatása
