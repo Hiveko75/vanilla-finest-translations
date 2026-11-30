@@ -37,7 +37,7 @@
   "sodium.options.smooth_lighting.tooltip": "Bekapcsolja a világ blokkjainak simított megvilágítását és árnyékolását. Ettől egy hajszálnyival tovább tarthat egy chunk betöltése vagy frissítése, de a képrátára nincs hatással.",
   "sodium.options.biome_blend.value": "%sx%s blokk",
   "sodium.options.biome_blend.tooltip": "Az a terület (blokkban), amelyen a biomok színei finoman egymásba olvadnak. Az alapértelmezett érték 5x5. Nagyobb értékeknél jóval tovább tart a chunkok betöltése és frissítése, a minőség viszont egyre kevésbé javul.",
-  "sodium.options.entity_distance.tooltip": "Az entitások megjelenítési távolságának szorzója. Kisebb értéknél közelebbről, nagyobb értéknél messzebbről is láthatók az entitások.",
+  "sodium.options.entity_distance.tooltip": "Az entitások megjelenítési távolsága. Kisebb értéknél közelebbről, nagyobb értéknél messzebbről is láthatók az entitások.",
   "sodium.options.entity_shadows.tooltip": "Ha be van kapcsolva, egyszerű árnyék jelenik meg a mobok és más entitások alatt.",
   "sodium.options.vignette.name": "Vignetta",
   "sodium.options.vignette.tooltip": "Ha be van kapcsolva, sötétebb helyeken vignettaeffektus jelenik meg, amelytől a kép összességében sötétebb és drámaibb lesz.",

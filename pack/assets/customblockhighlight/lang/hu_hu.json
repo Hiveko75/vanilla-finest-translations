@@ -36,7 +36,7 @@
   "cbh.config.scale": "Méretezési animáció",
   "cbh.config.line_thickness": "Vonalvastagság-animáció",
   "cbh.config.line_cuts": "Vonalvágás-animáció",
-  "cbh.config.thickness_multipliers": "Vastagságszorzó-animáció",
+  "cbh.config.thickness_multipliers": "Vastagság animációja",
   "cbh.config.copy_to_clipboard": "Másolás vágólapra",
   "cbh.config.copy": "Másolás",
   "cbh.config.load_from_clipboard": "Betöltés vágólapról",

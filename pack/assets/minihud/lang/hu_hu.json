@@ -137,7 +137,7 @@
   "minihud.config.generic.comment.entityDataSyncCacheRefresh": "A gyorsítótár frissítési ideje a másodperc törtrészeként.\nEnnyi idő után kéri le újra az entitásadatokat\na szerverről, akkor is, ha még megvannak a gyorsítótárban.\nÉrdemes az \"entityDataSyncCacheTimeout\" értékének\nnagyjából a negyedére vagy kisebbre állítani.\nA '0.05f' érték 50 ms-ot, vagyis játéktickenként egyet jelent.",
   "minihud.config.generic.comment.entityDataSyncCacheTimeout": "Ennyi másodpercig őrzi meg a bejegyzéseket\naz entitás-gyorsítótár.\nKisebb értéknél gyakrabban ürül a gyorsítótár.\nMindig legyen nagyobb az \"entityDataSyncCacheRefresh\" értékénél,\nkülönben váratlan eredményt adhat.",
   "minihud.config.generic.comment.entityDataSyncLoadNbt": "A szinkronizált NBT-adatokat betölti a kliens világába.\n§6FIGYELEM!  Ez a funkció összeférhetetlen lehet\n§6más modokkal, amelyek ezekre az adatokra építenek.",
-  "minihud.config.generic.comment.fontScale": "Az infósoros HUD betűméretének szorzója. Alapértelmezés: 0.5",
+  "minihud.config.generic.comment.fontScale": "Az infósoros HUD betűmérete. Alapértelmezés: 0.5",
   "minihud.config.generic.comment.foodTooltips": "Megjeleníti az ételek tápértékét és telítettségét",
   "minihud.config.generic.comment.honeyTooltips": "A mézszintet a méhkaptár és a méhkas tárgyleírásához adja",
   "minihud.config.generic.comment.hudAlignment": "Az infósoros HUD igazítása",

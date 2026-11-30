@@ -16,7 +16,7 @@
   "text.wc.setting.capemovement.DUNGEONS": "Dungeons",
   "text.wc.setting.gravity": "Gravitáció",
   "text.wc.setting.gravity.tooltip": "A köpenyre ható gravitáció mértéke.",
-  "text.wc.setting.heightMultiplier": "Magasság szorzója",
+  "text.wc.setting.heightMultiplier": "Magasság",
   "text.wc.setting.heightMultiplier.tooltip": "Mennyire erősen reagáljon a köpeny a függőleges (Y) mozgásra.",
   "text.wc.setting.computeGravityVector": "Gravitációvektor kiszámítása",
   "text.wc.setting.computeGravityVector.tooltip": "Megpróbálja kiszámítani a helyes gravitációirányt a köpeny szimulációjához. Egyes modokkal, például az Iris shaderekkel vagy a PaperDoll moddal gondot okozhat."

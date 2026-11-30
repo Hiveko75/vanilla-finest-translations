@@ -166,7 +166,7 @@
   "vanilla-finest-translations.ghastcontrols.descend.custom": "Ereszkedés: saját billentyű",
   "vanilla-finest-translations.ghastcontrols.descend.desc": "Boldog Ghaston a Lopakodás billentyűvel is ereszkedhetsz, vagy csak a saját Ereszkedés billentyűvel. Ha dupla koppintással szállsz le, válaszd a saját billentyűt.",
   "vanilla-finest-translations.ghastcontrols.speed_boost": "Gyorsítás",
-  "vanilla-finest-translations.ghastcontrols.speed_boost.desc": "Gyorsítási szorzó, amikor Boldog Ghaston ülve megnyomod a Futás billentyűt. Az előre billentyű dupla koppintása is gyorsít, a Minecraft beállítása szerint. Az így kapott sebesség nem lehet nagyobb a szerver maximumánál.",
+  "vanilla-finest-translations.ghastcontrols.speed_boost.desc": "Gyorsítás mértéke, amikor Boldog Ghaston ülve megnyomod a Futás billentyűt. Az előre billentyű dupla koppintása is gyorsít, a Minecraft beállítása szerint. Az így kapott sebesség nem lehet nagyobb a szerver maximumánál.",
   "vanilla-finest-translations.ghastcontrols.dismount.custom": "Leszállás: saját billentyű",
   "vanilla-finest-translations.ghastcontrols.dismount.sneak": "Leszállás: Lopakodás",
   "vanilla-finest-translations.ghastcontrols.dismount.double_tap": "Leszállás: dupla Lopakodás",

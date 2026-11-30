@@ -19,7 +19,7 @@
   "tooltip.minecraft.camera_distance": "%s kameratávolság",
   "tooltip.minecraft.entity_interaction_range": "%s entitáshasználati hatótáv",
   "tooltip.minecraft.explosion_knockback_resistance": "%s robbantási hátralökéssel szembeni ellenállás",
-  "tooltip.minecraft.fall_damage_multiplier": "%s esésisebzés-szorzó",
+  "tooltip.minecraft.fall_damage_multiplier": "%s esési sebzés",
   "tooltip.minecraft.gravity": "%s gravitáció",
   "tooltip.minecraft.horse.jump_strength": "%s lóugrás-erősség",
   "tooltip.minecraft.jump_strength": "%s ugráserősség",

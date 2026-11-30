@@ -13,7 +13,7 @@
   "enhancedtooltips.config.itemBadges.desc": "Jelvényen mutatja a tárgy kategóriáját a leírásában.",
   "enhancedtooltips.config.removeAllSpacing": "Minden térköz eltávolítása",
   "enhancedtooltips.config.removeAllSpacing.desc": "Eltávolít minden térközt a sorok közül.",
-  "enhancedtooltips.config.scaleFactor": "Leírás méretszorzója",
+  "enhancedtooltips.config.scaleFactor": "Leírás mérete",
   "enhancedtooltips.config.scaleFactor.desc": "A leírások méretét állítja. 100%-os méretnél a leírás az alapértelmezett méretében jelenik meg.",
   "enhancedtooltips.config.popUpAnimation": "Felugró animáció",
   "enhancedtooltips.config.popUpAnimation.desc": "Ki-/bekapcsolja a leírás felugró animációját.",

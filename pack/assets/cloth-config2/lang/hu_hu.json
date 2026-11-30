@@ -31,7 +31,7 @@
   "category.cloth-config.testing": "Bemutató",
   "option.cloth-config.scrollDuration": "Görgetés időtartama",
   "option.cloth-config.scrollStep": "Görgetési lépés",
-  "option.cloth-config.bounceBackMultiplier": "Visszapattanás szorzója",
+  "option.cloth-config.bounceBackMultiplier": "Visszapattanás erőssége",
   "option.cloth-config.setDefaultSmoothScroll": "Sima görgetés alapértelmezésként",
   "option.cloth-config.disableSmoothScroll": "Sima görgetés kikapcsolása",
   "text.cloth-config.testing.1": "Modfejlesztő vagy, és használnád ezt: %1$s? Kezdésnek nézd meg ezt: %2$s. Vagy akár %3$s.",

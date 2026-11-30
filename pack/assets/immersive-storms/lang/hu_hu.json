@@ -33,10 +33,10 @@
   "yacl3.config.immersive-storms:general.enableSandstormFog.desc": "Ki- vagy bekapcsolja a köd sűrűségének és színének változását homokviharban",
   "yacl3.config.immersive-storms:general.enableStrongWindSounds": "Erős szél hangjai",
   "yacl3.config.immersive-storms:general.enableStrongWindSounds.desc": "Bekapcsolja a homokviharok és hóviharok erős szélhangjait",
-  "yacl3.config.immersive-storms:general.fogDistanceMultiplier": "Ködtávolság szorzója",
+  "yacl3.config.immersive-storms:general.fogDistanceMultiplier": "Köd távolsága",
   "yacl3.config.immersive-storms:general.fogDistanceMultiplier.desc": "Azt állítja, milyen közelre húzódik a köd rossz időben; csak pozitív érték lehet",
   "yacl3.config.immersive-storms:general.title": "Immersive Storms beállításai",
-  "yacl3.config.immersive-storms:general.windParticleChanceMultiplier": "Szélrészecskék esélyszorzója",
+  "yacl3.config.immersive-storms:general.windParticleChanceMultiplier": "Szélrészecskék gyakorisága",
   "yacl3.config.immersive-storms:general.windParticleChanceMultiplier.desc": "Azt állítja, milyen gyakran jelennek meg környezeti szélrészecskék (a homokviharra nem hat); csak pozitív érték lehet",
   "yacl3.config.immersive-storms:sandstorm.category.desc": "A homokviharok saját beállításai",
   "yacl3.config.immersive-storms:sandstorm.category.sandstorms": "Homokvihar beállításai",
@@ -44,7 +44,7 @@
   "yacl3.config.immersive-storms:sandstorm.detectParticleRain.desc": "Automatikusan kikapcsolja a homokvihar részecskéit és hangjait, ha a Particle Rain mod telepítve van",
   "yacl3.config.immersive-storms:sandstorm.enableSandstormParticles": "Homokvihar-részecskék",
   "yacl3.config.immersive-storms:sandstorm.sandstormParticleDensityMultiplier": "Homokvihar-részecskék sűrűsége",
-  "yacl3.config.immersive-storms:sandstorm.sandstormParticleDensityMultiplier.desc": "Szorzó ahhoz, milyen gyakran jelenjenek meg a homokvihar részecskéi; csak pozitív érték lehet. Nagyobb érték = több részecske.",
+  "yacl3.config.immersive-storms:sandstorm.sandstormParticleDensityMultiplier.desc": "Milyen gyakran jelenjenek meg a homokvihar részecskéi; csak pozitív érték lehet. Nagyobb érték = több részecske.",
   "yacl3.config.immersive-storms:sandstorm.sandstormParticleRenderDistance": "Homokvihar-részecskék látótávolsága",
   "yacl3.config.immersive-storms:sandstorm.sandstormParticleRenderDistance.desc": "Hány blokk távolságig jelenjenek meg a homokvihar részecskéi; csak pozitív érték lehet"
 }

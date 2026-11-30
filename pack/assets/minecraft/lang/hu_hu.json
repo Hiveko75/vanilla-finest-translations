@@ -481,5 +481,10 @@
   "options.graphicsApi.tooltip.vulkan": "Kísérleti. Egyes gépeken ronthatja a teljesítményt, vagy instabillá teheti a játékot.",
   "options.graphicsApi.restart": "A grafikus API váltásához újra kell indítanod a játékot.",
   "options.particles.all": "§aMinden",
-  "options.textureFiltering.none": "§cNincs"
+  "options.textureFiltering.none": "§cNincs",
+  "attribute.name.fall_damage_multiplier": "esési sebzés",
+  "attribute.name.generic.fall_damage_multiplier": "esési sebzés",
+  "commands.data.block.get": "A(z) %2$s, %3$s, %4$s helyen lévő blokk '%1$s' tulajdonsága (×%5$s): %6$s",
+  "commands.data.entity.get": "%2$s '%1$s' tulajdonsága (×%3$s): %4$s",
+  "commands.data.storage.get": "%2$s tároló '%1$s' tulajdonsága (×%3$s): %4$s"
 }

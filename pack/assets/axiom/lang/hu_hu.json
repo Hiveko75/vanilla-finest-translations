@@ -327,7 +327,7 @@
   "axiom.config.creative_menu.search_quick_add.description": "A keresés lapon az Enterrel az első blokk gyorsan az eszköztáradba kerül",
   "axiom.config.visuals": "Megjelenítés",
   "axiom.config.visuals.min_brightness.description": "Legkisebb fényerő. 0 = alapértelmezett, 100 = teljes fényerő.",
-  "axiom.config.visuals.liquid_opacity.description": "Az átlátszó folyadékok (pl. a víz) láthatóságának szorzója",
+  "axiom.config.visuals.liquid_opacity.description": "Mennyire látszódjanak az átlátszó folyadékok (pl. a víz)",
   "axiom.config.visuals.show_key_presses.description": "Minden billentyűlenyomást mutat a jobb alsó sarokban. Bemutatók és oktatóvideók felvételéhez hasznos",
   "axiom.config.visuals.show_biomes.description": "Határvonalat rajzol a világba, amely a biomok határait mutatja",
   "axiom.config.visuals.show_annotations.description": "Jegyzetek mutatása. Jegyzeteket a szerkesztőfelület 'Annotation Tool' eszközével hozhatsz létre",
