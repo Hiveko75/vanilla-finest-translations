@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.0.2
 
 - **Hungarian, Euphoria Patches:** "Az End központjának fénye" (was "End közepének fénye"), also in the option's
   description.
