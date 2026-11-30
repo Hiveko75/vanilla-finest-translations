@@ -7,6 +7,8 @@
 - **Hungarian, Euphoria Patches:** "Sárkány halála" (was "Sárkányhalál-effekt"), with the shorter choices
   "Térfogati" and "Térfogati + eredeti".
 - **Hungarian, Euphoria Patches:** "Pixeles sugarak" (was "Voxelpixelesítés"), with a plainer tooltip.
+- **Hungarian, shader menus:** "Csak Irisen működik" instead of "Csak Irisszel működik" (as the other tooltips
+  already said); the dragon tooltips say "az Endersárkány halálakor megjelenő fénysugarak".
 
 ## 1.0.1
 

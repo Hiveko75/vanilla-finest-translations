@@ -1767,19 +1767,19 @@ option.OW_BEAM_B_NEW=Felszíni sugarak – kék
 option.END_BEAMS=Ender-sugarak
 option.END_BEAMS.comment=Csillagködszerű sugarakat jelenít meg az Endben.
 option.END_CRYSTAL_VORTEX=Endkristály-sugarak
-option.END_CRYSTAL_VORTEX.comment=Energiasugarakat jelenít meg, amelyek az Endben az Endkristályokból törnek felfelé. §4[***]§r Bekapcsolja ezt: §cEntitások árnyéka§r. §e[*]§r Csak Irisszel működik. §e[*]§r MacOS-en nem működik. A Complementary beállításaiban lévő Árnyéktávolság határozza meg, milyen messziről látszanak az örvények.
+option.END_CRYSTAL_VORTEX.comment=Energiasugarakat jelenít meg, amelyek az Endben az Endkristályokból törnek felfelé. §4[***]§r Bekapcsolja ezt: §cEntitások árnyéka§r. §e[*]§r Csak Irisen működik. §e[*]§r MacOS-en nem működik. A Complementary beállításaiban lévő Árnyéktávolság határozza meg, milyen messziről látszanak az örvények.
 value.END_CRYSTAL_VORTEX.0=KI
 value.END_CRYSTAL_VORTEX.1=Örvény
 value.END_CRYSTAL_VORTEX.2=Gyógyító sugár
 value.END_CRYSTAL_VORTEX.3=Mindkettő
 option.DRAGON_DEATH_EFFECT=Sárkány halála
-option.DRAGON_DEATH_EFFECT.comment=A haldokló sárkány fénysugarait térfogati hatásra cseréli. §4[***]§r Bekapcsolja ezt: §cEntitások árnyéka§r. §e[*]§r Csak Irisszel működik. §e[*]§r MacOS-en nem működik.
+option.DRAGON_DEATH_EFFECT.comment=Az Endersárkány halálakor megjelenő fénysugarakat térfogati hatásra cseréli. §4[***]§r Bekapcsolja ezt: §cEntitások árnyéka§r. §e[*]§r Csak Irisen működik. §e[*]§r MacOS-en nem működik.
 value.DRAGON_DEATH_EFFECT.0=KI
 value.DRAGON_DEATH_EFFECT.1=Térfogati
 value.DRAGON_DEATH_EFFECT.2=Térfogati + eredeti
 
 option.END_CRYSTAL_VOXEL_PIXEL=Pixeles sugarak
-option.END_CRYSTAL_VOXEL_PIXEL.comment=Kis kockákból álló, pixeles külsőt ad az Endkristály-sugaraknak és a haldokló sárkány sugarainak.
+option.END_CRYSTAL_VOXEL_PIXEL.comment=Kis kockákból álló, pixeles külsőt ad az Endkristály-sugaraknak és az Endersárkány halálakor megjelenő sugaraknak.
 value.END_CRYSTAL_VOXEL_PIXEL.0=KI
 
 option.E_BEAMS_AMBIENT_INFLUENCE=Környezeti szín hatása
@@ -2075,7 +2075,7 @@ value.END_PORTAL_VARIATION.1=Elkent szálak
 value.END_PORTAL_VARIATION.3=Pixeles salsa
 
 option.END_PORTAL_BEAM=Endportál sugarai
-option.END_PORTAL_BEAM.comment=Fénysugarakat ad az Endportál szélei köré, hasonlóan a Minecraft Dungeonshöz. [§e*§r] Csak Irisszel működik. [§e*§r] MacOS-en nem működik.
+option.END_PORTAL_BEAM.comment=Fénysugarakat ad az Endportál szélei köré, hasonlóan a Minecraft Dungeonshöz. [§e*§r] Csak Irisen működik. [§e*§r] MacOS-en nem működik.
 
 option.SILHOUETTE=Sziluett
 option.SILHOUETTE.comment=Bekapcsolva feketévé teszi a Napnak háttal álló blokkokat; képernyőképekhez hasznos.
@@ -2085,7 +2085,7 @@ value.SILHOUETTE.2=Mindig be
 option.SILHOUETTE_BRIGHTNESS=Sziluett fényereje
 
 option.RAIN_ATMOSPHERE=Látványos zivatar
-option.RAIN_ATMOSPHERE.comment=Sokkal látványosabbá teszi a zivatarokat, amikor lecsap egy villám. §e[*]§r Irisszel sokkal jobban működik
+option.RAIN_ATMOSPHERE.comment=Sokkal látványosabbá teszi a zivatarokat, amikor lecsap egy villám. §e[*]§r Irisen sokkal jobban működik
 
 option.MIRROR_DIMENSION=Tükördimenzió
 option.MIRROR_DIMENSION.comment=Kitanultad a mágia művészetét, és elég bátor vagy ahhoz, hogy belépj a tükördimenzióba.
@@ -2401,7 +2401,7 @@ option.NO_RAIN_ABOVE_CLOUDS=Nincs eső a felhők felett
 option.NO_RAIN_ABOVE_CLOUDS.comment=Kikapcsolja az esőt a felhők felett. Nem működik jól, ha a vanilla felhők be vannak kapcsolva, és megváltoztattad a magasságukat.
 
 option.RAIN_FADE_TIMER=Eső átmenetének ideje
-option.RAIN_FADE_TIMER.comment=Azt állítja be, mennyi idő alatt erősödnek fel és halványulnak el az esővel kapcsolatos effektek. Ez hat többek között a felhőkre, az esőtócsákra, a ködre és a szivárványra. §e[*]§r Csak Irisszel és a belőle készült változatokkal működik.
+option.RAIN_FADE_TIMER.comment=Azt állítja be, mennyi idő alatt erősödnek fel és halványulnak el az esővel kapcsolatos effektek. Ez hat többek között a felhőkre, az esőtócsákra, a ködre és a szivárványra. §e[*]§r Csak Irisen és a belőle készült változatokon működik.
 
 option.RAIN_TEX_OPACITY_MULTIPLIER=Eső láthatósága
 option.RAIN_TEX_OPACITY_MULTIPLIER.comment=Az eső részecsketextúrájának láthatóságát állítja, amitől az eső sűrűbbnek vagy gyérebbnek látszik.
@@ -3030,11 +3030,11 @@ option.WATER_CAULDRON_COLOR_OVERRIDE=Üstben lévő víz saját színe
 option.WATER_CAULDRON_COLOR_OVERRIDE.comment=Megakadályozza, hogy a vízfelszín egyéni színbeállításai a vízzel teli üstökre is hassanak.
 
 option.END_FLASH_SHADOW=End-villanás árnyékai
-option.END_FLASH_SHADOW.comment=Az Endben az árnyékok az End-villanások irányából vetülnek, nem pedig az End-Nap szöge szerint. §e[*]§r Ez a funkció csak Irisszel, 1.21.9-től működik
+option.END_FLASH_SHADOW.comment=Az Endben az árnyékok az End-villanások irányából vetülnek, nem pedig az End-Nap szöge szerint. §e[*]§r Ez a funkció csak Irisen, 1.21.9-től működik
 value.END_FLASH_SHADOW.0=KI
 
 option.EP_END_FLASH=End-villanás
-option.EP_END_FLASH.comment=Az End-villanás típusát állítja: az alapértelmezett, az egyéni Euphoria-féle vagy mindkettő. §e[*]§r Ez a funkció csak Irisszel, 1.21.9-től működik
+option.EP_END_FLASH.comment=Az End-villanás típusát állítja: az alapértelmezett, az egyéni Euphoria-féle vagy mindkettő. §e[*]§r Ez a funkció csak Irisen, 1.21.9-től működik
 value.EP_END_FLASH.0=Csak alap
 value.EP_END_FLASH.1=Csak Euphoria
 value.EP_END_FLASH.2=Mindkettő
