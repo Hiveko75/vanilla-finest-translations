@@ -2757,10 +2757,10 @@ value.STAR_LAYER_END.1=Kisebb réteg
 value.STAR_LAYER_END.2=Nagyobb réteg
 value.STAR_LAYER_END.3=Mindkét réteg
 
-option.STAR_ROUNDNESS_END=Kerek csillagok
+option.STAR_ROUNDNESS_END=Csillagok kereksége
 value.STAR_ROUNDNESS_END.0=KI
 
-option.STAR_ROUNDNESS_OW=Kerek csillagok
+option.STAR_ROUNDNESS_OW=Csillagok kereksége
 value.STAR_ROUNDNESS_OW.0=KI
 
 option.STAR_SOFTNESS_OW=Csillagok lágysága

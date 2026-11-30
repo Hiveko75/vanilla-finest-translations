@@ -16,6 +16,8 @@
 - **Hungarian, Euphoria Patches:** "Felhőárnyék kezdete" (was "Felhőárnyék távolsága": the setting is the
   distance around the player inside which there are no cloud shadows).
 - **Hungarian, Euphoria Patches:** "Felhőárnyék sötétsége" (was "Felhőárnyék erőssége").
+- **Hungarian, Euphoria Patches:** "Csillagok kereksége" (was "Kerek csillagok"; a slider) for the Overworld and
+  the End.
 
 ## 1.0.1
 
