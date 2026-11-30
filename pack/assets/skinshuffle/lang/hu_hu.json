@@ -48,7 +48,7 @@
   "skinshuffle.config.general.behaviour.title": "Viselkedés",
   "skinshuffle.config.general.display.title": "Megjelenítés",
   "skinshuffle.config.general.disable_api.name": "A kiválasztott kinézeted ne szinkronizálja a Minecraft-fiókoddal",
-  "skinshuffle.config.general.disable_api.description": "Skin Shuffle feltölti a kiválasztott kinézetet (skin) a Minecraft fiókba, hogy mindenki más lássa, kivéve ha ez a menü be van kapcsolva.",
+  "skinshuffle.config.general.disable_api.description": "Skin Shuffle feltölti a kiválasztott kinézetet (skin) a Minecraft fiókba, hogy mindenki más lássa, kivéve ha ez a menü be van kapcsolva.\n\n§cFigyelem! Ez felülírja a Minecraft-fiókodban tárolt kinézeted, nem lehet visszavonni!",
   "skinshuffle.config.general.display_title_screen.name": "Megjelenítés a főmenüben",
   "skinshuffle.config.general.display_title_screen.description": "Látsszon a főmenüben a kiválasztott kinézet és a Kinézetek gomb?",
   "skinshuffle.config.general.display_pause_screen.name": "Megjelenítés a játékmenüben",
