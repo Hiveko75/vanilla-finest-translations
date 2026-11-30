@@ -20,8 +20,8 @@
   the End.
 - **Hungarian, Photonics settings (Euphoria Patches, Eclipse):** "Max. fényforrásszám" (was "Max. fényszám"),
   also where the tooltips name it.
-- **Hungarian, Euphoria Patches:** "Elvarázsolt tárgyak fénye" (was "Megbűvölt…"; Minecraft's own word, as in
-  "Elvarázsolt könyv").
+- **Hungarian, Euphoria Patches:** "Elvarázsolt tárgyak fénye" (was "Megbűvölt…"; as in Bedrock's glint settings,
+  "az elvarázsolt tárgyakon megjelenő csillogás", and our "Elvarázsolt aranyalma").
 - **Hungarian, shader menus (Euphoria Patches, Eclipse, Bliss):** "Évszakok hossza" (was "Évszak hossza").
 - **Hungarian, Euphoria Patches:** the spring switch "Disable In Dry Biomes" is "Száraz biomok kihagyása" (was "Ki
   száraz biomokban", which read "Ki száraz biomokban: BE"), with a tooltip of our own.
