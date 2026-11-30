@@ -1584,7 +1584,7 @@ value.CLOUD_SHADOW_ROUNDNESS.0.25=Szögletes
 value.CLOUD_SHADOW_ROUNDNESS.0.35=Kerek
 option.CLOUD_SHADOW_ROUNDNESS.comment=Azt állítja be, mennyire kerekek a felhők árnyékai.
 
-option.CLOUD_SHADOW_STRENGTH=Felhőárnyék erőssége
+option.CLOUD_SHADOW_STRENGTH=Felhőárnyék sötétsége
 option.CLOUD_SHADOW_STRENGTH.comment=Csak a felhőárnyékok sötétségét állítja. Alacsonyabb értéknél a felhőárnyékok világosabbak, magasabbnál sötétebbek.
 
 option.CLOUD_SHADOW_FADE_DISTANCE=Felhőárnyék kezdete

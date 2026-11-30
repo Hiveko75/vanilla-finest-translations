@@ -15,6 +15,7 @@
   "Alap"), like Euphoria Patches' other "behaves as in Complementary" choices.
 - **Hungarian, Euphoria Patches:** "Felhőárnyék kezdete" (was "Felhőárnyék távolsága": the setting is the
   distance around the player inside which there are no cloud shadows).
+- **Hungarian, Euphoria Patches:** "Felhőárnyék sötétsége" (was "Felhőárnyék erőssége").
 
 ## 1.0.1
 
