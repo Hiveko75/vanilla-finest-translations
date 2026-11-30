@@ -1778,8 +1778,8 @@ value.DRAGON_DEATH_EFFECT.0=KI
 value.DRAGON_DEATH_EFFECT.1=Térfogati
 value.DRAGON_DEATH_EFFECT.2=Térfogati + eredeti
 
-option.END_CRYSTAL_VOXEL_PIXEL=Voxelpixelesítés
-option.END_CRYSTAL_VOXEL_PIXEL.comment=Bekapcsolja a voxelpixelesítést az Endkristály-sugarakon és a haldokló sárkány sugarain.
+option.END_CRYSTAL_VOXEL_PIXEL=Pixeles sugarak
+option.END_CRYSTAL_VOXEL_PIXEL.comment=Kis kockákból álló, pixeles külsőt ad az Endkristály-sugaraknak és a haldokló sárkány sugarainak.
 value.END_CRYSTAL_VOXEL_PIXEL.0=KI
 
 option.E_BEAMS_AMBIENT_INFLUENCE=Környezeti szín hatása
