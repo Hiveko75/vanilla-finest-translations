@@ -30,7 +30,8 @@ RULES = [
     (re.compile(r'^Villanás keskenysége$'), 'Villanási sáv keskenysége'),
     # beams = sugarak (End-sugarak, Ender-sugarak, Felvilág-sugarak; 27 Nov)
     # light shafts / god rays stay fénynyalábok (Hiveko changed his mind, 27 Nov 21:36), so not after "fény"
-    (re.compile(r'(?<![Ff]ény)([Nn])yaláb(okat|oknak|okkal|ok|jaira|jai|hatvány|\b)'),
+    # but the light-shaft sliders "Nyalábok erőssége …" / "Nyalábok színe …" stay (Hiveko, 29 Nov evening)
+    (re.compile(r'(?<![Ff]ény)([Nn])yaláb(?!ok (?:erőssége|színe)\b)(okat|oknak|okkal|ok|jaira|jai|hatvány|\b)'),
      lambda m: ('S' if m.group(1) == 'N' else 's') + {'okat': 'ugarakat', 'oknak': 'ugaraknak', 'okkal': 'ugarakkal',
         'ok': 'ugarak', 'jaira': 'ugaraira', 'jai': 'ugarai', 'hatvány': 'ugárerősség', '': 'ugár'}[m.group(2)]),
     # no "szorzó" in setting names (27 Nov): say what changes instead (colour channel, strength, size, speed)

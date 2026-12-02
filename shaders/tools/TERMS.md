@@ -15,8 +15,8 @@ Default, BSL/Complementary); bokeh, skybox (buttons only; in tooltips "égbolt",
 "Bad Apple", "Deltarune", "Emin B O A T", "Renko's Cut of EP" (titles/jokes); X.Y.Z; URLs.
 
 ## UI words
-ON / OFF → BE / KI (keep the § colour codes) · On / Off → Be / Ki · Default → Alapértelmezett ("(Default)" →
-"(alapértelmezett)") · Set by Style → Stílus szerint · Set By DQ → Részletesség szerint (DQ = Detail Quality =
+ON / OFF → BE / KI (keep the § colour codes) · On / Off and Enabled / Disabled as values → BE / KI as well (Hiveko, 28 Nov) · Default → Alap on
+buttons and values ("(Default)" → "(alap)"; Hiveko, 30 Nov), "alapértelmezett" only inside sentences · Set by Style → Stílus szerint · Set By DQ → Részletesség szerint (DQ = Detail Quality =
 Részletesség; Hiveko, 27 Nov) · Custom → Egyéni · Both → Mindkettő · Always → Mindig · Never → Soha · Normal → Normál · Subtle →
 Finom · Simple → Egyszerű · Auto → Automatikus · Potato / Very Low / Low / Medium / High / Very High / Ultra →
 Krumpli / Nagyon alacsony / Alacsony / Közepes / Magas / Nagyon magas / Ultra · Performance → Teljesítmény ·
@@ -30,21 +30,21 @@ sebesség · Amount → mennyiség · Density → sűrűség · Intensity → in
 méret (zoom: nagyítás) · Rotation → forgatás · Angle → szög · Altitude → magasság (tengerszint feletti) · Height →
 magasság · Width → szélesség · Thickness → vastagság · Radius → sugár · Seed → Mag (as vanilla) · Noise → zaj ·
 Swirl → örvény · Red / Green / Blue (colour channel) → vörös / zöld / kék ("Cloud Red Multiplier" → "Felhők – vörös", "Red Multiplier" → "Vörös", "Cave Fog - Red" → "Barlangi köd – vörös") · Colour → szín · Brightness → fényerő · Contrast → kontraszt ·
-Saturation → telítettség · Desaturation → színtelenítés ("Darkness Desaturation" → "Színtelenítés sötétben", intensities "Intenzitása a Felszíni világban / az Alvilágban / az Endben"; Hiveko, 28 Nov; never "fakítás"; Hiveko, 27 Nov).
+Saturation → telítettség · Desaturation → színhalványítás (Hiveko, 29 Nov evening; was színtelenítés; never "fakítás"), intensities "Intenzitása a Felszíni világban / az Alvilágban / az Endben".
 
 ## Graphics terms
 - Tooltips that say what a setting sets: "Azt állítja be, hogy…" / "Azt állítja be, mennyi…" (never "Azt állítja, …", which means "it claims")
 - Shader → shader (shaderek), shader pack → shadercsomag · resource pack (RP) → forráscsomag; "RP Support" →
   "Forráscsomag-támogatás"
 - Atmosphere → légkör · Atmospheric fog → légköri köd · Border fog → peremköd (the fog at the edge of the render
-  distance) · Cave fog → barlangi köd · Fog → köd · Volumetric → volumetrikus · Light shafts → fénynyalábok
-  (also god rays; Hiveko, 27 Nov: back from fénysugarak) · Beams → sugarak (End Beams → End-sugarak, Ender Beams → Ender-sugarak, Overworld Beams →
-  Felszíni sugarak; Hiveko, 27 Nov)
+  distance) · Cave fog → barlangi köd · Fog → köd · Volumetric → térfogati, Volumetrics (menu) → Térfogati hatások (Hiveko, 29 Nov evening; was volumetrikus) · Light shafts → fénynyalábok
+  (also god rays; Hiveko, 27 Nov: back from fénysugarak; the sliders are "Nyalábok erőssége délben", "Nyalábok színe napnyugtakor", Hiveko, 29 Nov evening) · Beams → sugarak (End Beams → End-sugarak, Ender Beams → Ender-sugarak, Overworld Beams →
+  Éjszakai sugarak; Hiveko, 30 Nov)
 - Real-Time Shadows → valós idejű árnyékok · Shadow distance → árnyéktávolság · Entity shadows → entitások
   árnyéka (vanilla) · Edge Shadow (SSAO) → élárnyékolás (SSAO) · Ambient occlusion → környezeti árnyékolás (Hiveko, 27 Nov)
 - Reflections → tükröződések · World-Space Reflections (WSR) → térbeli tükröződések (WSR) · screen-space →
-  képernyőalapú (Screenspace Colored Lighting → képernyőalapú színes megvilágítás; screen space works from the
-  picture on screen, world space from the 3D world; Hiveko, 27 Nov)
+  képalapú (Screenspace Colored Lighting → képalapú színes blokkfény; SSAO → képalapú környezeti árnyékolás; screen space works from the
+  picture on screen, world space from the 3D world; Hiveko, 29 Nov evening; was képernyőalapú)
 - Anti-Aliasing → élsimítás (FXAA switch "Gyors élsimítás (FXAA)", tooltip spells out Fast Approximate Anti-Aliasing; Hiveko, 28 Nov) · Texture filtering → textúraszűrés · anisotropic → anizotróp · Image sharpening →
   képélesítés · Temporal filtering → időbeli szűrés · Temporal smoothing → időbeli simítás · Temporal jitter →
   időbeli szórás (jitter = szórás; scatter = szóródás; dispersion = színszóródás; Hiveko, 27 Nov) · Sampling → mintavételezés · Samples → minták · Denoiser → zajszűrő · Accumulation frames →
@@ -53,10 +53,10 @@ Saturation → telítettség · Desaturation → színtelenítés ("Darkness Des
 - Tonemap → tónusleképezés · Exposure → expozíció · Color grading → színkorrekció · Color balance →
   színegyensúly · Curve → görbe (White Curve → fehérgörbe) · Lightmap → fénytérkép · White Reachability → kifehéredés mértéke (not "fehér elérhetősége")
 - Lens flare → lencse becsillanása (sub-settings "Becsillanás intenzitása / mérete / alakja", Anamorf becsillanás; Hiveko, 28 Nov) · Anamorphic → anamorf · Motion blur → mozgási elmosódás · Depth of field (DoF) →
-  mélységélesség (written out, never "DoF" or an abbreviation; Hiveko, 27 Nov) · Focus → fókusz · Blur → elmosódás (Distance Blur, "Dis. Blur" → távoli elmosódás, short "Táv.
+  mélységi életlenség (written out, never "DoF"; never mélységélesség, because a higher strength means less depth of field; Hiveko, 29 Nov evening) · Focus → fókusz · Blur → elmosódás (Distance Blur, "Dis. Blur" → távoli elmosódás, short "Táv.
   elmosódás") · Vignette → vinyetta · Chromatic aberration → kromatikus aberráció · Chromatic blur → kromatikus
   elmosódás · Panini Projection → Panini-vetítés · Render scale → megjelenítési arány
-- Materials → anyagok · Normals / normal map → felületi egyenetlenség, never "normál…" (Hiveko, 29 Nov) · Generated normals → generált felületi egyenetlenség (GN) · Coated textures →
+- Materials → anyagok · Normals / normal map → felületi egyenetlenség, never "normál…" (Hiveko, 29 Nov) · Generated normals → "Felületi egyenetlenség (GN)" on the button, "generált felületi egyenetlenség" in sentences · Coated textures →
   bevont textúrák · Parallax Occlusion Mapping → térbeli felületmélység (POM), sub-settings "POM …"; Generated Normals → generált felületi egyenetlenség (Hiveko, 28 Nov) · Roughness → érdesség ·
   Porosity → porozitás · Mirrorness → tükrösség
 - Emissive → világító (Emissive Flowers → világító virágok) · Emission → fénykibocsátás · Glowing → világító
@@ -69,7 +69,7 @@ Saturation → telítettség · Desaturation → színtelenítés ("Darkness Des
 - Waving → hullámzó everywhere: blocks, grass, leaves, plants, water, lava (Hullámzó fű, Hullámzó levelek,
   Hullámzó blokkok, Waving Textures → Hullámzó textúrák, Waving Speed → Hullámzás sebessége); never "lengő"
   or "mozgó" (Hiveko, 27 Nov). Only things that swing like a pendulum (lanterns, chains) "lengenek"
-- Water caustics → vízkausztika (the light pattern under water) · Refraction → fénytörés · Foam → hab ·
+- Water caustics → víz alatti fényjáték (the light pattern under water; never kausztika; Hiveko, 27 Nov) · Refraction → fénytörés · Foam → hab ·
   Underwater → víz alatti · Puddles → tócsák (Rain Puddles → esőtócsák)
 - Pixelated → pixeles · Pixelation → pixelesítés · Posterization → poszterizálás · Halftone → féltónus ·
   Scanline → képsor (képsorok) · Palette → paletta · Grayscale → szürkeárnyalatos · Monochrome / Monotone →

@@ -2581,7 +2581,7 @@ option.MOSS_TRANSPARENCY.comment=Mennyire látszik át alatta a blokk eredeti te
 option.MOSS_IN_CAVES=Moha helye
 value.MOSS_IN_CAVES.0=Csak buja barlangokban
 value.MOSS_IN_CAVES.1=Mindenhol
-value.MOSS_IN_CAVES.2=Kikapcsolva
+value.MOSS_IN_CAVES.2=KI
 option.MOSS_SIDE_INTENSITY=Moha a falakon
 option.MOSS_SIDE_INTENSITY.comment=Mennyire kúszik fel a réteg a blokkok oldalára. 0: csak a tetejükön.
 option.MOSS_NOISE_DISTANCE=Moharéteg távolsága
@@ -2602,8 +2602,8 @@ option.SAND_TRANSPARENCY=Homok átlátszósága
 option.SAND_TRANSPARENCY.comment=Mennyire látszik át alatta a blokk eredeti textúrája.
 option.SAND_IN_CAVES=Homok barlangokban
 option.SAND_IN_CAVES.comment=Kikapcsolva a homok csak ott jelenik meg, ahová besüt az ég, és a fényforrások közelében eltűnik.
-value.SAND_IN_CAVES.true=Bekapcsolva
-value.SAND_IN_CAVES.false=Kikapcsolva
+value.SAND_IN_CAVES.true=BE
+value.SAND_IN_CAVES.false=KI
 option.SAND_SIDE_INTENSITY=Homok a falakon
 option.SAND_SIDE_INTENSITY.comment=Mennyire kúszik fel a réteg a blokkok oldalára. 0: csak a tetejükön.
 option.SAND_NOISE_DISTANCE=Homokréteg távolsága
@@ -3066,7 +3066,7 @@ option.PHOTONICS_PIXELATED_SHADOWS=Pixeles árnyékok
 option.PHOTONICS_PIXELATED_SHADOWS.comment=Be- vagy kikapcsolja a pixeles árnyékokat a Photonics modban. §c[*]§r Ez a beállítás csak az Éles megvilágítási móddal működik.
 
 option.PHOTONICS_ALPHA_MODE=Átlátszósági mód
-option.PHOTONICS_ALPHA_MODE.comment=Azt adja meg, hogyan kezeli a Photonics az átlátszó blokkokat.\n\nNincs - Az átlátszó blokkok tömörnek számítanak\nBlokk - Az átlátszóság blokkonként érvényesül (§aMinimális hatás a teljesítményre)§r\nVoxel - Az átlátszóság voxelenként érvényesül (§cNAGY TELJESÍTMÉNYIGÉNY)§r
+option.PHOTONICS_ALPHA_MODE.comment=Azt adja meg, hogyan kezeli a Photonics az átlátszó blokkokat.\n\nNincs - Az átlátszó blokkok tömörnek számítanak\nBlokk - Az átlátszóság blokkonként érvényesül (§aMinimális teljesítményigény)§r\nVoxel - Az átlátszóság voxelenként érvényesül (§cNAGY TELJESÍTMÉNYIGÉNY)§r
 value.PHOTONICS_ALPHA_MODE.NONE=Nincs
 value.PHOTONICS_ALPHA_MODE.BLOCK=Blokk
 value.PHOTONICS_ALPHA_MODE.VOXEL=Voxel
@@ -3097,7 +3097,7 @@ option.PHOTONICS_RESTIR_SPATIAL_REUSE_SAMPLES.comment=Azt adja meg, hány mintá
 option.PHOTONICS_RESTIR_SPATIAL_REUSE_RADIUS=ReSTIR térbeli újrahaszn. sugara
 
 option.PHOTONICS_RESTIR_ACCUMULATION_FRAMES=ReSTIR halmozott képkockák
-option.PHOTONICS_RESTIR_ACCUMULATION_FRAMES.comment=A ReSTIR által halmozott képkockák legnagyobb száma. Alacsonyabb értéknél a megvilágítás gyorsabban reagál, de zajosabb lesz. \n\nNincs hatása a teljesítményre
+option.PHOTONICS_RESTIR_ACCUMULATION_FRAMES.comment=A ReSTIR által halmozott képkockák legnagyobb száma. Alacsonyabb értéknél a megvilágítás gyorsabban reagál, de zajosabb lesz. \n\nNincs teljesítményigénye
 
 option.PHOTONICS_RESTIR_DENOISER_PASSES=Zajszűrő menetei
 option.PHOTONICS_RESTIR_DENOISER_PASSES.comment=A ReSTIR zajszűrője által használt menetek száma\n\n§cNAGY TELJESÍTMÉNYIGÉNY
@@ -3115,7 +3115,7 @@ option.PHOTONICS_ENCHANTING_GLINT_STRENGTH=Elvarázsolt tárgyak fénye
 option.PHOTONICS_ENCHANTING_GLINT_STRENGTH.comment=Az elvarázsolt tárgyak által kibocsátott fény erősségét állítja Photonics megvilágítás mellett.
 
 option.PHOTONICS_HANDHELD_MODE=Kézi fényforrás módja
-option.PHOTONICS_HANDHELD_MODE.comment=Azt állítja be, hogyan jelennek meg a kézi fényforrások a Photonics modban.\n\nKi - A kézi fényforrásokat a Photonics egyáltalán nem jeleníti meg\nEgyetlen - A kézi fényforrások közül csak az egyik vet árnyékot\nKülön - Mindkét kézi fényforrás külön árnyékot vet\n\n§aMinimális hatás a teljesítményre
+option.PHOTONICS_HANDHELD_MODE.comment=Azt állítja be, hogyan jelennek meg a kézi fényforrások a Photonics modban.\n\nKi - A kézi fényforrásokat a Photonics egyáltalán nem jeleníti meg\nEgyetlen - A kézi fényforrások közül csak az egyik vet árnyékot\nKülön - Mindkét kézi fényforrás külön árnyékot vet\n\n§aMinimális teljesítményigény
 value.PHOTONICS_HANDHELD_MODE.0=KI
 value.PHOTONICS_HANDHELD_MODE.1=Külön
 value.PHOTONICS_HANDHELD_MODE.2=Egyetlen

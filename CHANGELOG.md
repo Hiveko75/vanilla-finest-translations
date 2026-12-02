@@ -10,6 +10,9 @@
 - **Hungarian, Simple Music Control:** "Egyenletes zeneválasztás" and its description.
 - **Raise Sound Limit Simplified:** its settings screen writes its texts into the code; the title and button
   ("RSLS beállításai") and the two limits are now translatable (hard-coded texts, 19 mods).
+- **Hungarian, Euphoria Patches:** "Homok barlangokban" and "Moha helye" show BE / KI like every other on/off value
+  (were "Bekapcsolva" / "Kikapcsolva"); the Photonics tooltips say "Minimális teljesítményigény" and "Nincs
+  teljesítményigénye", like the "NAGY TELJESÍTMÉNYIGÉNY" next to them.
 - **Axiom:** the chat message "The Editor UI keybind has conflicts: " is translated again (Axiom writes it with
   a space at the end, so the text table didn't match it).
 

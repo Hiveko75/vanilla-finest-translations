@@ -15,12 +15,12 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Atmospheric fog / Cave fog | Légköri köd / Barlangi köd |
 | Light shafts, god rays | Fénynyalábok |
 | End / Ender / Overworld beams | End-sugarak / Ender-sugarak / Éjszakai sugarak (Hiveko, 30 Nov: not "Felszíni", they are night-sky beams) |
-| Volumetric / Volumetrics (menu) | Volumetrikus / Volumetrikus hatások (not "volumetrika", not "effekt") |
+| Volumetric / Volumetrics (menu) | Térfogati / Térfogati hatások (Hiveko, 29 Nov evening; was volumetrikus; not "volumetrika", not "effekt") |
 | Real-time shadows / Shadow distance | Valós idejű árnyékok / Árnyéktávolság |
 | Shadowmap | Árnyéktérkép |
 | Edge Shadow (SSAO) | Élárnyékolás (SSAO) |
 | Ambient occlusion | Környezeti árnyékolás |
-| Reflections / World-space / Screen-space | Tükröződések / Térbeli / Képernyőalapú |
+| Reflections / World-space / Screen-space | Tükröződések / Térbeli / Képalapú (Hiveko, 29 Nov evening; was képernyőalapú) |
 | Anti-aliasing | Élsimítás (FXAA switch: Gyors élsimítás (FXAA)) |
 | Texture filtering / Sharpening | Textúraszűrés / Élesítés (Képélesítés) |
 | Temporal filtering / smoothing / jitter | Időbeli szűrés / simítás / szórás (jitter = szórás everywhere) |
@@ -32,9 +32,9 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Exposure / Auto exposure | Expozíció / Autoexpozíció |
 | Color grading / Color balance | Színkorrekció / Színegyensúly |
 | Color channel / Channel mixer | Színcsatorna / Színcsatorna-keverő |
-| Desaturation | Színtelenítés (Darkness Desaturation: Színtelenítés sötétben, Desaturation During Rain: Színtelenítés esőben; in tooltips "nincs színtelenítés"; not fakítás, not "színtelítettség csökkentése", which reads the wrong way round) |
+| Desaturation | Színhalványítás (Hiveko, 29 Nov evening; was színtelenítés; in tooltips "nincs színhalványítás"; not fakítás, not "színtelítettség csökkentése", which reads the wrong way round) |
 | Lens flare | Lencse becsillanása (sub-settings: Becsillanás …) |
-| Motion blur / Depth of field (DoF) | Mozgási elmosódás / Mélységélesség (written out, no abbreviation) |
+| Motion blur / Depth of field (DoF) | Mozgási elmosódás / Mélységi életlenség (written out, no abbreviation; not mélységélesség, Hiveko, 29 Nov evening) |
 | Vignette / Chromatic aberration | Vinyetta / Kromatikus aberráció |
 | Film grain | Filmszemcsézettség |
 | Specular (texture) | Tükröződés (forráscsomag) on the setting; "tükröződési textúra (specular)" in tooltips, "anyagtextúra (specular)" where it is about glow or light passing through |
@@ -75,7 +75,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Bloom | Ragyogás ("Ragyogás erőssége", "Ragyogás simasága"); the main switch "Ragyogás (Bloom)"; Bloomy Fog "Ragyogás ködben", underwater "Ragyogás víz alatt" (no fog under water) |
 | Skylight | Az égbolt fénye (never "égfény"); "Skylight Subsurface Scatter": SSS az égbolt fényéből, "Blocklight Subsurface Scatter": SSS a blokkok fényéből; the term is "Fény átszűrődése (SSS)" (Subsurface Scattering; not "felszín alatti szóródás") |
 | Multiplier, Factor | No "szorzó": what it changes, e.g. Bloom erőssége, Nap mérete, Felhők sebessége, Felhők – vörös, Expozíció |
-| Default | Alapértelmezett (long on value buttons: "Alap" would fit better) |
+| Default | Alap on buttons and values, "(alap)" after a value (Hiveko, 30 Nov); "alapértelmezett" only inside sentences |
 | Auto / AUTO (value) | Automatikus |
 | Wave Strength / Size / Speed (water) | Hullámerősség / Hullámméret / Hullámsebesség; waving plants: Hullámzás erőssége / mérete / sebessége |
 | Noise (a pattern on a surface: snow, moss, sand, lava) | Mintázat ("Mintázat intenzitása"); image noise stays "zaj" |
