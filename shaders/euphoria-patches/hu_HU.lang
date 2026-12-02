@@ -1488,8 +1488,8 @@ screen.MODDED_SKYBOX_SETTINGS.comment=Az égboltot módosító modokkal kapcsola
 option.DAYLIGHT_CYCLE_FROZEN=Megállított napszakváltás
 option.DAYLIGHT_CYCLE_FROZEN.comment=Kikapcsolja azt, hogy a felhők, a sarki fény, a víz alatti fényjáték és más hatások akkor is maguktól mozogjanak, amikor a doDaylightCycle/advance_time játékszabály ki van kapcsolva. Ha ez be van kapcsolva, ezek animációja megáll.
 
-option.SMOOTH_WORLD_ANIMATIONS=Sima világanimációk
-option.SMOOTH_WORLD_ANIMATIONS.comment=Sima animációt kapcsol be a felhőkön, a csillagokon és minden máson, amikor parancsokkal ugrasz az időben.
+option.SMOOTH_WORLD_ANIMATIONS=Animált időugrás
+option.SMOOTH_WORLD_ANIMATIONS.comment=Ha paranccsal átállítod az időt, a felhők, a csillagok és a többi animált effekt nem ugrik egyből az új helyzetébe, hanem gyorsan odamozog, mintha felpörgetnéd az időt.
 
 option.AURORA_COLOR_PRESET=Sarki fény színsémája
 option.AURORA_COLOR_PRESET.comment=Válassz az alapértelmezett kinézet/egyéni színű sarki fény, a változó színű sarki fény (ennél a szín minden Minecraft-napon/-hónapban más) és a színsémák közül. Vagy ott a sima napi változat, amelynek a színe az éjszaka folyamán fokozatosan változik.

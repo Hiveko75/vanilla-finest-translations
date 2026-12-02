@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Hungarian, Euphoria Patches: Smooth World Animations is now "Animált időugrás", and its description says what it
+  does: after a time command, the clouds, stars and other effects move quickly to their new place instead of jumping.
+
 ## 1.0.0
 
 First version of **Vanilla Finest Translations**, for Minecraft 26.3, 26.2, 26.1.2, 1.21.11 and 1.21.1.
