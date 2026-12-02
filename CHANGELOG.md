@@ -6,6 +6,8 @@
   does: after a time command, the clouds, stars and other effects move quickly to their new place instead of jumping.
 - Hungarian, Euphoria Patches: Frozen Daylight Cycle is now "Megálló animációk" (it sounded as if it stopped the day
   cycle), and its description says when the clouds, aurora and caustics stop.
+- Hungarian, Euphoria Patches: the Pixelated Shadows Mode tooltip says what Automatikus and Kézi do, and that the
+  option also sets the pixel grid of Pixeles blokkfény.
 
 ## 1.0.0
 

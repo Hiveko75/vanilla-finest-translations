@@ -3208,7 +3208,7 @@ value.MCWIND_NETHER_FOG.1=BE
 option.MCWIND_NETHER_FOG.comment=Az Alvilág viharát és páráját a rögzített irányú mozgás helyett a WindLink szélmezője hajtja. §e[*]§r Ez a beállítás csak akkor működik, ha a WindLink telepítve van.
 
 option.PIXELATED_SHADOWS_MODE=Pixeles árnyékok módja
-option.PIXELATED_SHADOWS_MODE.comment=Azt állítja be, hogyan jelennek meg a pixeles árnyékok. Az Automatikus az alapértelmezett, és a legtöbb esetben a legjobb; a kézi felbontásokat csak akkor használd, ha a használt forráscsomagok textúrafelbontása eltér egymástól. §e[*]§r Ehhez a beállításhoz be kell kapcsolni a pixeles árnyékokat
+option.PIXELATED_SHADOWS_MODE.comment=Azt állítja be, mekkorák a pixeles árnyékok és a pixeles blokkfény pixelei. Automatikus: minden blokkon a saját textúrája pixeleihez igazodnak. Kézi: a textúráktól függetlenül minden blokkon ugyanakkora rácsot használ (16x = blokkonként 16 pixel, mint a vanilla textúrák). A kézi értékeket akkor érdemes választani, ha különböző felbontású forráscsomagokat használsz együtt. §e[*]§r Csak bekapcsolt pixeles árnyékokkal vagy pixeles blokkfénnyel működik.
 value.PIXELATED_SHADOWS_MODE.0=Automatikus
 value.PIXELATED_SHADOWS_MODE.8=Kézi 8x
 value.PIXELATED_SHADOWS_MODE.16=Kézi 16x
