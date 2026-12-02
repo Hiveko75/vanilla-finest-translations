@@ -920,6 +920,17 @@
         "If you encounter any issues related to the above, please contact your server administrator": "contact_admin",
         "The server has limited the maximum script brush size to 1000": "script_brush_limit"
       }
+    },
+    "rsls": {
+      "mod": "rsls",
+      "classes": [
+        "com.ishland.fabric.rsls.common.cloth_config.ConfigScreenUtils"
+      ],
+      "texts": {
+        "RSLS Config": "config",
+        "Total sound limit": "max_sources",
+        "Streaming sound limit": "max_streaming"
+      }
     }
   }
 }

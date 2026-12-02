@@ -69,7 +69,9 @@ import org.spongepowered.asm.mixin.Mixin;
         "com.moulberry.axiom.editor.windows.MainMenuBar",
         "com.moulberry.axiom.editor.windows.clipboard.BlueprintBrowserWindow",
         "com.moulberry.axiom.restrictions.ClientRestrictions",
-        "com.moulberry.axiom.tools.script_brush.ScriptBrushTool"
+        "com.moulberry.axiom.tools.script_brush.ScriptBrushTool",
+        // Raise Sound Limit Simplified 1.4 (its Cloth Config settings screen and the button that opens it)
+        "com.ishland.fabric.rsls.common.cloth_config.ConfigScreenUtils"
 }, priority = 2000, remap = false)
 public abstract class HardcodedTextsMixin {
 }

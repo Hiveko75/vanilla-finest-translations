@@ -1023,5 +1023,8 @@
   "vanilla-finest-translations.axiom.no_block_entity_data": "A szerver nem engedi a blokkentitások adatainak lekérését. Egyes blokkentitások talán nem másolhatók!",
   "vanilla-finest-translations.axiom.no_chunk_data": "A szerver nem engedi a chunkadatok lekérését. A látótávolságon kívül nem tudsz szerkeszteni, és egyes blokkentitások talán nem másolhatók!",
   "vanilla-finest-translations.axiom.contact_admin": "Ha a fentiekkel kapcsolatban gondod akad, fordulj a szerver adminisztrátorához",
-  "vanilla-finest-translations.axiom.script_brush_limit": "A szerver 1000-ben korlátozta a szkriptecset legnagyobb méretét"
+  "vanilla-finest-translations.axiom.script_brush_limit": "A szerver 1000-ben korlátozta a szkriptecset legnagyobb méretét",
+  "vanilla-finest-translations.rsls.config": "RSLS beállításai",
+  "vanilla-finest-translations.rsls.max_sources": "Összes hang korlátja",
+  "vanilla-finest-translations.rsls.max_streaming": "Streamelt hangok korlátja"
 }

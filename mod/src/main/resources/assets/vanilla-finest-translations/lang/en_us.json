@@ -1023,5 +1023,8 @@
   "vanilla-finest-translations.axiom.no_block_entity_data": "Server does not allow requesting block entity data. Some block entities might not be copyable!",
   "vanilla-finest-translations.axiom.no_chunk_data": "Server does not allow requesting chunk data. Editing outside render distance will not work and some block entities might not be copyable!",
   "vanilla-finest-translations.axiom.contact_admin": "If you encounter any issues related to the above, please contact your server administrator",
-  "vanilla-finest-translations.axiom.script_brush_limit": "The server has limited the maximum script brush size to 1000"
+  "vanilla-finest-translations.axiom.script_brush_limit": "The server has limited the maximum script brush size to 1000",
+  "vanilla-finest-translations.rsls.config": "RSLS Config",
+  "vanilla-finest-translations.rsls.max_sources": "Total sound limit",
+  "vanilla-finest-translations.rsls.max_streaming": "Streaming sound limit"
 }

@@ -8,6 +8,8 @@
 - **Hungarian, Voxy server side:** the map fill ("Térkép kitöltése") and its messages, and the newer status and
   settings-file messages (35 texts).
 - **Hungarian, Simple Music Control:** "Egyenletes zeneválasztás" and its description.
+- **Raise Sound Limit Simplified:** its settings screen writes its texts into the code; the title and button
+  ("RSLS beállításai") and the two limits are now translatable (hard-coded texts, 19 mods).
 - **Axiom:** the chat message "The Editor UI keybind has conflicts: " is translated again (Axiom writes it with
   a space at the end, so the text table didn't match it).
 
