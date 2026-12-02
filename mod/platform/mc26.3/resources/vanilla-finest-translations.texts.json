@@ -889,7 +889,7 @@
         "Tip: Access the Axiom config by running /axiomconfig": "tip_config",
         "Tip: Access the Axiom context menu by holding [": "tip_context_menu",
         "Tip: Access the Axiom Editor UI by pressing [": "tip_editor_ui",
-        "The Editor UI keybind has conflicts:": "editor_keybind_conflicts",
+        "The Editor UI keybind has conflicts: ": "editor_keybind_conflicts",
         "Compressed size is >2GB": "compressed_too_big",
         "Please update the server to Axiom 6.x+": "server_update",
         "Server didn't send Axiom handshake": "no_handshake",

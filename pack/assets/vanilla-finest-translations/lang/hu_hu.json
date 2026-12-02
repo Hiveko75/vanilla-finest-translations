@@ -994,7 +994,7 @@
   "vanilla-finest-translations.axiom.tip_config": "Tipp: az Axiom beállításait a /axiomconfig paranccsal nyithatod meg",
   "vanilla-finest-translations.axiom.tip_context_menu": "Tipp: az Axiom helyi menüjét ennek nyomva tartásával nyithatod meg: [",
   "vanilla-finest-translations.axiom.tip_editor_ui": "Tipp: az Axiom szerkesztőfelületét ezzel nyithatod meg: [",
-  "vanilla-finest-translations.axiom.editor_keybind_conflicts": "A szerkesztőfelület billentyűje ütközik ezekkel:",
+  "vanilla-finest-translations.axiom.editor_keybind_conflicts": "A szerkesztőfelület billentyűje ütközik ezekkel: ",
   "vanilla-finest-translations.axiom.compressed_too_big": "A tömörített méret nagyobb 2 GB-nál",
   "vanilla-finest-translations.axiom.server_update": "Frissítsd a szervert Axiom 6.x vagy újabb verzióra",
   "vanilla-finest-translations.axiom.no_handshake": "A szerver nem küldött Axiom-kézfogást",

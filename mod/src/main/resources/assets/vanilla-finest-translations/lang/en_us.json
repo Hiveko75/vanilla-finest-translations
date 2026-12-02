@@ -994,7 +994,7 @@
   "vanilla-finest-translations.axiom.tip_config": "Tip: Access the Axiom config by running /axiomconfig",
   "vanilla-finest-translations.axiom.tip_context_menu": "Tip: Access the Axiom context menu by holding [",
   "vanilla-finest-translations.axiom.tip_editor_ui": "Tip: Access the Axiom Editor UI by pressing [",
-  "vanilla-finest-translations.axiom.editor_keybind_conflicts": "The Editor UI keybind has conflicts:",
+  "vanilla-finest-translations.axiom.editor_keybind_conflicts": "The Editor UI keybind has conflicts: ",
   "vanilla-finest-translations.axiom.compressed_too_big": "Compressed size is >2GB",
   "vanilla-finest-translations.axiom.server_update": "Please update the server to Axiom 6.x+",
   "vanilla-finest-translations.axiom.no_handshake": "Server didn't send Axiom handshake",

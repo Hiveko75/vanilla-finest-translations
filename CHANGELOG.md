@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased
+
+- **Hungarian, Salt's Anti-Aliasing:** the whole settings screen (modes, sliders, advanced settings, DLSS setup;
+  218 texts). Anti-aliasing is "élsimítás", upscaling "felskálázás", sharpening "élesítés"; DLSS/FSR mode names
+  stay as they are.
+- **Hungarian, Voxy server side:** the map fill ("Térkép kitöltése") and its messages, and the newer status and
+  settings-file messages (35 texts).
+- **Hungarian, Simple Music Control:** "Egyenletes zeneválasztás" and its description.
+- **Axiom:** the chat message "The Editor UI keybind has conflicts: " is translated again (Axiom writes it with
+  a space at the end, so the text table didn't match it).
+
 ## 1.0.2
 
 - **Hungarian, Euphoria Patches:** "Az End központjának fénye" (was "End közepének fénye"), also in the option's

@@ -106,5 +106,7 @@
   "simple_music_control.config.widgetPosition.TOP_RIGHT": "Jobb felső",
   "simple_music_control.config.widgetPosition.BOTTOM_LEFT": "Bal alsó",
   "simple_music_control.config.widgetPosition.BOTTOM_RIGHT": "Jobb alsó",
-  "simple_music_control.config.seconds": "%s másodperc"
+  "simple_music_control.config.seconds": "%s másodperc",
+  "simple_music_control.config.equalizeMusicWeights": "Egyenletes zeneválasztás",
+  "simple_music_control.config.equalizeMusicWeights.desc": "Minden zeneszám ugyanakkora eséllyel szólal meg. A vanilla a legújabb számoknak nagyobb esélyt ad, ezért a régebbiek ritkán szólnak."
 }
