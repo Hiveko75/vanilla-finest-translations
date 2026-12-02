@@ -22,7 +22,7 @@ nothing and the log says why.
 
 | Module | Minecraft | What it does |
 |---|---|---|
-| Hard-coded texts | 26.3 | Texts that mods write into their code become translatable, as `vanilla-finest-translations.<mod>.<name>` (about 730 texts of 19 mods: Screenshot Gallery, Better Advancements, Axiom's chat messages, Debugify, EMF Compat, Key Overlay, Mouse Tweaks…). The list is `vanilla-finest-translations.texts.json`; a text that isn't in it is left alone. |
+| Hard-coded texts | 26.3 | Texts that mods write into their code become translatable, as `vanilla-finest-translations.<mod>.<name>` (about 880 texts of 36 mods: Screenshot Gallery, Better Advancements, Axiom's messages and screens, Debugify, EMF Compat, Key Overlay, Mouse Tweaks, Iris, Atmospherics…). The list is `vanilla-finest-translations.texts.json`; a text that isn't in it is left alone. |
 | Data pack texts | 26.3 | Plain advancement titles and descriptions, chat messages, action bar texts and titles from data packs can be translated: each plain part is looked up as `vanilla-finest-translations.dp.<the exact English text>`. |
 | Shader menus | 26.3, Iris 1.11 | A shader pack's settings menu takes missing texts from resource packs (`assets/vanilla-finest-translations/shader_lang/`), without opening or changing the shader pack. With Iris 1.11.7, resource packs' Iris texts win over Iris' own language file again. |
 | Extreme Sound Muffler | 26.3 | Its block and sound lists use the game's language. |
@@ -89,6 +89,10 @@ Screenshot Gallery (the gallery, its menus, messages and settings), Better Advan
 Head Tracker's compass letters (É, K, D, Ny), Cloth Config's "Érték:" and "Keresés...", macOS Input Fixes'
 options on the Mouse Settings screen, Better Happy Ghast Controls' settings screen, Debugify's bug titles,
 the option values on Cherished Worlds' settings screen, Axiom's chat messages and MiniHUD's day ("1. nap").
+Also Axiom's introduction, its colour and gradient tabs, marker and display entity screens and key hints, and the
+smaller texts of 17 more mods: the Iris page in Video Settings and its Vulkan warning, Sodium's "Inkább Vulkan", the
+colour messages of Atmospherics, and a few texts each of Resourceful Config, YetAnotherConfigLib, More Culling,
+Schematic Preview, Skyboxify, Lumina, Elytra Trails and others.
 
 Resource packs with their own Hungarian (Sodium Translations, Brewing Guide) are left to them; the packs that only add icons to vanilla names (Blob's Ench Icons, Enhanced Banner
 Tooltip) are not copied, because their icons need the pack's own font.

@@ -192,11 +192,13 @@
       "classes": [
         "me.shedaniel.clothconfig2.gui.entries.IntegerSliderEntry",
         "me.shedaniel.clothconfig2.gui.entries.LongSliderEntry",
-        "me.shedaniel.clothconfig2.gui.widget.SearchFieldEntry"
+        "me.shedaniel.clothconfig2.gui.widget.SearchFieldEntry",
+        "me.shedaniel.clothconfig2.gui.entries.DropdownBoxEntry$DefaultSelectionTopCellElement"
       ],
       "texts": {
         "Value: %d": "value",
-        "Search...": "search"
+        "Search...": "search",
+        "Invalid Value!": "invalid_value"
       }
     },
     "ghastcontrols": {
@@ -883,7 +885,10 @@
         "com.moulberry.axiom.editor.windows.MainMenuBar",
         "com.moulberry.axiom.editor.windows.clipboard.BlueprintBrowserWindow",
         "com.moulberry.axiom.restrictions.ClientRestrictions",
-        "com.moulberry.axiom.tools.script_brush.ScriptBrushTool"
+        "com.moulberry.axiom.tools.script_brush.ScriptBrushTool",
+        "com.moulberry.axiom.GeneralGameFeatures",
+        "com.moulberry.axiom.buildertools.SmearBuilderTool",
+        "com.moulberry.axiom.tools.floodfill.FloodfillTool"
       ],
       "texts": {
         "Tip: Access the Axiom config by running /axiomconfig": "tip_config",
@@ -918,7 +923,117 @@
         "Server does not allow requesting block entity data. Some block entities might not be copyable!": "no_block_entity_data",
         "Server does not allow requesting chunk data. Editing outside render distance will not work and some block entities might not be copyable!": "no_chunk_data",
         "If you encounter any issues related to the above, please contact your server administrator": "contact_admin",
-        "The server has limited the maximum script brush size to 1000": "script_brush_limit"
+        "The server has limited the maximum script brush size to 1000": "script_brush_limit",
+        "Enabled rotational symmetry": "rotational_symmetry_on",
+        "Disabled rotational symmetry": "rotational_symmetry_off",
+        "Enabled %s symmetry": "axis_symmetry_on",
+        "Disabled %s symmetry": "axis_symmetry_off",
+        "Switched to hotbar %s": "switched_hotbar",
+        "Smear Offset: ": "smear_offset",
+        "Set fly speed to: ": "fly_speed_set",
+        "No leak detected, area is fully enclosed": "no_leak",
+        "Leak found, but path couldn't be retraced": "leak_no_path",
+        "Leak found, path shown": "leak_path_shown",
+        "Right Click to place with rotation (90° snapping)": "place_rotated_90",
+        "Sneak+Right Click to place with rotation (1° snapping)": "place_rotated_1",
+        "Rotation: ": "hud_rotation",
+        "Scale: ": "hud_scale",
+        "Size: ": "hud_size",
+        "Position: ": "hud_position",
+        "Unnamed Marker": "unnamed_marker",
+        "RMB - Edit/Move": "hint_edit_move",
+        "Scroll - Nudge": "hint_nudge",
+        "Hold Ctrl - Scale All": "hint_scale_all",
+        "Hold Ctrl - Inc Snapping": "hint_more_snapping",
+        "Hold Shift - No Snapping": "hint_no_snapping",
+        "%s - Copy": "hint_copy",
+        "Delete - Remove": "hint_remove",
+        "Ctrl+Z/Y - Undo/Redo": "hint_undo_redo",
+        "Ctrl+Z - Undo": "hint_undo",
+        "Ctrl+Y - Redo": "hint_redo"
+      }
+    },
+    "axiom-screens": {
+      "mod": "axiom",
+      "classes": [
+        "com.moulberry.axiom.screen.AxiomIntroductionScreen",
+        "com.moulberry.axiom.screen.CreativeColourScreen",
+        "com.moulberry.axiom.screen.CreativeGradientScreen",
+        "com.moulberry.axiom.screen.EditDisplayEntityScreen",
+        "com.moulberry.axiom.screen.EditMarkerScreen",
+        "com.moulberry.axiom.screen.SwitchBuilderToolScreen",
+        "com.moulberry.axiom.screen.SwitchHotbarScreen"
+      ],
+      "texts": {
+        "Welcome to Axiom": "intro_title",
+        "Builder Mode": "builder_mode",
+        "Editor Mode": "editor_mode",
+        "Builder Tools": "builder_tools",
+        "It seems like this is your first time...\n\n": "intro_first_time",
+        "To access the ": "intro_menu_before",
+        " menu, hold ": "intro_menu_after",
+        "To open/close the ": "intro_editor_before",
+        ", press ": "intro_editor_after",
+        "To view this introduction again, run ": "intro_again",
+        "To view Axiom's web documentation, run ": "intro_web_docs",
+        "To open Axiom's config documentation, run ": "intro_config_docs",
+        "Would you like to run through a quick introduction?": "intro_question",
+        "These tools are simple and are intended to ease structural/small scale building where use of the more powerful ": "intro_tools_before",
+        " is too slow\n\n": "intro_tools_after",
+        "To start using the tools, scroll to the 10th slot or press ": "intro_tool_slot",
+        "To swap to a different tool, hold ": "intro_swap_before",
+        " and scroll": "intro_swap_after",
+        "Would you like to try Enhanced Flight?\n": "intro_flight_question",
+        "Enhanced Flight changes flight direction to be 3D and removes momentum\n": "intro_flight_info",
+        "You can always adjust the flight settings in the ": "intro_flight_before",
+        " toolbox later": "intro_flight_after",
+        "Enhanced": "intro_enhanced",
+        " default keybinds\n\n": "intro_keybinds_title",
+        "Would you like to use the default Axiom keybinds or Blender-like keybinds?\n": "intro_keybinds_question",
+        "You can always adjust the keybinds later in the ": "intro_keybinds_before",
+        " through Help > Keybinds": "intro_keybinds_after",
+        "Axiom Default": "keybinds_axiom",
+        "Blender-like": "keybinds_blender",
+        "That's it for this short introduction!": "intro_end",
+        "I hope you enjoy using Axiom\n\n": "intro_enjoy",
+        "[Enabled]": "flag_on",
+        "[Disabled]": "flag_off",
+        "Full Cube": "full_cube",
+        "Must be a full 1x1x1 cube": "full_cube_info",
+        "Solid": "solid",
+        "Must be collidable": "solid_info",
+        "Opaque": "opaque",
+        "Must not be transparent": "opaque_info",
+        "Same Texture": "same_texture",
+        "Must have the same texture on all sides": "same_texture_info",
+        "Refresh (32) (Max)": "refresh_max",
+        "Refresh": "refresh",
+        "Refresh (%s)": "refresh_count",
+        "Left Click - Next Block": "next_block",
+        "Right Click - Previous Block": "previous_block",
+        "Copy to Hotbar": "copy_to_hotbar",
+        "Export to Editor Gradient Painter": "export_gradient_painter",
+        "Export to Editor Gradient Brush": "export_gradient_brush",
+        "Translation (Offset)": "translation",
+        "Left Rotation (Quaternion)": "left_rotation",
+        "Scale": "scale",
+        "Right Rotation (Quaternion)": "right_rotation",
+        "Marker Entity (%s)": "marker_title",
+        "Name": "name",
+        "Set Yaw": "set_yaw",
+        "Set Pitch": "set_pitch",
+        "Box": "box",
+        "Region": "region",
+        "NBT Data": "nbt_data",
+        "%s at position %s": "nbt_error",
+        "Switch Tool": "switch_tool",
+        "Copy Air": "copy_air",
+        "Copy Entities": "copy_entities",
+        "Keep Existing": "keep_existing",
+        "Switch Toolbar": "switch_toolbar",
+        "Axiom Update Available!": "update_available",
+        "This capability has been disabled by the server": "capability_disabled",
+        "Page %s": "page"
       }
     },
     "rsls": {
@@ -929,7 +1044,206 @@
       "texts": {
         "RSLS Config": "config",
         "Total sound limit": "max_sources",
-        "Streaming sound limit": "max_streaming"
+        "Streaming sound limit": "max_streaming",
+        "Settings": "settings"
+      }
+    },
+    "atmospherics": {
+      "mod": "atmospherics",
+      "classes": [
+        "com.beash.atmospherics.screen.FogConfigScreen$BulkApplyScreen",
+        "com.beash.atmospherics.screen.FogConfigScreen$BulkCopyOptionsScreen",
+        "com.beash.atmospherics.screen.HazeConfigScreen",
+        "com.beash.atmospherics.screen.NightFogScreen",
+        "com.beash.atmospherics.screen.NightHazeScreen",
+        "com.beash.atmospherics.screen.SkyConfigScreen"
+      ],
+      "texts": {
+        " [ON]": "on",
+        " [OFF]": "off",
+        "Copied": "copied",
+        "Invalid color": "invalid_color",
+        "Pasted": "pasted",
+        "Color selected": "color_selected",
+        "Color saved": "color_saved"
+      }
+    },
+    "betterclouds": {
+      "mod": "betterclouds",
+      "classes": [
+        "com.qendolin.betterclouds.config.gui.NoisePresetGUI"
+      ],
+      "texts": {
+        "%s §7(§obuilt-in§r§7)§r": "built_in"
+      }
+    },
+    "creativecore": {
+      "mod": "creativecore",
+      "classes": [
+        "team.creative.creativecore.common.util.ingredient.GuiCreativeIngredientHandler$4"
+      ],
+      "texts": {
+        "Nothing to select": "nothing_to_select"
+      }
+    },
+    "detailab": {
+      "mod": "detailabreconst",
+      "classes": [
+        "com.redlimerl.detailab.screen.OptionsScreen",
+        "com.redlimerl.detailab.screen.TextInputScreen"
+      ],
+      "texts": {
+        "HUD Scale": "hud_scale",
+        "HUD X Offset": "hud_offset_x",
+        "HUD Y Offset": "hud_offset_y",
+        "X Offset": "offset_x",
+        "Y Offset": "offset_y",
+        "Enter a number (positive or negative)": "enter_number"
+      }
+    },
+    "eclipseui": {
+      "mod": "eclipseui",
+      "classes": [
+        "dev.eclipseui.impl.ConfigScreenBuilderImpl",
+        "dev.eclipseui.impl.ConfigScreenBuilderImpl$CategoryBuilderImpl"
+      ],
+      "texts": {
+        "Configuration": "configuration",
+        "Category": "category"
+      }
+    },
+    "elytratrails": {
+      "mod": "elytratrails",
+      "classes": [
+        "dbrighthd.elytratrails.ElytraTrailsKeybind"
+      ],
+      "texts": {
+        "Toggled Elytra Contrails ": "toggled",
+        "ON": "on",
+        "OFF": "off"
+      }
+    },
+    "immersive-storms": {
+      "mod": "immersive-storms",
+      "classes": [
+        "com.thedeathlycow.immersive.storms.ImmersiveStormsModMenu"
+      ],
+      "texts": {
+        "Immersive Storms Test": "title"
+      }
+    },
+    "iris": {
+      "mod": "iris",
+      "classes": [
+        "net.irisshaders.iris.compat.sodium.config.IrisConfig",
+        "net.irisshaders.iris.gui.element.ShaderPackSelectionList"
+      ],
+      "texts": {
+        "Settings": "settings",
+        "Packs": "packs",
+        "None": "none",
+        "This option is not relevant when a shader pack is active.": "not_relevant",
+        " (RGSS is not usable with shaders on.)": "rgss",
+        "Setting the backend to Vulkan will remove your ability to use shaders.\nWould you like to proceed?": "vulkan_warning",
+        "Download Shaders": "download"
+      }
+    },
+    "lambdynlights": {
+      "mod": "lambdynlights",
+      "classes": [
+        "dev.lambdaurora.lambdynlights.gui.SettingsScreen$TabContext"
+      ],
+      "texts": {
+        "Search": "search"
+      }
+    },
+    "lumina": {
+      "mod": "lumina",
+      "classes": [
+        "com.barce.client.LuminaClient"
+      ],
+      "texts": {
+        "Fullbright ": "fullbright",
+        "ON": "on",
+        "OFF": "off"
+      }
+    },
+    "moreculling": {
+      "mod": "moreculling",
+      "classes": [
+        "ca.fxco.moreculling.config.cloth.DynamicFloatSliderEntry",
+        "ca.fxco.moreculling.config.cloth.DynamicIntSliderEntry"
+      ],
+      "texts": {
+        "Value: %3.1f": "value_decimal",
+        "Value: %d": "value"
+      }
+    },
+    "resourcefulconfig": {
+      "mod": "resourcefulconfig",
+      "classes": [
+        "com.teamresourceful.resourcefulconfig.client.components.CustomLinkModal",
+        "com.teamresourceful.resourcefulconfig.client.components.options.Options",
+        "com.teamresourceful.resourcefulconfig.client.components.options.misc.draggable.DraggableItem",
+        "com.teamresourceful.resourcefulconfig.client.components.options.types.KeybindOptionWidget"
+      ],
+      "texts": {
+        "Open Link": "open_link",
+        "Do you want to open this link?": "open_link_question",
+        "Select": "select",
+        "Remove": "remove",
+        "None": "none"
+      }
+    },
+    "schematicpreview": {
+      "mod": "schematicpreview",
+      "classes": [
+        "ru.dimaskama.schematicpreview.gui.widget.SchematicPreviewWidget"
+      ],
+      "texts": {
+        "Loading preview...": "loading",
+        "Building terrain...": "building",
+        "Too big": "too_big",
+        "Preview load failed": "failed"
+      }
+    },
+    "skyboxify": {
+      "mod": "skyboxify",
+      "classes": [
+        "btw.lowercase.skyboxify.screen.SkyboxListScreen"
+      ],
+      "texts": {
+        "%s Total Skyboxes": "total",
+        "No skies enabled...": "none_enabled"
+      }
+    },
+    "sodium": {
+      "mod": "sodium",
+      "classes": [
+        "net.caffeinemc.mods.sodium.client.gui.SodiumConfigBuilder"
+      ],
+      "texts": {
+        "Prefer Vulkan": "prefer_vulkan"
+      }
+    },
+    "sound_physics_remastered": {
+      "mod": "sound_physics_remastered",
+      "classes": [
+        "com.sonicether.soundphysics.config.blocksound.BlockSoundTypeDefinition",
+        "com.sonicether.soundphysics.config.blocksound.BlockTagDefinition"
+      ],
+      "texts": {
+        " (Sound Type)": "sound_type",
+        " (Block Tag)": "block_tag"
+      }
+    },
+    "yacl": {
+      "mod": "yet_another_config_lib_v3",
+      "classes": [
+        "dev.isxander.yacl3.gui.controllers.string.StringControllerElement"
+      ],
+      "texts": {
+        "Click to type...": "click_to_type"
       }
     }
   }

@@ -10,6 +10,14 @@
 - **Hungarian, Simple Music Control:** "Egyenletes zeneválasztás" and its description.
 - **Raise Sound Limit Simplified:** its settings screen writes its texts into the code; the title and button
   ("RSLS beállításai") and the two limits are now translatable (hard-coded texts, 19 mods).
+- **Hard-coded texts, 147 more:** the English that mods write into their code and that shows in normal play.
+  Axiom: the introduction screen, the colour and gradient tabs of the creative menu, the display and marker entity
+  screens with the values and key hints shown while moving them, tool and toolbar switching, its toasts and overlay
+  messages. Iris: its page in Video Settings, the Vulkan warning, "Download Shaders". Sodium: "Prefer Vulkan"
+  ("Inkább Vulkan", as in vanilla). Smaller ones in Atmospherics, Resourceful Config, YetAnotherConfigLib, Cloth
+  Config, More Culling, Schematic Preview, Skyboxify, Detail Armor Bar, Elytra Trails, Lumina, Sound Physics
+  Remastered, LambDynamicLights, Better Clouds, CreativeCore, EclipseUI, Immersive Storms and RSLS. All are in
+  Hungarian. The table now covers 36 mods.
 - **Hungarian, Euphoria Patches:** "Homok barlangokban" and "Moha helye" show BE / KI like every other on/off value
   (were "Bekapcsolva" / "Kikapcsolva"); the Photonics tooltips say "Minimális teljesítményigény" and "Nincs
   teljesítményigénye", like the "NAGY TELJESÍTMÉNYIGÉNY" next to them.
