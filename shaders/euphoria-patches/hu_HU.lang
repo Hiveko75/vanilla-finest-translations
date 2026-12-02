@@ -1485,8 +1485,8 @@ screen.MCWIND_SETTINGS.comment=Beállítások, amelyek csak akkor működnek, ha
 screen.MODDED_SKYBOX_SETTINGS=Skybox
 screen.MODDED_SKYBOX_SETTINGS.comment=Az égboltot módosító modokkal kapcsolatos beállítások.
 
-option.DAYLIGHT_CYCLE_FROZEN=Megállított napszakváltás
-option.DAYLIGHT_CYCLE_FROZEN.comment=Kikapcsolja azt, hogy a felhők, a sarki fény, a víz alatti fényjáték és más hatások akkor is maguktól mozogjanak, amikor a doDaylightCycle/advance_time játékszabály ki van kapcsolva. Ha ez be van kapcsolva, ezek animációja megáll.
+option.DAYLIGHT_CYCLE_FROZEN=Megálló animációk
+option.DAYLIGHT_CYCLE_FROZEN.comment=Ha a doDaylightCycle/advance_time játékszabály ki van kapcsolva, a felhők, a sarki fény, a víz alatti fényjáték és más effektek alapból tovább mozognak. Ha ez be van kapcsolva, ezek is megállnak, amíg áll az idő.
 
 option.SMOOTH_WORLD_ANIMATIONS=Animált időugrás
 option.SMOOTH_WORLD_ANIMATIONS.comment=Ha paranccsal átállítod az időt, a felhők, a csillagok és a többi animált effekt nem ugrik egyből az új helyzetébe, hanem gyorsan odamozog, mintha felpörgetnéd az időt.

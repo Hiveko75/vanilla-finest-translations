@@ -4,6 +4,8 @@
 
 - Hungarian, Euphoria Patches: Smooth World Animations is now "Animált időugrás", and its description says what it
   does: after a time command, the clouds, stars and other effects move quickly to their new place instead of jumping.
+- Hungarian, Euphoria Patches: Frozen Daylight Cycle is now "Megálló animációk" (it sounded as if it stopped the day
+  cycle), and its description says when the clouds, aurora and caustics stop.
 
 ## 1.0.0
 
