@@ -17,6 +17,7 @@
 - Hungarian, Euphoria Patches: two tooltips name the other option or value exactly as the button shows it (Barlangi
   megvilágítás erőssége, BE + ACT).
 - Hungarian, Euphoria Patches: Blocklight Caustics is "Blokkfény víz alatti fényjátéka" (it only shows underwater).
+- Hungarian, Euphoria Patches: Lightmap Normals is "Felületi egyenetlenség blokkfényben", like Felületi egyenetlenség (GN).
 
 ## 1.0.0
 
