@@ -2376,7 +2376,7 @@ value.NETHER_NOISE.0=KI
 value.NETHER_NOISE.1=BE
 
 option.MCBL_MAIN_DEFINE=Képalapú színes megvilágítás
-option.MCBL_MAIN_DEFINE.comment=Bekapcsolja a képalapú színes megvilágítást, amely csak az Euphoria Patchesben érhető el. Állítsd Be + ACT értékre, ha a képalapú rendszert a Fejlett színkövetés mellett szeretnéd használni. Az ACT-vel ellentétben ez OptiFine-nal és Macen is működik. §e[*]§rCsak 1.16.5-ös és újabb verzión vagy Angelicával működik.
+option.MCBL_MAIN_DEFINE.comment=Bekapcsolja a képalapú színes megvilágítást, amely csak az Euphoria Patchesben érhető el. Állítsd BE + ACT értékre, ha a képalapú rendszert a Fejlett színkövetés mellett szeretnéd használni. Az ACT-vel ellentétben ez OptiFine-nal és Macen is működik. §e[*]§rCsak 1.16.5-ös és újabb verzión vagy Angelicával működik.
 value.MCBL_MAIN_DEFINE.0=KI
 value.MCBL_MAIN_DEFINE.1=BE
 value.MCBL_MAIN_DEFINE.2=BE + ACT
@@ -2631,7 +2631,7 @@ value.EMISSIVE_FLOWERS_TYPE.2=Meleg színek
 option.EMISSIVE_FLOWERS_STRENGTH=Virágok fénykibocsátása
 
 option.DISTANCE_MIN_LIGHT=Barlangfény-halványulás
-option.DISTANCE_MIN_LIGHT.comment=A barlangok egyre sötétebbek lesznek, ahogy távolodnak tőled. Magasabb Barlangi megvilágítás értéknél szebbé teszi a barlangokat.
+option.DISTANCE_MIN_LIGHT.comment=A barlangok egyre sötétebbek lesznek, ahogy távolodnak tőled. Ha a Barlangi megvilágítás erőssége magasra van állítva, szebbé teszi a barlangokat.
 value.DISTANCE_MIN_LIGHT.0=KI
 
 option.EMISSIVE_DRAGON_EGG=Világító sárkánytojás
