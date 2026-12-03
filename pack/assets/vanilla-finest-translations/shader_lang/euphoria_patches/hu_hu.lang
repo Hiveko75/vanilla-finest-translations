@@ -2320,8 +2320,8 @@ value.SNOW_SIZE.0=Automatikus
 option.MELTING_RADIUS=Olvadás sugara
 option.MELTING_RADIUS.comment=Azt állítja be, mekkora sugarú körben olvad el a hó a fényforrások körül.
 
-option.SNOW_TRANSPARENCY=Hó átlátszósága
-option.SNOW_TRANSPARENCY.comment=A hó átlátszóságát állítja.
+option.SNOW_TRANSPARENCY=Hó fedése
+option.SNOW_TRANSPARENCY.comment=Mennyire takarja el a hó a blokk eredeti textúráját: 1.00-nál teljesen, kisebb értéknél átlátszik alatta a blokk.
 
 option.SSS_SEASON_SNOW=Évszakos hó SSS
 option.SSS_SEASON_SNOW.comment=Átszűrődő fényt ad az évszakok beállításhoz tartozó hóhoz.
@@ -2585,7 +2585,7 @@ value.MOSS_IN_CAVES.2=Csak a szabad ég alatt
 option.MOSS_SIDE_INTENSITY=Moha a falakon
 option.MOSS_SIDE_INTENSITY.comment=Mennyire kúszik fel a réteg a blokkok oldalára. 0: csak a tetejükön.
 option.MOSS_NOISE_DISTANCE=Moharéteg távolsága
-option.MOSS_NOISE_DISTANCE.comment=Milyen messzire látszik a réteg körülötted.
+option.MOSS_NOISE_DISTANCE.comment=Milyen messzire látszik a moha a buja barlangokban.
 
 option.SAND_NOISE=Homokréteg
 option.SAND_NOISE.comment=Foltokban homokport terít a blokkok tetejére a közeledben, alapból csak homokos biomokban (badlandben vörös homokkal). Mélyen a föld alatt elhalványul.
@@ -2607,7 +2607,7 @@ value.SAND_IN_CAVES.false=KI
 option.SAND_SIDE_INTENSITY=Homok a falakon
 option.SAND_SIDE_INTENSITY.comment=Mennyire kúszik fel a réteg a blokkok oldalára. 0: csak a tetejükön.
 option.SAND_NOISE_DISTANCE=Homokréteg távolsága
-option.SAND_NOISE_DISTANCE.comment=Milyen messzire látszik a réteg körülötted.
+option.SAND_NOISE_DISTANCE.comment=Milyen messzire látszik a homok. Mindenhol beállításnál ameddig ellátsz.
 
 option.MAIN_GRID_INTERVAL=Fő rács
 value.MAIN_GRID_INTERVAL.1=KI
