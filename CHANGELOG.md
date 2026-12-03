@@ -11,6 +11,8 @@
 - Hungarian, Euphoria Patches, moss and sand layer: the third Moss Active In value is "Csak a szabad ég alatt" (it
   was "KI", but it only keeps the moss out of caves), Moss / Sand / Snow Transparency is "Moha fedése" / "Homok
   fedése" / "Hó fedése" (a higher value covers more of the block), and the distance tooltips say when they apply.
+- Hungarian, Euphoria Patches: Letterboxes is "Szélesvásznú kép" (was "Fekete sávok"); the tooltips say what it looks
+  like and that an aspect ratio up to your screen's own shows no bars.
 
 ## 1.0.0
 

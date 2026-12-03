@@ -1443,7 +1443,7 @@ screen.HALFTONE_SETTINGS=Féltónus
 screen.SPEED_LINES_SETTINGS=Sebességvonalak
 screen.CAMERA_NOISE_OVERLAY_SETTINGS=Kamerazaj-réteg
 screen.SCREEN_BORDER=Keret
-screen.LETTERBOX_SETTINGS=Fekete sávok
+screen.LETTERBOX_SETTINGS=Szélesvásznú kép
 screen.GRID_SETTINGS=Rács
 screen.WATERMARK_SETTINGS=Vízjel
 screen.DOF_SETTINGS=Mélységi életlenség
@@ -2158,19 +2158,19 @@ option.REDSTONE_IPBR_B.comment=Ezt akkor állítsd át, ha az észlelés nem mű
 option.REDSTONE_IPBR_I=Fénykibocsátás erőssége
 option.REDSTONE_IPBR_I.comment=A redstone-blokkok világító pixeleinek erősségét állítja.
 
-option.LETTERBOXING=Fekete sávok
-option.LETTERBOXING.comment=Fekete sávokat tesz az ablak tetejére és aljára.
+option.LETTERBOXING=Szélesvásznú kép
+option.LETTERBOXING.comment=Fekete sávokat tesz a kép tetejére és aljára, mint a szélesvásznú mozifilmeknél. Bekapcsolhatod mindig vagy csak lopakodás közben.
 value.LETTERBOXING.0=KI
 value.LETTERBOXING.1=BE
 value.LETTERBOXING.2=BE – lopakodáskor
 
 option.ASPECT_RATIO=Képarány
-option.ASPECT_RATIO.comment=A levágott kép szélességének és magasságának arányát állítja.
+option.ASPECT_RATIO.comment=A sávok közötti kép szélességének és magasságának aránya. Nagyobb értéknél vastagabbak a sávok; ha az érték nem nagyobb a képernyőd arányánál (16:9-es képernyőn 1.78), nem jelenik meg sáv.
 
 option.EXCLUDE_ENTITIES=Entitások kihagyása
-option.EXCLUDE_ENTITIES.comment=Azt állítja be, hogy az entitások kimaradjanak-e a Fekete sávok hatása alól.
+option.EXCLUDE_ENTITIES.comment=Azt állítja be, hogy az entitások a fekete sávokon is látszódjanak-e.
 
-option.LETTERBOXING_TRANSPARENCY=Fekete sávok átlátszósága
+option.LETTERBOXING_TRANSPARENCY=Sávok átlátszósága
 
 option.BAD_APPLE=Bad Apple
 option.BAD_APPLE.comment=Feketévé teszi a képernyőt, kivéve az entitásokat, amelyek fehérek lesznek.
