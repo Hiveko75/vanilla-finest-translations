@@ -16,6 +16,7 @@
   like and that an aspect ratio up to your screen's own shows no bars.
 - Hungarian, Euphoria Patches: two tooltips name the other option or value exactly as the button shows it (Barlangi
   megvilágítás erőssége, BE + ACT).
+- Hungarian, Euphoria Patches: Blocklight Caustics is "Blokkfény víz alatti fényjátéka" (it only shows underwater).
 
 ## 1.0.0
 

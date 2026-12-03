@@ -3004,7 +3004,7 @@ option.NETHER_HEAT_DISTORTION_SPEED.comment=A hőremegés sebességét állítja
 option.NETHER_HEAT_DISTORTION_SCALE=Méret
 option.NETHER_HEAT_DISTORTION_SCALE.comment=A hőremegés méretét állítja.
 
-option.BLOCKLIGHT_CAUSTICS=Blokkfény fényjátéka
+option.BLOCKLIGHT_CAUSTICS=Blokkfény víz alatti fényjátéka
 option.BLOCKLIGHT_CAUSTICS.comment=Víz alatt fényjátékot ad a blokkfényhez.
 
 option.LENS_FLARE_RADIUS=Becsillanás mérete

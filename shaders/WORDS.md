@@ -68,7 +68,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Performance impact / cost | Teljesítményigény |
 | Potato (profile) | Krumpli |
 | Opacity | Láthatóság (as in our other translations; Water Opacity: Víz / Vízfelszín láthatósága, not "áttetszősége", which is the opposite) |
-| Caustics | Víz alatti fényjáték (not "kausztika"; Blocklight Caustics: Blokkfény fényjátéka) |
+| Caustics | Víz alatti fényjáték (not "kausztika"; Blocklight Caustics: Blokkfény víz alatti fényjátéka) |
 | Generated Normals | Felületi egyenetlenség (GN) (no "Generált"; "Water Generated Normals": Víz felületi egyenetlensége) |
 | Parallax Occlusion Mapping (POM) | Térbeli felületmélység (POM); sub-settings "POM …" |
 | Coated Textures | Felületi bevonat |
