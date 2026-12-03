@@ -8,6 +8,9 @@
   cycle), and its description says when the clouds, aurora and caustics stop.
 - Hungarian, Euphoria Patches: the Pixelated Shadows Mode tooltip says what Automatikus and Kézi do, and that the
   option also sets the pixel grid of Pixeles blokkfény.
+- Hungarian, Euphoria Patches, moss and sand layer: the third Moss Active In value is "Csak a szabad ég alatt" (it
+  was "KI", but it only keeps the moss out of caves), and Moss / Sand Transparency is "Moha fedése" / "Homok
+  fedése" (a higher value covers more of the block).
 
 ## 1.0.0
 
