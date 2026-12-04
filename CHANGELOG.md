@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Hungarian, Euphoria Patches: Cloud Height is "Felhők vastagsága"; it had the same name as Cloud Altitude
+  ("Felhők magassága").
 - Hungarian, Euphoria Patches: the version texts in the menu name Complementary r5.10.1 and Euphoria Patches 1.11.3.
   These versions have no other new or changed menu texts.
 - Hungarian, Euphoria Patches: Smooth World Animations is now "Animált időugrás", and its description says what it

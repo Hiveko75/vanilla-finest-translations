@@ -67,6 +67,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Set by Style / Set by DQ | Stílus szerint / Részletesség szerint |
 | Performance impact / cost | Teljesítményigény |
 | Potato (profile) | Krumpli |
+| Cloud Height (thickness) / Cloud Altitude | Felhők vastagsága / Felhők magassága (Hiveko, 4 Dec; like "2. felhőréteg vastagsága" / "magassága") |
 | Opacity | Láthatóság (as in our other translations; Water Opacity: Víz / Vízfelszín láthatósága, not "áttetszősége", which is the opposite) |
 | Caustics | Víz alatti fényjáték (not "kausztika"; Blocklight Caustics: Fényforrások víz alatti fényjátéka) |
 | Generated Normals | Felületi egyenetlenség (GN) (no "Generált"; "Water Generated Normals": Víz felületi egyenetlensége) |

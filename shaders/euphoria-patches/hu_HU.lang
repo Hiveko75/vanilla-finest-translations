@@ -1597,7 +1597,7 @@ option.CLOUD_NARROWNESS.comment=Azt állítja be, milyen szélesek a felhők ví
 option.CLOUD_SHADOW_UNBOUND_SIZE=Felhőárnyék mérete
 option.CLOUD_SHADOW_UNBOUND_SIZE.comment=A felhőárnyékok méretét adja meg.
 
-option.CLOUD_STRETCH=Felhők magassága
+option.CLOUD_STRETCH=Felhők vastagsága
 option.CLOUD_TRANSPARENCY=Felhők láthatósága
 option.CLOUD_TRANSPARENCY.comment=A felhők láthatóságát állítja.
 option.CLOUD_DIRECTION=Felhők iránya
