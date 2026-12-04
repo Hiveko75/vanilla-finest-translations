@@ -43,7 +43,7 @@ Saturation → telítettség · Desaturation → színhalványítás (Hiveko, 29
 - Real-Time Shadows → valós idejű árnyékok · Shadow distance → árnyéktávolság · Entity shadows → entitások
   árnyéka (vanilla) · Edge Shadow (SSAO) → élárnyékolás (SSAO) · Ambient occlusion → környezeti árnyékolás (Hiveko, 27 Nov)
 - Reflections → tükröződések · World-Space Reflections (WSR) → térbeli tükröződések (WSR) · screen-space →
-  képalapú (Screenspace Colored Lighting → képalapú színes blokkfény; SSAO → képalapú környezeti árnyékolás; screen space works from the
+  képalapú (Screenspace Colored Lighting → képalapú színes fényforrások; SSAO → képalapú környezeti árnyékolás; screen space works from the
   picture on screen, world space from the 3D world; Hiveko, 29 Nov evening; was képernyőalapú)
 - Anti-Aliasing → élsimítás (FXAA switch "Gyors élsimítás (FXAA)", tooltip spells out Fast Approximate Anti-Aliasing; Hiveko, 28 Nov) · Texture filtering → textúraszűrés · anisotropic → anizotróp · Image sharpening →
   képélesítés · Temporal filtering → időbeli szűrés · Temporal smoothing → időbeli simítás · Temporal jitter →
@@ -63,7 +63,7 @@ Saturation → telítettség · Desaturation → színhalványítás (Hiveko, 29
   (Glowing Ores → világító ércek) · Glow → ragyogás
 - Subsurface scattering (SSS) → a fény átszűrődése; names "Fény átszűrődése (SSS)" (Hiveko, 28 Nov; was felszín alatti szóródás)
 - Lighting → megvilágítás · Light → fény · Light level → fényerő, fényerőszint (Show Light Levels → Fényerőszintek mutatása, held item's light level
-  → tárgy fényereje; never "fényszint"; Hiveko, 27 Nov) · Blocklight → blokkfény · Skylight → égfény · Handheld (light) → kézi
+  → tárgy fényereje; never "fényszint"; Hiveko, 27 Nov) · Blocklight → fényforrások (see WORDS.md) · Skylight → égfény · Handheld (light) → kézi
   fényforrás (you hold the source: never "kézi fény" or "kézben tartott fény"; "kézben tartott fényforrás"
   is too long; Hiveko, 27 Nov) · Colored lighting → színes megvilágítás · Advanced Colored Tracing (ACT) → fejlett színkövetés (ACT) (Hiveko, 27 Nov) · Global Illumination → globális megvilágítás (GI) · Flickering → vibrálás
 - Waving → hullámzó everywhere: blocks, grass, leaves, plants, water, lava (Hullámzó fű, Hullámzó levelek,

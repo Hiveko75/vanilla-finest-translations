@@ -155,7 +155,7 @@ screen.RAIN_LIGHT_MULTS=Esős idő
 screen.NETHER_LIGHT_MULTS=Alvilág
 screen.END_LIGHT_MULTS=Az End
 
-screen.BLOCKLIGHT_SETTINGS=Blokkfény §e[*]§r
+screen.BLOCKLIGHT_SETTINGS=Fényforrások §e[*]§r
 screen.BLOCKLIGHT_SETTINGS.comment=Beállítások a fényforrásblokkok által kibocsátott fény állításához. §e[*]§r A vörös/zöld/kék színbeállítások a legtöbb fényre nem hatnak, ha a Fejlett színkövetés be van kapcsolva.
 
 screen.MOON_PHASE_INF_SETTINGS=Holdfázis hatása
@@ -284,7 +284,7 @@ value.ANISOTROPIC_FILTER.8=§e8x
 value.ANISOTROPIC_FILTER.16=§4§l16x
 
 option.COLORED_LIGHTING=Fejlett színkövetés (ACT) §e[*]§r
-option.COLORED_LIGHTING.comment=Fejlett színkövetés (ACT, Advanced Color Tracing): voxelizálással és elárasztásos (floodfill) megvilágítással színt ad a blokkfénynek, emellett néhány új fényt is bevezet. §e[*]§r Ez a funkció csak Irisen és a támogatott platformokon működik. §e[*]§r Ez a beállítás kikapcsol, ha a "Valós idejű árnyékok" KI értéken áll. §a[+]§r A Fejlett színkövetés rendszere néhány további funkciót is elérhetővé tesz, amelyeket egyenként be- és kikapcsolhatsz az "Egyéb" -> "ACT-exkluzív funkciók" menüben. §c[-]§r Ennél az effektnél a magas chunkértékek a vártnál sokkal jobban hatnak a teljesítményre, minden lépés több mint kétszer annyi teljesítménybe kerülhet, mint az előző fokozat. §c[-]§r A színes megvilágításnál előfordulhat, hogy a fény színe átszivárog a nem teljes blokkoknál vagy a modok blokkjainál.
+option.COLORED_LIGHTING.comment=Fejlett színkövetés (ACT, Advanced Color Tracing): voxelizálással és elárasztásos (floodfill) megvilágítással színt ad a fényforrások fényének, emellett néhány új fényt is bevezet. §e[*]§r Ez a funkció csak Irisen és a támogatott platformokon működik. §e[*]§r Ez a beállítás kikapcsol, ha a "Valós idejű árnyékok" KI értéken áll. §a[+]§r A Fejlett színkövetés rendszere néhány további funkciót is elérhetővé tesz, amelyeket egyenként be- és kikapcsolhatsz az "Egyéb" -> "ACT-exkluzív funkciók" menüben. §c[-]§r Ennél az effektnél a magas chunkértékek a vártnál sokkal jobban hatnak a teljesítményre, minden lépés több mint kétszer annyi teljesítménybe kerülhet, mint az előző fokozat. §c[-]§r A színes megvilágításnál előfordulhat, hogy a fény színe átszivárog a nem teljes blokkoknál vagy a modok blokkjainál.
 value.COLORED_LIGHTING.0=§aKI
 value.COLORED_LIGHTING.128=§c4 chunk
 value.COLORED_LIGHTING.192=§c6 chunk
@@ -635,7 +635,7 @@ value.SHADOW_SMOOTHING.1=§cNagyon éles [-]
 option.PIXELATED_SHADOWS=Pixeles árnyékok
 option.PIXELATED_SHADOWS.comment=Pixelessé teszi a Nap és a Hold által vetett árnyékokat.
 
-option.PIXELATED_BLOCKLIGHT=Pixeles blokkfény
+option.PIXELATED_BLOCKLIGHT=Fényforrások pixeles fénye
 option.PIXELATED_BLOCKLIGHT.comment=Pixelessé teszi a fényforrásblokkok által vetett fényt.
 
 option.PIXELATED_AO=Pixeles élárnyékok
@@ -991,8 +991,8 @@ value.POM_LIGHTING_MODE.2=Éles
 option.POM_ALLOW_CUTOUT=§ePOM kivágott felületeken §c[-]§r
 option.POM_ALLOW_CUTOUT.comment=Lehetővé teszi, hogy a POM a blokkok kivágott részein is működjön (például a levelek résein). §c[-]§r Ez a hatás súlyosan ronthatja a teljesítményt.
 
-option.DIRECTIONAL_BLOCKLIGHT=§eIrányított blokkfény§r
-option.DIRECTIONAL_BLOCKLIGHT.comment=A felület egyenetlensége alapján mélységet ad a blokkfénynek. §c[-]§r Bizonyos helyzetekben képhibákat okozhat. §c[-]§r Ez a hatás ronthatja a teljesítményt. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
+option.DIRECTIONAL_BLOCKLIGHT=§eFényforrások irányított fénye§r
+option.DIRECTIONAL_BLOCKLIGHT.comment=A felület egyenetlensége alapján mélységet ad a fényforrások fényének. §c[-]§r Bizonyos helyzetekben képhibákat okozhat. §c[-]§r Ez a hatás ronthatja a teljesítményt. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
 value.DIRECTIONAL_BLOCKLIGHT.0=KI
 value.DIRECTIONAL_BLOCKLIGHT.3=Finom §c[-]
 value.DIRECTIONAL_BLOCKLIGHT.7=Normál §c[-]
@@ -1004,7 +1004,7 @@ value.HELD_LIGHTING_MODE.0=KI
 value.HELD_LIGHTING_MODE.1=Finom
 value.HELD_LIGHTING_MODE.2=Normál
 
-option.BLOCKLIGHT_FLICKERING=Blokkfény vibrálása
+option.BLOCKLIGHT_FLICKERING=Fényforrások vibrálása
 option.BLOCKLIGHT_FLICKERING.comment=Vibráló hatást ad a blokkok által kibocsátott fénynek.
 value.BLOCKLIGHT_FLICKERING.0=KI
 
@@ -1151,7 +1151,7 @@ option.ACT_FIRE_COLOR_WARMNESS.comment=A fáklya, a tűz és a lámpás fénysz�
 value.ACT_FIRE_COLOR_WARMNESS.100=Normál
 
 option.COLORED_LIGHT_FOG=§eSzínes fényköd§r
-option.COLORED_LIGHT_FOG.comment=Térfogati blokkfényködöt ad a környezethez, amely éjszaka és a föld alatt látszik a legjobban. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színkövetés be van kapcsolva a Teljesítmény-beállításokban, és a géped támogatja. §c[-]§r Ez a hatás súlyosan ronthatja a teljesítményt.
+option.COLORED_LIGHT_FOG.comment=A fényforrások körül térfogati ködöt rajzol, amely éjszaka és a föld alatt látszik a legjobban. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színkövetés be van kapcsolva a Teljesítmény-beállításokban, és a géped támogatja. §c[-]§r Ez a hatás súlyosan ronthatja a teljesítményt.
 
 option.COLORED_LIGHT_FOG_I=Fényköd intenzitása
 option.COLORED_LIGHT_FOG_I.comment=Meghatározza a Színes fényköd fényerejét.
@@ -1214,10 +1214,10 @@ option.ATM_END_G=Légkör – zöld
 option.ATM_END_B=Légkör – kék
 option.ATM_END_I=Légkör erőssége
 
-option.XLIGHT_R=Blokkfény – vörös
-option.XLIGHT_G=Blokkfény – zöld
-option.XLIGHT_B=Blokkfény – kék
-option.XLIGHT_I=Blokkfény intenzitása
+option.XLIGHT_R=Fényforrások – vörös
+option.XLIGHT_G=Fényforrások – zöld
+option.XLIGHT_B=Fényforrások – kék
+option.XLIGHT_I=Fényforrások intenzitása
 
-option.XLIGHT_CURVE=Blokkfény kontrasztja
-option.XLIGHT_CURVE.comment=Azt állítja be, milyen gyorsan halványul a blokkfény, ahogy távolodik a fényforrástól.
+option.XLIGHT_CURVE=Fényforrások kontrasztja
+option.XLIGHT_CURVE.comment=Azt állítja be, milyen gyorsan halványul a fényforrások fénye, ahogy távolodik tőlük.

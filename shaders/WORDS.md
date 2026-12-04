@@ -42,7 +42,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Emissive / Glowing | Világító |
 | Emission | Fénykibocsátás |
 | Subsurface scattering | Fény átszűrődése (SSS); in sentences "a fény átszűrődése", "átszűrődő fény" |
-| Blocklight | Blokkfény |
+| Blocklight | Fényforrások (Hiveko, 4 Dec). The light itself is "a fényforrások fénye", so an adjective goes on the light: Fényforrások pixeles fénye, Fényforrások irányított fénye; next to Handheld: Lerakott fényforrások; Lightmap Normals: Felületi egyenetlenség fényforrásoknál. Mods that show the light level number (MiniHUD, Axiom, Xaero) keep "blokkfény" |
 | Light level | Fényerő / fényerőszint ("Fényerőszintek mutatása", "Tárgy fényereje szerint"; not fényszint) |
 | Handheld light | Kézi fényforrás (you hold the source, not the light) |
 | Lightmap | Fénytérkép |
@@ -68,12 +68,12 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Performance impact / cost | Teljesítményigény |
 | Potato (profile) | Krumpli |
 | Opacity | Láthatóság (as in our other translations; Water Opacity: Víz / Vízfelszín láthatósága, not "áttetszősége", which is the opposite) |
-| Caustics | Víz alatti fényjáték (not "kausztika"; Blocklight Caustics: Blokkfény víz alatti fényjátéka) |
+| Caustics | Víz alatti fényjáték (not "kausztika"; Blocklight Caustics: Fényforrások víz alatti fényjátéka) |
 | Generated Normals | Felületi egyenetlenség (GN) (no "Generált"; "Water Generated Normals": Víz felületi egyenetlensége) |
 | Parallax Occlusion Mapping (POM) | Térbeli felületmélység (POM); sub-settings "POM …" |
 | Coated Textures | Felületi bevonat |
 | Bloom | Ragyogás ("Ragyogás erőssége", "Ragyogás simasága"); the main switch "Ragyogás (Bloom)"; Bloomy Fog "Ragyogás ködben", underwater "Ragyogás víz alatt" (no fog under water) |
-| Skylight | Az égbolt fénye (never "égfény"); "Skylight Subsurface Scatter": SSS az égbolt fényéből, "Blocklight Subsurface Scatter": SSS a blokkok fényéből; the term is "Fény átszűrődése (SSS)" (Subsurface Scattering; not "felszín alatti szóródás") |
+| Skylight | Az égbolt fénye (never "égfény"); "Skylight Subsurface Scatter": SSS az égbolt fényéből, "Blocklight Subsurface Scatter": SSS a fényforrásokból; the term is "Fény átszűrődése (SSS)" (Subsurface Scattering; not "felszín alatti szóródás") |
 | Multiplier, Factor | No "szorzó": what it changes, e.g. Bloom erőssége, Nap mérete, Felhők sebessége, Felhők – vörös, Expozíció |
 | Default | Alap on buttons and values, "(alap)" after a value (Hiveko, 30 Nov); "alapértelmezett" only inside sentences |
 | Auto / AUTO (value) | Automatikus |

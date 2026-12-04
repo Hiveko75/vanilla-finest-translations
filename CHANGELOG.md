@@ -17,7 +17,9 @@
 - Hungarian, Euphoria Patches: two tooltips name the other option or value exactly as the button shows it (Barlangi
   megvilágítás erőssége, BE + ACT).
 - Hungarian, Euphoria Patches: Blocklight Caustics is "Blokkfény víz alatti fényjátéka" (it only shows underwater).
-- Hungarian, Euphoria Patches: Lightmap Normals is "Felületi egyenetlenség blokkfényben", like Felületi egyenetlenség (GN).
+- Hungarian shader menus (Complementary, Euphoria Patches, Bliss, Eclipse): blocklight is "fényforrások" instead of
+  "blokkfény", for example Fényforrások (menu), Fényforrások pixeles fénye, Fényforrások víz alatti fényjátéka,
+  Felületi egyenetlenség fényforrásoknál with Lerakott / Kézi fényforrás intenzitása.
 
 ## 1.0.0
 

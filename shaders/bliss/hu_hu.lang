@@ -185,7 +185,7 @@ screen.Ambient_light = Környezeti fény
         option.AmbientLight_G = ↑ Fény színe: G
         option.AmbientLight_B = ↑ Fény színe: B
     
-        option.TORCH_AMOUNT = Blokkfény fényereje
+        option.TORCH_AMOUNT = Fényforrások fényereje
         option.TORCH_R = ↑ Fény színe: R
         option.TORCH_G = ↑ Fény színe: G
         option.TORCH_B = ↑ Fény színe: B

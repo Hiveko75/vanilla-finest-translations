@@ -210,7 +210,7 @@ screen.RAIN_LIGHT_MULTS=Esős idő
 screen.NETHER_LIGHT_MULTS=Alvilág
 screen.END_LIGHT_MULTS=Az End
 
-screen.BLOCKLIGHT_SETTINGS=Blokkfény §e[*]§r
+screen.BLOCKLIGHT_SETTINGS=Fényforrások §e[*]§r
 screen.BLOCKLIGHT_SETTINGS.comment=Beállítások a fényforrásblokkok által kibocsátott fény állításához. §e[*]§r A vörös/zöld/kék színbeállítások a legtöbb fényre nem hatnak, ha a Fejlett színkövetés be van kapcsolva.
 
 screen.MOON_PHASE_INF_SETTINGS=Holdfázis hatása
@@ -338,7 +338,7 @@ value.ANISOTROPIC_FILTER.8=§e8x
 value.ANISOTROPIC_FILTER.16=§4§l16x
 
 option.COLORED_LIGHTING=Fejlett színkövetés (ACT) §e[*]§r
-option.COLORED_LIGHTING.comment=Fejlett színkövetés (ACT, Advanced Color Tracing): a Complementary Shaders funkciója. Voxelizálással és elárasztásos (floodfill) megvilágítással színt ad a blokkfénynek, emellett néhány új fényt is bevezet. §e[*]§r Ez a funkció csak Irisen és a támogatott platformokon működik. §e[*]§r Ez a beállítás kikapcsol, ha a "Valós idejű árnyékok" KI értéken áll. §a[+]§r A Fejlett színkövetés rendszere néhány további funkciót is elérhetővé tesz, amelyeket egyenként be- és kikapcsolhatsz az "Egyéb" -> "ACT-exkluzív funkciók" menüben. §c[-]§r Ennél az effektnél a magas chunkértékek a vártnál sokkal jobban hatnak a teljesítményre, minden lépés több mint kétszer annyi teljesítménybe kerülhet, mint az előző fokozat. §c[-]§r A színes megvilágításnál előfordulhat, hogy a fény színe átszivárog a nem teljes blokkoknál vagy a modok blokkjainál.
+option.COLORED_LIGHTING.comment=Fejlett színkövetés (ACT, Advanced Color Tracing): a Complementary Shaders funkciója. Voxelizálással és elárasztásos (floodfill) megvilágítással színt ad a fényforrások fényének, emellett néhány új fényt is bevezet. §e[*]§r Ez a funkció csak Irisen és a támogatott platformokon működik. §e[*]§r Ez a beállítás kikapcsol, ha a "Valós idejű árnyékok" KI értéken áll. §a[+]§r A Fejlett színkövetés rendszere néhány további funkciót is elérhetővé tesz, amelyeket egyenként be- és kikapcsolhatsz az "Egyéb" -> "ACT-exkluzív funkciók" menüben. §c[-]§r Ennél az effektnél a magas chunkértékek a vártnál sokkal jobban hatnak a teljesítményre, minden lépés több mint kétszer annyi teljesítménybe kerülhet, mint az előző fokozat. §c[-]§r A színes megvilágításnál előfordulhat, hogy a fény színe átszivárog a nem teljes blokkoknál vagy a modok blokkjainál.
 value.COLORED_LIGHTING.0=§aKI
 value.COLORED_LIGHTING.128=§c4 chunk
 value.COLORED_LIGHTING.192=§c6 chunk
@@ -699,7 +699,7 @@ value.SHADOW_SMOOTHING.1=§cNagyon éles [-]
 option.PIXELATED_SHADOWS=Pixeles árnyékok
 option.PIXELATED_SHADOWS.comment=Pixelessé teszi a Nap és a Hold által vetett árnyékokat.
 
-option.PIXELATED_BLOCKLIGHT=Pixeles blokkfény
+option.PIXELATED_BLOCKLIGHT=Fényforrások pixeles fénye
 option.PIXELATED_BLOCKLIGHT.comment=Pixelessé teszi a fényforrásblokkok által vetett fényt.
 
 option.PIXELATED_AO=Pixeles élárnyékok
@@ -1059,8 +1059,8 @@ value.POM_LIGHTING_MODE.2=Éles
 option.POM_ALLOW_CUTOUT=§ePOM kivágott felületeken §c[-]§r
 option.POM_ALLOW_CUTOUT.comment=Lehetővé teszi, hogy a POM a blokkok kivágott részein is működjön (például a levelek résein). §c[-]§r Ez a hatás súlyosan ronthatja a teljesítményt.
 
-option.DIRECTIONAL_BLOCKLIGHT=§eIrányított blokkfény§r
-option.DIRECTIONAL_BLOCKLIGHT.comment=A felület egyenetlensége alapján mélységet ad a blokkfénynek. §c[-]§r Bizonyos helyzetekben képhibákat okozhat. §c[-]§r Ez a hatás ronthatja a teljesítményt. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
+option.DIRECTIONAL_BLOCKLIGHT=§eFényforrások irányított fénye§r
+option.DIRECTIONAL_BLOCKLIGHT.comment=A felület egyenetlensége alapján mélységet ad a fényforrások fényének. §c[-]§r Bizonyos helyzetekben képhibákat okozhat. §c[-]§r Ez a hatás ronthatja a teljesítményt. §e[*]§r A Forráscsomag-támogatás beállításnak LabPBR/seuspbr értéken kell állnia, és kompatibilis forráscsomagot kell használnod.
 value.DIRECTIONAL_BLOCKLIGHT.0=KI
 value.DIRECTIONAL_BLOCKLIGHT.3=Finom §c[-]
 value.DIRECTIONAL_BLOCKLIGHT.7=Normál §c[-]
@@ -1072,7 +1072,7 @@ value.HELD_LIGHTING_MODE.0=KI
 value.HELD_LIGHTING_MODE.1=Finom
 value.HELD_LIGHTING_MODE.2=Normál
 
-option.BLOCKLIGHT_FLICKERING=Blokkfény vibrálása
+option.BLOCKLIGHT_FLICKERING=Fényforrások vibrálása
 option.BLOCKLIGHT_FLICKERING.comment=Vibráló hatást ad a blokkok által kibocsátott fénynek.
 value.BLOCKLIGHT_FLICKERING.0=KI
 
@@ -1219,7 +1219,7 @@ option.ACT_FIRE_COLOR_WARMNESS.comment=A fáklya, a tűz és a lámpás fénysz�
 value.ACT_FIRE_COLOR_WARMNESS.100=Normál
 
 option.COLORED_LIGHT_FOG=§eSzínes fényköd§r
-option.COLORED_LIGHT_FOG.comment=Térfogati blokkfényködöt ad a környezethez, amely éjszaka és a föld alatt látszik a legjobban. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színkövetés be van kapcsolva a Teljesítmény-beállításokban, és a géped támogatja. §c[-]§r Ez a hatás súlyosan ronthatja a teljesítményt.
+option.COLORED_LIGHT_FOG.comment=A fényforrások körül térfogati ködöt rajzol, amely éjszaka és a föld alatt látszik a legjobban. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színkövetés be van kapcsolva a Teljesítmény-beállításokban, és a géped támogatja. §c[-]§r Ez a hatás súlyosan ronthatja a teljesítményt.
 
 option.COLORED_LIGHT_FOG_I=Fényköd intenzitása
 option.COLORED_LIGHT_FOG_I.comment=Meghatározza a Színes fényköd fényerejét.
@@ -1282,13 +1282,13 @@ option.ATM_END_G=Légkör – zöld
 option.ATM_END_B=Légkör – kék
 option.ATM_END_I=Légkör erőssége
 
-option.XLIGHT_R=Blokkfény – vörös
-option.XLIGHT_G=Blokkfény – zöld
-option.XLIGHT_B=Blokkfény – kék
-option.XLIGHT_I=Blokkfény intenzitása
+option.XLIGHT_R=Fényforrások – vörös
+option.XLIGHT_G=Fényforrások – zöld
+option.XLIGHT_B=Fényforrások – kék
+option.XLIGHT_I=Fényforrások intenzitása
 
-option.XLIGHT_CURVE=Blokkfény kontrasztja
-option.XLIGHT_CURVE.comment=Azt állítja be, milyen gyorsan halványul a blokkfény, ahogy távolodik a fényforrástól.
+option.XLIGHT_CURVE=Fényforrások kontrasztja
+option.XLIGHT_CURVE.comment=Azt állítja be, milyen gyorsan halványul a fényforrások fénye, ahogy távolodik tőlük.
 
 
 ####### Euphoria Patches #######
@@ -1383,10 +1383,10 @@ screen.FOG_BORDER_END=Peremköd
 screen.FOG_BORDER_END.comment=A peremköddel kapcsolatos beállítások.
 screen.END_CENTER_LIGHTING_SETTINGS=Az End központjának fénye
 screen.LIGHT_SETTINGS=Fények
-screen.BLOCKLIGHT=Blokkfény
-screen.BLOCKLIGHT.comment=A blokkfény színével kapcsolatos beállítások.
+screen.BLOCKLIGHT=Fényforrások
+screen.BLOCKLIGHT.comment=A fényforrások fényének színével kapcsolatos beállítások.
 screen.COLORED_LIGHT=Színes megvilágítás
-screen.SSBL_SETTINGS=Képalapú színes blokkfény
+screen.SSBL_SETTINGS=Képalapú színes fényforrások
 screen.ACT_SETTINGS=Fejlett színkövetés (ACT)
 screen.LIGHTMAP_CURVES_SETTINGS=Fényerőgörbék
 screen.OVERLAY_NOISE=Moha- és homokréteg
@@ -1402,7 +1402,7 @@ screen.WATER=Víz
 screen.WATER.comment=A vízzel kapcsolatos beállítások.
 screen.IPBR_REDSTONE=Redstone IPBR+
 screen.IPBR_REDSTONE.comment=A redstone-blokkok IPBR+ fénykibocsátásának beállításai.
-screen.DIRECTIONAL_LIGHTMAP_NORMALS_SETTINGS=Felületi egyenetlenség blokkfényben
+screen.DIRECTIONAL_LIGHTMAP_NORMALS_SETTINGS=Felületi egyenetlenség fényforrásoknál
 screen.LAVA_SETTINGS=Láva
 screen.LAVA_SETTINGS.comment=A tűzforró lávával kapcsolatos beállítások.
 screen.END_ROD_SETTINGS=End-rúd
@@ -1457,7 +1457,7 @@ screen.WORLD_CURVATURE_SETTINGS=Világ görbülete
 screen.WORLD_CURVATURE_SETTINGS.comment=A világ görbületével kapcsolatos beállítások.
 screen.SHOCKWAVE_SETTINGS=Lökéshullám
 screen.SHOCKWAVE_SETTINGS.comment=A lökéshullámokkal kapcsolatos beállítások.
-screen.RANDOM_BLOCKLIGHT_SETTINGS=Véletlen blokkfény
+screen.RANDOM_BLOCKLIGHT_SETTINGS=Véletlen színű fényforrások
 screen.RANDOM_BLOCKLIGHT_SETTINGS.comment=A véletlen blokkfénnyel kapcsolatos beállítások.
 
 screen.POPULAR_SETTINGS=§dNépszerű beállítások
@@ -1976,17 +1976,17 @@ option.SHADER_WATER.comment=Ezzel be- vagy kikapcsolhatod a shadervizet.
 
 option.WATER_GENERATED_NORMALS=Víz felületi egyenetlensége
 
-option.RANDOM_BLOCKLIGHT=Véletlen színű blokkfény
-option.RANDOM_BLOCKLIGHT.comment=A világ koordinátái szerint véletlenszerűvé teszi a blokkfény színét; ez csak egy móka kedvéért készült beállítás.
-option.RANDOM_BLOCKLIGHT_SIZE=Véletlen színű blokkfény mérete
-option.RANDOM_BLOCKLIGHT_SIZE.comment=A véletlen színű blokkfény színfoltjainak méretét állítja.
+option.RANDOM_BLOCKLIGHT=Véletlen színű fényforrások
+option.RANDOM_BLOCKLIGHT.comment=A világ koordinátái szerint véletlenszerűvé teszi a fényforrások fényének színét; ez csak egy móka kedvéért készült beállítás.
+option.RANDOM_BLOCKLIGHT_SIZE=Véletlen színfoltok mérete
+option.RANDOM_BLOCKLIGHT_SIZE.comment=A véletlen színű fény színfoltjainak méretét állítja.
 
 option.COATED_TEXTURE_RES=Felületi bevonat felbontása
 option.COATED_TEXTURE_RES.comment=Azt állítja be, milyen felbontásban jelenjen meg a mintázatból készült felületi bevonat. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia, és a Felületi bevonat beállítást be kell kapcsolni
 
-option.DIRECTIONAL_LIGHTMAP_NORMALS=Felületi egyenetlenség blokkfényben
-option.DIRECTIONAL_LIGHTMAP_NORMALS.comment=A generált felületi egyenetlenség (GN) a blokkok fényében is látszik: a fáklyák, lámpások és a kézi fényforrás felé eső oldal világosabb, a másik árnyékosabb. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia, és a Felületi egyenetlenség beállítást be kell kapcsolni
-option.DIRECTIONAL_LIGHTMAP_NORMALS_BLOCK_STRENGTH_NEW=Blokkfény intenzitása
+option.DIRECTIONAL_LIGHTMAP_NORMALS=Felületi egyenetlenség fényforrásoknál
+option.DIRECTIONAL_LIGHTMAP_NORMALS.comment=A generált felületi egyenetlenség (GN) a fényforrások fényében is látszik: a fáklyák, lámpások és a kézi fényforrás felé eső oldal világosabb, a másik árnyékosabb. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia, és a Felületi egyenetlenség beállítást be kell kapcsolni
+option.DIRECTIONAL_LIGHTMAP_NORMALS_BLOCK_STRENGTH_NEW=Lerakott fényforrások intenzitása
 option.DIRECTIONAL_LIGHTMAP_NORMALS_HANDHELD_STRENGTH=Kézi fényforrás intenzitása
 
 option.CAVE_FOG_R_NEW=Barlangi köd – vörös
@@ -2381,8 +2381,8 @@ value.MCBL_MAIN_DEFINE.0=KI
 value.MCBL_MAIN_DEFINE.1=BE
 value.MCBL_MAIN_DEFINE.2=BE + ACT
 
-option.MCBL_INFLUENCE=Többszínű blokkfény hatása
-option.MCBL_INFLUENCE.comment=Azt szabályozza, mennyire hat a többszínű blokkfény a blokkfény alapértelmezett színére.
+option.MCBL_INFLUENCE=Többszínű fényforrások hatása
+option.MCBL_INFLUENCE.comment=Azt szabályozza, mennyire hat a többszínű fény a fényforrások alapértelmezett színére.
 
 option.SSS_SNOW_ICE=Hó és jég SSS
 option.SSS_SNOW_ICE.comment=Átszűrődő fényt ad a hó- és jégblokkokhoz.
@@ -2663,8 +2663,8 @@ value.SSS_STRENGTH.1=BE
 option.SKYLIGHT_SSS=SSS az égbolt fényéből
 option.SKYLIGHT_SSS.comment=Égbolt fényének átszűrődése (SSS, Subsurface Scattering). A leveleken, növényeken és más áttetsző anyagokon átvilágít az égbolt fénye, ezért ragyogni látszanak; ez leginkább akkor látható, ha alulról nézel fel rájuk. Mindig be van kapcsolva, ha a "Továbbfejlesztett LabPBR" menüben a "Fény átszűrődése (SSS)" be van kapcsolva. §e[*]§r Ez a beállítás csak akkor működik, ha a "Fény átszűrődése (SSS)" be van kapcsolva, és csak a Felszíni világban.
 
-option.BLOCKLIGHT_SSS=SSS a blokkok fényéből
-option.BLOCKLIGHT_SSS.comment=Blokkok fényének átszűrődése (SSS, Subsurface Scattering). A leveleken, növényeken és más áttetsző anyagokon átvilágítanak a mögöttük lévő blokkfényforrások, ezért ragyogni látszanak, és enyhén a fény színét is felveszik. Mindig be van kapcsolva, ha a "Továbbfejlesztett LabPBR" menüben a "Fény átszűrődése (SSS)" be van kapcsolva. §e[*]§r Ez a beállítás csak akkor működik, ha a "Fény átszűrődése (SSS)" és a "Színes megvilágítás" be van kapcsolva.
+option.BLOCKLIGHT_SSS=SSS a fényforrásokból
+option.BLOCKLIGHT_SSS.comment=A fényforrások fényének átszűrődése (SSS, Subsurface Scattering). A leveleken, növényeken és más áttetsző anyagokon átvilágítanak a mögöttük lévő fényforrások, ezért ragyogni látszanak, és enyhén a fény színét is felveszik. Mindig be van kapcsolva, ha a "Továbbfejlesztett LabPBR" menüben a "Fény átszűrődése (SSS)" be van kapcsolva. §e[*]§r Ez a beállítás csak akkor működik, ha a "Fény átszűrődése (SSS)" és a "Színes megvilágítás" be van kapcsolva.
 
 option.PIXEL_WATER=Pixeles vízfelület
 option.PIXEL_WATER.comment=A shader saját, algoritmikusan generált pixeles vízfelületet rajzol a játéké helyett.
@@ -2725,7 +2725,7 @@ option.DISCARD_FOLIAGE_SHADOW=Növényzet árnyéka nélkül
 option.DISCARD_FOLIAGE_SHADOW.comment=A növényzet, például a fű, a virágok, a facsemeték, a termények és a hasonló növények nem vetnek árnyékot. §c[-]§r Ez az effekt NEM javítja a teljesítményt, csak a látványt változtatja meg, sőt technikailag egy egészen picit rontja is a teljesítményt.
 
 option.LIGHTMAP_CURVES=Fényerőgörbék
-option.LIGHTMAP_CURVES.comment=Azt állítja be, hogyan halványul a blokkok fénye a fényforrástól távolodva.
+option.LIGHTMAP_CURVES.comment=Azt állítja be, hogyan halványul a fényforrások fénye, ahogy távolodik tőlük.
 option.UPPER_LIGHTMAP_CURVE=Felső fényerőgörbe
 option.UPPER_LIGHTMAP_CURVE.comment=A fényforrás közvetlen közelének fényereje. Nagyobb értéknél erősebb, élesebb a fény a fáklya körül, kisebbnél lágyabb.
 option.LOWER_LIGHTMAP_CURVE=Alsó fényerőgörbe
@@ -2993,8 +2993,8 @@ option.END_CENTER_LIGHTING_R=Megvilágítás – vörös
 option.END_CENTER_LIGHTING_G=Megvilágítás – zöld
 option.END_CENTER_LIGHTING_B=Megvilágítás – kék
 
-option.END_CENTER_LIGHTING_AFFECT_BLOCKLIGHT=Hat a blokkfényre
-option.END_CENTER_LIGHTING_AFFECT_BLOCKLIGHT.comment=Az Endben a blokkfény színét a középpont megvilágításának színéhez igazítja.
+option.END_CENTER_LIGHTING_AFFECT_BLOCKLIGHT=Hat a fényforrásokra
+option.END_CENTER_LIGHTING_AFFECT_BLOCKLIGHT.comment=Az Endben a fényforrások fényének színét a középpont megvilágításának színéhez igazítja.
 
 option.NETHER_HEAT_DISTORTION=Hőremegés
 option.NETHER_HEAT_DISTORTION.comment=Hőremegést ad az Alvilághoz.
@@ -3004,8 +3004,8 @@ option.NETHER_HEAT_DISTORTION_SPEED.comment=A hőremegés sebességét állítja
 option.NETHER_HEAT_DISTORTION_SCALE=Méret
 option.NETHER_HEAT_DISTORTION_SCALE.comment=A hőremegés méretét állítja.
 
-option.BLOCKLIGHT_CAUSTICS=Blokkfény víz alatti fényjátéka
-option.BLOCKLIGHT_CAUSTICS.comment=Víz alatt fényjátékot ad a blokkfényhez.
+option.BLOCKLIGHT_CAUSTICS=Fényforrások víz alatti fényjátéka
+option.BLOCKLIGHT_CAUSTICS.comment=Víz alatt fényjátékot ad a fényforrások fényéhez.
 
 option.LENS_FLARE_RADIUS=Becsillanás mérete
 option.LENS_FLARE_RADIUS.comment=A becsillanás teljes méretét állítja.
@@ -3079,7 +3079,7 @@ option.PHOTONICS_INDIRECT_INTENSITY.comment=A közvetett megvilágítás intenzi
 value.PHOTONICS_INDIRECT_INTENSITY.0=KI
 
 option.PHOTONICS_MAX_LIGHTS=Max. fényforrásszám
-option.PHOTONICS_MAX_LIGHTS.comment=A betölthető, követett fények legnagyobb száma\n\n§6Közepes teljesítményigény.§r\n\nKI értéken a Photonics blokkfénye helyett a vanilla blokkfény látszik.
+option.PHOTONICS_MAX_LIGHTS.comment=A betölthető, követett fények legnagyobb száma\n\n§6Közepes teljesítményigény.§r\n\nKI értéken a fényforrásoknál a Photonics helyett a vanilla fény látszik.
 value.PHOTONICS_MAX_LIGHTS.0=KI
 
 option.PHOTONICS_MAX_SAMPLES=Max. mintaszám
@@ -3208,7 +3208,7 @@ value.MCWIND_NETHER_FOG.1=BE
 option.MCWIND_NETHER_FOG.comment=Az Alvilág viharát és páráját a rögzített irányú mozgás helyett a WindLink szélmezője hajtja. §e[*]§r Ez a beállítás csak akkor működik, ha a WindLink telepítve van.
 
 option.PIXELATED_SHADOWS_MODE=Pixeles árnyékok módja
-option.PIXELATED_SHADOWS_MODE.comment=Azt állítja be, mekkorák a pixeles árnyékok és a pixeles blokkfény pixelei. Automatikus: minden blokkon a saját textúrája pixeleihez igazodnak. Kézi: a textúráktól függetlenül minden blokkon ugyanakkora rácsot használ (16x = blokkonként 16 pixel, mint a vanilla textúrák). A kézi értékeket akkor érdemes választani, ha különböző felbontású forráscsomagokat használsz együtt. §e[*]§r Csak bekapcsolt pixeles árnyékokkal vagy pixeles blokkfénnyel működik.
+option.PIXELATED_SHADOWS_MODE.comment=Azt állítja be, mekkorák a pixeles árnyékok és a fényforrások pixeles fényének pixelei. Automatikus: minden blokkon a saját textúrája pixeleihez igazodnak. Kézi: a textúráktól függetlenül minden blokkon ugyanakkora rácsot használ (16x = blokkonként 16 pixel, mint a vanilla textúrák). A kézi értékeket akkor érdemes választani, ha különböző felbontású forráscsomagokat használsz együtt. §e[*]§r Csak akkor működik, ha a Pixeles árnyékok vagy a Fényforrások pixeles fénye be van kapcsolva.
 value.PIXELATED_SHADOWS_MODE.0=Automatikus
 value.PIXELATED_SHADOWS_MODE.8=Kézi 8x
 value.PIXELATED_SHADOWS_MODE.16=Kézi 16x
