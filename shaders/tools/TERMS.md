@@ -19,7 +19,7 @@ ON / OFF → BE / KI (keep the § colour codes) · On / Off and Enabled / Disabl
 buttons and values ("(Default)" → "(alap)"; Hiveko, 30 Nov), "alapértelmezett" only inside sentences · Set by Style → Stílus szerint · Set By DQ → Részletesség szerint (DQ = Detail Quality =
 Részletesség; Hiveko, 27 Nov) · Custom → Egyéni · Both → Mindkettő · Always → Mindig · Never → Soha · Normal → Normál · Subtle →
 Finom · Simple → Egyszerű · Auto → Automatikus · Potato / Very Low / Low / Medium / High / Very High / Ultra →
-Krumpli / Nagyon alacsony / Alacsony / Közepes / Magas / Nagyon magas / Ultra · Performance → Teljesítmény ·
+Minimális / Nagyon alacsony / Alacsony / Közepes / Magas / Nagyon magas / Ultra · Performance → Teljesítmény ·
 Performance Settings → Teljesítmény-beállítások · Profile → Profil · Visual Style → Vizuális stílus · Information →
 Információ · Credits → Közreműködők · Frequently Asked Questions → Gyakori kérdések · Page 2 → 2. oldal · Popular
 Settings → Népszerű beállítások · Miscellaneous / Other → Egyéb · Settings (in a menu name) → just the name

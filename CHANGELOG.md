@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Hungarian: the lowest quality level ("Potato") is "Minimális" in the Complementary, Euphoria Patches and Eclipse
+  menus (profile, water reflections, detail, and the tooltips that name it), and "Gyenge gépekhez" for MiniHUD's
+  worker thread setting, whose next level is already "Minimális". "Krumpli" is not used in Hungarian for this.
 - Hungarian, Euphoria Patches: Cloud Height is "Felhők vastagsága"; it had the same name as Cloud Altitude
   ("Felhők magassága").
 - Hungarian, Euphoria Patches: the version texts in the menu name Complementary r5.10.1 and Euphoria Patches 1.11.3.

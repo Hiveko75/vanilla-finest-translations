@@ -1226,7 +1226,7 @@
   "minihud.label.worker_profile.default": "Alap",
   "minihud.label.worker_profile.max": "Maximális",
   "minihud.label.worker_profile.min": "Minimális",
-  "minihud.label.worker_profile.potato": "Krumpli",
+  "minihud.label.worker_profile.potato": "Gyenge gépekhez",
   "minihud.message.distance_reference_point_set": "Távolság viszonyítási pontja beállítva: %s",
   "minihud.message.error.invalid_dropped_chunks_hash_size": "Nem sikerült kiolvasni a chatből az eldobott chunkok HashSet-méretét",
   "minihud.message.error.invalid_seed": "Nem sikerült kiolvasni a chatből a világ kezdőértékét",

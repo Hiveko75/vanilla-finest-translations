@@ -4,7 +4,7 @@
 shaderDescription=Shaderek a részletekre fordított kivételes figyelemmel, magas minőséggel és kiváló optimalizálással. www.complementary.dev
 
 #Profiles
-profile.POTATO=§aKrumpli
+profile.POTATO=§aMinimális
 profile.VERYLOW=§aNagyon alacsony
 profile.LOW=§aAlacsony
 profile.MEDIUM=§aKözepes
@@ -24,7 +24,7 @@ option.info0.comment=Ebben a részben olyan gombok vannak, amelyek csak tájéko
 
 option.info1=Hogyan lesz jobb a teljesítmény
 value.info1.0=
-option.info1.comment=- A teljesítmény bonyolult téma a Minecraftban, mert nagyon sok minden hat rá, de ezeket kipróbálhatod:. - Használd az Iris+Sodium modokat az Optifine helyett, mert az Optifine-nal sok a gond, és néha még azt sem engedi, hogy ennek a leírásnak a végét elolvasd. - Állítsd lejjebb a shader "Profil" beállítását, a profilokat gondosan teszteltem, hogy a látvány és a teljesítmény aránya a legjobb legyen. - Csökkentsd a látótávolságot; azt ajánlom, hogy 2-4 chunkkal legyen nagyobb a választott "Profil" "árnyéktávolságánál", tehát például 16 chunk látótávolság a "Magas" profilhoz, 6 chunk a Krumpli profilhoz. - Figyelj rá, hogy a felbontásod ne legyen túl nagy: az 1920x1080 remek a középkategóriás gépekre, az 1440p az erős gépeken használható, a 4k már túlzás. - Figyelj rá, hogy ne legyen rengeteg modod; még ha a legtöbbjük "optimalizáló mod" is, a shadereknél ezek általában nem sokat segítenek. Azt is érdemes megemlíteni, hogy egyes forráscsomagok, különösen azok, amelyek összetettebb növényzetet vagy leveleket adnak a játékhoz, rengeteg teljesítménybe kerülnek.
+option.info1.comment=- A teljesítmény bonyolult téma a Minecraftban, mert nagyon sok minden hat rá, de ezeket kipróbálhatod:. - Használd az Iris+Sodium modokat az Optifine helyett, mert az Optifine-nal sok a gond, és néha még azt sem engedi, hogy ennek a leírásnak a végét elolvasd. - Állítsd lejjebb a shader "Profil" beállítását, a profilokat gondosan teszteltem, hogy a látvány és a teljesítmény aránya a legjobb legyen. - Csökkentsd a látótávolságot; azt ajánlom, hogy 2-4 chunkkal legyen nagyobb a választott "Profil" "árnyéktávolságánál", tehát például 16 chunk látótávolság a "Magas" profilhoz, 6 chunk a Minimális profilhoz. - Figyelj rá, hogy a felbontásod ne legyen túl nagy: az 1920x1080 remek a középkategóriás gépekre, az 1440p az erős gépeken használható, a 4k már túlzás. - Figyelj rá, hogy ne legyen rengeteg modod; még ha a legtöbbjük "optimalizáló mod" is, a shadereknél ezek általában nem sokat segítenek. Azt is érdemes megemlíteni, hogy egyes forráscsomagok, különösen azok, amelyek összetettebb növényzetet vagy leveleket adnak a játékhoz, rengeteg teljesítménybe kerülnek.
 
 option.info2=Melyek a legjobb beállítások
 value.info2.0=
@@ -198,10 +198,10 @@ value.RP_MODE.2=§eseuspbr (csomag kell)
 value.RP_MODE.3=§eLabPBR (csomag kell)
 
 option.WATER_REFLECT_QUALITY=Víztükröződés minősége
-option.WATER_REFLECT_QUALITY.comment=Az áttetsző felületeken megjelenő tükröződések minőségét állítja. §cKözepes§r: képalapú, sugárkövetéses tükröződések a vízen és az áttetsző felületeken. §eKrumpli§r: a víz és az áttetsző felületek tükröződését egy gyorsabb módszerrel váltja ki, ami bizonyos helyzetekben hibásan nézhet ki. §aKI§r: nincs tükröződés.
+option.WATER_REFLECT_QUALITY.comment=Az áttetsző felületeken megjelenő tükröződések minőségét állítja. §cKözepes§r: képalapú, sugárkövetéses tükröződések a vízen és az áttetsző felületeken. §eMinimális§r: a víz és az áttetsző felületek tükröződését egy gyorsabb módszerrel váltja ki, ami bizonyos helyzetekben hibásan nézhet ki. §aKI§r: nincs tükröződés.
 value.WATER_REFLECT_QUALITY.-1=§aKI
 value.WATER_REFLECT_QUALITY.0=§aCsak égbolt
-value.WATER_REFLECT_QUALITY.1=§eKrumpli
+value.WATER_REFLECT_QUALITY.1=§eMinimális
 value.WATER_REFLECT_QUALITY.2=§cKözepes
 
 option.BLOCK_REFLECT_QUALITY=Blokktükröződés minősége §e[*]§r
@@ -253,7 +253,7 @@ value.ENTITY_SHADOW.2=§4§k-§r§4§l§n§oTeljes§r§4§k- §r§c[-]
 
 option.DETAIL_QUALITY=Részletesség
 option.DETAIL_QUALITY.comment=Több apróságot állít, amelyek hatnak a teljesítményre. Ezek minőségét állítja: a víz anyaga, TAA, megvilágítási finomítások, éjszakai csillagköd, alvilági vihar, az égi effektek tükröződése, az esőtócsák pontossága, hullámzó és lengő effektek, mozgási elmosódás, tükröződésjavítások, textúraszűrés az áttetsző felületeken
-value.DETAIL_QUALITY.0=§aKrumpli
+value.DETAIL_QUALITY.0=§aMinimális
 value.DETAIL_QUALITY.2=§eKözepes
 value.DETAIL_QUALITY.3=§cMagas
 value.DETAIL_QUALITY.4=§4§k-§r§4§l§n§oUltra§r§4§k-
@@ -823,7 +823,7 @@ option.FANCY_GLASS=Jobb üveg §c[-]§r
 option.FANCY_GLASS.comment=Javítja a sima üveget azzal, hogy egy áttetsző réteget ad hozzá. §c[-]§r Régebbi Iris-verziókon nem működik. §e[*]§r A Forráscsomag-támogatás beállításnak Integrated PBR+ értéken kell állnia.
 
 option.GREEN_SCREEN_LIME=Zöld háttér világoszöld blokkból
-option.GREEN_SCREEN_LIME.comment=A "Világoszöld beton", a "Világoszöld gyapjú" és a "Világoszöld szőnyeg" blokkokat zöld háttérré alakítja videószerkesztéshez. 1. tipp: Kapcsold ki a "Ragyogás (Bloom)" beállítást, hogy jobban elváljon a háttér. 2. tipp: Tegyél fényforrásokat a világoszöld szőnyegek alá a megvilágításhoz. 3. tipp: A Teljesítmény-beállításokban kikapcsolhatod az Élsimítás (FXAA) beállítást, a Részletességet pedig Krumplira állíthatod; így minden szűrés kikapcsol, és pixelpontos lesz az elválasztás.
+option.GREEN_SCREEN_LIME.comment=A "Világoszöld beton", a "Világoszöld gyapjú" és a "Világoszöld szőnyeg" blokkokat zöld háttérré alakítja videószerkesztéshez. 1. tipp: Kapcsold ki a "Ragyogás (Bloom)" beállítást, hogy jobban elváljon a háttér. 2. tipp: Tegyél fényforrásokat a világoszöld szőnyegek alá a megvilágításhoz. 3. tipp: A Teljesítmény-beállításokban kikapcsolhatod az Élsimítás (FXAA) beállítást, a Részletességet pedig Minimálisra állíthatod; így minden szűrés kikapcsol, és pixelpontos lesz az elválasztás.
 
 option.MIRROR_TINTED_GLASS=Tükörszerű sötétített üveg
 option.MIRROR_TINTED_GLASS.comment=Növeli a sötétített üveg blokkok tükröződését, és kevésbé lesz átlátszó. A legjobb eredményhez kapcsold be a Térbeli tükröződéseket. §c[-]§r A 100% tükör értéket nem ajánlom általános játékhoz, mert nagyon feltűnővé tesz sok tükröződési hibát.
