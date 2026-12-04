@@ -4,6 +4,9 @@
     "supported_formats": [34, 110],
     "min_format": 34,
     "max_format": 110,
-    "description": "§eMagyar fordítás: §fColourful Containers\n§7Közvetlenül a Colourful Containers fölé"
+    "description": {
+      "translate": "vanilla-finest-translations.pack.colourful_containers_fixes.description",
+      "fallback": "§fColoured ON/OFF and other values\n§7Put it above Colourful Containers"
+    }
   }
 }

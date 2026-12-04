@@ -1,6 +1,9 @@
-# Hungarian Translations: Darkmode Colourful Containers
+# Colourful Containers Fixes
 
-A small add-on pack for **Darkmode Colourful Containers** (by Kingybu, Chris_XENO and BurntToast_).
+A small add-on pack for **Darkmode Colourful Containers** (by Kingybu, Chris_XENO and BurntToast_), built into
+Vanilla Finest Translations as `vanilla-finest-translations:hungarian_colourful_containers` (its id from the time
+it was called Hungarian Translations - Colourful Containers). Unlike the Hungarian packs it is always listed,
+because it also colours values in English.
 That pack gives every language a copy of its English file, so with Magyar the creative tabs, options and
 its settings screen show English (or, without it, Minecraft's dark grey titles on its dark GUI). This
 add-on has its texts in Hungarian (143), with the same colours:

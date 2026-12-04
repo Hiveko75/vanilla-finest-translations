@@ -1173,5 +1173,6 @@
   "vanilla-finest-translations.sodium.prefer_vulkan": "Inkább Vulkan",
   "vanilla-finest-translations.sound_physics_remastered.sound_type": " (hangtípus)",
   "vanilla-finest-translations.sound_physics_remastered.block_tag": " (blokkcímke)",
-  "vanilla-finest-translations.yacl.click_to_type": "Kattints a beíráshoz..."
+  "vanilla-finest-translations.yacl.click_to_type": "Kattints a beíráshoz...",
+  "vanilla-finest-translations.pack.colourful_containers_fixes.description": "§fSzínes BE/KI és egyéb értékek\n§7A Colourful Containers fölé tedd"
 }

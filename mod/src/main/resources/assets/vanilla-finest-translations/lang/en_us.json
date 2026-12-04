@@ -1173,5 +1173,6 @@
   "vanilla-finest-translations.sodium.prefer_vulkan": "Prefer Vulkan",
   "vanilla-finest-translations.sound_physics_remastered.sound_type": " (Sound Type)",
   "vanilla-finest-translations.sound_physics_remastered.block_tag": " (Block Tag)",
-  "vanilla-finest-translations.yacl.click_to_type": "Click to type..."
+  "vanilla-finest-translations.yacl.click_to_type": "Click to type...",
+  "vanilla-finest-translations.pack.colourful_containers_fixes.description": "§fColoured ON/OFF and other values\n§7Put it above Colourful Containers"
 }

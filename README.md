@@ -7,8 +7,9 @@ player's language. It has two halves that only work together, which is why they 
   data packs, shader pack menus, and a few screens that ignore the game's language. See
   [What the mod does](#what-the-mod-does).
 - **The translations**, as resource packs built into the jar. For now that is Hungarian: **Hungarian
-  Translations** (`pack/`) and its three add-ons (`addons/`). They show up under Options → Resource Packs like
-  any other pack. See [Built-in resource packs](#built-in-resource-packs).
+  Translations** (`pack/`), its two editor add-ons and **Colourful Containers Fixes** (`addons/`). They show up
+  under Options → Resource Packs like any other pack; the Hungarian ones only while Hungarian is one of the
+  chosen languages. See [Built-in resource packs](#built-in-resource-packs).
 
 One jar per Minecraft version (26.3, 26.2, 26.1.2, 1.21.11, 1.21.1). The Hungarian packs and most modules are
 in the 26.3 jar; the older jars only have the Gnetum module. English corrections (for example the subtitle
@@ -36,12 +37,19 @@ In the 26.3 jar (needs Fabric API). Their ids, for `options.txt` and pack profil
 | Pack | Id | Default |
 |---|---|---|
 | Hungarian Translations | `vanilla-finest-translations:hungarian` | on; can be moved or switched off |
-| Hungarian Translations - Colourful Containers | `vanilla-finest-translations:hungarian_colourful_containers` | off |
 | Hungarian Translations - Axiom Editor | `vanilla-finest-translations:hungarian_axiom_editor` | off |
 | Hungarian Translations - Flashback Editor | `vanilla-finest-translations:hungarian_flashback_editor` | off |
+| Colourful Containers Fixes | `vanilla-finest-translations:hungarian_colourful_containers` (id kept from its old name) | off; the Vanilla Finest profiles switch it on |
 
-The packs only change anything when the game language is Magyar (the Colourful Containers add-on also has a few
-English colours). Because they are in the same jar as the code, the text keys always match.
+The three Hungarian packs are listed only while Hungarian is one of the chosen languages (the game's language or
+one of Language Reload's further languages). Otherwise they are left out of the pack list, so neither the Resource
+Packs screen nor Packed Packs shows them, and pack profiles that name them skip them. When Hungarian is added
+later, the list is refreshed and Hungarian Translations is switched on right below Colourful Containers Fixes
+(where the Vanilla Finest profiles have it), which needs one resource reload; the editor add-ons stay off. When
+Hungarian is removed, the three packs disappear from the list and from the selection.
+
+Colourful Containers Fixes is always listed: it has English colours too (ON/OFF and other values). Because the
+packs are in the same jar as the code, the text keys always match.
 
 # Hungarian Translations
 
@@ -113,11 +121,12 @@ bindings) stays in the main pack, so the two never overlap and their order doesn
 the editor can stay English for players who follow English Axiom tutorials. About 150 texts that Axiom writes
 into its code (the paste options, some File and Window menu items, error messages) stay English.
 
-## Add-on: Darkmode Colourful Containers
+## Colourful Containers Fixes
 
 Darkmode Colourful Containers gives every language a copy of its English file, so with Magyar its creative
-tab titles, coloured option values and settings screen are English. `addons/colourful-containers/` is a
-separate small pack with its texts in Hungarian (143; the brewing stand title is left to Brewing Guide) and the same colours (§fHarc, §aBE, §cNehéz…),
+tab titles, coloured option values and settings screen are English. `addons/colourful-containers/` (the
+built-in pack Colourful Containers Fixes, called Hungarian Translations - Colourful Containers until 4 Dec 2026)
+is a separate small pack with its texts in Hungarian (143; the brewing stand title is left to Brewing Guide) and the same colours (§fHarc, §aBE, §cNehéz…),
 container titles hidden like the pack's default. It is separate because these texts are only right while
 Colourful Containers is on (hidden chest titles, white titles). Put it directly above Darkmode Colourful
 Containers and above Hungarian Translations, in the profiles that have Colourful Containers.

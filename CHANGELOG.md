@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased
+
+- **Hungarian packs only with Hungarian:** Hungarian Translations and its Axiom Editor and Flashback Editor
+  add-ons are listed only while Hungarian is one of the chosen languages (the game's language or one of Language
+  Reload's further languages). Otherwise neither the Resource Packs screen nor Packed Packs shows them, and pack
+  profiles skip them. When Hungarian is added later, Hungarian Translations is switched on again right below
+  Colourful Containers Fixes (one resource reload); when it is removed, the three packs disappear.
+- **Colourful Containers Fixes** is the new name of Hungarian Translations - Colourful Containers (same id, so
+  profiles and options.txt keep working). It stays listed for every language, because it also colours ON/OFF and
+  other values in English. Its description follows the game's language (it was always Hungarian).
+
 ## 1.0.0
 
 First version of **Vanilla Finest Translations**, for Minecraft 26.3, 26.2, 26.1.2, 1.21.11 and 1.21.1.

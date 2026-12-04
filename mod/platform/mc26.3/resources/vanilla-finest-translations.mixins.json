@@ -14,7 +14,9 @@
     "datapacktexts.SystemChatPacketMixin",
     "datapacktexts.ActionBarPacketMixin",
     "datapacktexts.TitlePacketMixin",
-    "datapacktexts.SubtitlePacketMixin"
+    "datapacktexts.SubtitlePacketMixin",
+    "packs.PackRepositoryMixin",
+    "packs.LanguageManagerMixin"
   ],
   "injectors": {
     "defaultRequire": 1
