@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- **Enchantment names:** Hungarian Translations no longer names Lure, Wind Burst and Fire Aspect itself. Their
+  Bedrock names (Műcsali, Széllöket, Tűzpenge) now come from the Vanilla Finest packs' Blob's Ench Icons, with
+  its icons and colours, which this pack used to cover.
 - **Hungarian packs only with Hungarian:** Hungarian Translations and its Axiom Editor and Flashback Editor
   add-ons are listed only while Hungarian is one of the chosen languages (the game's language or one of Language
   Reload's further languages). Otherwise neither the Resource Packs screen nor Packed Packs shows them, and pack
