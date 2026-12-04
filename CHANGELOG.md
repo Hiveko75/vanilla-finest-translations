@@ -1,37 +1,5 @@
 # Changelog
 
-## Unreleased
-
-- Hungarian: the lowest quality level ("Potato") is "Minimális" in the Complementary, Euphoria Patches and Eclipse
-  menus (profile, water reflections, detail, and the tooltips that name it), and "Gyenge gépekhez" for MiniHUD's
-  worker thread setting, whose next level is already "Minimális". "Krumpli" is not used in Hungarian for this.
-- Hungarian, Euphoria Patches: Cloud Height is "Felhők vastagsága"; it had the same name as Cloud Altitude
-  ("Felhők magassága").
-- Hungarian, Euphoria Patches: the version texts in the menu name Complementary r5.10.1 and Euphoria Patches 1.11.3.
-  These versions have no other new or changed menu texts.
-- Hungarian, Euphoria Patches: Smooth World Animations is now "Animált időugrás", and its description says what it
-  does: after a time command or sleeping, the clouds, stars and other effects move quickly to their new place instead
-  of jumping.
-- Hungarian, Euphoria Patches: Frozen Daylight Cycle is now "Megálló animációk" (it sounded as if it stopped the day
-  cycle), and its description says when the clouds, aurora and caustics stop.
-- Hungarian, Euphoria Patches: the Pixelated Shadows Mode tooltip says what Automatikus and Kézi do, and that the
-  option also sets the pixel grid of Pixeles blokkfény.
-- Hungarian, Euphoria Patches, moss and sand layer: the third Moss Active In value is "Csak a szabad ég alatt" (it
-  was "KI", but it only keeps the moss out of caves), Moss / Sand / Snow Transparency is "Moha fedése" / "Homok
-  fedése" / "Hó fedése" (a higher value covers more of the block), and the distance tooltips say when they apply.
-- Hungarian, Euphoria Patches: Letterboxes is "Szélesvásznú kép" (was "Fekete sávok"); the tooltips say what it looks
-  like and that an aspect ratio up to your screen's own shows no bars.
-- Hungarian, Euphoria Patches: Exclude Entities is "Entitások látszanak a sávokon"; the tooltip says what stays visible
-  over the bars and that the bars are then always fully black.
-- Hungarian, Euphoria Patches: the Light Settings menu (under Világ) is "Fények beállításai", so it is not mixed up with
-  the main Megvilágítás menu.
-- Hungarian, Euphoria Patches: two tooltips name the other option or value exactly as the button shows it (Barlangi
-  megvilágítás erőssége, BE + ACT).
-- Hungarian, Euphoria Patches: Blocklight Caustics is "Blokkfény víz alatti fényjátéka" (it only shows underwater).
-- Hungarian shader menus (Complementary, Euphoria Patches, Bliss, Eclipse): blocklight is "fényforrások" instead of
-  "blokkfény", for example Fényforrások (menu), Fényforrások pixeles fénye, Fényforrások víz alatti fényjátéka,
-  Felületi egyenetlenség fényforrásoknál with Lerakott / Kézi fényforrás intenzitása.
-
 ## 1.0.0
 
 First version of **Vanilla Finest Translations**, for Minecraft 26.3, 26.2, 26.1.2, 1.21.11 and 1.21.1.
@@ -68,6 +36,9 @@ Hungarian Translations (the built-in pack):
 - **Shader menus in Hungarian** for Complementary Reimagined / Unbound, the same with Euphoria Patches, Bliss and
   Eclipse (about 6,200 texts in `assets/vanilla-finest-translations/shader_lang/`). The mod hands them to Iris; the shader packs themselves are not changed (Complementary's licence does not
   allow a modpack to modify it, and it takes no translations). A shader's own Hungarian file wins where it has one.
+  Plain Hungarian terms: the light of torches and lamps is "fényforrások" (not "blokkfény"), the lowest quality level
+  is "Minimális", and Euphoria Patches' setting names say what they do (Animált időugrás, Megálló animációk,
+  Szélesvásznú kép, Moha / Homok / Hó fedése). The texts match Complementary r5.10.1 and Euphoria Patches 1.11.3.
 - "Hide Sky Flashes" is "Ég villanásainak elrejtése" (vanilla: "Ég villogásának elrejtése"), and its tooltip now
   says it also hides End flashes, as the English does (the vanilla Hungarian still mentions only lightning).
   The End flash subtitle is "End-villanás morajlik" (vanilla: mennydörög).
@@ -161,7 +132,7 @@ Hungarian Translations (the built-in pack):
 - Consistency pass: "fényerőszint" also in Xaero's maps, Inline Tooltips, LambDynamicLights, Litematica, ETF and
   Debugify (was "fényszint"); Axiom editor "Nem átlátszó"; Sound Muffler's button click sounds "– kikapcsolás /
   – bekapcsolás". Mellow: Tükröződés (forráscsomag), Felületi egyenetlenség (forráscsomag), Színes fények
-  távolsága, Blokkfény (vibrálás, erősség, szín), Eső dőlésszöge, Árnyékok lágysága (PCF).
+  távolsága, Fényforrások (vibrálás, erősség, szín), Eső dőlésszöge, Árnyékok lágysága (PCF).
 - Zoomify (122 texts), Salt's Anti-Aliasing's whole settings screen (218 texts; anti-aliasing is "élsimítás",
   upscaling "felskálázás", sharpening "élesítés", DLSS/FSR mode names stay as they are), Voxy server side's map
   fill ("Térkép kitöltése") and status messages, and Simple Music Control's "Egyenletes zeneválasztás".
