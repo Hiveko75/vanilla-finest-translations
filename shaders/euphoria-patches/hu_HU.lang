@@ -2167,8 +2167,8 @@ value.LETTERBOXING.2=BE – lopakodáskor
 option.ASPECT_RATIO=Képarány
 option.ASPECT_RATIO.comment=A sávok közötti kép szélességének és magasságának aránya. Nagyobb értéknél vastagabbak a sávok; ha az érték nem nagyobb a képernyőd arányánál (16:9-es képernyőn 1.78), nem jelenik meg sáv.
 
-option.EXCLUDE_ENTITIES=Entitások kihagyása
-option.EXCLUDE_ENTITIES.comment=Azt állítja be, hogy az entitások a fekete sávokon is látszódjanak-e.
+option.EXCLUDE_ENTITIES=Entitások látszanak a sávokon
+option.EXCLUDE_ENTITIES.comment=Bekapcsolva a mobok, a játékosok, a kezed és a részecskék a fekete sávok előtt látszanak, mintha kilógnának a képből. Ilyenkor a sávok mindig teljesen feketék, a Sávok átlátszósága nem számít.
 
 option.LETTERBOXING_TRANSPARENCY=Sávok átlátszósága
 

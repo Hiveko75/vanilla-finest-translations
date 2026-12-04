@@ -14,6 +14,8 @@
   fedése" / "Hó fedése" (a higher value covers more of the block), and the distance tooltips say when they apply.
 - Hungarian, Euphoria Patches: Letterboxes is "Szélesvásznú kép" (was "Fekete sávok"); the tooltips say what it looks
   like and that an aspect ratio up to your screen's own shows no bars.
+- Hungarian, Euphoria Patches: Exclude Entities is "Entitások látszanak a sávokon"; the tooltip says what stays visible
+  over the bars and that the bars are then always fully black.
 - Hungarian, Euphoria Patches: two tooltips name the other option or value exactly as the button shows it (Barlangi
   megvilágítás erőssége, BE + ACT).
 - Hungarian, Euphoria Patches: Blocklight Caustics is "Blokkfény víz alatti fényjátéka" (it only shows underwater).
