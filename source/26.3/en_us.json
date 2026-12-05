@@ -3263,6 +3263,8 @@
   "clienttweaks.configuration.ui.musicVolumeSlider.tooltip": "This adds back the music volume slider to the options screen. Saves you a click!",
   "clienttweaks.configuration.ui.alwaysPrioritizeExperienceBar": "Prioritize Experience Bar",
   "clienttweaks.configuration.ui.alwaysPrioritizeExperienceBar.tooltip": "Prioritizes the experience bar info to show instead of the locator bar. Best toggled with the keybind if you care about the locater bar.",
+  "clienttweaks.configuration.ui.disableDoubleClickStacking": "Disable Double Click Stacking",
+  "clienttweaks.configuration.ui.disableDoubleClickStacking.tooltip": "This disables the Vanilla feature of double-clicking inventory slots resulting in all matching items being stacked on the cursor.",
   "clienttweaks.configuration.recipeBook": "Recipe Book",
   "clienttweaks.configuration.recipeBook.noRecipeBookShifting": "No Recipe Book Shifting",
   "clienttweaks.configuration.recipeBook.noRecipeBookShifting.tooltip": "This option makes the recipe book not shift the inventory when opened. Works best with smaller GUI scales / bigger resolutions.",

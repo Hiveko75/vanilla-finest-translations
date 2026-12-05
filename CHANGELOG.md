@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Client Tweaks 26.3.0.2: its new option "Disable Double Click Stacking" in Hungarian (Dupla kattintásos gyűjtés
+  tiltása).
+
 ## 1.0.0
 
 First version of **Vanilla Finest Translations**, for Minecraft 26.3, 26.2, 26.1.2, 1.21.11 and 1.21.1.

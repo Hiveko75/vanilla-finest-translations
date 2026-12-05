@@ -76,6 +76,8 @@
   "clienttweaks.configuration.ui.musicVolumeSlider.tooltip": "Visszateszi a zene hangerejének csúszkáját a beállítások képernyőjére. Megspórolsz egy kattintást!",
   "clienttweaks.configuration.ui.alwaysPrioritizeExperienceBar": "Tapasztalati sáv előnyben",
   "clienttweaks.configuration.ui.alwaysPrioritizeExperienceBar.tooltip": "A lokátorcsík helyett a tapasztalati sávot mutatja. Ha a lokátorcsíkra is szükséged van, a billentyűvel érdemes ki-be kapcsolni.",
+  "clienttweaks.configuration.ui.disableDoubleClickStacking": "Dupla kattintásos gyűjtés tiltása",
+  "clienttweaks.configuration.ui.disableDoubleClickStacking.tooltip": "Kikapcsolja a játék saját funkcióját, amellyel egy tárgyhelyre duplán kattintva az összes azonos tárgy a kurzorra gyűlik.",
   "clienttweaks.configuration.recipeBook": "Receptkönyv",
   "clienttweaks.configuration.recipeBook.noRecipeBookShifting": "Receptkönyv nem tol odébb",
   "clienttweaks.configuration.recipeBook.noRecipeBookShifting.tooltip": "A megnyitott receptkönyv nem tolja odébb a felszerelést. Kisebb GUI-méretnél, illetve nagyobb felbontásnál működik a legjobban.",
