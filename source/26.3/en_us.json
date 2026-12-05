@@ -3451,6 +3451,13 @@
   "facing.south": "South",
   "facing.north": "North"
  },
+ "cullleaves": {
+  "cullleaves.midnightconfig.title": "Cull Leaves Config",
+  "cullleaves.midnightconfig.enabled.tooltip": "Enables culling for leaves, providing a nice performance boost",
+  "cullleaves.midnightconfig.enabled": "Enable Leaf Culling",
+  "cullleaves.midnightconfig.cullRoots.tooltip": "Enables culling for mangrove roots",
+  "cullleaves.midnightconfig.cullRoots": "Enable Mangrove Root Culling"
+ },
  "customblockhighlight": {
   "cbh.key.toggle": "Toggle Custom Block Highlight",
   "cbh.config": "Config",

@@ -1,0 +1,7 @@
+{
+  "cullleaves.midnightconfig.title": "Cull Leaves beállításai",
+  "cullleaves.midnightconfig.enabled.tooltip": "Nem jeleníti meg a levelek egymással érintkező oldalait, ami érezhetően javítja a teljesítményt",
+  "cullleaves.midnightconfig.enabled": "Levélselejtezés",
+  "cullleaves.midnightconfig.cullRoots.tooltip": "Nem jeleníti meg a mangrovegyökerek egymással érintkező oldalait",
+  "cullleaves.midnightconfig.cullRoots": "Mangrovegyökér-selejtezés"
+}

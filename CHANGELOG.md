@@ -1,19 +1,5 @@
 # Changelog
 
-## Unreleased
-
-- **Enchantment names:** Hungarian Translations no longer names Lure, Wind Burst and Fire Aspect itself. Their
-  Bedrock names (Műcsali, Széllöket, Tűzpenge) now come from the Vanilla Finest packs' Blob's Ench Icons, with
-  its icons and colours, which this pack used to cover.
-- **Hungarian packs only with Hungarian:** Hungarian Translations and its Axiom Editor and Flashback Editor
-  add-ons are listed only while Hungarian is one of the chosen languages (the game's language or one of Language
-  Reload's further languages). Otherwise neither the Resource Packs screen nor Packed Packs shows them, and pack
-  profiles skip them. When Hungarian is added later, Hungarian Translations is switched on again right below
-  Colourful Containers Fixes (one resource reload); when it is removed, the three packs disappear.
-- **Colourful Containers Fixes** is the new name of Hungarian Translations - Colourful Containers (same id, so
-  profiles and options.txt keep working). It stays listed for every language, because it also colours ON/OFF and
-  other values in English. Its description follows the game's language (it was always Hungarian).
-
 ## 1.0.0
 
 First version of **Vanilla Finest Translations**, for Minecraft 26.3, 26.2, 26.1.2, 1.21.11 and 1.21.1.
@@ -26,10 +12,17 @@ The mod:
 - Text keys are now `vanilla-finest-translations.<mod>.<name>` and `vanilla-finest-translations.dp.<English>`
   (they were `vanilla-finest-fixes.…`), and shader menu texts are read from
   `assets/vanilla-finest-translations/shader_lang/`.
-- **Hungarian Translations and its three add-ons are built into the 26.3 jar** and listed under Resource Packs
-  (`vanilla-finest-translations:hungarian`, `…:hungarian_colourful_containers`, `…:hungarian_axiom_editor`,
-  `…:hungarian_flashback_editor`). The main pack is on by default; the add-ons are off. They are no longer
-  released as zips.
+- **Hungarian Translations, its two editor add-ons and Colourful Containers Fixes are built into the 26.3 jar**
+  and listed under Resource Packs (`vanilla-finest-translations:hungarian`, `…:hungarian_axiom_editor`,
+  `…:hungarian_flashback_editor`, `…:hungarian_colourful_containers`). Hungarian Translations is on by default;
+  the others are off. They are no longer released as zips.
+- **Hungarian packs only with Hungarian:** Hungarian Translations and its two editor add-ons are listed only while
+  Hungarian is one of the chosen languages (the game's language or one of Language Reload's further languages).
+  Otherwise neither the Resource Packs screen nor Packed Packs shows them, and pack profiles skip them. When
+  Hungarian is added later, Hungarian Translations is switched on again right below Colourful Containers Fixes
+  (one resource reload); when it is removed, the three packs disappear. Colourful Containers Fixes stays listed
+  for every language, because it also colours ON/OFF and other values in English; its description follows the
+  game's language.
 - **Extreme Sound Muffler:** music discs are named from the jukebox song's text ("Music Disc – C418 – far"),
   also other mods' discs. A row that cannot be named keeps its id without the rows after it losing their
   names, and names with a "%" in them don't break the naming.
@@ -45,7 +38,7 @@ Hungarian Translations (the built-in pack):
 - Chat messages: Axiom's tips and server notices (33), the Vanilla
   Finest profile data packs' two messages, and No Creative in Survival's warning.
 - Video Settings colours: Particles "Minden" is green, Texture Filtering "Nincs" is red. In English ("All", "None")
-  the Colourful Containers add-on does the same.
+  Colourful Containers Fixes does the same.
 - Improved Hungarian for Xaero's Minimap, Iris and Mod Menu, whose own Hungarian had typos and Title Case.
 - **Shader menus in Hungarian** for Complementary Reimagined / Unbound, the same with Euphoria Patches, Bliss and
   Eclipse (about 6,200 texts in `assets/vanilla-finest-translations/shader_lang/`). The mod hands them to Iris; the shader packs themselves are not changed (Complementary's licence does not
@@ -70,7 +63,8 @@ Hungarian Translations (the built-in pack):
   Wastes = Alvilági pusztaság, alvilági erőd, and the mods' texts); blocks, items and the Nether-portál keep their names.
   The Overworld is "Felszíni világ" (Java: Felvilág), the Illusioner is "Illuzionista" (Java: Szemfényvesztő),
   the Plains biome is "Síkság" (Java: Mező), and the single biome screen is "Egybiomos világ testreszabása".
-  Enchantments: Fire Aspect is "Tűzpenge" (Java: Lángpallos), Wind Burst is "Széllöket" (Java: Förgeteg).
+  Lure, Wind Burst and Fire Aspect are not named here: in the Vanilla Finest packs their Bedrock names (Műcsali,
+  Széllöket, Tűzpenge) come from Blob's Ench Icons, with its icons and colours.
 - Opacity is "láthatóság" everywhere (74 texts, also vanilla's Háttér láthatósága and Szöveg láthatósága),
   instead of Java's long "átlátszatlanság".
 - Texts that mods write into their code, made translatable by the mod's hard-coded texts module: Screenshot
@@ -126,7 +120,8 @@ Hungarian Translations (the built-in pack):
   Hatásikonok, Főellenség életereje…, with tooltips for the Air, Info and Boss bars, and its page names
   "Általános" / "Elemek" and "%s menet" (made translatable by the mod's Gnetum module, which
   also keeps the list in the current language without a restart).
-- Add-on pack "Hungarian Translations - Colourful Containers": Darkmode Colourful Containers' texts (143) in
+- **Colourful Containers Fixes** (add-on pack, id kept from its old name Hungarian Translations - Colourful
+  Containers): Darkmode Colourful Containers' texts (143) in
   Hungarian with its colours (white creative tab titles, coloured ON/OFF, difficulty and graphics values,
   hidden container titles as in its default, its settings screen). Goes directly above Colourful Containers
   and above Hungarian Translations.
@@ -137,7 +132,7 @@ Hungarian Translations (the built-in pack):
   Xaero Plus, Voxy, Reacharound, Accurate Block Placement, Smooth Scroll, ModernFix, Custom Block Highlight,
   Leawind's Third Person, MiniHUD's "alapértelmezés", Vanilla Finest Fixes and in the Eclipse, Euphoria
   Patches, Complementary and Mellow shader menus).
-- Colourful Containers add-on: the mods' on/off values are coloured like the game's (BE/ON green, KI/OFF red,
+- Colourful Containers Fixes: the mods' on/off values are coloured like the game's (BE/ON green, KI/OFF red,
   Gnetum's AUTO yellow), in Hungarian and English.
 - Flashback's replay editor (314 texts) moved to its own add-on, **Hungarian Translations - Flashback Editor**,
   like the Axiom Editor add-on; the title screen and pause menu buttons, the replay list, recording messages
@@ -147,6 +142,8 @@ Hungarian Translations (the built-in pack):
   Debugify (was "fényszint"); Axiom editor "Nem átlátszó"; Sound Muffler's button click sounds "– kikapcsolás /
   – bekapcsolás". Mellow: Tükröződés (forráscsomag), Felületi egyenetlenség (forráscsomag), Színes fények
   távolsága, Fényforrások (vibrálás, erősség, szín), Eső dőlésszöge, Árnyékok lágysága (PCF).
+- Cull Leaves' settings, on its own screen and on Sodium's video settings page: Levélselejtezés,
+  Mangrovegyökér-selejtezés ("selejtezés", as in More Culling).
 - Zoomify (122 texts), Salt's Anti-Aliasing's whole settings screen (218 texts; anti-aliasing is "élsimítás",
   upscaling "felskálázás", sharpening "élesítés", DLSS/FSR mode names stay as they are), Voxy server side's map
   fill ("Térkép kitöltése") and status messages, and Simple Music Control's "Egyenletes zeneválasztás".
