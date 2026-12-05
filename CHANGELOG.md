@@ -4,6 +4,8 @@
 
 - Client Tweaks 26.3.0.2: its new option "Disable Double Click Stacking" in Hungarian (Dupla kattintásos gyűjtés
   tiltása).
+- Euphoria Patches 1.11.4: the version number in the shader's description and on its information page. No other
+  English text changed between 1.11.3 and 1.11.4.
 
 ## 1.0.0
 
