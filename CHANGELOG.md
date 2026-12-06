@@ -6,6 +6,9 @@
   "térfogati", in Complementary, Euphoria Patches, Bliss, Eclipse and Mellow (24 lines). Bliss's Volumetrics screen is
   "Térhatású köd és felhők", the resolution options "Térhatás felbontása", Euphoria Patches' End Volumetrics
   "Térhatás az Endben".
+- **Bliss menu in Hungarian** follows Bliss' Unstable branch of 4 Dec 2026 (96306a9): the new "Megvilágítás
+  eltolása" slider with its tooltip, the two material profile lines, and the reworded sampler filter values; the
+  filter value Bliss removed is gone.
 
 ## 1.0.0
 

@@ -161,6 +161,8 @@ screen.Ambient_light = Környezeti fény
         option.LPV_VL_FOG_ILLUMINATION_BRIGHTNESS = Ködbeli fényterjedés fényereje
             suffix.LPV_VL_FOG_ILLUMINATION_BRIGHTNESS=%
         option.VANILLA_LIGHTMAP_MASK = Vanilla fáklyafénytérkép-maszk
+        option.LPV_FRUSTUM_OFFSET = Megvilágítás eltolása
+            suffix.LPV_FRUSTUM_OFFSET=%
 
     option.AO_in_sunlight = AO a napfényen is
     option.AO_Strength = AO erőssége
@@ -251,9 +253,12 @@ screen.Ambient_light = Környezeti fény
     option.LPV_NOSHADOW_HACK.comment = Javítás az Iris 1.7.0 és régebbi verzióihoz! Ezzel a floodfill az Alvilágban és az Enden is működik, de kikapcsolja az entitások és az eldobott tárgyak fényeit.
     option.LPV_VL_FOG_ILLUMINATION.comment = A színes megvilágítás a körülötte lévő levegőt is megvilágítja.
     option.LPV_VL_FOG_ILLUMINATION_BRIGHTNESS.comment = Állítsd be a megvilágított köd fényerejét.
+    option.LPV_FRUSTUM_OFFSET.comment = A színes megvilágítás térfogatát arra tolja el, amerre a kamera néz, így előrefelé messzebbre látszik a megvilágítás.
 
  ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
 screen.Resource_Pack_Support = Anyagok / Forráscsomag-támogatás
+    profile.labPBR = §aLabPBR-anyagok használata: ✔
+    profile.built_in = §aBeépített anyagok használata: ✔
 
     screen.SPECULAR = Tükröződések
         option.DEFERRED_SPECULAR = Tükröződések a terepen
@@ -445,9 +450,8 @@ screen.Post_Processing = Utófeldolgozás
             suffix.SCALE_FACTOR = x §fablakfelbontás
         
         option.TAA_TEXTURE_FILTERING_MODE = Mintavevő szűrési módja
-            value.TAA_TEXTURE_FILTERING_MODE.0 = Legközelebbi szomszéd §bⓘ Legélesebb, de szemcsés§r
-            value.TAA_TEXTURE_FILTERING_MODE.1 = Lineáris §bⓘ Legtisztább, de kissé elmosódott§r
-            value.TAA_TEXTURE_FILTERING_MODE.2 = Legközelebbi (aktuális képkocka) + lineáris (szomszédos mintavételezés)
+            value.TAA_TEXTURE_FILTERING_MODE.0 = Legközelebbi szomszéd §bⓘ Legélesebb kép, de szemcsés§r
+            value.TAA_TEXTURE_FILTERING_MODE.1 = Lineáris §bⓘ Legtisztább kép, de kissé elmosódott§r
         option.VARIANCE_CLIP_GAMMA_VAR = Varianciavágás hangolása
             
     option.MOTION_BLUR_AMOUNT =  Mozgási elmosódás
