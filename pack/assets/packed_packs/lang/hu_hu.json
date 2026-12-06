@@ -22,6 +22,8 @@
   "packed_packs.profile.unnamed": "Névtelen profil",
   "packed_packs.profile.edit": "Profilnév szerkesztése",
   "packed_packs.profile.copy": "Másolás",
+  "packed_packs.profile.archive": "Archiválás",
+  "packed_packs.profile.archive.info": "Profil archiválása",
   "packed_packs.profile.delete": "Törlés",
   "packed_packs.profile.delete.info": "Profil törlése",
   "packed_packs.profile.default.set": "Legyen alapértelmezett",

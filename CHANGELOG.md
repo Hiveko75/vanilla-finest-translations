@@ -9,6 +9,7 @@
 - **Bliss menu in Hungarian** follows Bliss' Unstable branch of 4 Dec 2026 (96306a9): the new "Megvilágítás
   eltolása" slider with its tooltip, the two material profile lines, and the reworded sampler filter values; the
   filter value Bliss removed is gone.
+- **Packed Packs 2.5.0 in Hungarian:** its two new texts, "Archiválás" and "Profil archiválása".
 
 ## 1.0.0
 
