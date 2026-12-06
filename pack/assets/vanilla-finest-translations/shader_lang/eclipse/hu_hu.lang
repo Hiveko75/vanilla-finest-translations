@@ -319,7 +319,7 @@ screen.Ambient_light = Környezeti fény
         
 
 screen.Fog = Köd
-    option.VL_RENDER_SCALE = Térfogati felbontás aránya
+    option.VL_RENDER_SCALE = Térhatás felbontása
     option.VL_SAMPLES = Ködminták
     option.FOG_START_HEIGHT = Köd kezdőmagassága
     option.BLOOMY_FOG = Ragyogás ködben
@@ -365,7 +365,7 @@ screen.Fog = Köd
             option.END_LIGHTNING_COL_B = End-villám – kék
 
 screen.Clouds = Felhők
-    option.VOLUMETRIC_CLOUDS = Térfogati felhők
+    option.VOLUMETRIC_CLOUDS = Térhatású felhők
     option.HQ_CLOUD_UPSAMPLE = Pontosabb felskálázás
     option.HQ_CLOUD_UPSAMPLE.comment = Csökkenti a fényszivárgást az élek körül. §aTELJESÍTMÉNYIGÉNY:§r alacsony
     option.CLOUDS_QUALITY = Felhőfelbontás aránya
@@ -386,7 +386,7 @@ screen.Clouds = Felhők
     option.TERRAIN_SHADOW_ON_CLOUDS = Terepárnyék a felhőkön
         option.TERRAIN_SHADOW_ON_CLOUDS.comment = A terep vethet-e árnyékot a gomolyfelhőkre. §aTELJESÍTMÉNYIGÉNY:§r alacsonytól közepesig
     option.CLOUD_SAMPLES = Felhőminták
-        option.CLOUD_SAMPLES.comment = A térfogati felhők mintáinak számát módosítja. Különösen hasznos, ha kevesebb zajt szeretnél a felhőkre vetülő terepárnyékokban. §aTELJESÍTMÉNYIGÉNY:§r alacsonytól nagyon magasig
+        option.CLOUD_SAMPLES.comment = A térhatású felhők mintáinak számát módosítja. Különösen hasznos, ha kevesebb zajt szeretnél a felhőkre vetülő terepárnyékokban. §aTELJESÍTMÉNYIGÉNY:§r alacsonytól nagyon magasig
 
     screen.CumulusClouds        = Gomolyfelhők
         option.CloudLayer0          = Kis gomolyfelhők
@@ -1113,10 +1113,10 @@ option.FAKE_REFRACTION_AMOUNT.comment = Állítsd be, mennyire torzítson a fén
 option.FAKE_DISPERSION_AMOUNT.comment = Állítsd be a fénytörésen belüli színszóródás mennyiségét. §bMi ez?§r Fénytöréskor az erősen torzuló részek "kromatikus aberrációt" kapnak, ami szivárványra vagy fényprizmára hasonlít. §aTELJESÍTMÉNYIGÉNY:§r nagyon alacsony
 option.REFRACTION_SMUDGE_AMOUNT.comment = Állítsd be a fénytörésen belüli elkenés mennyiségét. §bMi ez?§r Fénytöréskor az erősen torzuló részek elkenődnek. §cKépzajt okoz a fénytörésen belül. §aTELJESÍTMÉNYIGÉNY:§r nagyon alacsony
 
-screen.Fog.comment = A sugármeneteléssel (raymarching) számolt térfogati köd és a távolságalapú köd beállításai.
-    option.VL_RENDER_SCALE.comment = Állítsd be a térfogati köd és a felhők felbontását. §aTELJESÍTMÉNYIGÉNY:§r magas
+screen.Fog.comment = A sugármeneteléssel (raymarching) számolt térhatású köd és a távolságalapú köd beállításai.
+    option.VL_RENDER_SCALE.comment = Állítsd be a térhatású köd és felhők felbontását. §aTELJESÍTMÉNYIGÉNY:§r magas
         suffix.VL_RENDER_SCALE = x
-    option.VL_SAMPLES.comment = Állítsd be a térfogati köd minőségét. §aTELJESÍTMÉNYIGÉNY:§r magas
+    option.VL_SAMPLES.comment = Állítsd be a térhatású köd minőségét. §aTELJESÍTMÉNYIGÉNY:§r magas
     option.BLOOMY_FOG.comment = Állítsd be a köd okozta ragyogás erősségét. §bMi ez?§r Ettől a hatástól a köd lágyabbnak látszik, és a zajt is segít egy kicsit elrejteni. A részletes éleken látható vibrálást okozhat. §aTELJESÍTMÉNYIGÉNY:§r nagyon alacsony
     option.Haze_amount.comment = Állítsd be, milyen sűrű legyen körülötted a légkör. §bMi ez?§r Ez az a kék pára, amelyet a távolban látsz.
     option.RainFog_amount.comment = Állítsd be, milyen sűrű legyen a köd esőben.
@@ -1130,9 +1130,9 @@ screen.Fog.comment = A sugármeneteléssel (raymarching) számolt térfogati kö
         option.Cave_Fog.comment = Kapcsold be vagy ki a sötét helyeken megjelenő ködöt. Egy shader nem tudja pontosan megállapítani, mikor vagy barlangban, ezért ez a köd olyan helyeken is megjelenhet, amelyek nem barlangok. §aTELJESÍTMÉNYIGÉNY:§r alacsony
         option.CaveFogFallOff.comment = Állítsd be, milyen gyorsan érje el a köd színátmenete a legvilágosabb részét.
 
-screen.Clouds.comment = A sugármeneteléssel (raymarching) számolt térfogati felhők beállításai.
+screen.Clouds.comment = A sugármeneteléssel (raymarching) számolt térhatású felhők beállításai.
     option.VOLUMETRIC_CLOUDS.comment = Kapcsold be vagy ki a felhőket. §aTELJESÍTMÉNYIGÉNY:§r közepestől magasig
-    option.CLOUDS_QUALITY.comment = Állítsd be a térfogati felhők felbontását. §aTELJESÍTMÉNYIGÉNY:§r magas
+    option.CLOUDS_QUALITY.comment = Állítsd be a térhatású felhők felbontását. §aTELJESÍTMÉNYIGÉNY:§r magas
     option.CLOUDS_SHADOWS.comment = Kapcsold be vagy ki az árnyékokat, amelyeket a felhők a talajra és az alattuk lévő ködre vetnek. §aTELJESÍTMÉNYIGÉNY:§r alacsonytól közepesig
     option.Daily_Weather.comment = Kapcsold be vagy ki a naponta változó időjárást. §bMi ez?§r 10 időjárásprofil van, amelyeket a shader naponta váltogat. Amíg ez be van kapcsolva, a felhőborítottság beállításait nem módosíthatod. §aTELJESÍTMÉNYIGÉNY:§r alacsony
     option.CHOOSE_RANDOM_WEATHER_PROFILE.comment = §bMi ez?§r Ha be van kapcsolva, a shader véletlenszerűen választja ki az időjárást a lenti napok egyikéből. Ha ki van kapcsolva, a shader sorrendben választja a napokat.
@@ -1278,7 +1278,7 @@ option.DH_SCREENSPACE_REFLECTIONS = Képalapú tükröződések LOD-chunkokon
 
 option.DISTANT_HORIZONS_SHADOWMAP = §c(NE HASZNÁLD, HA NEM TUDOD, MI EZ)§r DH árnyéktérkép-támogatás
 option.DISTANT_HORIZONS_SHADOWMAP.comment =  §cEZ A BEÁLLÍTÁS TÖNKRETESZI A TELJESÍTMÉNYT, AZ ÁRNYÉKOK PEDIG KOCKÁSAK, VIBRÁLÓK ÉS RÉSZLETSZEGÉNYEK LESZNEK TŐLE§r. Állítsd az árnyéktávolságot 32 chunkra (vagy többre). Állítsd az árnyékfelbontást 4096-ra (vagy többre)
-option.TOGGLE_VL_FOG = Térfogati köd be/ki
+option.TOGGLE_VL_FOG = Térhatású köd be/ki
 option.TOGGLE_VL_FOG.comment = Egy nagy gomb, amellyel az összes ködöt kikapcsolhatod.
 
 screen.VOXY_SETTINGS = Voxy

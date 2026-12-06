@@ -37,7 +37,7 @@ Saturation → telítettség · Desaturation → színhalványítás (Hiveko, 29
 - Shader → shader (shaderek), shader pack → shadercsomag · resource pack (RP) → forráscsomag; "RP Support" →
   "Forráscsomag-támogatás"
 - Atmosphere → légkör · Atmospheric fog → légköri köd · Border fog → peremköd (the fog at the edge of the render
-  distance) · Cave fog → barlangi köd · Fog → köd · Volumetric → térfogati, Volumetrics (menu) → Térfogati hatások (Hiveko, 29 Nov evening; was volumetrikus) · Light shafts → fénynyalábok
+  distance) · Cave fog → barlangi köd · Fog → köd · Volumetric → térhatású (Hiveko, 6 Dec; was térfogati), Volumetrics as a noun → Térhatás, Bliss's Volumetrics screen → Térhatású köd és felhők · Light shafts → fénynyalábok
   (also god rays; Hiveko, 27 Nov: back from fénysugarak; the sliders are "Nyalábok erőssége délben", "Nyalábok színe napnyugtakor", Hiveko, 29 Nov evening) · Beams → sugarak (End Beams → End-sugarak, Ender Beams → Ender-sugarak, Overworld Beams →
   Éjszakai sugarak; Hiveko, 30 Nov)
 - Real-Time Shadows → valós idejű árnyékok · Shadow distance → árnyéktávolság · Entity shadows → entitások

@@ -1219,7 +1219,7 @@ option.ACT_FIRE_COLOR_WARMNESS.comment=A fáklya, a tűz és a lámpás fénysz�
 value.ACT_FIRE_COLOR_WARMNESS.100=Normál
 
 option.COLORED_LIGHT_FOG=§eSzínes fényköd§r
-option.COLORED_LIGHT_FOG.comment=A fényforrások körül térfogati ködöt rajzol, amely éjszaka és a föld alatt látszik a legjobban. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színkövetés be van kapcsolva a Teljesítmény-beállításokban, és a géped támogatja. §c[-]§r Ez a hatás súlyosan ronthatja a teljesítményt.
+option.COLORED_LIGHT_FOG.comment=A fényforrások körül térhatású ködöt rajzol, amely éjszaka és a föld alatt látszik a legjobban. §e[*]§r Ez a funkció csak akkor működik, ha a Fejlett színkövetés be van kapcsolva a Teljesítmény-beállításokban, és a géped támogatja. §c[-]§r Ez a hatás súlyosan ronthatja a teljesítményt.
 
 option.COLORED_LIGHT_FOG_I=Fényköd intenzitása
 option.COLORED_LIGHT_FOG_I.comment=Meghatározza a Színes fényköd fényerejét.
@@ -1377,7 +1377,7 @@ screen.FOG_BORDER_NETHER.comment=A peremköddel kapcsolatos beállítások.
 screen.HEAT_DISTORTION_SETTINGS=Hőremegés
 screen.HEAT_DISTORTION_SETTINGS.comment=A hőremegéssel kapcsolatos beállítások.
 screen.END_WORLD=Az End
-screen.END_VOLUMETRIC_SETTINGS=End térfogati hatásai
+screen.END_VOLUMETRIC_SETTINGS=Térhatás az Endben
 screen.END_AMBIENT=End környezete
 screen.FOG_BORDER_END=Peremköd
 screen.FOG_BORDER_END.comment=A peremköddel kapcsolatos beállítások.
@@ -1773,10 +1773,10 @@ value.END_CRYSTAL_VORTEX.1=Örvény
 value.END_CRYSTAL_VORTEX.2=Gyógyító sugár
 value.END_CRYSTAL_VORTEX.3=Mindkettő
 option.DRAGON_DEATH_EFFECT=Sárkány halála
-option.DRAGON_DEATH_EFFECT.comment=Az Endersárkány halálakor megjelenő fénysugarakat térfogati hatásra cseréli. §4[***]§r Bekapcsolja ezt: §cEntitások árnyéka§r. §e[*]§r Csak Irisen működik. §e[*]§r MacOS-en nem működik.
+option.DRAGON_DEATH_EFFECT.comment=Az Endersárkány halálakor megjelenő fénysugarakat térhatású fényre cseréli. §4[***]§r Bekapcsolja ezt: §cEntitások árnyéka§r. §e[*]§r Csak Irisen működik. §e[*]§r MacOS-en nem működik.
 value.DRAGON_DEATH_EFFECT.0=KI
-value.DRAGON_DEATH_EFFECT.1=Térfogati
-value.DRAGON_DEATH_EFFECT.2=Térfogati + eredeti
+value.DRAGON_DEATH_EFFECT.1=Térhatású
+value.DRAGON_DEATH_EFFECT.2=Térhatású + eredeti
 
 option.END_CRYSTAL_VOXEL_PIXEL=Pixeles sugarak
 option.END_CRYSTAL_VOXEL_PIXEL.comment=Kis kockákból álló, pixeles külsőt ad az Endkristály-sugaraknak és az Endersárkány halálakor megjelenő sugaraknak.

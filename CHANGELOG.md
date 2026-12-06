@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- **Shader menus in Hungarian:** "volumetric" is now "térhatású" (Térhatású köd, Térhatású felhők) instead of
+  "térfogati", in Complementary, Euphoria Patches, Bliss, Eclipse and Mellow (24 lines). Bliss's Volumetrics screen is
+  "Térhatású köd és felhők", the resolution options "Térhatás felbontása", Euphoria Patches' End Volumetrics
+  "Térhatás az Endben".
+
 ## 1.0.0
 
 First version of **Vanilla Finest Translations**, for Minecraft 26.3, 26.2, 26.1.2, 1.21.11 and 1.21.1.

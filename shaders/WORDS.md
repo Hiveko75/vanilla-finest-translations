@@ -15,7 +15,7 @@ Uchimura, Filmic…), "vanilla" (vanilla clouds), mod and shader names, profile 
 | Atmospheric fog / Cave fog | Légköri köd / Barlangi köd |
 | Light shafts, god rays | Fénynyalábok |
 | End / Ender / Overworld beams | End-sugarak / Ender-sugarak / Éjszakai sugarak (Hiveko, 30 Nov: not "Felszíni", they are night-sky beams) |
-| Volumetric / Volumetrics (menu) | Térfogati / Térfogati hatások (Hiveko, 29 Nov evening; was volumetrikus; not "volumetrika", not "effekt") |
+| Volumetric / Volumetrics (menu) | Térhatású (térhatású köd, térhatású felhők; Hiveko, 6 Dec; was térfogati, before that volumetrikus; not "volumetrika", not "effekt"). As a noun: Térhatás (Térhatás felbontása, Térhatás az Endben); Bliss's Volumetrics screen: Térhatású köd és felhők (Claude's wording, 6 Dec, shown to Hiveko, who asked about "Térhatású beállítások") |
 | Real-time shadows / Shadow distance | Valós idejű árnyékok / Árnyéktávolság |
 | Shadowmap | Árnyéktérkép |
 | Edge Shadow (SSAO) | Élárnyékolás (SSAO) |
