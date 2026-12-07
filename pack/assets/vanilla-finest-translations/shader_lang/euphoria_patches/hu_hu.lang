@@ -5,7 +5,7 @@ Contribute=Itt segíthetsz a hivatalos fordításokban: https://www.euphoriapatc
 option.LANG_FILE_HEADER=A fordítási fájlokat a közösség készíti - A fordítás elavult lehet. SpacEagle17 nem tudja garantálni a pontosságukat.
 option.TRANSLATORS=Fordította: Hiveko
 
-shaderDescription=§cComplementary Shaders r5.10.1§r + §dEuphoria Patches 1.11.4§r\nSpacEagle17 kiegészítője a Complementaryhez, amely sok egyedi, választható funkcióval és beállítással bővíti.\nFejlesztői verziók: §dwww.euphoriapatches.com/support§r
+shaderDescription=§cComplementary Shaders r5.10.1§r + §dEuphoria Patches 1.11.5§r\nSpacEagle17 kiegészítője a Complementaryhez, amely sok egyedi, választható funkcióval és beállítással bővíti.\nFejlesztői verziók: §dwww.euphoriapatches.com/support§r
 
 #Profiles
 profile.POTATO=Teljesítmény: §aMinimális
@@ -1464,7 +1464,7 @@ screen.POPULAR_SETTINGS=§dNépszerű beállítások
 screen.POPULAR_SETTINGS.comment=Ezek az Euphoria Patches legnépszerűbb beállításai közül valók. A Fejlett színkövetés kivételével (amelyre sok hatásnak szüksége van) az itt található összes beállítás csak az Euphoria Patchesben érhető el, az eredeti Complementary shadercsomagban nincs meg.
 screen.POPULAR_SETTINGS_2=2. oldal
 screen.POPULAR_SETTINGS_3=3. oldal
-screen.EP_VERSION=Euphoria Patches §d1.11.4
+screen.EP_VERSION=Euphoria Patches §d1.11.5
 screen.EP_VERSION.comment=§bPatreonon vagy Ko-Fin támogathatod SpacEagle17-et, és új, exkluzív bétaverziókat kaphatsz. §r§d§l§neuphoriapatches.com/support
 
 screen.MODDED_SETTINGS=Modok
