@@ -10,6 +10,8 @@
   eltolása" slider with its tooltip, the two material profile lines, and the reworded sampler filter values; the
   filter value Bliss removed is gone.
 - **Packed Packs 2.5.0 in Hungarian:** its two new texts, "Archiválás" and "Profil archiválása".
+- **cbbg in Hungarian** (83 texts): its settings screen, the Mod Menu description, the chat and pop-up
+  notices and the `/cbbg` command messages. Colour banding is "színsáv", dithering "simítás" (with noise).
 
 ## 1.0.0
 
