@@ -168,8 +168,6 @@ Hungarian Translations (the built-in pack):
 - Shader menus: "volumetric" is "térhatású" (Térhatású köd, Térhatású felhők) in Complementary, Euphoria
   Patches, Bliss, Eclipse and Mellow; Bliss's Volumetrics screen is "Térhatású köd és felhők", the resolution
   options "Térhatás felbontása", Euphoria Patches' End Volumetrics "Térhatás az Endben".
-- Bliss menu for Bliss' Unstable branch of 4 Dec 2026 (96306a9): the "Megvilágítás eltolása" slider with its
-  tooltip, the two material profile lines and the sampler filter values.
 - Packed Packs 2.5.0: "Archiválás" and "Profil archiválása".
 - Salt's Anti Aliasing (our build): the status line "Shadercsomag használata közben kikapcsolva".
 - cbbg (83 texts): its settings screen, the Mod Menu description, the chat and pop-up notices and the `/cbbg`
