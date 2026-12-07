@@ -1,7 +1,7 @@
 # Hungarian Translations: Axiom Editor
 
 An add-on pack for **Axiom**'s full-screen editor (Tab in creative): its menus, windows, tutorial, every tool
-with its options and hints, and the history entries (817 texts). Everything of Axiom outside the editor
+with its options and hints, and the history entries (821 texts). Everything of Axiom outside the editor
 (the Alt menu, capabilities, colour picker, settings, key bindings) is in the main Hungarian Translations pack
 and stays there; this pack only adds the editor's texts, so the two never overlap.
 

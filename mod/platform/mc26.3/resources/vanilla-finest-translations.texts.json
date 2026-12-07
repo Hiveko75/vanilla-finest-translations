@@ -888,7 +888,15 @@
         "com.moulberry.axiom.tools.script_brush.ScriptBrushTool",
         "com.moulberry.axiom.GeneralGameFeatures",
         "com.moulberry.axiom.buildertools.SmearBuilderTool",
-        "com.moulberry.axiom.tools.floodfill.FloodfillTool"
+        "com.moulberry.axiom.tools.floodfill.FloodfillTool",
+        "com.moulberry.axiom.clipboard.Selection",
+        "com.moulberry.axiom.editor.windows.operations.PaletteReplaceWindow",
+        "com.moulberry.axiom.utils.RegionHelper",
+        "com.moulberry.axiom.capabilities.Tinker",
+        "com.moulberry.axiom.operations.RebuildOperation",
+        "com.moulberry.axiom.editor.windows.AllowImageAnnotationHostOverlay",
+        "com.moulberry.axiom.buildertools.CloneBuilderTool",
+        "com.moulberry.axiom.buildertools.MoveBuilderTool"
       ],
       "texts": {
         "Tip: Access the Axiom config by running /axiomconfig": "tip_config",
@@ -950,7 +958,24 @@
         "Delete - Remove": "hint_remove",
         "Ctrl+Z/Y - Undo/Redo": "hint_undo_redo",
         "Ctrl+Z - Undo": "hint_undo",
-        "Ctrl+Y - Redo": "hint_redo"
+        "Ctrl+Y - Redo": "hint_redo",
+        "Copy failed": "copy_failed",
+        "Copy failed, closing palette replace window": "copy_failed_palette_replace",
+        "Skipping copy because entity request was reset": "copy_entities_reset",
+        "No entities could be copied because request timed out": "copy_entities_timeout",
+        "Placement failed because data request was reset": "placement_reset",
+        "Placement failed because data request timed out": "placement_timeout",
+        "Could not paste because data request was reset": "paste_reset",
+        "Could not paste because data request timed out": "paste_timeout",
+        "Pot could not be tinkered because block entity data was reset": "pot_reset",
+        "Pot could not be tinkered because block entity data request timed out": "pot_timeout",
+        "Pot could not be tinkered because server returned no data": "pot_no_data",
+        "Skipping rebuild because clear failed": "rebuild_skipped",
+        "Image is in unknown format, can't import": "image_unknown_format",
+        "Cancelled file open, aborting": "file_open_cancelled",
+        "Image annotation with url ": "image_blocked_1",
+        " wasn't loaded since ": "image_blocked_2",
+        " is not whitelisted. Open the Editor and click [Allow] if you would like to load it": "image_blocked_3"
       }
     },
     "axiom-screens": {

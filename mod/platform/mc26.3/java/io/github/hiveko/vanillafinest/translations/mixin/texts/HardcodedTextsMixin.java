@@ -57,7 +57,7 @@ import org.spongepowered.asm.mixin.Mixin;
         // Multi Key Bindings 1.4 (the Visible / Hidden buttons in its key visibility edit mode)
         "us.kenny.core.MultiKeyBindingEntry",
         "us.kenny.core.profile.KeyEntryVisibilityController",
-        // Axiom 6.1 (its chat messages: tips on joining, server permissions, file and blueprint notices; its toasts and
+        // Axiom 6.2 (its chat messages: tips on joining, server permissions, file and blueprint notices; its toasts and
         // overlay messages; the values and key hints shown at display and marker entities)
         "com.moulberry.axiom.AxiomClient",
         "com.moulberry.axiom.ClientEvents",
@@ -75,6 +75,14 @@ import org.spongepowered.asm.mixin.Mixin;
         "com.moulberry.axiom.GeneralGameFeatures",
         "com.moulberry.axiom.buildertools.SmearBuilderTool",
         "com.moulberry.axiom.tools.floodfill.FloodfillTool",
+        "com.moulberry.axiom.clipboard.Selection",
+        "com.moulberry.axiom.editor.windows.operations.PaletteReplaceWindow",
+        "com.moulberry.axiom.utils.RegionHelper",
+        "com.moulberry.axiom.capabilities.Tinker",
+        "com.moulberry.axiom.operations.RebuildOperation",
+        "com.moulberry.axiom.editor.windows.AllowImageAnnotationHostOverlay",
+        "com.moulberry.axiom.buildertools.CloneBuilderTool",
+        "com.moulberry.axiom.buildertools.MoveBuilderTool",
         // Axiom 6.1, group axiom-screens (its own screens: the introduction, the colour and gradient tabs of the
         // creative menu, display and marker entity editing, tool and toolbar switching)
         "com.moulberry.axiom.screen.AxiomIntroductionScreen",

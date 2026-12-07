@@ -23,7 +23,7 @@ nothing and the log says why.
 
 | Module | Minecraft | What it does |
 |---|---|---|
-| Hard-coded texts | 26.3 | Texts that mods write into their code become translatable, as `vanilla-finest-translations.<mod>.<name>` (about 880 texts of 36 mods: Screenshot Gallery, Better Advancements, Axiom's messages and screens, Debugify, EMF Compat, Key Overlay, Mouse Tweaks, Iris, Atmospherics…). The list is `vanilla-finest-translations.texts.json`; a text that isn't in it is left alone. |
+| Hard-coded texts | 26.3 | Texts that mods write into their code become translatable, as `vanilla-finest-translations.<mod>.<name>` (about 900 texts of 36 mods: Screenshot Gallery, Better Advancements, Axiom's messages and screens, Debugify, EMF Compat, Key Overlay, Mouse Tweaks, Iris, Atmospherics…). The list is `vanilla-finest-translations.texts.json`; a text that isn't in it is left alone. |
 | Data pack texts | 26.3 | Plain advancement titles and descriptions, chat messages, action bar texts and titles from data packs can be translated: each plain part is looked up as `vanilla-finest-translations.dp.<the exact English text>`. |
 | Shader menus | 26.3, Iris 1.11 | A shader pack's settings menu takes missing texts from resource packs (`assets/vanilla-finest-translations/shader_lang/`), without opening or changing the shader pack. With Iris 1.11.7, resource packs' Iris texts win over Iris' own language file again. |
 | Extreme Sound Muffler | 26.3 | Its block and sound lists use the game's language. |
@@ -87,7 +87,7 @@ the 26.3 pack's mods and 2 resource packs):
 | Everywhere | key bindings and their categories of all mods, the descriptions of every mod in Mod Menu (also libraries and Fabric API modules) |
 | Resource packs | Dungeons and Taverns (structures, maps, items, enchantments, advancements, potions), Chat Reporting Helper |
 
-Axiom's full-screen editor (its menus, windows, tutorial, all tools and the history, 817 texts) is in a separate
+Axiom's full-screen editor (its menus, windows, tutorial, all tools and the history, 821 texts) is in a separate
 add-on, **Hungarian Translations - Axiom Editor** (see below). Not planned: emoji names (Twemoji), Fabric tag
 names, and biome names of mods that aren't in the packs. Config option ids that MaLiLib mods show as option names
 (e.g. `tweakFlexibleBlockPlacement`) stay as they are; their readable names and descriptions are Hungarian.
@@ -114,7 +114,7 @@ Axiom Editor add-on, so the editor can stay English for players who follow Engli
 
 ## Add-on: Axiom Editor
 
-`addons/axiom-editor/` (the built-in pack Hungarian Translations - Axiom Editor) has the 817 texts of Axiom's
+`addons/axiom-editor/` (the built-in pack Hungarian Translations - Axiom Editor) has the 821 texts of Axiom's
 full-screen editor: the menus, every window, the tutorial, all tools with their options and hints, tool masks
 and the history entries. Axiom outside the editor (Alt menu, capabilities, colour picker, settings, key
 bindings) stays in the main pack, so the two never overlap and their order doesn't matter. It is separate so

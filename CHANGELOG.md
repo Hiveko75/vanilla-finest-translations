@@ -35,7 +35,7 @@ Hungarian Translations (the built-in pack):
 - Data pack advancements in Hungarian: All Mob Heads' 662 head names,
   its collections and drop chances, and the info tabs of Mini Blocks, Almost Double Shulker Shells, Players Drop
   Heads and Wandering Trader Microblocks (`assets/vanilla_finest/lang/hu_hu.json`, keys `vanilla-finest-translations.dp.<English>`).
-- Chat messages: Axiom's tips and server notices (33), the Vanilla
+- Chat messages: Axiom's tips, server notices and copy and paste errors (49), the Vanilla
   Finest profile data packs' two messages, and No Creative in Survival's warning.
 - Video Settings colours: Particles "Minden" is green, Texture Filtering "Nincs" is red. In English ("All", "None")
   Colourful Containers Fixes does the same.
@@ -78,7 +78,7 @@ Hungarian Translations (the built-in pack):
   MidnightLib entries use their English names as text keys, which the pack now fills).
 - Cloth Config's own Hungarian rewritten in sentence case and plain words ("Mentés és kilépés",
   "Változtatások elvetése", "Érvénytelen szám!").
-- **New add-on: Hungarian Translations - Axiom Editor** (`addons/axiom-editor/`, 817 texts): Axiom's
+- **New add-on: Hungarian Translations - Axiom Editor** (`addons/axiom-editor/`, 821 texts): Axiom's
   full-screen editor with its menus, windows, tutorial, tools and history. Separate from the main pack.
 - Mod Menu descriptions for every mod in the 26.3 packs (220 more, 242 in all), including the libraries
   bundled inside other mods and the Fabric API modules. Mod Menu shows them for any mod with that id, so

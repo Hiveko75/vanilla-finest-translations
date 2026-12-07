@@ -51,8 +51,10 @@ resource packs (the built-in Hungarian Translations pack has them).
 - **MiniHUD 0.41:** the world time line when `dateFormatMinecraft` is the packs' "Day {DAY_1}" (or
   MiniHUD's own default), so each language can write the day its own way ("{DAY_1}. nap"). A format the
   player typed in stays as it is.
-- **Axiom 6.1:** its chat messages (33): the three tips on joining a world, the server permission and
-  restriction notices, blueprint and schematic messages, "Pasted entity". The "[Axiom]" prefix stays.
+- **Axiom 6.2:** its chat messages (49): the three tips on joining a world, the server permission and
+  restriction notices, blueprint and schematic messages, "Pasted entity", and since 6.2 the failed copy,
+  paste and placement notices, the decorated pot notices of Tinker and the blocked image annotation warning.
+  The "[Axiom]" prefix stays. Messages the server sends (also in single player) stay English.
 
 The list is `platform/mc26.3/resources/vanilla-finest-translations.texts.json`; `mixin.texts.HardcodedTextsMixin`
 lists the same classes. Texts not in the list are not touched, and when a mod update changes a text, that
