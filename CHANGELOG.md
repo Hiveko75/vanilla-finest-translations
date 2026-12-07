@@ -60,7 +60,7 @@ Hungarian Translations (the built-in pack):
   allow a modpack to modify it, and it takes no translations). A shader's own Hungarian file wins where it has one.
   Plain Hungarian terms: the light of torches and lamps is "fényforrások" (not "blokkfény"), the lowest quality level
   is "Minimális", and Euphoria Patches' setting names say what they do (Animált időugrás, Megálló animációk,
-  Szélesvásznú kép, Moha / Homok / Hó fedése). The texts match Complementary r5.10.1 and Euphoria Patches 1.11.4.
+  Szélesvásznú kép, Moha / Homok / Hó fedése). The texts match Complementary r5.10.1 and Euphoria Patches 1.11.5.
 - "Hide Sky Flashes" is "Ég villanásainak elrejtése" (vanilla: "Ég villogásának elrejtése"), and its tooltip now
   says it also hides End flashes, as the English does (the vanilla Hungarian still mentions only lightning).
   The End flash subtitle is "End-villanás morajlik" (vanilla: mennydörög).
