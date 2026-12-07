@@ -1,20 +1,5 @@
 # Changelog
 
-## Unreleased
-
-- **Shader menus in Hungarian:** "volumetric" is now "térhatású" (Térhatású köd, Térhatású felhők) instead of
-  "térfogati", in Complementary, Euphoria Patches, Bliss, Eclipse and Mellow (24 lines). Bliss's Volumetrics screen is
-  "Térhatású köd és felhők", the resolution options "Térhatás felbontása", Euphoria Patches' End Volumetrics
-  "Térhatás az Endben".
-- **Bliss menu in Hungarian** follows Bliss' Unstable branch of 4 Dec 2026 (96306a9): the new "Megvilágítás
-  eltolása" slider with its tooltip, the two material profile lines, and the reworded sampler filter values; the
-  filter value Bliss removed is gone.
-- **Packed Packs 2.5.0 in Hungarian:** its two new texts, "Archiválás" and "Profil archiválása".
-- **Salt's Anti Aliasing:** the new status line "Shadercsomag használata közben kikapcsolva" (our build
-  1.1+opengl.2 switches itself off while a shader pack is in use).
-- **cbbg in Hungarian** (83 texts): its settings screen, the Mod Menu description, the chat and pop-up
-  notices and the `/cbbg` command messages. Colour banding is "színsáv", dithering "simítás" (with noise).
-
 ## 1.0.0
 
 First version of **Vanilla Finest Translations**, for Minecraft 26.3, 26.2, 26.1.2, 1.21.11 and 1.21.1.
@@ -180,3 +165,12 @@ Hungarian Translations (the built-in pack):
   vanilla); and smaller ones in Atmospherics, Resourceful Config, YetAnotherConfigLib, Cloth Config, More
   Culling, Schematic Preview, Skyboxify, Detail Armor Bar, Elytra Trails, Lumina, Sound Physics Remastered,
   LambDynamicLights, Better Clouds, CreativeCore, EclipseUI and Immersive Storms.
+- Shader menus: "volumetric" is "térhatású" (Térhatású köd, Térhatású felhők) in Complementary, Euphoria
+  Patches, Bliss, Eclipse and Mellow; Bliss's Volumetrics screen is "Térhatású köd és felhők", the resolution
+  options "Térhatás felbontása", Euphoria Patches' End Volumetrics "Térhatás az Endben".
+- Bliss menu for Bliss' Unstable branch of 4 Dec 2026 (96306a9): the "Megvilágítás eltolása" slider with its
+  tooltip, the two material profile lines and the sampler filter values.
+- Packed Packs 2.5.0: "Archiválás" and "Profil archiválása".
+- Salt's Anti Aliasing (our build): the status line "Shadercsomag használata közben kikapcsolva".
+- cbbg (83 texts): its settings screen, the Mod Menu description, the chat and pop-up notices and the `/cbbg`
+  command messages. Colour banding is "színsáv", dithering "simítás" (with noise).
