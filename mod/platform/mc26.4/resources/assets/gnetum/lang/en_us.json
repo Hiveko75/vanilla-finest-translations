@@ -1,0 +1,16 @@
+{
+ "gnetum.config.element.xaerohud.hud": "Hud",
+ "gnetum.config.element.xaerohud.hud.tooltip": "Xaero's minimap and what goes with it (coordinates, waypoints).",
+ "gnetum.config.element.info_bar_foreground": "Info Bar Foreground",
+ "gnetum.config.element.info_bar_foreground.tooltip": "What is drawn on top of the info bar, for example the locator bar's markers.",
+ "gnetum.config.element.flashback.hud": "Hud",
+ "gnetum.config.element.flashback.hud.tooltip": "Flashback's displays while recording and during replay.",
+ "gnetum.config.element.flashback.fake_screen": "Fake Screen",
+ "gnetum.config.element.flashback.fake_screen.tooltip": "Screens that were open in the recording (for example the inventory), during replay.",
+ "gnetum.config.element.horseman.horse_stats_tooltip": "Horse Stats Tooltip",
+ "gnetum.config.element.horseman.horse_stats_tooltip.tooltip": "Speed, jump height and health of the horse, donkey or llama you look at.",
+ "gnetum.config.element.jade.main": "Main",
+ "gnetum.config.element.jade.main.tooltip": "Information about the block or entity you look at, at the top of the screen.",
+ "gnetum.config.element.pickupnotifications.notifications": "Notifications",
+ "gnetum.config.element.pickupnotifications.notifications.tooltip": "The list of picked up items at the edge of the screen."
+}

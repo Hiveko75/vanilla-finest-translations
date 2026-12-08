@@ -118,7 +118,7 @@ GitHub Actions: *Build* builds every jar; *Release* builds them and publishes a 
 version's `CHANGELOG.md` section as notes. Locally, in this folder (Java 25 and 21):
 
 ```
-./gradlew build -Pmc=26.3        # or 26.2, 26.1.2 -> build/libs
+./gradlew build -Pmc=26.3        # or 26.4, 26.2, 26.1.2 -> build/libs
 ./gradlew -p mc1.21.11 build     # -> mc1.21.11/build/libs
 ./gradlew -p mc1.21.1 build      # -> mc1.21.1/build/libs
 ```

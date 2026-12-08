@@ -1,0 +1,24 @@
+{
+  "required": false,
+  "package": "io.github.hiveko.vanillafinest.translations.mixin",
+  "plugin": "io.github.hiveko.vanillafinest.translations.MixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "iris.IrisLanguageMixin",
+    "iris.ShaderMenuTextsMixin",
+    "texts.HardcodedTextsMixin",
+    "gnetum.GnetumSodiumPageMixin",
+    "editors.EditorLanguageMixin",
+    "esm.EsmSliderMixin",
+    "datapacktexts.DisplayInfoMixin",
+    "datapacktexts.SystemChatPacketMixin",
+    "datapacktexts.ActionBarPacketMixin",
+    "datapacktexts.TitlePacketMixin",
+    "datapacktexts.SubtitlePacketMixin",
+    "packs.PackRepositoryMixin",
+    "packs.LanguageManagerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

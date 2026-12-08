@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- **Minecraft 26.4:** new jar `vanilla-finest-translations-*+mc26.4.jar`, the same as the 26.3 one: all modules, the
+  English fallbacks and the four built-in Hungarian packs (their formats go up to 110; 26.4 uses 104). The game
+  classes the mod hooks are unchanged in 26.4. The mod-specific modules stay off until those mods have 26.4 builds in
+  the listed versions.
+
 ## 1.0.0
 
 First version of **Vanilla Finest Translations**, for Minecraft 26.3, 26.2, 26.1.2, 1.21.11 and 1.21.1.
