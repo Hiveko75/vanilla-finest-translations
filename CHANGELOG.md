@@ -1,12 +1,5 @@
 # Changelog
 
-## Unreleased
-
-- **English game with Hungarian as a second language (26.3):** data pack texts and the pack's data pack profile
-  message ("the data packs now match the … profile") showed in Hungarian. Their keys had no English file, so
-  Language Reload took them from the second language. The jar now has the English texts for these 847 keys
-  (`assets/vanilla_finest/lang/en_us.json`).
-
 ## 1.0.0
 
 First version of **Vanilla Finest Translations**, for Minecraft 26.3, 26.2, 26.1.2, 1.21.11 and 1.21.1.
@@ -152,6 +145,8 @@ Hungarian Translations (the built-in pack):
 - Cull Leaves' settings, on its own screen and on Sodium's video settings page: Levélselejtezés,
   Mangrovegyökér-selejtezés ("selejtezés", as in More Culling).
 - Client Tweaks 26.3.0.2: its new option "Disable Double Click Stacking" (Dupla kattintásos gyűjtés tiltása).
+- English texts for the data pack text keys and the data pack profile message (26.3), so an English game with
+  Hungarian as second language shows them in English (Language Reload took them from Hungarian before).
 - New Hungarian: Polytone (its settings screen, the pack loading messages, the OpenGL/Vulkan warnings) and Fabric
   API's new mod version check screen ("A szükséges modok verziói nem egyeznek!") when joining a server.
 - Updated mods: Litematica 0.29.2 (30 new texts: line widths, coordinate hiding, item frames in the material
