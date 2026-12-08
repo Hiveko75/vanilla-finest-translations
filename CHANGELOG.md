@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- **English game with Hungarian as a second language (26.3):** data pack texts and the pack's data pack profile
+  message ("the data packs now match the … profile") showed in Hungarian. Their keys had no English file, so
+  Language Reload took them from the second language. The jar now has the English texts for these 847 keys
+  (`assets/vanilla_finest/lang/en_us.json`).
+
 ## 1.0.0
 
 First version of **Vanilla Finest Translations**, for Minecraft 26.3, 26.2, 26.1.2, 1.21.11 and 1.21.1.
