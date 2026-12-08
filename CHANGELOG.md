@@ -1,12 +1,5 @@
 # Changelog
 
-## Unreleased
-
-- **English game with Hungarian as a second language (26.3):** No Creative in Survival's title and chat message
-  ("Nem lehet!") and the names and tooltips of seven HUD elements on Gnetum's page showed in Hungarian. Their keys
-  had no English file. The jar now has English for them (No Creative's own texts; Gnetum's English names, with
-  English tooltips). `tools/check_english.py` lists such keys; it finds none now.
-
 ## 1.0.0
 
 First version of **Vanilla Finest Translations**, for Minecraft 26.3, 26.2, 26.1.2, 1.21.11 and 1.21.1.
@@ -154,6 +147,8 @@ Hungarian Translations (the built-in pack):
 - Client Tweaks 26.3.0.2: its new option "Disable Double Click Stacking" (Dupla kattintásos gyűjtés tiltása).
 - English texts for the data pack text keys and the data pack profile message (26.3), so an English game with
   Hungarian as second language shows them in English (Language Reload took them from Hungarian before).
+- English texts for No Creative in Survival's title and chat message and for seven HUD elements on Gnetum's page
+  (26.3), for the same reason. `tools/check_english.py` lists Hungarian keys that have no English text anywhere.
 - New Hungarian: Polytone (its settings screen, the pack loading messages, the OpenGL/Vulkan warnings) and Fabric
   API's new mod version check screen ("A szükséges modok verziói nem egyeznek!") when joining a server.
 - Updated mods: Litematica 0.29.2 (30 new texts: line widths, coordinate hiding, item frames in the material
