@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- **English game with Hungarian as a second language (26.3):** No Creative in Survival's title and chat message
+  ("Nem lehet!") and the names and tooltips of seven HUD elements on Gnetum's page showed in Hungarian. Their keys
+  had no English file. The jar now has English for them (No Creative's own texts; Gnetum's English names, with
+  English tooltips). `tools/check_english.py` lists such keys; it finds none now.
+
 ## 1.0.0
 
 First version of **Vanilla Finest Translations**, for Minecraft 26.3, 26.2, 26.1.2, 1.21.11 and 1.21.1.
