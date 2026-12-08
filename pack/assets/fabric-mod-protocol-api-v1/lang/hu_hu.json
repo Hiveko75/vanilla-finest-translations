@@ -1,0 +1,21 @@
+{
+  "text.fabric-mod-protocol-v1.and_x_more": "...és még %s...",
+  "text.fabric-mod-protocol-v1.entry": "%s (nálad: %s, a szerveren: %s)",
+  "text.fabric-mod-protocol-v1.fabric_api": "Fabric API",
+  "text.fabric-mod-protocol-v1.loader_and_fabric_api": "Fabric Loader és Fabric API",
+  "text.fabric-mod-protocol-v1.local": "Nálad",
+  "text.fabric-mod-protocol-v1.mismatched.contact": "További információért fordulj a szerver adminisztrátorához!",
+  "text.fabric-mod-protocol-v1.mismatched.desc": "Ez általában azt jelenti, hogy a nálad lévő modok nem egyeznek a szerveren lévőkkel!",
+  "text.fabric-mod-protocol-v1.mismatched.entries.title": "== Eltérő tételek ==",
+  "text.fabric-mod-protocol-v1.mismatched.title": "A szükséges modok verziói nem egyeznek!",
+  "text.fabric-mod-protocol-v1.mismatched.vanilla_client.desc": "Ez azt jelenti, hogy nálad hiányzik az összes mod, amelyet ez a szerver megkövetel!",
+  "text.fabric-mod-protocol-v1.mismatched.vanilla_client.title": "Ehhez a szerverhez telepítened kell ezt: %s!",
+  "text.fabric-mod-protocol-v1.mismatched.vanilla_server.desc": "Néhány modod úgy van megjelölve, hogy a szerveren és nálad is telepítve kell lennie!",
+  "text.fabric-mod-protocol-v1.mismatched.vanilla_server.title": "Ez a szerver nem támogatja a modjaidat!",
+  "text.fabric-mod-protocol-v1.mismatched_versions.button": "Eltérő modverziók...",
+  "text.fabric-mod-protocol-v1.mismatched_versions.title": "Eltérő modverziók",
+  "text.fabric-mod-protocol-v1.missing": "Hiányzik!",
+  "text.fabric-mod-protocol-v1.mod_name": "Mod neve",
+  "text.fabric-mod-protocol-v1.remote": "Szerveren",
+  "text.fabric-mod-protocol-v1.status.incompatible_mods": "Nem kompatibilis modok!"
+}

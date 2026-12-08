@@ -1250,5 +1250,14 @@
   "minihud.message.toggled_using_center_position": "%s: %s, középpont: %s",
   "minihud.message.toggled_using_player_spawn": "%s: %s, szimulációs távolság: %s",
   "minihud.message.toggled_using_position": "%s: %s, pozíció: %s",
-  "minihud.message.toggled_using_world_spawn": "%s: %s, a világ kezdőpontja: %s"
+  "minihud.message.toggled_using_world_spawn": "%s: %s, a világ kezdőpontja: %s",
+  "minihud.config.generic.comment.biomeOverlayFixed": "Ha be van kapcsolva, a biomhatár-fedőréteg annak az alchunknak\na közepén marad, ahol bekapcsoltad, és nem mozog a kamerával.",
+  "minihud.config.generic.comment.defaultLineWidth": "A megjelenített fedőrétegek és alakzatok vonalvastagsága",
+  "minihud.config.generic.comment.hudDisplayChat": "Az infósorok akkor is látszanak, amikor a csevegő meg van nyitva",
+  "minihud.config.generic.comment.hudDisplayInventory": "Az infósorok akkor is látszanak, amikor egy tárgylista-képernyő meg van nyitva",
+  "minihud.config.generic.name.biomeOverlayFixed": "biomeOverlayFixed",
+  "minihud.config.generic.name.defaultLineWidth": "defaultLineWidth",
+  "minihud.config.generic.name.hudDisplayChat": "hudDisplayChat",
+  "minihud.config.generic.name.hudDisplayInventory": "hudDisplayInventory",
+  "minihud.gui.hover.shape.legacy_ext": "§cRégi fájlkiterjesztés§r"
 }

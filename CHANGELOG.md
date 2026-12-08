@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+- New Hungarian: Polytone (its settings screen, the pack loading messages, the OpenGL/Vulkan warnings) and Fabric
+  API's new mod version check screen ("A szükséges modok verziói nem egyeznek!") when joining a server.
+- Updated mods: Litematica 0.29.2 (30 new texts: line widths, coordinate hiding, item frames in the material
+  list), MaLiLib 0.30.3 (32: network status and data tag messages, new alignments), MiniHUD 0.41.3 (9), Tweakeroo
+  0.30.2 (6: Free Camera presets; villager trade locking description changed), Client Tweaks on 1.21.1 (27, its
+  key names and lists differ from the 26.x versions), Horseman on 1.21.1 (7 texts that only that version has).
+
 ## 1.0.0
 
 First version of **Vanilla Finest Translations**, for Minecraft 26.3, 26.2, 26.1.2, 1.21.11 and 1.21.1.

@@ -48,7 +48,7 @@
   "tweakeroo.config.disable.comment.disableTickRatePlayerSlowdown": "Szabadon mozoghatsz, bármire is állítod a tickrátát\n§6MEGJEGYZÉS: ez nem gyorsítja fel például a nyomólapok\n§6vagy a karok aktiválódását)",
   "tweakeroo.config.disable.comment.disableTileEntityRendering": "Megakadályozza az összes blokkentitás megjelenítését",
   "tweakeroo.config.disable.comment.disableTileEntityTicking": "Egyetlen blokkentitás sem kap ticket",
-  "tweakeroo.config.disable.comment.disableVillagerTradeLocking": "Megakadályozza, hogy a falusiak ajánlatai valaha lezáruljanak: a recept\nhasználatainak növelésekor mindig a maximális használatszámot is növeli",
+  "tweakeroo.config.disable.comment.disableVillagerTradeLocking": "Megakadályozza, hogy a falusiak ajánlatai valaha lezáruljanak: a használatok száma nem nő.",
   "tweakeroo.config.disable.comment.disableWallUnsprint": "A fal érintése nem szakítja meg a futást",
   "tweakeroo.config.disable.comment.disableWorldViewBob": "Kikapcsolja a világ kamerabillegését, de a kézét nem\n§cEz a beállítás ki lesz kapcsolva, ha az Iris telepítve van",
   "tweakeroo.config.disable.name.disableAllTerrainFog": "disableAllTerrainFog",
@@ -1053,5 +1053,11 @@
   "tweakeroo.message.value.off": "KI",
   "tweakeroo.message.value.on": "BE",
   "tweakeroo.message.warning.block_type_break_restriction": "§6A blokktörést megakadályozta a Blokktípus-törési korlátozás tweak",
-  "tweakeroo.message.warning.entity_type_attack_restriction": "§6Az entitás megtámadását megakadályozta az Entitástípus-támadási korlátozás tweak"
+  "tweakeroo.message.warning.entity_type_attack_restriction": "§6Az entitás megtámadását megakadályozta az Entitástípus-támadási korlátozás tweak",
+  "tweakeroo.config.generic.comment.freeCameraActivateLastPreset": "A Szabad kamera bekapcsolásakor újra az a Szabad kamera-előbeállítás lép életbe, amelyet utoljára használtál a jelenlegi dimenzióban. Nem csinál semmit, ha ebben a játékmenetben még nem használtál előbeállítást, vagy ha az utoljára használtat törölted.",
+  "tweakeroo.config.generic.comment.freeCameraLiveUpdatePreset": "Ha be van kapcsolva, az utoljára bekapcsolt Szabad kamera-előbeállítás\nmindig felveszi az aktív Szabad kamera jelenlegi helyzetét.",
+  "tweakeroo.config.generic.name.freeCameraActivateLastPreset": "freeCameraActivateLastPreset",
+  "tweakeroo.config.generic.name.freeCameraLiveUpdatePreset": "freeCameraLiveUpdatePreset",
+  "tweakeroo.config.generic.prettyName.freeCameraActivateLastPreset": "Utolsó előbeállítás bekapcsolása",
+  "tweakeroo.config.generic.prettyName.freeCameraLiveUpdatePreset": "Előbeállítás folyamatos frissítése"
 }
