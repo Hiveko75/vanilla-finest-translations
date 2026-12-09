@@ -6,5 +6,7 @@
   "better-clouds-toggle.message.off": "KI",
   "better-clouds-toggle.message.failed": "A Better Clouds átkapcsolása nem sikerült (lásd a naplót)",
   "subtitles.entity.baby_chicken.hurt": "Csibe sérül",
-  "vf-fixes.skinshuffle.keybind_id.info": "A gyorsbillentyűt a kinézet helye adja meg a listában: az első kilenc kinézet kapja az 1–9. gyorsbillentyűt."
+  "vf-fixes.skinshuffle.keybind_id.info": "A gyorsbillentyűt a kinézet helye adja meg a listában: az első kilenc kinézet kapja az 1–9. gyorsbillentyűt.",
+  "key.vanilla-finest-fixes.next_music_track": "Következő zeneszám",
+  "key.category.vanilla-finest-fixes.music": "Zene"
 }
